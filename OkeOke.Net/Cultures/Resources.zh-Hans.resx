@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <root>
   <!-- 
     Microsoft ResX Schema 
@@ -118,1328 +118,1328 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="N_TestString" xml:space="preserve">
-    <value>测试</value>
+    <value>??</value>
   </data>
   <data name="N_WindowTitle" xml:space="preserve">
     <value>OkeOke.Net</value>
   </data>
   <data name="N_User" xml:space="preserve">
-    <value>用户</value>
+    <value>??</value>
   </data>
   <data name="EP_AccessDBFailed" xml:space="preserve">
-    <value>读取数据库{0}失败。系统将生成一个空数据库。请用添加媒体文件功能更新数据库。</value>
+    <value>?????{0}???????????????????????????????</value>
   </data>
   <data name="E_DBNotFound" xml:space="preserve">
-    <value>数据库不存在</value>
+    <value>??????</value>
   </data>
   <data name="E_GetConfigFailed" xml:space="preserve">
-    <value>读取系统设置失败，将使用缺省设置！</value>
+    <value>????????,???????!</value>
   </data>
   <data name="N_Clear" xml:space="preserve">
-    <value>清除</value>
+    <value>??</value>
   </data>
   <data name="N_Keyword" xml:space="preserve">
-    <value>关键字</value>
+    <value>???</value>
   </data>
   <data name="N_SearchOption" xml:space="preserve">
-    <value>搜索选项</value>
+    <value>????</value>
   </data>
   <data name="N_SingerName" xml:space="preserve">
-    <value>歌手名字</value>
+    <value>????</value>
   </data>
   <data name="N_SingerType" xml:space="preserve">
-    <value>歌手类型</value>
+    <value>????</value>
   </data>
   <data name="N_SongType" xml:space="preserve">
-    <value>歌曲类型</value>
+    <value>????</value>
   </data>
   <data name="N_Tag" xml:space="preserve">
-    <value>标签</value>
+    <value>??</value>
   </data>
   <data name="N_Type" xml:space="preserve">
-    <value>类型</value>
+    <value>??</value>
   </data>
   <data name="N_MediaClip" xml:space="preserve">
-    <value>视频影音</value>
+    <value>????</value>
   </data>
   <data name="N_MyFavorite" xml:space="preserve">
-    <value>我的收藏</value>
+    <value>????</value>
   </data>
   <data name="N_MyPerformance" xml:space="preserve">
-    <value>我的表演</value>
+    <value>????</value>
   </data>
   <data name="N_QuickSearch" xml:space="preserve">
-    <value>快速搜索</value>
+    <value>????</value>
   </data>
   <data name="N_SearchBySinger" xml:space="preserve">
-    <value>按歌手搜索</value>
+    <value>?????</value>
   </data>
   <data name="N_FoundColumn" xml:space="preserve">
-    <value>找到：</value>
+    <value>??:</value>
   </data>
   <data name="N_SearchEllipsis" xml:space="preserve">
-    <value>搜索...</value>
+    <value>??...</value>
   </data>
   <data name="N_All" xml:space="preserve">
-    <value>&lt;所有&gt;</value>
+    <value>&lt;??&gt;</value>
   </data>
   <data name="N_Female" xml:space="preserve">
-    <value>女歌手</value>
+    <value>???</value>
   </data>
   <data name="N_Group" xml:space="preserve">
-    <value>组合</value>
+    <value>??</value>
   </data>
   <data name="N_Male" xml:space="preserve">
-    <value>男歌手</value>
+    <value>???</value>
   </data>
   <data name="N_Other" xml:space="preserve">
-    <value>其他</value>
+    <value>??</value>
   </data>
   <data name="N_Unknown" xml:space="preserve">
-    <value>未知</value>
+    <value>??</value>
   </data>
   <data name="EN_Karaoke" xml:space="preserve">
-    <value>卡拉OK</value>
+    <value>??OK</value>
   </data>
   <data name="EN_OrderedReplay" xml:space="preserve">
-    <value>顺序播放</value>
+    <value>????</value>
   </data>
   <data name="EN_RandomReplay" xml:space="preserve">
-    <value>随机播放</value>
+    <value>????</value>
   </data>
   <data name="N_KTVType" xml:space="preserve">
-    <value>KTV类型</value>
+    <value>KTV??</value>
   </data>
   <data name="N_Active" xml:space="preserve">
-    <value>活跃</value>
+    <value>??</value>
   </data>
   <data name="N_AddUser" xml:space="preserve">
-    <value>添加用户</value>
+    <value>????</value>
   </data>
   <data name="N_AutoDisableMIC" xml:space="preserve">
-    <value>不录音时自动关闭麦克风</value>
+    <value>???????????</value>
   </data>
   <data name="N_AutoVKeyBD" xml:space="preserve">
-    <value>自动显示虚拟键盘</value>
+    <value>????????</value>
   </data>
   <data name="N_Cancel" xml:space="preserve">
-    <value>取消</value>
+    <value>??</value>
   </data>
   <data name="N_Close" xml:space="preserve">
-    <value>关闭</value>
+    <value>??</value>
   </data>
   <data name="N_DefaultUser" xml:space="preserve">
-    <value>缺省用户</value>
+    <value>????</value>
   </data>
   <data name="N_Disabled" xml:space="preserve">
-    <value>禁止</value>
+    <value>??</value>
   </data>
   <data name="N_Duration" xml:space="preserve">
-    <value>长度</value>
+    <value>??</value>
   </data>
   <data name="N_Email" xml:space="preserve">
-    <value>电子邮件</value>
+    <value>????</value>
   </data>
   <data name="N_Found" xml:space="preserve">
-    <value>找到</value>
+    <value>??</value>
   </data>
   <data name="N_Index" xml:space="preserve">
-    <value>序号</value>
+    <value>??</value>
   </data>
   <data name="N_IsOnline" xml:space="preserve">
-    <value>网上帐号</value>
+    <value>????</value>
   </data>
   <data name="N_KTVName" xml:space="preserve">
-    <value>KTV名字</value>
+    <value>KTV??</value>
   </data>
   <data name="N_KTVOption" xml:space="preserve">
-    <value>KTV选项</value>
+    <value>KTV??</value>
   </data>
   <data name="N_MasterDatabase" xml:space="preserve">
-    <value>主数据库</value>
+    <value>????</value>
   </data>
   <data name="N_MPlayerLocation" xml:space="preserve">
-    <value>MPlayer位置</value>
+    <value>MPlayer??</value>
   </data>
   <data name="N_MyDatabase" xml:space="preserve">
-    <value>我的数据库</value>
+    <value>?????</value>
   </data>
   <data name="N_Name" xml:space="preserve">
-    <value>名字</value>
+    <value>??</value>
   </data>
   <data name="N_PlayerMonitor" xml:space="preserve">
-    <value>播放器所在显示器</value>
+    <value>????????</value>
   </data>
   <data name="N_PlayMode" xml:space="preserve">
-    <value>播放模式</value>
+    <value>????</value>
   </data>
   <data name="N_RecordFolder" xml:space="preserve">
-    <value>录音文件夹</value>
+    <value>?????</value>
   </data>
   <data name="N_Save" xml:space="preserve">
-    <value>保存</value>
+    <value>??</value>
   </data>
   <data name="N_Search" xml:space="preserve">
-    <value>搜索</value>
+    <value>??</value>
   </data>
   <data name="N_Singer" xml:space="preserve">
-    <value>歌手</value>
+    <value>??</value>
   </data>
   <data name="N_SingerOption" xml:space="preserve">
-    <value>歌手选项</value>
+    <value>????</value>
   </data>
   <data name="N_ShowUncopedKTV" xml:space="preserve">
-    <value>显示路径为空的KTV</value>
+    <value>???????KTV</value>
   </data>
   <data name="N_AboutOkeOkeNet" xml:space="preserve">
-    <value>关于 OkeOke.Net</value>
+    <value>?? OkeOke.Net</value>
   </data>
   <data name="N_AddKTV" xml:space="preserve">
-    <value>添加KTV</value>
+    <value>??KTV</value>
   </data>
   <data name="N_AddKTVDetail" xml:space="preserve">
-    <value>添加更多KTV到数据库</value>
+    <value>????KTV????</value>
   </data>
   <data name="N_AddMediaToPlayList" xml:space="preserve">
-    <value>添加选中的媒体文件至播放列表</value>
+    <value>??????????????</value>
   </data>
   <data name="N_CloseApplication" xml:space="preserve">
-    <value>退出程序</value>
+    <value>????</value>
   </data>
   <data name="N_ConfigAppSetting" xml:space="preserve">
-    <value>更改系统设置</value>
+    <value>??????</value>
   </data>
   <data name="N_Delete" xml:space="preserve">
-    <value>删除</value>
+    <value>??</value>
   </data>
   <data name="N_DeletePlayItem" xml:space="preserve">
-    <value>从播放列表中删除选中的项目</value>
+    <value>?????????????</value>
   </data>
   <data name="N_DisableRecord" xml:space="preserve">
-    <value>关闭录音功能</value>
+    <value>??????</value>
   </data>
   <data name="N_DisableRecordDetail" xml:space="preserve">
-    <value>关闭录音功能</value>
+    <value>??????</value>
   </data>
   <data name="N_EditUserInfo" xml:space="preserve">
-    <value>修改用户信息</value>
+    <value>??????</value>
   </data>
   <data name="N_EnableRecord" xml:space="preserve">
-    <value>打开录音功能</value>
+    <value>??????</value>
   </data>
   <data name="N_EnableRecordDetail" xml:space="preserve">
-    <value>打开录音功能</value>
+    <value>??????</value>
   </data>
   <data name="N_EnableVKbd" xml:space="preserve">
-    <value>打开虚拟键盘功能</value>
+    <value>????????</value>
   </data>
   <data name="N_ManageDatabase" xml:space="preserve">
-    <value>管理数据库</value>
+    <value>?????</value>
   </data>
   <data name="N_ManageUser" xml:space="preserve">
-    <value>管理用户</value>
+    <value>????</value>
   </data>
   <data name="N_MoreOptions" xml:space="preserve">
-    <value>点击这里查看更多选项</value>
+    <value>??????????</value>
   </data>
   <data name="N_MoveDown" xml:space="preserve">
-    <value>下移</value>
+    <value>??</value>
   </data>
   <data name="N_MoveDownDetail" xml:space="preserve">
-    <value>将选择的项目往下移</value>
+    <value>?????????</value>
   </data>
   <data name="N_MoveToTop" xml:space="preserve">
-    <value>移至下一个播放</value>
+    <value>???????</value>
   </data>
   <data name="N_MoveToTopDetail" xml:space="preserve">
-    <value>将选中的项目移至下一个播放</value>
+    <value>?????????????</value>
   </data>
   <data name="N_MoveUp" xml:space="preserve">
-    <value>上移</value>
+    <value>??</value>
   </data>
   <data name="N_MoveUpDetail" xml:space="preserve">
-    <value>将选择的项目上移</value>
+    <value>????????</value>
   </data>
   <data name="N_OkeOkeNet" xml:space="preserve">
     <value>OkeOke.Net</value>
   </data>
   <data name="N_Pause" xml:space="preserve">
-    <value>暂停</value>
+    <value>??</value>
   </data>
   <data name="N_Play" xml:space="preserve">
-    <value>播放</value>
+    <value>??</value>
   </data>
   <data name="N_Skip" xml:space="preserve">
-    <value>跳过</value>
+    <value>??</value>
   </data>
   <data name="N_SwitchAudio" xml:space="preserve">
-    <value>切换音频</value>
+    <value>????</value>
   </data>
   <data name="N_SwitchAudioDetail" xml:space="preserve">
-    <value>切换音轨或声道</value>
+    <value>???????</value>
   </data>
   <data name="N_AddUserDetail" xml:space="preserve">
-    <value>添加新用户</value>
+    <value>?????</value>
   </data>
   <data name="N_ManageDatabaseDetail" xml:space="preserve">
-    <value>查看及修改数据库</value>
+    <value>????????</value>
   </data>
   <data name="N_ManageUserDetail" xml:space="preserve">
-    <value>查看和修改用户信息</value>
+    <value>?????????</value>
   </data>
   <data name="N_PlayDetail" xml:space="preserve">
-    <value>播放当前项目</value>
+    <value>??????</value>
   </data>
   <data name="N_SkipDetail" xml:space="preserve">
-    <value>跳过当前播放项目</value>
+    <value>????????</value>
   </data>
   <data name="N_PauseDetail" xml:space="preserve">
-    <value>暂停播放</value>
+    <value>????</value>
   </data>
   <data name="N_Add" xml:space="preserve">
-    <value>添加</value>
+    <value>??</value>
   </data>
   <data name="N_CultureNameMapping" xml:space="preserve">
-    <value>语言名称映射</value>
+    <value>??????</value>
   </data>
   <data name="N_Dictionary" xml:space="preserve">
-    <value>词典</value>
+    <value>??</value>
   </data>
   <data name="N_KTV" xml:space="preserve">
     <value>KTV</value>
   </data>
   <data name="N_KTVPickHistory" xml:space="preserve">
-    <value>KTV挑选记录</value>
+    <value>KTV????</value>
   </data>
   <data name="N_KTVTag" xml:space="preserve">
-    <value>KTV标签</value>
+    <value>KTV??</value>
   </data>
   <data name="N_MediaClipTag" xml:space="preserve">
-    <value>视频影音标签</value>
+    <value>??????</value>
   </data>
   <data name="N_MyPerformanceTag" xml:space="preserve">
-    <value>我的表演标签</value>
+    <value>??????</value>
   </data>
   <data name="N_Remove" xml:space="preserve">
-    <value>删除</value>
+    <value>??</value>
   </data>
   <data name="N_AccompanimentAudio" xml:space="preserve">
-    <value>伴奏</value>
+    <value>??</value>
   </data>
   <data name="N_Acronym" xml:space="preserve">
-    <value>缩写</value>
+    <value>??</value>
   </data>
   <data name="N_AudioTrackNum" xml:space="preserve">
-    <value>音轨数目</value>
+    <value>????</value>
   </data>
   <data name="N_Codec" xml:space="preserve">
-    <value>编码</value>
+    <value>??</value>
   </data>
   <data name="N_Height" xml:space="preserve">
-    <value>高度</value>
+    <value>??</value>
   </data>
   <data name="N_Language" xml:space="preserve">
-    <value>语言</value>
+    <value>??</value>
   </data>
   <data name="N_Length" xml:space="preserve">
-    <value>长度</value>
+    <value>??</value>
   </data>
   <data name="N_Note" xml:space="preserve">
-    <value>备注</value>
+    <value>??</value>
   </data>
   <data name="N_OriginalAudio" xml:space="preserve">
-    <value>原唱</value>
+    <value>??</value>
   </data>
   <data name="N_Path" xml:space="preserve">
-    <value>路径</value>
+    <value>??</value>
   </data>
   <data name="N_Width" xml:space="preserve">
-    <value>宽度</value>
+    <value>??</value>
   </data>
   <data name="N_Alias" xml:space="preserve">
-    <value>别名</value>
+    <value>??</value>
   </data>
   <data name="N_AudioDelay" xml:space="preserve">
-    <value>音频延迟</value>
+    <value>????</value>
   </data>
   <data name="N_DateRecorded" xml:space="preserve">
-    <value>录制日期</value>
+    <value>????</value>
   </data>
   <data name="N_Rating" xml:space="preserve">
-    <value>评分</value>
+    <value>??</value>
   </data>
   <data name="N_VolumeAdjust" xml:space="preserve">
-    <value>音量调整</value>
+    <value>????</value>
   </data>
   <data name="N_Culture" xml:space="preserve">
-    <value>语言</value>
+    <value>??</value>
   </data>
   <data name="N_LastPickedDateTime" xml:space="preserve">
-    <value>最近一次挑选时间</value>
+    <value>????????</value>
   </data>
   <data name="N_OriginalWord" xml:space="preserve">
-    <value>原始词汇</value>
+    <value>????</value>
   </data>
   <data name="N_PickCount" xml:space="preserve">
-    <value>选择数目</value>
+    <value>????</value>
   </data>
   <data name="N_SingerTag" xml:space="preserve">
-    <value>歌手标签</value>
+    <value>????</value>
   </data>
   <data name="N_SourceLanguageName" xml:space="preserve">
-    <value>语言名称</value>
+    <value>????</value>
   </data>
   <data name="N_TargetLanguageName" xml:space="preserve">
-    <value>界面语言</value>
+    <value>????</value>
   </data>
   <data name="N_TranslatedName" xml:space="preserve">
-    <value>译名</value>
+    <value>??</value>
   </data>
   <data name="N_TranslatedWord" xml:space="preserve">
-    <value>翻译词</value>
+    <value>???</value>
   </data>
   <data name="N_AudioTrack" xml:space="preserve">
-    <value>音轨</value>
+    <value>??</value>
   </data>
   <data name="N_LeftAudioChannel" xml:space="preserve">
-    <value>左声道</value>
+    <value>???</value>
   </data>
   <data name="N_RightAudioChannel" xml:space="preserve">
-    <value>右声道</value>
+    <value>???</value>
   </data>
   <data name="N_MultipleSingers" xml:space="preserve">
-    <value>多人合唱</value>
+    <value>????</value>
   </data>
   <data name="N_Solo" xml:space="preserve">
-    <value>单人唱</value>
+    <value>???</value>
   </data>
   <data name="N_Threesome" xml:space="preserve">
-    <value>三人合唱</value>
+    <value>????</value>
   </data>
   <data name="N_Twosome" xml:space="preserve">
-    <value>二人合唱</value>
+    <value>????</value>
   </data>
   <data name="N_RemoveAllTag" xml:space="preserve">
-    <value>删除所有</value>
+    <value>????</value>
   </data>
   <data name="N_RemoveSelectedTag" xml:space="preserve">
-    <value>删除选中项目</value>
+    <value>??????</value>
   </data>
   <data name="N_ShowMediaClipSelection" xml:space="preserve">
-    <value>显示选择视频影音功能</value>
+    <value>??????????</value>
   </data>
   <data name="N_ShowMyPerformanceSelection" xml:space="preserve">
-    <value>显示选择我的表演功能</value>
+    <value>??????????</value>
   </data>
   <data name="N_NotMaximizePlayer" xml:space="preserve">
-    <value>不自动最大化播放器</value>
+    <value>?????????</value>
   </data>
   <data name="N_PrimaryDisplay" xml:space="preserve">
-    <value>在主显示器中最大化播放器</value>
+    <value>????????????</value>
   </data>
   <data name="N_SecondaryDisplay" xml:space="preserve">
-    <value>在副显示器中最大化播放器</value>
+    <value>????????????</value>
   </data>
   <data name="N_ShowAll" xml:space="preserve">
-    <value>显示所有</value>
+    <value>????</value>
   </data>
   <data name="N_Guest" xml:space="preserve">
-    <value>客人</value>
+    <value>??</value>
   </data>
   <data name="N_ItemModified" xml:space="preserve">
-    <value>修改过的项目</value>
+    <value>??????</value>
   </data>
   <data name="N_SaveChangeQuestion" xml:space="preserve">
-    <value>项目已被修改，要保存修改的信息么？</value>
+    <value>??????,??????????</value>
   </data>
   <data name="N_DetailsEllipsis" xml:space="preserve">
-    <value>详细...</value>
+    <value>??...</value>
   </data>
   <data name="P_PlayItemFailedMsg" xml:space="preserve">
-    <value>播放失败，未能在数据库中找到 {0}！</value>
+    <value>????,????????? {0}!</value>
   </data>
   <data name="N_PlayItemFailed" xml:space="preserve">
-    <value>播放失败</value>
+    <value>????</value>
   </data>
   <data name="N_AddNewTag" xml:space="preserve">
-    <value>添加标签</value>
+    <value>????</value>
   </data>
   <data name="EP_InitMPlayerFailed" xml:space="preserve">
-    <value>启动mPlayer失败，错误信息：{0}</value>
+    <value>??mPlayer??,????:{0}</value>
   </data>
   <data name="N_InitMPlayerFailed" xml:space="preserve">
-    <value>启动MPlayer失败</value>
+    <value>??MPlayer??</value>
   </data>
   <data name="N_AddMoreKTV" xml:space="preserve">
-    <value>添加更多KTV</value>
+    <value>????KTV</value>
   </data>
   <data name="N_FileLocationsScanOptions" xml:space="preserve">
-    <value>文件位置及扫描选项</value>
+    <value>?????????</value>
   </data>
   <data name="N_FileTypes" xml:space="preserve">
-    <value>文件类型</value>
+    <value>????</value>
   </data>
   <data name="N_Folder" xml:space="preserve">
-    <value>文件夹</value>
+    <value>???</value>
   </data>
   <data name="N_HideDiskLabelEtc" xml:space="preserve">
-    <value>如果文件与本程序在同一硬盘内，隐藏文件路径中的盘符</value>
+    <value>??????????????,??????????</value>
   </data>
   <data name="N_IgnoreFilesInDB" xml:space="preserve">
-    <value>忽略已经在数据库中的文件</value>
+    <value>????????????</value>
   </data>
   <data name="N_IncludeSubfolders" xml:space="preserve">
-    <value>包括子文件夹</value>
+    <value>??????</value>
   </data>
   <data name="N_Start" xml:space="preserve">
-    <value>开始</value>
+    <value>??</value>
   </data>
   <data name="N_Stop" xml:space="preserve">
-    <value>停止</value>
+    <value>??</value>
   </data>
   <data name="N_TagAlreadyExist" xml:space="preserve">
-    <value>标签已存在</value>
+    <value>?????</value>
   </data>
   <data name="P_TagAlreadyExist" xml:space="preserve">
-    <value>标签 {0}已存在。系统不允许添加同名的标签。要使用已有的标签么？</value>
+    <value>?? {0}???????????????????????????</value>
   </data>
   <data name="N_AddMoreMediaClip" xml:space="preserve">
-    <value>添加更多视频文件</value>
+    <value>????????</value>
   </data>
   <data name="N_AddFileNotInMasterDB" xml:space="preserve">
-    <value>添加未能在主数据库找到的文件</value>
+    <value>??????????????</value>
   </data>
   <data name="N_AddMediaClips" xml:space="preserve">
-    <value>添加视频文件</value>
+    <value>??????</value>
   </data>
   <data name="N_AddMediaClipsDetail" xml:space="preserve">
-    <value>添加更多视频文件到数据库</value>
+    <value>????????????</value>
   </data>
   <data name="E_PlayerNotExecutable" xml:space="preserve">
-    <value>播放去必须是执行文件！</value>
+    <value>??????????!</value>
   </data>
   <data name="N_IncludeSubfoldersQ" xml:space="preserve">
-    <value>是否要包括子文件夹？</value>
+    <value>??????????</value>
   </data>
   <data name="N_MasterDatabaseToolTip" xml:space="preserve">
-    <value>包括所有媒体文件原始信息的数据库</value>
+    <value>????????????????</value>
   </data>
   <data name="N_MyDatabaseToolTip" xml:space="preserve">
-    <value>包括所有本地文件信息的数据库</value>
+    <value>??????????????</value>
   </data>
   <data name="N_NeedOneFolderOrFile" xml:space="preserve">
-    <value>开始扫描前请至少添加一个文件夹或文件</value>
+    <value>??????????????????</value>
   </data>
   <data name="N_NewUser" xml:space="preserve">
-    <value>新用户</value>
+    <value>???</value>
   </data>
   <data name="N_NoFolderOrFileSpecified" xml:space="preserve">
-    <value>未指定目标文件夹或文件</value>
+    <value>???????????</value>
   </data>
   <data name="N_RecordFolderToolTip" xml:space="preserve">
-    <value>存放录音文件的文件夹</value>
+    <value>??????????</value>
   </data>
   <data name="N_SelectPlayer" xml:space="preserve">
-    <value>选择播放器</value>
+    <value>?????</value>
   </data>
   <data name="N_SelectMasterOkeDB" xml:space="preserve">
-    <value>选择主OkeOke数据库</value>
+    <value>???OkeOke???</value>
   </data>
   <data name="N_SelectMyOkeDB" xml:space="preserve">
-    <value>选择本地OkeOke数据库</value>
+    <value>????OkeOke???</value>
   </data>
   <data name="N_OriginalSinger" xml:space="preserve">
-    <value>原唱歌手</value>
+    <value>????</value>
   </data>
   <data name="N_SongName" xml:space="preserve">
-    <value>曲名</value>
+    <value>??</value>
   </data>
   <data name="N_Enter" xml:space="preserve">
-    <value>确定</value>
+    <value>??</value>
     <comment>vkb</comment>
   </data>
   <data name="N_WordSpace" xml:space="preserve">
-    <value>空格</value>
+    <value>??</value>
     <comment>for vkb</comment>
   </data>
   <data name="N_UserName" xml:space="preserve">
-    <value>用户名</value>
+    <value>???</value>
   </data>
   <data name="N_RecordFailed" xml:space="preserve">
-    <value>录音失败</value>
+    <value>????</value>
   </data>
   <data name="N_ConfigurationError" xml:space="preserve">
-    <value>设置错误</value>
+    <value>????</value>
   </data>
   <data name="N_NoRecordedKTVFolderConfigured" xml:space="preserve">
-    <value>存储录音文件的文件夹还未设置，录音前请先修改该项设置。</value>
+    <value>??????????????,????????????</value>
   </data>
   <data name="EP_ImporterInitFailed" xml:space="preserve">
-    <value>曲库导入插件初始化出差，错误信息：{0}</value>
+    <value>???????????,????:{0}</value>
   </data>
   <data name="N_KTVImporterPlugin" xml:space="preserve">
-    <value>KTV导入插件</value>
+    <value>KTV????</value>
   </data>
   <data name="N_None" xml:space="preserve">
-    <value>无</value>
+    <value>?</value>
   </data>
   <data name="EP_PluginInitFailed" xml:space="preserve">
-    <value>插件初始化失败，错误信息：{0}</value>
+    <value>???????,????:{0}</value>
   </data>
   <data name="EP_PluginInitFailedTitle" xml:space="preserve">
-    <value>初始化失败</value>
+    <value>?????</value>
   </data>
   <data name="N_SelectKTVFolder" xml:space="preserve">
-    <value>请选择存放KTV文件的文件夹</value>
+    <value>?????KTV??????</value>
   </data>
   <data name="N_SelectMediaClipFolder" xml:space="preserve">
-    <value>请选择存放媒体文件的文件夹</value>
+    <value>?????????????</value>
   </data>
   <data name="N_SelectedFiles" xml:space="preserve">
-    <value>选中的文件</value>
+    <value>?????</value>
   </data>
   <data name="N_SelectedFolders" xml:space="preserve">
-    <value>选中的文件夹</value>
+    <value>??????</value>
   </data>
   <data name="N_File" xml:space="preserve">
-    <value>文件</value>
+    <value>??</value>
   </data>
   <data name="N_AddedKTV" xml:space="preserve">
-    <value>已添加KTV</value>
+    <value>???KTV</value>
   </data>
   <data name="N_AddedMediaClip" xml:space="preserve">
-    <value>已添加视频</value>
+    <value>?????</value>
   </data>
   <data name="N_ViewDetail" xml:space="preserve">
-    <value>查看详细列表</value>
+    <value>??????</value>
   </data>
   <data name="N_AutoUpgrade" xml:space="preserve">
-    <value>自动更新</value>
+    <value>????</value>
   </data>
   <data name="N_RunAutoUpgrade" xml:space="preserve">
-    <value>找到新的版本，是否运行自动更新？</value>
+    <value>??????,?????????</value>
   </data>
   <data name="N_FileName" xml:space="preserve">
-    <value>文件名</value>
+    <value>???</value>
   </data>
   <data name="N_Error" xml:space="preserve">
-    <value>错误</value>
+    <value>??</value>
   </data>
   <data name="N_MoreThan1MatchSingerFound" xml:space="preserve">
-    <value>找到不止一个匹配名字或首字母缩写的歌手！</value>
+    <value>???????????????????!</value>
   </data>
   <data name="N_NoMatchSingerFound" xml:space="preserve">
-    <value>未找到任何一个匹配名字或首字母缩写的歌手！</value>
+    <value>????????????????????!</value>
   </data>
   <data name="N_Warning" xml:space="preserve">
-    <value>警告</value>
+    <value>??</value>
   </data>
   <data name="N_DeleteSelectedItems" xml:space="preserve">
-    <value>删除选中项目</value>
+    <value>??????</value>
   </data>
   <data name="N_SureToDelectKTVs" xml:space="preserve">
-    <value>是否确定要删除选中的曲目？</value>
+    <value>?????????????</value>
   </data>
   <data name="N_SureToDelectSingers" xml:space="preserve">
-    <value>是否确定要删除选中的歌手？</value>
+    <value>?????????????</value>
   </data>
   <data name="N_AdjustEqualizerAndPitch" xml:space="preserve">
-    <value>调整均衡器和音调设置</value>
+    <value>??????????</value>
   </data>
   <data name="N_CheckUpgrade" xml:space="preserve">
-    <value>检查更新</value>
+    <value>????</value>
   </data>
   <data name="N_CheckUpgradeAvailability" xml:space="preserve">
-    <value>检查是否可在线升级</value>
+    <value>?????????</value>
   </data>
   <data name="N_Replay" xml:space="preserve">
-    <value>重放</value>
+    <value>??</value>
   </data>
   <data name="N_ReplayCurrentItem" xml:space="preserve">
-    <value>重新播放当前项目</value>
+    <value>????????</value>
   </data>
   <data name="N_Reset" xml:space="preserve">
-    <value>重置缺省值</value>
+    <value>?????</value>
   </data>
   <data name="N_UpgradeNotAvailable" xml:space="preserve">
-    <value>当前程序已是最新版本，不需要升级。</value>
+    <value>??????????,??????</value>
   </data>
   <data name="P_CheckUpgradeFailed" xml:space="preserve">
-    <value>检查更新失败，错误信息：{0}</value>
+    <value>??????,????:{0}</value>
   </data>
   <data name="N_Equalizer" xml:space="preserve">
-    <value>均衡器</value>
+    <value>???</value>
   </data>
   <data name="N_Pitch" xml:space="preserve">
-    <value>音调</value>
+    <value>??</value>
   </data>
   <data name="E_DotNetNotInstalled" xml:space="preserve">
-    <value>程序运行需要.Net Framework 3.5 SP1或以上版本，您的系统未安装此软件，程序将退出！</value>
+    <value>??????.Net Framework 3.5 SP1?????,??????????,?????!</value>
   </data>
   <data name="E_SQLceNotInstalled" xml:space="preserve">
-    <value>程序运行需要SQL Server Compact Edition 3.5 SP1或以上版本，您的系统未安装此软件，程序将退出！</value>
+    <value>??????SQL Server Compact Edition 3.5 SP1?????,??????????,?????!</value>
   </data>
   <data name="N_AudioFilterSetting" xml:space="preserve">
-    <value>音频过滤设置</value>
+    <value>??????</value>
   </data>
   <data name="N_Enable51Audio" xml:space="preserve">
-    <value>输出音频至5.1音响系统</value>
+    <value>?????5.1????</value>
   </data>
   <data name="N_AccOrgNotConfigured" xml:space="preserve">
-    <value>当前项目没有设置伴奏和原唱，自动切换音频失败。请尝试手工选择音轨/声道。</value>
+    <value>?????????????,??????????????????/???</value>
   </data>
   <data name="N_VoiceRemoval" xml:space="preserve">
-    <value>消除人声</value>
+    <value>????</value>
   </data>
   <data name="E_LoadPlayListFailed" xml:space="preserve">
-    <value>读取播放列表失败，错误信息：{0}</value>
+    <value>????????,????:{0}</value>
   </data>
   <data name="E_SavePlayListFailed" xml:space="preserve">
-    <value>保存播放列表失败，错误信息：{0}</value>
+    <value>????????,????:{0}</value>
   </data>
   <data name="N_ConfirmSaveAs" xml:space="preserve">
-    <value>确认保存</value>
+    <value>????</value>
   </data>
   <data name="N_LoadPlayList" xml:space="preserve">
-    <value>读取播放列表</value>
+    <value>??????</value>
   </data>
   <data name="N_SavePlayList" xml:space="preserve">
-    <value>保存播放列表</value>
+    <value>??????</value>
   </data>
   <data name="P_FileExistWarning" xml:space="preserve">
-    <value>{0} 已存在，是否要替换该文件？</value>
+    <value>{0} ???,?????????</value>
   </data>
   <data name="N_LoadRecentPlayList" xml:space="preserve">
-    <value>载入常用播放列表</value>
+    <value>????????</value>
   </data>
   <data name="N_UserNotFound" xml:space="preserve">
-    <value>用户未找到</value>
+    <value>?????</value>
   </data>
   <data name="E_FailedtoInitDB" xml:space="preserve">
-    <value>初始化数据库读取失败！请确认您安装了SQLce 3.5 SP2。</value>
+    <value>??????????!???????SQLce 3.5 SP2?</value>
   </data>
   <data name="N_CreateNewLocalUser" xml:space="preserve">
-    <value>创建本地帐户</value>
+    <value>??????</value>
   </data>
   <data name="N_CreateNewOnlineUser" xml:space="preserve">
-    <value>创建网上帐户</value>
+    <value>??????</value>
   </data>
   <data name="N_LoadOnlineUser" xml:space="preserve">
-    <value>登录网上帐户</value>
+    <value>??????</value>
   </data>
   <data name="N_Next" xml:space="preserve">
-    <value>下一步</value>
+    <value>???</value>
   </data>
   <data name="N_SelectAccountType" xml:space="preserve">
-    <value>选择帐户类型</value>
+    <value>??????</value>
   </data>
   <data name="N_AckUserAgreement" xml:space="preserve">
-    <value>同意以下用户协议</value>
+    <value>????????</value>
   </data>
   <data name="N_Agree" xml:space="preserve">
-    <value>同意</value>
+    <value>??</value>
   </data>
   <data name="N_EnterNewLocalAccInfo" xml:space="preserve">
-    <value>输入帐户信息</value>
+    <value>??????</value>
   </data>
   <data name="N_EnterNewOnlineAccInfo" xml:space="preserve">
-    <value>请输入新建网上帐户所需信息：</value>
+    <value>?????????????:</value>
   </data>
   <data name="N_EnterOnlineAccInfo" xml:space="preserve">
-    <value>登录网上帐户：</value>
+    <value>??????:</value>
   </data>
   <data name="N_EnterVerificationCode" xml:space="preserve">
-    <value>请检查您的电子邮件以获取验证码：</value>
+    <value>???????????????:</value>
   </data>
   <data name="N_NickName" xml:space="preserve">
-    <value>昵称</value>
+    <value>??</value>
   </data>
   <data name="N_Password" xml:space="preserve">
-    <value>密码</value>
+    <value>??</value>
   </data>
   <data name="N_PasswordAgain" xml:space="preserve">
-    <value>确认密码</value>
+    <value>????</value>
   </data>
   <data name="N_RemainLogin" xml:space="preserve">
-    <value>保持在当前计算机的登录状态</value>
+    <value>?????????????</value>
   </data>
   <data name="N_UserAgreement" xml:space="preserve">
-    <value>用户协议</value>
+    <value>????</value>
   </data>
   <data name="N_VerificationCode" xml:space="preserve">
-    <value>验证码</value>
+    <value>???</value>
   </data>
   <data name="N_UserNameAlreadyEixisted" xml:space="preserve">
-    <value>该用户名已被使用，请更换一个新的用户名。</value>
+    <value>????????,???????????</value>
   </data>
   <data name="E_TokenNotValid" xml:space="preserve">
-    <value>未能解析您输入的验证码。</value>
+    <value>????????????</value>
   </data>
   <data name="N_AccountNotFound" xml:space="preserve">
-    <value>未找到指定用户。</value>
+    <value>????????</value>
   </data>
   <data name="N_ComputerBlocked" xml:space="preserve">
-    <value>该计算机已被锁定，本网站将不能给该计算机提供任何服务，请联系管理员修正该错误。</value>
+    <value>????????,?????????????????,????????????</value>
   </data>
   <data name="N_CreateAccountFailed" xml:space="preserve">
-    <value>创建用户失败，请联系管理员修正该错误。</value>
+    <value>??????,????????????</value>
   </data>
   <data name="N_EmailAlreadyExist" xml:space="preserve">
-    <value>该电子邮件已被使用，请更换一个新的电子邮件。</value>
+    <value>?????????,????????????</value>
   </data>
   <data name="N_ServerNotRead" xml:space="preserve">
-    <value>服务器未能提供该服务。</value>
+    <value>???????????</value>
   </data>
   <data name="N_TokenNotMatch" xml:space="preserve">
-    <value>验证码不匹配。</value>
+    <value>???????</value>
   </data>
   <data name="E_EmailUserChangeBoth" xml:space="preserve">
-    <value>用户名和电子邮件不能同时修改，请选择一个修改。</value>
+    <value>??????????????,????????</value>
   </data>
   <data name="E_PasswordNotMatch" xml:space="preserve">
-    <value>您输入的两次密码不匹配，请重试。</value>
+    <value>???????????,????</value>
   </data>
   <data name="N_of" xml:space="preserve">
     <value>//</value>
   </data>
   <data name="N_processed" xml:space="preserve">
-    <value>已处理</value>
+    <value>???</value>
   </data>
   <data name="N_Progress" xml:space="preserve">
-    <value>进度</value>
+    <value>??</value>
   </data>
   <data name="N_Status" xml:space="preserve">
-    <value>状态</value>
+    <value>??</value>
   </data>
   <data name="N_DiskLabelTool" xml:space="preserve">
-    <value>磁盘盘符转换工具</value>
+    <value>????????</value>
   </data>
   <data name="N_NewDiskLabel" xml:space="preserve">
-    <value>新盘符</value>
+    <value>???</value>
   </data>
   <data name="N_OldDiskLabel" xml:space="preserve">
-    <value>原盘符</value>
+    <value>???</value>
   </data>
   <data name="E_InvalidDiskLabel" xml:space="preserve">
-    <value>错误盘符！</value>
+    <value>????!</value>
   </data>
   <data name="N_ActionFinished" xml:space="preserve">
-    <value>操作完成</value>
+    <value>????</value>
   </data>
   <data name="N_Convert" xml:space="preserve">
-    <value>转换</value>
+    <value>??</value>
   </data>
   <data name="P_EntriesUpdatedWithNewDiskLabel" xml:space="preserve">
-    <value>{0} 个条目已用新盘符更新。</value>
+    <value>{0} ???????????</value>
   </data>
   <data name="P_KTVUpdatedWithNewDiskLabel" xml:space="preserve">
-    <value>KTV： {0}</value>
+    <value>KTV: {0}</value>
   </data>
   <data name="P_MediaClipUpdatedWithNewDiskLabel" xml:space="preserve">
-    <value>视频影音：{0}</value>
+    <value>????:{0}</value>
   </data>
   <data name="P_MyPerfUpdatedWithNewDiskLabel" xml:space="preserve">
-    <value>我的表演：{0}</value>
+    <value>????:{0}</value>
   </data>
   <data name="P_FailedtoRecord" xml:space="preserve">
-    <value>启动录音失败，错误信息：{0}</value>
+    <value>??????,????:{0}</value>
   </data>
   <data name="E_NoRecordingDeviceFound" xml:space="preserve">
-    <value>未找到录音设备</value>
+    <value>???????</value>
   </data>
   <data name="N_ConfirmToExit" xml:space="preserve">
-    <value>确认退出</value>
+    <value>????</value>
   </data>
   <data name="N_StillUploading" xml:space="preserve">
-    <value>上载还未完成，确认退出么？</value>
+    <value>??????,??????</value>
   </data>
   <data name="N_UploadEllipsis" xml:space="preserve">
-    <value>上载...</value>
+    <value>??...</value>
   </data>
   <data name="N_Failed" xml:space="preserve">
-    <value>失败</value>
+    <value>??</value>
   </data>
   <data name="N_Finished" xml:space="preserve">
-    <value>完成</value>
+    <value>??</value>
   </data>
   <data name="N_Pending" xml:space="preserve">
-    <value>等待中</value>
+    <value>???</value>
   </data>
   <data name="N_Actions" xml:space="preserve">
-    <value>操作</value>
+    <value>??</value>
   </data>
   <data name="N_AreYouSure" xml:space="preserve">
-    <value>您确认么？</value>
+    <value>?????</value>
   </data>
   <data name="N_ConfirmToDeleteSelectedItems" xml:space="preserve">
-    <value>确认删除所有选中项目</value>
+    <value>??????????</value>
   </data>
   <data name="N_CopyPath" xml:space="preserve">
-    <value>拷贝文件路径</value>
+    <value>??????</value>
   </data>
   <data name="N_CopyUrl" xml:space="preserve">
-    <value>拷贝网络链接</value>
+    <value>??????</value>
   </data>
   <data name="N_CreateEmbeddedHtml" xml:space="preserve">
-    <value>生成嵌入式播放代码</value>
+    <value>?????????</value>
   </data>
   <data name="N_DeleteUploaded" xml:space="preserve">
-    <value>删除已上传文件</value>
+    <value>???????</value>
   </data>
   <data name="P_FailedToDelete" xml:space="preserve">
-    <value>删除文件失败，错误：{0}</value>
+    <value>??????,??:{0}</value>
   </data>
   <data name="N_LoginFist" xml:space="preserve">
-    <value>在进行网上操作之前，请先登录您的网上帐户！</value>
+    <value>?????????,??????????!</value>
   </data>
   <data name="N_NotLoginYet" xml:space="preserve">
-    <value>帐户未登录</value>
+    <value>?????</value>
   </data>
   <data name="N_ConfirmToRemoveOnlineItems" xml:space="preserve">
-    <value>确定要把已上载的歌曲从OkeOke.net上删除么？</value>
+    <value>???????????OkeOke.net?????</value>
   </data>
   <data name="N_Url" xml:space="preserve">
-    <value>网址</value>
+    <value>??</value>
   </data>
   <data name="N_Uploading" xml:space="preserve">
-    <value>上载中</value>
+    <value>???</value>
   </data>
   <data name="N_AddSelectedItemToPlayList" xml:space="preserve">
-    <value>将选中项目加入到播放列表</value>
+    <value>????????????</value>
   </data>
   <data name="N_AdvancedSearchKTV_Singer" xml:space="preserve">
-    <value>高级速搜索KTV：搜索歌手</value>
+    <value>?????KTV:????</value>
   </data>
   <data name="N_AdvancedSearchKTV_Song" xml:space="preserve">
-    <value>高级速搜索KTV：搜索歌曲</value>
+    <value>?????KTV:????</value>
   </data>
   <data name="N_Backword10Seconds" xml:space="preserve">
-    <value>往后跳10秒</value>
+    <value>???10?</value>
   </data>
   <data name="N_Forward10Seconds" xml:space="preserve">
-    <value>往前跳10秒</value>
+    <value>???10?</value>
   </data>
   <data name="N_MaximizePlayer" xml:space="preserve">
-    <value>最大化视频显示</value>
+    <value>???????</value>
   </data>
   <data name="N_PausePlayCurrent" xml:space="preserve">
-    <value>播放/暂停当前项目</value>
+    <value>??/??????</value>
   </data>
   <data name="N_PlayItem_MoveDown" xml:space="preserve">
-    <value>下移选择项目</value>
+    <value>??????</value>
   </data>
   <data name="N_PlayItem_MoveToTop" xml:space="preserve">
-    <value>将选择项目置顶</value>
+    <value>???????</value>
   </data>
   <data name="N_PlayItem_MoveUp" xml:space="preserve">
-    <value>上移选择项目</value>
+    <value>??????</value>
   </data>
   <data name="N_QuickSearchKTV" xml:space="preserve">
-    <value>快速搜索KTV</value>
+    <value>????KTV</value>
   </data>
   <data name="N_QuickSearchMediaClip" xml:space="preserve">
-    <value>快速搜索视频影音</value>
+    <value>????????</value>
   </data>
   <data name="N_QuickSearchMyPerformance" xml:space="preserve">
-    <value>快速搜索我的表演</value>
+    <value>????????</value>
   </data>
   <data name="N_ReplayCurrent" xml:space="preserve">
-    <value>重放当前项目</value>
+    <value>??????</value>
   </data>
   <data name="N_ShowHideMainWindow" xml:space="preserve">
-    <value>显示/隐藏点歌窗口</value>
+    <value>??/??????</value>
   </data>
   <data name="N_ShowShortCutConfig" xml:space="preserve">
-    <value>显示快捷键设置</value>
+    <value>???????</value>
   </data>
   <data name="N_SkipCurrent" xml:space="preserve">
-    <value>跳过当前项目</value>
+    <value>??????</value>
   </data>
   <data name="N_VolumeDown" xml:space="preserve">
-    <value>降低音量</value>
+    <value>????</value>
   </data>
   <data name="N_VolumeUp" xml:space="preserve">
-    <value>提高音量</value>
+    <value>????</value>
   </data>
   <data name="N_GoToPlayList" xml:space="preserve">
-    <value>进入播放列表</value>
+    <value>??????</value>
   </data>
   <data name="N_ArrowDown" xml:space="preserve">
-    <value>下箭头</value>
+    <value>???</value>
   </data>
   <data name="N_ArrowLeft" xml:space="preserve">
-    <value>左箭头</value>
+    <value>???</value>
   </data>
   <data name="N_ArrowRight" xml:space="preserve">
-    <value>右箭头</value>
+    <value>???</value>
   </data>
   <data name="N_ArrowUp" xml:space="preserve">
-    <value>上箭头</value>
+    <value>???</value>
   </data>
   <data name="N_ConfigureShortcut" xml:space="preserve">
-    <value>设置快捷键</value>
+    <value>?????</value>
   </data>
   <data name="N_PageDown" xml:space="preserve">
-    <value>向下翻页</value>
+    <value>????</value>
   </data>
   <data name="N_PageUp" xml:space="preserve">
-    <value>向上翻页</value>
+    <value>????</value>
   </data>
   <data name="N_PitchDown" xml:space="preserve">
-    <value>降低音调</value>
+    <value>????</value>
   </data>
   <data name="N_PitchUp" xml:space="preserve">
-    <value>提高音调</value>
+    <value>????</value>
   </data>
   <data name="N_ShortcutKeyUsed" xml:space="preserve">
-    <value>快捷键已被使用</value>
+    <value>???????</value>
   </data>
   <data name="N_Tab" xml:space="preserve">
-    <value>切换功能键</value>
+    <value>?????</value>
   </data>
   <data name="P_ShortcutKeyUsedWarning" xml:space="preserve">
-    <value>您输入的按键已被另一快捷键"{0}"使用，是否要用一随机按键替换快捷键"{1}"？</value>
+    <value>?????????????"{0}"??,??????????????"{1}"?</value>
   </data>
   <data name="N_AreYouSureToLoadDefaultShortcuts" xml:space="preserve">
-    <value>您确认要将快捷键改为缺省设置么？</value>
+    <value>????????????????</value>
   </data>
   <data name="N_MuteOnOff" xml:space="preserve">
-    <value>打开关闭静音</value>
+    <value>??????</value>
   </data>
   <data name="N_MustAgreeEULA" xml:space="preserve">
-    <value>您必须同意最终用户协议以创建网上帐户！</value>
+    <value>??????????????????!</value>
   </data>
   <data name="N_KeyDisabledDetail" xml:space="preserve">
-    <value>您输入的按键已被另一快捷键使用，并无法修改。请尝试用其它的按键。</value>
+    <value>???????????????,????????????????</value>
   </data>
   <data name="N_SaveMPlayerOutput" xml:space="preserve">
-    <value>保存MPlayer输出信息</value>
+    <value>??MPlayer????</value>
   </data>
   <data name="N_StretchFullScreen" xml:space="preserve">
-    <value>全屏模式时强制拉伸画面</value>
+    <value>???????????</value>
   </data>
   <data name="N_DelayGetMediaDetail" xml:space="preserve">
-    <value>暂不读取媒体具体信息以提高扫描速度</value>
+    <value>?????????????????</value>
   </data>
   <data name="N_DefaultAccAid" xml:space="preserve">
-    <value>缺省伴奏音轨</value>
+    <value>??????</value>
   </data>
   <data name="N_DefaultLanguage" xml:space="preserve">
-    <value>缺省语言</value>
+    <value>????</value>
   </data>
   <data name="N_DefaultOrgAid" xml:space="preserve">
-    <value>缺省原唱音轨</value>
+    <value>??????</value>
   </data>
   <data name="N_FileNameOrPath" xml:space="preserve">
-    <value>文件名或路径</value>
+    <value>??????</value>
   </data>
   <data name="N_FileNamePattern" xml:space="preserve">
-    <value>文件名模式</value>
+    <value>?????</value>
   </data>
   <data name="N_FileNamePatternMatch" xml:space="preserve">
-    <value>文件名模式匹配</value>
+    <value>???????</value>
   </data>
   <data name="N_OK" xml:space="preserve">
-    <value>确认</value>
+    <value>??</value>
   </data>
   <data name="N_SingerNameSeperator" xml:space="preserve">
-    <value>歌手名字分隔符</value>
+    <value>???????</value>
   </data>
   <data name="N_Test" xml:space="preserve">
-    <value>测试</value>
+    <value>??</value>
   </data>
   <data name="N_UseFolderAsSinger" xml:space="preserve">
-    <value>用文件夹名作为歌手名字</value>
+    <value>???????????</value>
   </data>
   <data name="N_OtherInfoPattern" xml:space="preserve">
-    <value>&lt;其它信息&gt;</value>
+    <value>&lt;????&gt;</value>
   </data>
   <data name="N_PatternSample" xml:space="preserve">
-    <value>&lt;歌手&gt;_&lt;歌曲&gt;_&lt;其它信息&gt;</value>
+    <value>&lt;??&gt;_&lt;??&gt;_&lt;????&gt;</value>
   </data>
   <data name="N_SingerPattern" xml:space="preserve">
-    <value>&lt;歌手&gt;</value>
+    <value>&lt;??&gt;</value>
   </data>
   <data name="N_SongPattern" xml:space="preserve">
-    <value>&lt;歌曲&gt;</value>
+    <value>&lt;??&gt;</value>
   </data>
   <data name="N_DefaultType" xml:space="preserve">
-    <value>缺省类型</value>
+    <value>????</value>
   </data>
   <data name="N_NamePatternConfig" xml:space="preserve">
-    <value>文件名匹配设置</value>
+    <value>???????</value>
   </data>
   <data name="N_WhyOnlineUser" xml:space="preserve">
-    <value>使用网上帐户能让你免费上载录制的歌曲到www.okeoke.net网站并与你的朋友分享。</value>
+    <value>???????????????????www.okeoke.net???????????</value>
   </data>
   <data name="N_MixWithAccAudio" xml:space="preserve">
-    <value>将录音和伴奏混音</value>
+    <value>????????</value>
   </data>
   <data name="N_PleaseWait" xml:space="preserve">
-    <value>请等待...</value>
+    <value>???...</value>
   </data>
   <data name="N_SaveAccompanyAudio" xml:space="preserve">
-    <value>保存伴奏音轨...</value>
+    <value>??????...</value>
   </data>
   <data name="N_SaveOriginalAudio" xml:space="preserve">
-    <value>保存原唱音轨...</value>
+    <value>??????...</value>
   </data>
   <data name="P_SaveAccAudioToFile" xml:space="preserve">
-    <value>将歌曲"{0}"的伴奏保存至"{1}"</value>
+    <value>???"{0}"??????"{1}"</value>
   </data>
   <data name="P_SaveOrgAudioToFile" xml:space="preserve">
-    <value>将歌曲"{0}"的原唱保存至"{1}"</value>
+    <value>???"{0}"??????"{1}"</value>
   </data>
   <data name="P_MixAudioFile" xml:space="preserve">
-    <value>将录音文件"{2}"的歌曲"{0}"的伴奏混音，并保存至"{1}"</value>
+    <value>?????"{2}"???"{0}"?????,????"{1}"</value>
   </data>
   <data name="N_AccVolume" xml:space="preserve">
-    <value>伴奏音量</value>
+    <value>????</value>
   </data>
   <data name="N_AllpassFilter" xml:space="preserve">
-    <value>全通滤波器</value>
+    <value>?????</value>
   </data>
   <data name="N_Bass" xml:space="preserve">
-    <value>低音</value>
+    <value>??</value>
   </data>
   <data name="N_BassAndTreble" xml:space="preserve">
-    <value>高低音调整</value>
+    <value>?????</value>
   </data>
   <data name="N_CentralFrequency" xml:space="preserve">
-    <value>中心频率</value>
+    <value>????</value>
   </data>
   <data name="N_Chorus" xml:space="preserve">
-    <value>合唱效果</value>
+    <value>????</value>
   </data>
   <data name="N_ChorusOptions" xml:space="preserve">
-    <value>合唱效果选项</value>
+    <value>??????</value>
   </data>
   <data name="N_Contrast" xml:space="preserve">
-    <value>对比度</value>
+    <value>???</value>
   </data>
   <data name="N_Decay" xml:space="preserve">
-    <value>衰减</value>
+    <value>??</value>
   </data>
   <data name="N_Delay" xml:space="preserve">
-    <value>延迟</value>
+    <value>??</value>
   </data>
   <data name="N_Depth" xml:space="preserve">
-    <value>深度</value>
+    <value>??</value>
   </data>
   <data name="N_Echo" xml:space="preserve">
-    <value>回音效果</value>
+    <value>????</value>
   </data>
   <data name="N_EchoOptions" xml:space="preserve">
-    <value>回音效果选项</value>
+    <value>??????</value>
   </data>
   <data name="N_EnableAllpassFilter" xml:space="preserve">
-    <value>打开全通滤波器</value>
+    <value>???????</value>
   </data>
   <data name="N_EnableChorus" xml:space="preserve">
-    <value>打开合唱效果</value>
+    <value>??????</value>
   </data>
   <data name="N_EnableContrastFilter" xml:space="preserve">
-    <value>打开对比度功能</value>
+    <value>???????</value>
   </data>
   <data name="N_EnableEcho" xml:space="preserve">
-    <value>打开回音效果</value>
+    <value>??????</value>
   </data>
   <data name="N_EnableNoiseReduction" xml:space="preserve">
-    <value>打开减低噪音</value>
+    <value>??????</value>
   </data>
   <data name="N_EnhancementAmount" xml:space="preserve">
-    <value>增量</value>
+    <value>??</value>
   </data>
   <data name="N_Example" xml:space="preserve">
-    <value>例子</value>
+    <value>??</value>
   </data>
   <data name="N_Examples" xml:space="preserve">
-    <value>例子</value>
+    <value>??</value>
   </data>
   <data name="N_GainIn" xml:space="preserve">
-    <value>输入增益</value>
+    <value>????</value>
   </data>
   <data name="N_GainOut" xml:space="preserve">
-    <value>输出增益</value>
+    <value>????</value>
   </data>
   <data name="N_LongerDelay" xml:space="preserve">
-    <value>长回音</value>
+    <value>???</value>
   </data>
   <data name="N_Modulation" xml:space="preserve">
-    <value>调制</value>
+    <value>??</value>
   </data>
   <data name="N_MountainDelay" xml:space="preserve">
-    <value>山谷回音</value>
+    <value>????</value>
   </data>
   <data name="N_NoiseReductionAmount" xml:space="preserve">
-    <value>程度</value>
+    <value>??</value>
   </data>
   <data name="N_OneDelay" xml:space="preserve">
-    <value>一次延迟</value>
+    <value>????</value>
   </data>
   <data name="N_Option1" xml:space="preserve">
-    <value>选项一</value>
+    <value>???</value>
   </data>
   <data name="N_Option2" xml:space="preserve">
-    <value>选项二</value>
+    <value>???</value>
   </data>
   <data name="N_Option3" xml:space="preserve">
-    <value>选项三</value>
+    <value>???</value>
   </data>
   <data name="N_Preview" xml:space="preserve">
-    <value>预览</value>
+    <value>??</value>
   </data>
   <data name="N_RecordingVolume" xml:space="preserve">
-    <value>录音音量</value>
+    <value>????</value>
   </data>
   <data name="N_ReduceNoise" xml:space="preserve">
-    <value>减低噪音</value>
+    <value>????</value>
   </data>
   <data name="N_s" xml:space="preserve">
-    <value>秒</value>
+    <value>?</value>
   </data>
   <data name="N_ShortDelay" xml:space="preserve">
-    <value>短回音</value>
+    <value>???</value>
   </data>
   <data name="N_Speed" xml:space="preserve">
-    <value>速度</value>
+    <value>??</value>
   </data>
   <data name="N_StartTime" xml:space="preserve">
-    <value>样本开始时间</value>
+    <value>??????</value>
   </data>
   <data name="N_ThreeDelays" xml:space="preserve">
-    <value>三次延迟</value>
+    <value>????</value>
   </data>
   <data name="N_Treble" xml:space="preserve">
-    <value>高音</value>
+    <value>??</value>
   </data>
   <data name="N_TwoDelays" xml:space="preserve">
-    <value>二次延迟</value>
+    <value>????</value>
   </data>
   <data name="N_Chorus1" xml:space="preserve">
-    <value>合唱 1</value>
+    <value>?? 1</value>
   </data>
   <data name="N_Chorus2" xml:space="preserve">
-    <value>合唱 2</value>
+    <value>?? 2</value>
   </data>
   <data name="N_Chorus3" xml:space="preserve">
-    <value>合唱 3</value>
+    <value>?? 3</value>
   </data>
   <data name="N_Echo1" xml:space="preserve">
-    <value>回音 1</value>
+    <value>?? 1</value>
   </data>
   <data name="N_Echo2" xml:space="preserve">
-    <value>回音 2</value>
+    <value>?? 2</value>
   </data>
   <data name="N_Echo3" xml:space="preserve">
-    <value>回音 3</value>
+    <value>?? 3</value>
   </data>
   <data name="N_LoadProgramDefaultMixerSetting" xml:space="preserve">
-    <value>载入程序缺省混音设置</value>
+    <value>??????????</value>
   </data>
   <data name="N_SaveMixerSetting" xml:space="preserve">
-    <value>保存当前设置为缺省值</value>
+    <value>??????????</value>
   </data>
   <data name="N_SettingActions" xml:space="preserve">
-    <value>操作设置</value>
+    <value>????</value>
   </data>
   <data name="N_MixWithAccAudioEllipsis" xml:space="preserve">
-    <value>和伴奏混音...</value>
+    <value>?????...</value>
   </data>
   <data name="N_ApplyEffectsToRecording" xml:space="preserve">
-    <value>对录音文件添加效果...</value>
+    <value>?????????...</value>
   </data>
   <data name="N_GettingNoiseProfile" xml:space="preserve">
-    <value>生成噪音描述文件...</value>
+    <value>????????...</value>
   </data>
   <data name="N_MixingFiles" xml:space="preserve">
-    <value>混音...</value>
+    <value>??...</value>
   </data>
   <data name="N_TrimAccompanyAudio" xml:space="preserve">
-    <value>截取伴奏音频...</value>
+    <value>??????...</value>
   </data>
   <data name="N_OutputFile" xml:space="preserve">
-    <value>输出文件</value>
+    <value>????</value>
   </data>
   <data name="N_Sinusoidal" xml:space="preserve">
-    <value>正弦波</value>
+    <value>???</value>
   </data>
   <data name="N_Triangular" xml:space="preserve">
-    <value>三角波</value>
+    <value>???</value>
   </data>
   <data name="N_MatchAnySubstring" xml:space="preserve">
-    <value>匹配任何子字符串</value>
+    <value>????????</value>
   </data>
   <data name="N_MatchFromStart" xml:space="preserve">
-    <value>从字符串开始进行匹配</value>
+    <value>??????????</value>
   </data>
   <data name="N_MatchWholeString" xml:space="preserve">
-    <value>匹配整个字符串</value>
+    <value>???????</value>
   </data>
   <data name="N_AboutSearchMode" xml:space="preserve">
-    <value>关于搜索模式</value>
+    <value>??????</value>
   </data>
   <data name="N_AboutSearchModeDetails" xml:space="preserve">
-    <value>你可以在搜索框里输入多个用空格间隔的关键词搜索歌手歌曲的名字和缩写。关键词不区分大小写。搜索功能有三种模式：匹配整个字符串，从字符串开始进行匹配，和匹配任何子字符串。缺省的模式是“从字符串开始进行匹配”。 以下是几种搜索模式的详细介绍。
+    <value>?????????????????????????????????????????????????????:???????,??????????,????????????????"??????????"? ???????????????
 
-匹配整个字符串：目标字符串必须完全匹配整个关键词。例如，歌曲“和你在一起”匹配关键词“hnzyq”，但不匹配关键词“zyq”。
+???????:???????????????????,??"?????"?????"hnzyq",???????"zyq"?
 
-从字符串开始进行匹配：目标字符串的开始部分必须匹配关键词。例如，歌曲“和你在一起”匹配关键词“hnz”，但不匹配关键词“zyq”。
+??????????:????????????????????,??"?????"?????"hnz",???????"zyq"?
 
-匹配任何子字符串：目标字符串必须包含关键词。例如，歌曲“和你在一起”匹配关键词“hnz”和“zyq”。
+????????:???????????????,??"?????"?????"hnz"?"zyq"?
 
-你也可以在搜索中使用特殊字符：?, * 和 "。?可以用来替代单个字符，*可以用来替代任何字符串，"用来标记字符串的开始或结束。例如，当搜索模式为“匹配整个字符串”时，歌曲“和你在一起”匹配以下所有的关键词：“"hnz*”, “?????", “?nzy?", "*n*"。</value>
+??????????????:?, * ? "????????????,*???????????,"????????????????,??????"???????"?,??"?????"??????????:""hnz*", "?????", "?nzy?", "*n*"?</value>
   </data>
   <data name="N_LoadSavedMixerSetting" xml:space="preserve">
-    <value>载入已保存的缺省设置</value>
+    <value>??????????</value>
   </data>
   <data name="N_Readme" xml:space="preserve">
-    <value>说明</value>
+    <value>??</value>
   </data>
   <data name="N_ChangeLocaleVista" xml:space="preserve">
-    <value>运行 “region and language”
-选择 Administrative 页
-选择locale，试一下文件名中非英文字符的语言，比如Chinese(PRC) 或 Chinese (Traditional, Hong Kong)
-然后保存设置，重启机器。</value>
+    <value>?? "region and language"
+?? Administrative ?
+??locale,???????????????,??Chinese(PRC) ? Chinese (Traditional, Hong Kong)
+??????,?????</value>
   </data>
   <data name="N_ChangeLocaleXP" xml:space="preserve">
-    <value>控制面板，打开regional and language options
-选择Advanced页
-在下拉菜单里选择文件名中非英文字符的语言，比如Chinese(PRC) 或 Chinese (Traditional, Hong Kong)
-然后保存设置，重启机器。</value>
+    <value>????,??regional and language options
+??Advanced?
+????????????????????,??Chinese(PRC) ? Chinese (Traditional, Hong Kong)
+??????,?????</value>
   </data>
   <data name="N_LocaleWarning" xml:space="preserve">
-    <value>操作系统的System Locale可能有问题，导致无法播放包括非英文字符的文件，请尝试一下步骤修正System Locale：</value>
+    <value>?????System Locale?????,????????????????,?????????System Locale:</value>
   </data>
   <data name="N_EnableHttpServer" xml:space="preserve">
-    <value>通过网页控制点播</value>
+    <value>????????</value>
   </data>
   <data name="N_Port" xml:space="preserve">
-    <value>端口</value>
+    <value>??</value>
   </data>
   <data name="N_WebAddress" xml:space="preserve">
-    <value>网址</value>
+    <value>??</value>
   </data>
   <data name="N_Apply" xml:space="preserve">
-    <value>应用</value>
+    <value>??</value>
   </data>
   <data name="N_PlayList" xml:space="preserve">
-    <value>播放列表</value>
+    <value>????</value>
   </data>
   <data name="N_PlaySelected" xml:space="preserve">
-    <value>播放选中条目</value>
+    <value>??????</value>
   </data>
   <data name="N_Song" xml:space="preserve">
-    <value>歌曲</value>
+    <value>??</value>
   </data>
   <data name="N_PausePlay" xml:space="preserve">
-    <value>暂停/播放</value>
+    <value>??/??</value>
   </data>
   <data name="N_SelectOneItemOnly" xml:space="preserve">
-    <value>请只选择一个条目！</value>
+    <value>????????!</value>
   </data>
   <data name="N_AdjustVolume" xml:space="preserve">
-    <value>调整音量</value>
+    <value>????</value>
   </data>
   <data name="N_MinusSign" xml:space="preserve">
     <value>-</value>
@@ -1448,1779 +1448,1779 @@
     <value>+</value>
   </data>
   <data name="N_Volume" xml:space="preserve">
-    <value>音量</value>
+    <value>??</value>
   </data>
   <data name="N_SelectOneItemAtLeast" xml:space="preserve">
-    <value>请至少选择一个条目！</value>
+    <value>?????????!</value>
   </data>
   <data name="N_Export" xml:space="preserve">
-    <value>导出</value>
+    <value>??</value>
   </data>
   <data name="N_MoveDownInWeb" xml:space="preserve">
-    <value>下</value>
+    <value>?</value>
   </data>
   <data name="N_MoveUpInWeb" xml:space="preserve">
-    <value>上</value>
+    <value>?</value>
   </data>
   <data name="N_SwitchToListBox" xml:space="preserve">
-    <value>切换至集合模式</value>
+    <value>???????</value>
   </data>
   <data name="N_SwitchToListView" xml:space="preserve">
-    <value>切换至列表模式</value>
+    <value>???????</value>
   </data>
   <data name="N_SampleFileName" xml:space="preserve">
-    <value>文件名例子</value>
+    <value>?????</value>
   </data>
   <data name="N_DateCreated" xml:space="preserve">
-    <value>添加日期</value>
+    <value>????</value>
   </data>
   <data name="N_DateLastHit" xml:space="preserve">
-    <value>最近点播日期</value>
+    <value>??????</value>
   </data>
   <data name="N_HitCount" xml:space="preserve">
-    <value>点播次数</value>
+    <value>????</value>
   </data>
   <data name="N_ShowHideColumns" xml:space="preserve">
-    <value>显示/隐藏列表栏</value>
+    <value>??/?????</value>
   </data>
   <data name="N_AutoRandomPlay" xml:space="preserve">
-    <value>程序启动时随机播放卡拉OK歌曲</value>
+    <value>???????????OK??</value>
   </data>
   <data name="N_SmartMatchDetail" xml:space="preserve">
-    <value>智能提取歌手和歌曲名字</value>
+    <value>???????????</value>
   </data>
   <data name="N_DontAskMeAgain" xml:space="preserve">
-    <value>不要再向我确认</value>
+    <value>???????</value>
   </data>
   <data name="N_No" xml:space="preserve">
-    <value>否</value>
+    <value>?</value>
   </data>
   <data name="N_RandomPlayStoppedNoSongFound" xml:space="preserve">
-    <value>未能找到任何歌曲，随机播放将停止。</value>
+    <value>????????,????????</value>
   </data>
   <data name="N_StopRandomPlayQ" xml:space="preserve">
-    <value>是否要停止随机播放？</value>
+    <value>??????????</value>
   </data>
   <data name="N_Yes" xml:space="preserve">
-    <value>是</value>
+    <value>?</value>
   </data>
   <data name="N_SearchingForFiles" xml:space="preserve">
-    <value>搜索文件中...</value>
+    <value>?????...</value>
   </data>
   <data name="P_FoundFiles" xml:space="preserve">
-    <value>找到{0}个文件</value>
+    <value>??{0}???</value>
   </data>
   <data name="N_SureToDelectMediaClips" xml:space="preserve">
-    <value>确定要删除选中的视频么？</value>
+    <value>????????????</value>
   </data>
   <data name="N_ConvertDBToZhHant" xml:space="preserve">
-    <value>转换为繁体中文</value>
+    <value>???????</value>
   </data>
   <data name="N_ConvertDBToZhHans" xml:space="preserve">
-    <value>转换为简体中文</value>
+    <value>???????</value>
   </data>
   <data name="N_SingerExistInDB" xml:space="preserve">
-    <value>歌手已在数据库内，请编辑已存在项目。</value>
+    <value>????????,?????????</value>
   </data>
   <data name="N_SingerExistInMasterDB" xml:space="preserve">
-    <value>歌手已在主数据库内，请编辑已存在项目。</value>
+    <value>?????????,?????????</value>
   </data>
   <data name="N_ShareDBUpdate" xml:space="preserve">
-    <value>分享数据库更新</value>
+    <value>???????</value>
   </data>
   <data name="N_ShareDBUpdateDetails" xml:space="preserve">
-    <value>让我们来分享！
+    <value>??????!
 
-这个新版本允许你和所有okeoke.net的用户分享数据库中的歌手/歌曲信息。信息的分享能让我们更好更方便的K歌，与此同时，我们也保证您的隐私不被侵犯。
-会被分享的信息：歌曲的名字，缩写，大小，音轨声道设置，类别，歌手的名字，别名，缩写，和性别。你的用户名会被列在贡献者名单里。
-不会被分享的信息：歌曲和歌手的文件名称/路径，标签，备注，任何关于你的录音文件和视频影音文件的信息。
+???????????okeoke.net????????????/????????????????????K?,????,??????????????
+???????:?????,??,??,??????,??,?????,??,??,????????????????????
+????????:??????????/??,??,??,?????????????????????
 
-想象一下你找到了一个歌手名字缩写的错误，修正了这个错误。全世界所有有这个歌手歌曲的用户都将被提示你做出的修改，这是不是非常酷呢？随着更多的用户提供更多的歌手歌曲信息，相信很快我们就可以建立一个比较全的数据库，当你从网上下载到一个KTV歌曲，程序自动就能判断这个歌曲的名字，歌手的名字，原唱/伴奏的设置，而这一切完全不依赖于文件名之类的信息。
+???????????????????,??????????????????????????????????,???????????????????????????,????????????????????,??????????KTV??,???????????????,?????,??/?????,???????????????????
 
-如果你觉得暂不支持分享，也没有关系，你可以在程序设置中关闭这个功能，软件还是能一如既往的工作，唯一的缺憾是你也将不能接受到别的用户提供的更新。</value>
+???????????,?????,???????????????,????????????,????????????????????????</value>
   </data>
   <data name="N_EnableShareDBUpdate" xml:space="preserve">
-    <value>支持分享数据库更新</value>
+    <value>?????????</value>
   </data>
   <data name="N_PortIsTaken" xml:space="preserve">
-    <value>端口不可用</value>
+    <value>?????</value>
   </data>
   <data name="P_PortIsTakenDetail" xml:space="preserve">
-    <value>通信端口{0}已被占用，请在程序设置中重新设定端口以支持http远程控制的功能。</value>
+    <value>????{0}????,????????????????http????????</value>
   </data>
   <data name="E_InvalidHttpPort" xml:space="preserve">
-    <value>错误的端口，Http端口必须是介于0和65535之间的数字。</value>
+    <value>?????,Http???????0?65535??????</value>
   </data>
   <data name="N_NoKTVFound" xml:space="preserve">
-    <value>未找到KTV文件</value>
+    <value>???KTV??</value>
   </data>
   <data name="N_NoKTVFoundDetails" xml:space="preserve">
-    <value>搜索未找到任何KTV文件。</value>
+    <value>???????KTV???</value>
   </data>
   <data name="N_NoMediaClipFound" xml:space="preserve">
-    <value>未找到视频文件</value>
+    <value>???????</value>
   </data>
   <data name="N_NoMediaClipFoundDetails" xml:space="preserve">
-    <value>搜索未找到任何视频文件。</value>
+    <value>????????????</value>
   </data>
   <data name="N_AcceptAll" xml:space="preserve">
-    <value>接受所有更新</value>
+    <value>??????</value>
   </data>
   <data name="N_AcceptSelectedUpdates" xml:space="preserve">
-    <value>接受选中更新</value>
+    <value>??????</value>
   </data>
   <data name="N_KTVAndSingerUpdates" xml:space="preserve">
-    <value>KTV和歌手更新</value>
+    <value>KTV?????</value>
   </data>
   <data name="N_KTVUpdates" xml:space="preserve">
-    <value>KTV更新</value>
+    <value>KTV??</value>
   </data>
   <data name="N_RejectAll" xml:space="preserve">
-    <value>拒绝所有更新</value>
+    <value>??????</value>
   </data>
   <data name="N_RejectSelectedUpdates" xml:space="preserve">
-    <value>拒绝选中更新</value>
+    <value>??????</value>
   </data>
   <data name="N_SingerUpdates" xml:space="preserve">
-    <value>歌手更新</value>
+    <value>????</value>
   </data>
   <data name="N_Accept" xml:space="preserve">
-    <value>接受</value>
+    <value>??</value>
   </data>
   <data name="N_IgnoreDBUpdateInChinese" xml:space="preserve">
-    <value>你是否要忽略包含中文内容的数据库更新？</value>
+    <value>???????????????????</value>
   </data>
   <data name="N_IgnoreDBUpdateInChineseTitle" xml:space="preserve">
-    <value>忽略包含中文内容的数据库更新</value>
+    <value>??????????????</value>
   </data>
   <data name="N_OtherFileTypes" xml:space="preserve">
-    <value>其它文件类型</value>
+    <value>??????</value>
   </data>
   <data name="N_Applause" xml:space="preserve">
-    <value>鼓掌</value>
+    <value>??</value>
   </data>
   <data name="N_Drum" xml:space="preserve">
-    <value>击鼓</value>
+    <value>??</value>
   </data>
   <data name="N_Horn" xml:space="preserve">
-    <value>喇叭</value>
+    <value>??</value>
   </data>
   <data name="N_Scream" xml:space="preserve">
-    <value>尖叫</value>
+    <value>??</value>
   </data>
   <data name="N_Whisler" xml:space="preserve">
-    <value>口哨</value>
+    <value>??</value>
   </data>
   <data name="N_MPlayerVolume" xml:space="preserve">
-    <value>播放器音量</value>
+    <value>?????</value>
   </data>
   <data name="N_SoundEffectVolume" xml:space="preserve">
-    <value>喝彩音量</value>
+    <value>????</value>
   </data>
   <data name="N_FrameRate" xml:space="preserve">
-    <value>帧速</value>
+    <value>??</value>
   </data>
   <data name="N_ComputerID" xml:space="preserve">
-    <value>计算机序列号</value>
+    <value>??????</value>
   </data>
   <data name="N_Version" xml:space="preserve">
-    <value>版本</value>
+    <value>??</value>
   </data>
   <data name="N_QQGroup" xml:space="preserve">
-    <value>QQ群</value>
+    <value>QQ?</value>
   </data>
   <data name="N_RefreshingAddedKTV" xml:space="preserve">
-    <value>刷新添加KTV列表...</value>
+    <value>????KTV??...</value>
   </data>
   <data name="N_UpdatingDatabase" xml:space="preserve">
-    <value>更新数据库...</value>
+    <value>?????...</value>
   </data>
   <data name="N_InitializeImporterPlugin" xml:space="preserve">
-    <value>初始化导入插件...</value>
+    <value>???????...</value>
   </data>
   <data name="N_WaitingForMasterDBFinishUpdating" xml:space="preserve">
-    <value>等待主数据库完成更新...</value>
+    <value>??????????...</value>
   </data>
   <data name="N_WaitingForMasterDBFinishUpdatingFailed" xml:space="preserve">
-    <value>未能在预期的时间内完成等待主数据库完成更新！</value>
+    <value>?????????????????????!</value>
   </data>
   <data name="N_Contributer" xml:space="preserve">
-    <value>贡献者</value>
+    <value>???</value>
   </data>
   <data name="N_BitRate" xml:space="preserve">
-    <value>码率</value>
+    <value>??</value>
   </data>
   <data name="N_Kbps" xml:space="preserve">
     <value>Kbps</value>
   </data>
   <data name="N_RecordSetting" xml:space="preserve">
-    <value>录音设置</value>
+    <value>????</value>
   </data>
   <data name="N_LoadAudioFilterSetting" xml:space="preserve">
-    <value>载入设置</value>
+    <value>????</value>
   </data>
   <data name="N_SaveAndApply" xml:space="preserve">
-    <value>保存并应用</value>
+    <value>?????</value>
   </data>
   <data name="N_EmptySettingName" xml:space="preserve">
-    <value>未指定设置名称</value>
+    <value>???????</value>
   </data>
   <data name="N_OverwriteSettingWarning" xml:space="preserve">
-    <value>已有一设置使用此名称，是否覆盖原设置？</value>
+    <value>??????????,????????</value>
   </data>
   <data name="N_SettingAlreadyExists" xml:space="preserve">
-    <value>设置已存在</value>
+    <value>?????</value>
   </data>
   <data name="N_SettingNameIsEmpty" xml:space="preserve">
-    <value>设置名称不能为空！</value>
+    <value>????????!</value>
   </data>
   <data name="N_Success" xml:space="preserve">
-    <value>成功</value>
+    <value>??</value>
   </data>
   <data name="P_FileNotFoundWarning" xml:space="preserve">
-    <value>未能找到文件： {0}</value>
+    <value>??????: {0}</value>
   </data>
   <data name="P_MergeFileFailed" xml:space="preserve">
-    <value>合并文件失败，错误信息： {0}</value>
+    <value>??????,????: {0}</value>
   </data>
   <data name="P_MergeFiles4MyPerform" xml:space="preserve">
-    <value>合并音频和视频文件，我的表演： {0}</value>
+    <value>?????????,????: {0}</value>
   </data>
   <data name="P_MergeFileSucceeded" xml:space="preserve">
-    <value>合并文件成功，文件保存至 {0}</value>
+    <value>??????,????? {0}</value>
   </data>
   <data name="P_ConfirmDeleteSetting" xml:space="preserve">
-    <value>确认要删除设置 {0}？</value>
+    <value>??????? {0}?</value>
   </data>
   <data name="N_DefaultKTVSetting" xml:space="preserve">
-    <value>缺省KTV设置</value>
+    <value>??KTV??</value>
   </data>
   <data name="N_KTVDetails" xml:space="preserve">
-    <value>KTV详细信息</value>
+    <value>KTV????</value>
   </data>
   <data name="N_MediaClipDetails" xml:space="preserve">
-    <value>视频详细信息</value>
+    <value>??????</value>
   </data>
   <data name="N_MyPerformanceDetails" xml:space="preserve">
-    <value>我的表演详细信息</value>
+    <value>????????</value>
   </data>
   <data name="N_SingerDetails" xml:space="preserve">
-    <value>歌手详细信息</value>
+    <value>??????</value>
   </data>
   <data name="N_AddNewLanguage" xml:space="preserve">
-    <value>添加新语言</value>
+    <value>?????</value>
   </data>
   <data name="N_SelectLanguage" xml:space="preserve">
-    <value>选择语言：</value>
+    <value>????:</value>
   </data>
   <data name="E_LanguageAlreadyExisted" xml:space="preserve">
-    <value>语言已存在与数据库中： {0}</value>
+    <value>??????????: {0}</value>
   </data>
   <data name="N_LanguageAlreadyExisted" xml:space="preserve">
-    <value>语言已存在</value>
+    <value>?????</value>
   </data>
   <data name="N_UpdateLanguageName" xml:space="preserve">
-    <value>更新语言名字</value>
+    <value>??????</value>
   </data>
   <data name="N_UpdateLanguageNameInOtherUILanguage" xml:space="preserve">
-    <value>请更新新添加到语言在不同界面语言下的名字。</value>
+    <value>?????????????????????</value>
   </data>
   <data name="N_DateRecordedFormat" xml:space="preserve">
-    <value>录像文件名时间戳格式</value>
+    <value>??????????</value>
   </data>
   <data name="N_HomeVideoSetting" xml:space="preserve">
-    <value>家庭录像导入设置</value>
+    <value>????????</value>
   </data>
   <data name="N_NameRecordingDevice" xml:space="preserve">
-    <value>请先给录像设备命名！</value>
+    <value>?????????!</value>
   </data>
   <data name="N_FailedToParse" xml:space="preserve">
-    <value>&lt;匹配失败&gt;</value>
+    <value>&lt;????&gt;</value>
   </data>
   <data name="N_RemoveLanguage" xml:space="preserve">
-    <value>删除语言</value>
+    <value>????</value>
   </data>
   <data name="N_MergeWithKTVVideoFile" xml:space="preserve">
-    <value>与KTV视频文件合并...</value>
+    <value>?KTV??????...</value>
   </data>
   <data name="N_MergeWithOtherVideoFile" xml:space="preserve">
-    <value>与其它视频文件合并...</value>
+    <value>?????????...</value>
   </data>
   <data name="N_SaveMergedFileAs" xml:space="preserve">
-    <value>保存合并后的文件为</value>
+    <value>?????????</value>
   </data>
   <data name="N_SelectVideoFile" xml:space="preserve">
-    <value>选择视频文件</value>
+    <value>??????</value>
   </data>
   <data name="N_OriginalAudioVolume" xml:space="preserve">
-    <value>原唱音量</value>
+    <value>????</value>
   </data>
   <data name="N_Tools" xml:space="preserve">
-    <value>工具</value>
+    <value>??</value>
   </data>
   <data name="N_RemoveItemsWithMissingFile" xml:space="preserve">
-    <value>清除文件已不存在的项目</value>
+    <value>???????????</value>
   </data>
   <data name="N_RemoveItemsWithMissingFileToolTip" xml:space="preserve">
-    <value>清除文件已不存在的项目</value>
+    <value>???????????</value>
   </data>
   <data name="N_Result" xml:space="preserve">
-    <value>结果</value>
+    <value>??</value>
   </data>
   <data name="P_RemoveKTVRecords" xml:space="preserve">
-    <value>{0}个KTV记录被删除 </value>
+    <value>{0}?KTV????? </value>
   </data>
   <data name="P_RemoveMediaClipRecords" xml:space="preserve">
-    <value>{0}个视频影音记录被删除</value>
+    <value>{0}??????????</value>
   </data>
   <data name="N_NextItem" xml:space="preserve">
-    <value>下一首</value>
+    <value>???</value>
   </data>
   <data name="N_NextKTV" xml:space="preserve">
-    <value>下一首</value>
+    <value>???</value>
   </data>
   <data name="N_Pixel" xml:space="preserve">
-    <value>像素</value>
+    <value>??</value>
   </data>
   <data name="N_WebPageHeight" xml:space="preserve">
-    <value>网页高度</value>
+    <value>????</value>
   </data>
   <data name="N_WebPageWidth" xml:space="preserve">
-    <value>网页宽度</value>
+    <value>????</value>
   </data>
   <data name="N_ItemsPerPage" xml:space="preserve">
-    <value>每页显示条目</value>
+    <value>??????</value>
   </data>
   <data name="N_EnableMultiThread" xml:space="preserve">
-    <value>播放H.264编码的视频时，打开MPlayer多线程支持</value>
+    <value>??H.264??????,??MPlayer?????</value>
   </data>
   <data name="N_NewOnlineAccountWelcome" xml:space="preserve">
-    <value>感谢您注册网上帐户！一封验证电子邮箱的邮件已发送至您的电子邮箱，请点击邮件中的激活链接。完成该步骤后您将可以通过okeoke.net软件及网站上载分享您录制的歌曲。</value>
+    <value>?????????!?????????????????????,????????????????????????okeoke.net????????????????</value>
   </data>
   <data name="N_DisableHardwareAcceleration" xml:space="preserve">
-    <value>禁止硬件加速</value>
+    <value>??????</value>
   </data>
   <data name="N_GeneralSetting" xml:space="preserve">
-    <value>常用设置</value>
+    <value>????</value>
   </data>
   <data name="N_MessageBold" xml:space="preserve">
-    <value>提示信息使用粗体</value>
+    <value>????????</value>
   </data>
   <data name="N_MessageColor" xml:space="preserve">
-    <value>提示信息颜色</value>
+    <value>??????</value>
   </data>
   <data name="N_MessageFont" xml:space="preserve">
-    <value>提示信息字体</value>
+    <value>??????</value>
   </data>
   <data name="N_PlayerSetting" xml:space="preserve">
-    <value>播放器</value>
+    <value>???</value>
   </data>
   <data name="N_RemoteAndShortcutSetting" xml:space="preserve">
-    <value>遥控及快捷键</value>
+    <value>??????</value>
   </data>
   <data name="N_UseDirectX" xml:space="preserve">
-    <value>使用DirectX作为mplayer的视频驱动</value>
+    <value>??DirectX??mplayer?????</value>
   </data>
   <data name="N_DefaultColors" xml:space="preserve">
-    <value>常用颜色</value>
+    <value>????</value>
   </data>
   <data name="N_MessageLocation" xml:space="preserve">
-    <value>提示信息位置</value>
+    <value>??????</value>
   </data>
   <data name="N_MessageSize" xml:space="preserve">
-    <value>提示信息文字大小</value>
+    <value>????????</value>
   </data>
   <data name="N_MoreColors" xml:space="preserve">
-    <value>更多颜色</value>
+    <value>????</value>
   </data>
   <data name="N_LowerLeftCorner" xml:space="preserve">
-    <value>左下角</value>
+    <value>???</value>
   </data>
   <data name="N_UpperLeftCorner" xml:space="preserve">
-    <value>左上角</value>
+    <value>???</value>
   </data>
   <data name="N_LockPlayList" xml:space="preserve">
-    <value>锁定播放列表</value>
+    <value>??????</value>
   </data>
   <data name="N_UnlockPlayList" xml:space="preserve">
-    <value>解锁播放列表</value>
+    <value>??????</value>
   </data>
   <data name="N_MessageDuration" xml:space="preserve">
-    <value>提示信息时间</value>
+    <value>??????</value>
   </data>
   <data name="N_Second" xml:space="preserve">
-    <value>秒</value>
+    <value>?</value>
   </data>
   <data name="N_MoreLanguage" xml:space="preserve">
-    <value>更多语言？</value>
+    <value>?????</value>
   </data>
   <data name="N_Space" xml:space="preserve">
-    <value>空格</value>
+    <value>??</value>
   </data>
   <data name="N_Erase" xml:space="preserve">
-    <value>清空画板</value>
+    <value>????</value>
   </data>
   <data name="N_LanguageNotSupported4Recognization" xml:space="preserve">
-    <value>指定识别器载入失败，请选择其它识别器。</value>
+    <value>?????????,?????????</value>
   </data>
   <data name="N_NoRecognizerAvailable" xml:space="preserve">
-    <value>您的计算机未安装手写识别功能，请点击这里学习如果安装手写识别功能。</value>
+    <value>??????????????,??????????????????</value>
   </data>
   <data name="N_HowToEnableRecognizer" xml:space="preserve">
-    <value>如何安装手写识别功能</value>
+    <value>??????????</value>
   </data>
   <data name="N_HowToEnableRecognizerDetail" xml:space="preserve">
-    <value>如何安装手写识别功能
+    <value>??????????
 
-软件的手写识别功能需要操作系统的支持，对不同的操作系统，具体步骤都不一样。
+??????????????????,????????,?????????
 
-Windows XP和Windows Server 2003下需要安装两个微软的安装包，下面是安装包的名称及下载链接，先安装Tablet PC Platform SDK后才能安装Microsoft Windows XP Tablet PC Edition 2005 Recognizer Pack：
+Windows XP?Windows Server 2003?????????????,??????????????,???Tablet PC Platform SDK?????Microsoft Windows XP Tablet PC Edition 2005 Recognizer Pack:
 Tablet PC Platform SDK
 http://www.microsoft.com/downloads/en/details.aspx?familyid=b46d4b83-a821-40bc-aa85-c9ee3d6e9699&amp;displaylang=en
 
 Microsoft Windows XP Tablet PC Edition 2005 Recognizer Pack
 http://www.microsoft.com/downloads/details.aspx?displaylang=zh-cn&amp;FamilyID=080184dd-5e92-4464-b907-10762e9f918b
 
-Windows Vista, Windows 7和Windows Server 2008下相对简单一些，但有些情况下也需要手工修改操作系统的设置。
+Windows Vista, Windows 7?Windows Server 2008???????,?????????????????????
 
-最简单的是Windows Server 2008，只要在服务器管理里打开“Ink and Handwriting services”功能即可。具体步骤如下：
-打开服务器管理，点击功能菜单，点添加功能，勾上“Ink and Handwriting Services”前面的选择框，最后点完成即可。
+?????Windows Server 2008,???????????"Ink and Handwriting services"???????????:
+???????,??????,?????,??"Ink and Handwriting Services"??????,????????
 
-对于Windows Vista和Windows 7，如果你的操作系统是中文的，你不需要识别其它的语言，那就不用进行任何修改，直接可以用。如果你需要打开其它语言的识别支持，请参考以下步骤。
+??Windows Vista?Windows 7,????????????,???????????,??????????,??????????????????????,????????
 
-Windows7不同的版本配置方法略有不同，旗舰版（Ultimate）和企业版（Enterprise）的最简单，步骤如下。
-打开Windows更新，点击查看更新，点击“** 可选择的更新”，然后把要识别的语言包勾上，最后完成更新
+Windows7?????????????,???(Ultimate)????(Enterprise)????,?????
+??Windows??,??????,??"** ??????",????????????,??????
 
-如果你的Windows7不是旗舰版或企业版，有可能Windows更新不提供其它语言包下载安装，需要手工安装。参考如下博文：
+????Windows7?????????,???Windows??????????????,?????????????:
 http://www.metsky.com/archives/350.html
 http://c-sharp-snippets.blogspot.com/2009/09/getting-chinese-handwriting-recognition.html</value>
   </data>
   <data name="N_ShortMessageDuration" xml:space="preserve">
-    <value>提示短信息时间</value>
+    <value>???????</value>
   </data>
   <data name="N_SoundEffect" xml:space="preserve">
-    <value>喝彩</value>
+    <value>??</value>
   </data>
   <data name="N_CurrentPlaying" xml:space="preserve">
-    <value>正在播放</value>
+    <value>????</value>
   </data>
   <data name="N_RandomItem" xml:space="preserve">
-    <value>随机曲名</value>
+    <value>????</value>
   </data>
   <data name="N_PassShortFileNameToMPlayer" xml:space="preserve">
-    <value>强制使用短文件名（避免播放文件名包含其它语言文字时出错）</value>
+    <value>????????(??????????????????)</value>
   </data>
   <data name="N_DefaultUnlockPlayListInNoneKaraokeMode" xml:space="preserve">
-    <value>播放模式非卡拉OK时，缺省不锁定播放列表</value>
+    <value>???????OK?,?????????</value>
   </data>
   <data name="N_ApplyButtonInAudioEffectWarning" xml:space="preserve">
-    <value>你要点击应用按钮才能改变播放器的均衡器和音调设置。</value>
+    <value>?????????????????????????</value>
   </data>
   <data name="N_DoYouKnow" xml:space="preserve">
-    <value>你知道吗？</value>
+    <value>?????</value>
   </data>
   <data name="N_FacebookGroup" xml:space="preserve">
-    <value>Facebook群</value>
+    <value>Facebook?</value>
   </data>
   <data name="N_Twitter" xml:space="preserve">
     <value>Twitter</value>
   </data>
   <data name="N_SQLceError" xml:space="preserve">
-    <value>程序遇到一个关于SQL Compact Edition的错误，必须退出。请在您的安装程序列表里查看是否安装了其它版本的Microsoft SQL Compact Edition。如果是的话，请卸载该安装程序，再尝试运行okeoke.net.exe。如果您有任何问题，请发电子邮件至support@okeoke.net，并请附上程序目录里的log.txt文件。</value>
+    <value>????????SQL Compact Edition???,????????????????????????????Microsoft SQL Compact Edition??????,????????,?????okeoke.net.exe?????????,???????letsokok@gmail.com,??????????log.txt???</value>
   </data>
   <data name="P_CreateAccountFailedWithError" xml:space="preserve">
-    <value>建立网上帐号失败，错误信息：
+    <value>????????,????:
 {0}</value>
   </data>
   <data name="N_InvalidEmail" xml:space="preserve">
-    <value>电子邮件格式错误。</value>
+    <value>?????????</value>
   </data>
   <data name="N_InvalidUserName" xml:space="preserve">
-    <value>用户名不能为空。</value>
+    <value>????????</value>
   </data>
   <data name="N_HowToAddMoreLanguage" xml:space="preserve">
-    <value>您愿意提供你的帮助让这个程序支持更多的语言么？如印度尼西亚，日文，越南文等到。请点击以下链接开始作出贡献。
+    <value>?????????????????????????????,??,????????????????????
 http://www.okeoke.net/MoreLanguage.html
 
-该链接将引导您到谷歌电子表格。该电子表格包含程序使用的所有字符串。如果你想添加一个新的语言，请随时添加新的列，并在列首注明语言的名称，然后开始翻译的“en-US”（英文）列的字符串。
+?????????????????????????????????????????????,????????,???????????,???????"en-US"(??)??????
 
-如果您发现任何翻译错误，请不要删除原有的内容，而是在原来内容的最后添加“[您的翻译]”正确的字符串。这样，我知道这个字符串被修改过了。
+???????????,??????????,????????????"[????]"?????????,??????????????
 
-通过这种方法，我希望让程序能更高效的支持多种语言，因为翻译工作可以由许多用户一起完成。最后，请给我发电子邮件告诉我你想在致谢词里显示的名字，以及你帮助翻译了哪种语言！
+??????,?????????????????,????????????????????,???????????????????????,????????????!
 
-您愿意现在看一下该电子表格么？</value>
+???????????????</value>
   </data>
   <data name="E_StringTobeReplaceCantBeEmpty" xml:space="preserve">
-    <value>要替换的文字不可为空！</value>
+    <value>??????????!</value>
   </data>
   <data name="N_FindWhat" xml:space="preserve">
-    <value>找到</value>
+    <value>??</value>
   </data>
   <data name="N_ReplaceAll" xml:space="preserve">
-    <value>全部替换</value>
+    <value>????</value>
   </data>
   <data name="N_ReplaceStringInFilePath" xml:space="preserve">
-    <value>替换路径中的文字</value>
+    <value>????????</value>
   </data>
   <data name="N_ReplaceStringInFilePathToolTip" xml:space="preserve">
-    <value>这个功能可用于更新文件路径，比如文件移动到其它目录下时。注意！替换操作将影响所有有相应文字的文件。</value>
+    <value>?????????????,????????????????!??????????????????</value>
   </data>
   <data name="N_ReplaceWith" xml:space="preserve">
-    <value>替换为</value>
+    <value>???</value>
   </data>
   <data name="N_DisableLoopFilter" xml:space="preserve">
-    <value>播放高清视频时关闭循环过滤器</value>
+    <value>??????????????</value>
   </data>
   <data name="N_IntegratePlayerInMainUI" xml:space="preserve">
-    <value>将播放器集成在主界面内</value>
+    <value>???????????</value>
   </data>
   <data name="N_UseCoreAVC4HDVideo" xml:space="preserve">
-    <value>播放高清视频时使用CoreAVC解码器</value>
+    <value>?????????CoreAVC???</value>
   </data>
   <data name="N_SavePlayListQuestion" xml:space="preserve">
-    <value>是否保存当前播放列表？</value>
+    <value>???????????</value>
   </data>
   <data name="N_NSearchResults" xml:space="preserve">
-    <value>个搜索结果</value>
+    <value>?????</value>
   </data>
   <data name="N_ShowAllSearchResults" xml:space="preserve">
-    <value>显示所有搜索结果</value>
+    <value>????????</value>
   </data>
   <data name="N_ShowFirst" xml:space="preserve">
-    <value>显示前</value>
+    <value>???</value>
   </data>
   <data name="N_RecordingEnabled" xml:space="preserve">
-    <value>录音功能已打开</value>
+    <value>???????</value>
   </data>
   <data name="N_RecordingFuncDetail" xml:space="preserve">
-    <value>录音功能已打开。
-下一首歌曲开始播放时，程序将自动开始录音，歌曲结束后，程序将保存录音文件至文件夹"{0}"，并在“我的表演”表单里添加一个条目。</value>
+    <value>????????
+??????????,?????????,?????,?????????????"{0}",??"????"??????????</value>
   </data>
   <data name="N_UseIntegratedPlayerToPreview" xml:space="preserve">
-    <value>用集成播放器预览媒体（静音模式）</value>
+    <value>??????????(????)</value>
   </data>
   <data name="N_search_Results" xml:space="preserve">
-    <value>个搜索结果</value>
+    <value>?????</value>
   </data>
   <data name="N_Show_first" xml:space="preserve">
-    <value>显示前</value>
+    <value>???</value>
   </data>
   <data name="N_WebPageBodyFontSize" xml:space="preserve">
-    <value>网页导向栏字体大小</value>
+    <value>?????????</value>
   </data>
   <data name="N_WebPageInputFontSize" xml:space="preserve">
-    <value>网页内容字体大小</value>
+    <value>????????</value>
   </data>
   <data name="N_DisableMultiSelectInWebPage" xml:space="preserve">
-    <value>搜索结果中禁止多选（iPhone可能需要改设置）</value>
+    <value>?????????(iPhone???????)</value>
   </data>
   <data name="N_ResetWebServer" xml:space="preserve">
-    <value>重置网页服务器</value>
+    <value>???????</value>
   </data>
   <data name="N_RemoveDuplicatedKTV" xml:space="preserve">
-    <value>删除重复KTV文件</value>
+    <value>????KTV??</value>
   </data>
   <data name="N_RemoveDuplicatedKTVToolTip" xml:space="preserve">
-    <value>删除重复KTV文件</value>
+    <value>????KTV??</value>
   </data>
   <data name="N_RemoveDuplicatedKTVWarning" xml:space="preserve">
-    <value>选中的文件将被删除，删除之后文件无法恢复，你确定要继续么？</value>
+    <value>?????????,??????????,????????</value>
   </data>
   <data name="N_FileSizeInMB" xml:space="preserve">
-    <value>文件大小(MB)</value>
+    <value>????(MB)</value>
   </data>
   <data name="N_ScanDB4DuplicatedKTVFiles" xml:space="preserve">
-    <value>搜索数据库中的重复KTV文件</value>
+    <value>?????????KTV??</value>
   </data>
   <data name="P_DeleteDuplicatedKTVCancelled" xml:space="preserve">
-    <value>删除重复KTV文件取消。
-{0} KTV 记录从数据库中删除
-{1} 文件从磁盘上删除</value>
+    <value>????KTV?????
+{0} KTV ?????????
+{1} ????????</value>
   </data>
   <data name="P_DeleteDuplicatedKTVFailed" xml:space="preserve">
-    <value>删除重复KTV文件失败，错误信息：
+    <value>????KTV????,????:
 {0}</value>
   </data>
   <data name="P_DeleteDuplicatedKTVFinished" xml:space="preserve">
-    <value>删除重复KTV文件完成。
-{0} KTV 记录从数据库中删除
-{1} 文件从磁盘上删除</value>
+    <value>????KTV?????
+{0} KTV ?????????
+{1} ????????</value>
   </data>
   <data name="P_DeletingFile" xml:space="preserve">
-    <value>删除文件： {0}</value>
+    <value>????: {0}</value>
   </data>
   <data name="P_DeletingKTVRecord" xml:space="preserve">
-    <value>删除KTV记录：{0}</value>
+    <value>??KTV??:{0}</value>
   </data>
   <data name="N_CheckSelectedItems" xml:space="preserve">
-    <value>删除选中条目</value>
+    <value>??????</value>
   </data>
   <data name="N_UncheckSelectedItems" xml:space="preserve">
-    <value>不删除选中条目</value>
+    <value>???????</value>
   </data>
   <data name="N_DoubleClickToPlay" xml:space="preserve">
-    <value>双击播放选中文件</value>
+    <value>????????</value>
   </data>
   <data name="N_FileSizeInByte" xml:space="preserve">
-    <value>文件大小(字节)</value>
+    <value>????(??)</value>
   </data>
   <data name="N_KeepFileInFolder" xml:space="preserve">
-    <value>总是不删除以下文件夹中的文件：</value>
+    <value>??????????????:</value>
   </data>
   <data name="N_Setting" xml:space="preserve">
-    <value>设置</value>
+    <value>??</value>
   </data>
   <data name="N_SQLceNeedToBeInstalled" xml:space="preserve">
-    <value>程序遇到一个涉及SQLce 的错误。可能需要您下载安装微软的SQLce。您愿意现在访问微软的网站，下载并安装SQLce么（大约5MB）？</value>
+    <value>????????SQLce ????????????????SQLce?????????????,?????SQLce?(??5MB)?</value>
   </data>
   <data name="N_ErrorReport" xml:space="preserve">
-    <value>错误报告详细信息：</value>
+    <value>????????:</value>
   </data>
   <data name="N_ErrorReportQuestion" xml:space="preserve">
-    <value>程序运行遇到错误，错误信息将提交给开发人员。如果您能提供您的电子邮件，我们有可能和您联系以收集更多信息以解决这个问题。</value>
+    <value>????????,?????????????????????????,????????????????????????</value>
   </data>
   <data name="N_RunProgramInSystemDiskWarning" xml:space="preserve">
-    <value>您似乎在系统盘运行okeoke.net。操作系统对系统盘有保护机制，可能导致okeoke.net不能正常运行。请尝试用管理员模式运行okeoke.net（右键点击okeoke.net.exe，选“用管理员的身份运行”），或者把程序移到别的磁盘。</value>
+    <value>?????????okeoke.net??????????????,????okeoke.net??????????????????okeoke.net(????okeoke.net.exe,?"?????????"),????????????</value>
   </data>
   <data name="N_PreferPerformance" xml:space="preserve">
-    <value>减少部分动画功能以提高程序运行速度。</value>
+    <value>??????????????????</value>
   </data>
   <data name="EP_CannotFindFiles" xml:space="preserve">
-    <value>未能找到以下文件：
+    <value>????????:
 {0}</value>
   </data>
   <data name="P_CantBeLongerThan" xml:space="preserve">
-    <value> 不能长于{0}个字符。</value>
+    <value> ????{0}????</value>
   </data>
   <data name="P_AirRemoteServiceFailedToInit" xml:space="preserve">
-    <value>AirRemote遥控服务启动失败，错误信息：
+    <value>AirRemote????????,????:
 {0}</value>
   </data>
   <data name="N_HowErrorOccurs" xml:space="preserve">
-    <value>错误如何发生</value>
+    <value>??????</value>
   </data>
   <data name="N_HowErrorOccursSample" xml:space="preserve">
-    <value>请简单描述错误是如何发生的。比如，修改KTV名字时。</value>
+    <value>????????????????,??KTV????</value>
   </data>
   <data name="N_NewType" xml:space="preserve">
-    <value>新类型</value>
+    <value>???</value>
   </data>
   <data name="N_SureToDelectKTVTypes" xml:space="preserve">
-    <value>你确定要删除选中的歌曲类型么？</value>
+    <value>???????????????</value>
   </data>
   <data name="N_AddNewType" xml:space="preserve">
-    <value>添加新类型</value>
+    <value>?????</value>
   </data>
   <data name="N_AirRemote" xml:space="preserve">
     <value>Air Remote</value>
   </data>
   <data name="N_AirRemotePort" xml:space="preserve">
-    <value>Air Remote 端口</value>
+    <value>Air Remote ??</value>
   </data>
   <data name="N_EnableAirRemoteServer" xml:space="preserve">
-    <value>打开 Air Remote 服务器</value>
+    <value>?? Air Remote ???</value>
   </data>
   <data name="N_RemoteByHttpServer" xml:space="preserve">
-    <value>通过网页遥控</value>
+    <value>??????</value>
   </data>
   <data name="N_RunAsAirRemoteClient" xml:space="preserve">
-    <value>程序作为Air Remote客户端</value>
+    <value>????Air Remote???</value>
   </data>
   <data name="N_ServerName" xml:space="preserve">
-    <value>服务器名字</value>
+    <value>?????</value>
   </data>
   <data name="N_WhatIsAirRemote" xml:space="preserve">
-    <value>什么是Air Remote？</value>
+    <value>???Air Remote?</value>
   </data>
   <data name="N_AirRemoteModeChangeRestartWarning" xml:space="preserve">
-    <value>Air Remote模式改变，程序需要重新启动以应用新的模式。点击确认按钮重新启动程序。</value>
+    <value>Air Remote????,?????????????????????????????</value>
   </data>
   <data name="N_DeinterlaceSetting" xml:space="preserve">
-    <value>消隔行(Deinterlace)设置</value>
+    <value>???(Deinterlace)??</value>
   </data>
   <data name="N_MessageFontSetting" xml:space="preserve">
-    <value>提示信息字体设置</value>
+    <value>????????</value>
   </data>
   <data name="N_StartingAirRemoteServer" xml:space="preserve">
-    <value>启动 Air Remote 服务器...</value>
+    <value>?? Air Remote ???...</value>
   </data>
   <data name="P_DownloadingDatabase" xml:space="preserve">
-    <value>从服务器'{0}'下载数据库...</value>
+    <value>????'{0}'?????...</value>
   </data>
   <data name="P_GettingPlayListLoadHistory" xml:space="preserve">
-    <value>从服务器'{0}'读取播放列表载入记录...</value>
+    <value>????'{0}'??????????...</value>
   </data>
   <data name="P_GettingPlayMode" xml:space="preserve">
-    <value>从服务器'{0}'读取播放模式...</value>
+    <value>????'{0}'??????...</value>
   </data>
   <data name="P_GettingSavedPlayList" xml:space="preserve">
-    <value>从服务器'{0}'读取已保存播放列表...</value>
+    <value>????'{0}'?????????...</value>
   </data>
   <data name="P_StartingAirRemoteClient" xml:space="preserve">
-    <value>正在连接Air Remote 服务器 '{0}'...</value>
+    <value>????Air Remote ??? '{0}'...</value>
   </data>
   <data name="N_HttpServerDisabled4AirRemoteClient" xml:space="preserve">
-    <value>程序作为Air Remote客户端时不能通过网页遥控</value>
+    <value>????Air Remote????????????</value>
   </data>
   <data name="N_EnableSmoothAudioSwitch" xml:space="preserve">
-    <value>支持音频快速切换（不建议单核计算机使用该选项）</value>
+    <value>????????(?????????????)</value>
   </data>
   <data name="N_FileNotFound" xml:space="preserve">
-    <value>文件未找到</value>
+    <value>?????</value>
   </data>
   <data name="N_NoDuplicateKTVFound" xml:space="preserve">
-    <value>未找到曲名相同的重复KTV文件</value>
+    <value>??????????KTV??</value>
   </data>
   <data name="N_NoDuplicateKTVFoundTitle" xml:space="preserve">
-    <value>未找到重复KTV</value>
+    <value>?????KTV</value>
   </data>
   <data name="N_SelectedPlayItem" xml:space="preserve">
-    <value>指定播放曲目</value>
+    <value>??????</value>
   </data>
   <data name="P_FailedToAuthorizeApplication" xml:space="preserve">
-    <value>程序未能将okeoke程序添加至防火墙设置，错误信息：
+    <value>?????okeoke??????????,????:
 {0}</value>
   </data>
   <data name="P_FileNotFound" xml:space="preserve">
-    <value>未能找到以下文件：
+    <value>????????:
 {0}</value>
   </data>
   <data name="N_MPlayerUseEmbeddedFonts" xml:space="preserve">
-    <value>支持从MKV文件中提取内置字体（用于字幕）</value>
+    <value>???MKV?????????(????)</value>
   </data>
   <data name="N_WebpageSetting" xml:space="preserve">
-    <value>网页设置</value>
+    <value>????</value>
   </data>
   <data name="N_TempFolderWarning" xml:space="preserve">
-    <value>由于临时目录的特殊安全设置，不建议在操作系统的临时目录中运行程序。
-你想退出程序然后将程序移至其它目录运行么？</value>
+    <value>?????????????,???????????????????
+?????????????????????</value>
   </data>
   <data name="P_ActionFailedWithError" xml:space="preserve">
-    <value>操作失败，错误信息：
+    <value>????,????:
 {0}</value>
   </data>
   <data name="P_InitStreamPlayClientFailed" xml:space="preserve">
-    <value>初始化流播放客户端失败，错误信息：
+    <value>???????????,????:
 {0}</value>
   </data>
   <data name="P_FailedToMoveMixedFile" xml:space="preserve">
-    <value>拷贝混音文件失败，错误信息：
+    <value>????????,????:
 {0}</value>
   </data>
   <data name="N_StreamPlay" xml:space="preserve">
-    <value>流播放</value>
+    <value>???</value>
   </data>
   <data name="N_StreamPlayHost" xml:space="preserve">
-    <value>流播放服务器名</value>
+    <value>???????</value>
   </data>
   <data name="N_StreamPlayHostPort" xml:space="preserve">
-    <value>流播放服务器端口</value>
+    <value>????????</value>
   </data>
   <data name="N_StreamPlayLocalHost" xml:space="preserve">
-    <value>本地机器名</value>
+    <value>?????</value>
   </data>
   <data name="N_TestStreamPlayServer" xml:space="preserve">
-    <value>测试流播放服务器</value>
+    <value>????????</value>
   </data>
   <data name="N_UseStreamPlayServer" xml:space="preserve">
-    <value>用流播放服务器播放媒体</value>
+    <value>???????????</value>
   </data>
   <data name="N_MPlayerEnableSubtitle" xml:space="preserve">
-    <value>支持MPlayer显示媒体文件内置的字幕</value>
+    <value>??MPlayer???????????</value>
   </data>
   <data name="N_StreamPlayLocalPort" xml:space="preserve">
-    <value>本地端口</value>
+    <value>????</value>
   </data>
   <data name="N_StreamPlayTestSucceeded" xml:space="preserve">
-    <value>流播放服务器连接成功。</value>
+    <value>???????????</value>
   </data>
   <data name="P_StreamPlayTestFailedLocalNotAvailable" xml:space="preserve">
-    <value>连接流播放服务器能够连接，但服务器未能和本地计算机通信，错误信息：
+    <value>????????????,??????????????,????:
 {0}
-请确认本地计算机名字和端口在程序设置中没有错误。如果机器名无法连接，也可以试一下IP地址。并请确认本地端口在防火墙中已打开。</value>
+?????????????????????????????????,??????IP????????????????????</value>
   </data>
   <data name="P_StreamPlayTestFailedServerNotAvailable" xml:space="preserve">
-    <value>连接流播放服务器失败，错误信息：
+    <value>??????????,????:
 {0}
-请确认流播放服务器在运行，其名字和端口在程序设置中没有错误。如果机器名无法连接，也可以试一下IP地址。并请确认服务器端的端口在防火墙中已打开。</value>
+????????????,??????????????????????????,??????IP???????????????????????</value>
   </data>
   <data name="N_SaveCurrentPlayListBeforeExit" xml:space="preserve">
-    <value>退出程序前保存当前播放列表</value>
+    <value>?????????????</value>
   </data>
   <data name="N_MPlayerDisableOSD" xml:space="preserve">
-    <value>不显示MPlayer的屏幕显示，比如音量条和进度条</value>
+    <value>???MPlayer?????,?????????</value>
   </data>
   <data name="N_MPlayerEnableFrameDrop" xml:space="preserve">
-    <value>允许跳帧以保证视频音频同步</value>
+    <value>?????????????</value>
   </data>
   <data name="P_Direct3dFailureWarning" xml:space="preserve">
-    <value>您是否在播放视频文件时遇到问题？请尝试打开以下程序设置（播放器设置）：
+    <value>???????????????????????????(?????):
 {0}</value>
   </data>
   <data name="N_DBUpdateResult" xml:space="preserve">
-    <value>数据库更新结果</value>
+    <value>???????</value>
   </data>
   <data name="P_DBUpdateResultDetails" xml:space="preserve">
-    <value>数据库更新结束：
+    <value>???????:
 
-{0} 个KTV记录已更新
-{1} 个歌手记录已更新</value>
+{0} ?KTV?????
+{1} ????????</value>
   </data>
   <data name="P_PlayerNotFound" xml:space="preserve">
-    <value>未能在以下路径找到播放器：
+    <value>????????????:
 {0}</value>
   </data>
   <data name="N_Seek" xml:space="preserve">
-    <value>进度条</value>
+    <value>???</value>
   </data>
   <data name="N_HandwritingNotSupported" xml:space="preserve">
-    <value>手写功能载入失败，请参考使用指南打开手写功能。</value>
+    <value>????????,??????????????</value>
   </data>
   <data name="N_KTVSearchBySinger" xml:space="preserve">
-    <value>歌名</value>
+    <value>??</value>
   </data>
   <data name="N_SelectAll" xml:space="preserve">
-    <value>选择全部</value>
+    <value>????</value>
   </data>
   <data name="N_CannotDeleteUnknownSinger" xml:space="preserve">
-    <value>请不要删除未知歌手，该歌手为保留信息。</value>
+    <value>?????????,?????????</value>
   </data>
   <data name="N_RemoveSearchOptions" xml:space="preserve">
-    <value>清除选项</value>
+    <value>????</value>
   </data>
   <data name="N_Letter1" xml:space="preserve">
-    <value>一个字</value>
+    <value>???</value>
   </data>
   <data name="N_Letter2" xml:space="preserve">
-    <value>两个字</value>
+    <value>???</value>
   </data>
   <data name="N_Letter3" xml:space="preserve">
-    <value>三个字</value>
+    <value>???</value>
   </data>
   <data name="N_Letter4" xml:space="preserve">
-    <value>四个字</value>
+    <value>???</value>
   </data>
   <data name="N_Letter5" xml:space="preserve">
-    <value>五个字</value>
+    <value>???</value>
   </data>
   <data name="N_Letter6" xml:space="preserve">
-    <value>六个字</value>
+    <value>???</value>
   </data>
   <data name="N_Letter7" xml:space="preserve">
-    <value>七个字</value>
+    <value>???</value>
   </data>
   <data name="N_Letter8" xml:space="preserve">
-    <value>八个字</value>
+    <value>???</value>
   </data>
   <data name="N_LetterCount" xml:space="preserve">
-    <value>字数</value>
+    <value>??</value>
   </data>
   <data name="N_MainUIFontSize" xml:space="preserve">
-    <value>主界面字体大小</value>
+    <value>???????</value>
   </data>
   <data name="N_MainUITheme" xml:space="preserve">
-    <value>界面主题</value>
+    <value>????</value>
   </data>
   <data name="N_BackgroundImageOpacity" xml:space="preserve">
-    <value>背景图透明度</value>
+    <value>??????</value>
   </data>
   <data name="N_BackgroundImage" xml:space="preserve">
-    <value>背景图片</value>
+    <value>????</value>
   </data>
   <data name="N_AddFiles" xml:space="preserve">
-    <value>添加媒体文件至数据库</value>
+    <value>??????????</value>
   </data>
   <data name="N_AddNewLocalUser" xml:space="preserve">
-    <value>添加新的本地用户</value>
+    <value>????????</value>
   </data>
   <data name="N_ClickHereToAddKTV" xml:space="preserve">
-    <value>点击此处添加卡拉OK歌曲</value>
+    <value>????????OK??</value>
   </data>
   <data name="N_ClickHereToAddMediaClip" xml:space="preserve">
-    <value>点击此处添加视频影音文件</value>
+    <value>????????????</value>
   </data>
   <data name="N_ConfigureUserInterface" xml:space="preserve">
-    <value>设置用户界面</value>
+    <value>??????</value>
   </data>
   <data name="N_ConfigureUserInterfaceDetail" xml:space="preserve">
-    <value>修改以下设置以调整用户界面。程序运行之后，你也可以打开程序设置更改界面设置。</value>
+    <value>????????????????????,?????????????????</value>
   </data>
   <data name="N_CreateOnlineAccount" xml:space="preserve">
-    <value>添加在线用户</value>
+    <value>??????</value>
   </data>
   <data name="N_LoginOnlineAccount" xml:space="preserve">
-    <value>登录在线用户</value>
+    <value>??????</value>
   </data>
   <data name="N_NextStep" xml:space="preserve">
-    <value>下一步 &gt;</value>
+    <value>??? &gt;</value>
   </data>
   <data name="N_PreviousStep" xml:space="preserve">
-    <value>&lt; 上一步</value>
+    <value>&lt; ???</value>
   </data>
   <data name="N_RunSetupTool" xml:space="preserve">
-    <value>运行设置程序</value>
+    <value>??????</value>
   </data>
   <data name="N_RunSetupToolDetail" xml:space="preserve">
-    <value>为支持自动更新和遥控功能，程序需要打开几个网络端口。此操作需要更改系统防火墙设置，程序会运行setuptool.exe以修改相应设置。请点击下一步运行该程序。如果你使用的是Window Vista或Windows 7，你可能会看到一个用户帐户控制警告，请运行运行setuptool.exe运行。（修改的设置不会威胁到您的计算机的安全）。</value>
+    <value>????????????,???????????????????????????,?????setuptool.exe???????????????????????????Window Vista?Windows 7,????????????????,?????setuptool.exe???(??????????????????)?</value>
   </data>
   <data name="N_UserInterface" xml:space="preserve">
-    <value>用户界面</value>
+    <value>????</value>
   </data>
   <data name="N_StreamPlayHostNotSet" xml:space="preserve">
-    <value>未指定流播放服务器。</value>
+    <value>??????????</value>
   </data>
   <data name="N_StreamPlayClientNotReady" xml:space="preserve">
-    <value>连接流播放器失败，去做程序设置内确认流播放器的设置。</value>
+    <value>????????,?????????????????</value>
   </data>
   <data name="N_SelectUserType" xml:space="preserve">
-    <value>选择用户类型</value>
+    <value>??????</value>
   </data>
   <data name="N_UserNameCantBeEmpty" xml:space="preserve">
-    <value>用户名不可为空。</value>
+    <value>????????</value>
   </data>
   <data name="N_AddFileDetail" xml:space="preserve">
-    <value>恭喜您完成程序设置，如果您需要修改这些设置，可以在主菜单中打开程序设置窗口。
-现在您可以开始添加卡拉OK歌曲或视频影音文件。请点击以下两个按钮的一个开始添加。开始后，您需要先选择文件所在的目录。</value>
+    <value>?????????,???????????,????????????????
+???????????OK??????????????????????????????,??????????????</value>
   </data>
   <data name="N_Header" xml:space="preserve">
-    <value>卡拉OK尽在okeoke.net</value>
+    <value>??OK??okeoke.net</value>
   </data>
   <data name="N_ThemeBlueDefault" xml:space="preserve">
-    <value>普通蓝</value>
+    <value>???</value>
   </data>
   <data name="N_ThemeBubbleCreme" xml:space="preserve">
-    <value>泡泡黄</value>
+    <value>???</value>
   </data>
   <data name="N_ThemeBureauBlack" xml:space="preserve">
-    <value>官方黑</value>
+    <value>???</value>
   </data>
   <data name="N_ThemeBureauBlue" xml:space="preserve">
-    <value>官方蓝</value>
+    <value>???</value>
   </data>
   <data name="N_ThemeExpressionDark" xml:space="preserve">
-    <value>经典黑</value>
+    <value>???</value>
   </data>
   <data name="N_ThemeRainierOrange" xml:space="preserve">
-    <value>雨林橙</value>
+    <value>???</value>
   </data>
   <data name="N_ThemeRainierPurple" xml:space="preserve">
-    <value>雨林紫</value>
+    <value>???</value>
   </data>
   <data name="N_ThemeRainierRadialBlue" xml:space="preserve">
-    <value>雨林蓝</value>
+    <value>???</value>
   </data>
   <data name="N_ThemeShinyBlue" xml:space="preserve">
-    <value>闪亮蓝</value>
+    <value>???</value>
   </data>
   <data name="N_ThemeShinyDarkGreen" xml:space="preserve">
-    <value>闪黑绿</value>
+    <value>???</value>
   </data>
   <data name="N_ThemeShinyDarkPurple" xml:space="preserve">
-    <value>闪黑紫</value>
+    <value>???</value>
   </data>
   <data name="N_ThemeShinyDarkTeal" xml:space="preserve">
-    <value>闪黑</value>
+    <value>??</value>
   </data>
   <data name="N_ThemeShinyRed" xml:space="preserve">
-    <value>闪亮红</value>
+    <value>???</value>
   </data>
   <data name="N_ThemeTwilightBlue" xml:space="preserve">
-    <value>梦幻蓝</value>
+    <value>???</value>
   </data>
   <data name="N_ThemeUXMusingsBubblyBlue" xml:space="preserve">
-    <value>泡泡蓝</value>
+    <value>???</value>
   </data>
   <data name="N_ThemeUXMusingsRoughGreen" xml:space="preserve">
-    <value>粗旷绿</value>
+    <value>???</value>
   </data>
   <data name="N_ThemeUXMusingsRoughRed" xml:space="preserve">
-    <value>粗旷红</value>
+    <value>???</value>
   </data>
   <data name="N_ThemeWhistlerBlue" xml:space="preserve">
-    <value>飘逸蓝</value>
+    <value>???</value>
   </data>
   <data name="N_HowToChangePhoto" xml:space="preserve">
-    <value>如何更换歌手照片</value>
+    <value>????????</value>
   </data>
   <data name="N_HowToChangePhotoDetail" xml:space="preserve">
-    <value>更换歌手照片非常简单。把你要的照片保存到photos目录，注意文件名和歌手的名字要一致。程序支持jpg, png和bmp格式。</value>
+    <value>????????????????????photos??,???????????????????jpg, png?bmp???</value>
   </data>
   <data name="N_InitializingApplication" xml:space="preserve">
-    <value>正在初始化程序，请稍候...</value>
+    <value>???????,???...</value>
   </data>
   <data name="N_AutoStartOnMachineBoot" xml:space="preserve">
-    <value>计算机启动时自动运行程序</value>
+    <value>????????????</value>
   </data>
   <data name="N_MainUIMonitor" xml:space="preserve">
-    <value>点歌界面显示器</value>
+    <value>???????</value>
   </data>
   <data name="N_Feedback" xml:space="preserve">
-    <value>意见反馈</value>
+    <value>????</value>
   </data>
   <data name="N_Send" xml:space="preserve">
-    <value>提交</value>
+    <value>??</value>
   </data>
   <data name="N_NotMaximizeMainUI" xml:space="preserve">
-    <value>启动时不自动最大化点歌界面</value>
+    <value>?????????????</value>
   </data>
   <data name="N_PrimaryDisplay4MainUI" xml:space="preserve">
-    <value>在主显示器中最大化点歌界面</value>
+    <value>?????????????</value>
   </data>
   <data name="N_SecondaryDisplay4MainUI" xml:space="preserve">
-    <value>在副显示器中最大化点歌界面</value>
+    <value>?????????????</value>
   </data>
   <data name="N_AdjustVolumeEllipses" xml:space="preserve">
-    <value>调整音量...</value>
+    <value>????...</value>
   </data>
   <data name="N_NumberOfKTVSelected" xml:space="preserve">
-    <value>选中KTV记录总数：</value>
+    <value>??KTV????:</value>
   </data>
   <data name="N_HidePlayList" xml:space="preserve">
-    <value>隐藏播放列表</value>
+    <value>??????</value>
   </data>
   <data name="N_ShowPlayList" xml:space="preserve">
-    <value>显示播放列表</value>
+    <value>??????</value>
   </data>
   <data name="N_MoveInvalidKTVFile" xml:space="preserve">
-    <value>移动无法播放的KTV文件</value>
+    <value>???????KTV??</value>
   </data>
   <data name="N_MoveInvalidKTVFileToFolder" xml:space="preserve">
-    <value>移动无法播放的KTV文件至文件夹：</value>
+    <value>???????KTV??????:</value>
   </data>
   <data name="N_MoveInvalidKTVFileToolTip" xml:space="preserve">
-    <value>将无法播放的KTV文件移至其它文件夹，并从数据库中删除记录。KTV文件无法播放可能的原因是这些文件被加密了。</value>
+    <value>??????KTV?????????,???????????KTV?????????????????????</value>
   </data>
   <data name="E_FolderCannotBeEmpty" xml:space="preserve">
-    <value>文件夹不能为空，请指定要将文件移至的文件夹。</value>
+    <value>???????,??????????????</value>
   </data>
   <data name="P_MoveInvalidKTVCancelled" xml:space="preserve">
-    <value>移动无法播放的KTV文件的操作被取消。
-{0} 个KTV 记录从数据库中删除
-{1} 个KTV 文件移至指定文件夹</value>
+    <value>???????KTV?????????
+{0} ?KTV ?????????
+{1} ?KTV ?????????</value>
   </data>
   <data name="P_MoveInvalidKTVFailed" xml:space="preserve">
-    <value>移动无法播放的KTV文件的操作失败，错误信息：
+    <value>???????KTV???????,????:
 {0}</value>
   </data>
   <data name="P_MoveInvalidKTVFinished" xml:space="preserve">
-    <value>移动无法播放的KTV文件的操作已完成。
-{0} 个KTV 记录从数据库中删除
-{1} 个KTV 文件移至指定文件夹</value>
+    <value>???????KTV?????????
+{0} ?KTV ?????????
+{1} ?KTV ?????????</value>
   </data>
   <data name="N_KeepPathWhenMoveFile" xml:space="preserve">
-    <value>移动文件时，保持文件路径结构</value>
+    <value>?????,????????</value>
   </data>
   <data name="N_Copy" xml:space="preserve">
-    <value>复制</value>
+    <value>??</value>
   </data>
   <data name="N_MoveInvalidMediaFileToFolder" xml:space="preserve">
-    <value>将无法播放的KTV文件移至：</value>
+    <value>??????KTV????:</value>
   </data>
   <data name="P_FoundInvalidKTV" xml:space="preserve">
-    <value>找到无法播放的KTV： {0}</value>
+    <value>???????KTV: {0}</value>
   </data>
   <data name="P_MoveInvalidKTV" xml:space="preserve">
-    <value>移动无法播放的KTV： {0}</value>
+    <value>???????KTV: {0}</value>
   </data>
   <data name="N_FileNotExistItemFound" xml:space="preserve">
-    <value>找到文件无法定位的KTV项目。
-请先运行工具"清除文件不存在项目"以清除这些项目，然后再尝试删除重复歌曲。</value>
+    <value>?????????KTV???
+??????"?????????"???????,????????????</value>
   </data>
   <data name="N_SearchForRecordWithMissingFile" xml:space="preserve">
-    <value>搜索文件不存在的记录...</value>
+    <value>??????????...</value>
   </data>
   <data name="P_SearchFileInFolder" xml:space="preserve">
-    <value>搜索文件夹：{0}</value>
+    <value>?????:{0}</value>
   </data>
   <data name="N_SwitchOrgAccAudioSetting" xml:space="preserve">
-    <value>交换原唱伴奏设置</value>
+    <value>????????</value>
   </data>
   <data name="N_AudioCompressor" xml:space="preserve">
-    <value>音频压缩编码</value>
+    <value>??????</value>
   </data>
   <data name="N_AudioDevice" xml:space="preserve">
-    <value>音频输入设备</value>
+    <value>??????</value>
   </data>
   <data name="N_ForceToSaveVideoIn320X240" xml:space="preserve">
-    <value>强制保存视频大小为320x240</value>
+    <value>?????????320x240</value>
   </data>
   <data name="N_RecordingSetting" xml:space="preserve">
-    <value>录音录影</value>
+    <value>????</value>
   </data>
   <data name="N_VideoCompressor" xml:space="preserve">
-    <value>视频压缩编码</value>
+    <value>??????</value>
   </data>
   <data name="N_VideoDevice" xml:space="preserve">
-    <value>视频输入设备</value>
+    <value>??????</value>
   </data>
   <data name="N_VideoPath" xml:space="preserve">
-    <value>视频文件</value>
+    <value>????</value>
   </data>
   <data name="N_CaptureFailed" xml:space="preserve">
-    <value>录制程序启动失败，请在程序设置里选择正确的录音录影设备。</value>
+    <value>????????,???????????????????</value>
   </data>
   <data name="N_VideoMixNotSupported" xml:space="preserve">
-    <value>当前版本的程序不支持录影文件和伴奏混音，请等待下一个版本使用这个功能。抱歉！</value>
+    <value>???????????????????,?????????????????!</value>
   </data>
   <data name="P_AudioCompressorNotSupported" xml:space="preserve">
-    <value>音频编码器工作不正常，请调整录音设置。
+    <value>??????????,????????
 
-错误信息：{0}</value>
+????:{0}</value>
   </data>
   <data name="P_AudioDeviceNotSupported" xml:space="preserve">
-    <value>音频录制设备工作不正常，请调整录音设置。
+    <value>???????????,????????
 
-错误信息：{0}</value>
+????:{0}</value>
   </data>
   <data name="P_VideoCompressorNotSupported" xml:space="preserve">
-    <value>视频编码器工作不正常，请调整录影设置。
+    <value>??????????,????????
 
-错误信息：{0}</value>
+????:{0}</value>
   </data>
   <data name="P_VideoDeviceNotSupported" xml:space="preserve">
-    <value>视频录制设备工作不正常，请调整录影设置。
+    <value>???????????,????????
 
-错误信息：{0}</value>
+????:{0}</value>
   </data>
   <data name="N_RecordingDeviceInUse" xml:space="preserve">
-    <value>启动录音设备失败，设备正在被别的应用程序使用中。</value>
+    <value>????????,???????????????</value>
   </data>
   <data name="P_VideoAudioFailedToStart" xml:space="preserve">
-    <value>录制设备启动失败，请调整录音录影设置。
+    <value>????????,??????????
 
-错误信息：{0}</value>
+????:{0}</value>
   </data>
   <data name="P_PathTooLongError" xml:space="preserve">
-    <value>数据库路径过长，路径最大长度为260个字符。请将程序移至其它文件夹再运行。
+    <value>???????,???????260???????????????????
 
-当前数据库路径：
+???????:
 {0}</value>
   </data>
   <data name="P_DownloadDatabaseFailed" xml:space="preserve">
-    <value>从服务器'{0}'下载数据库失败，请确认Air Remote设置，然后重启程序。</value>
+    <value>????'{0}'???????,???Air Remote??,???????</value>
   </data>
   <data name="N_AddSingerToSelectedKTVs" xml:space="preserve">
-    <value>添加歌手至选中的歌曲...</value>
+    <value>??????????...</value>
   </data>
   <data name="N_SelectSinger" xml:space="preserve">
-    <value>选择歌手</value>
+    <value>????</value>
   </data>
   <data name="N_ConfirmToDeleteSelectedItemsWithFile" xml:space="preserve">
-    <value>您确定要删除选中的项目及其文件？
+    <value>????????????????
 
-！！！ 文件被删除后无法恢复！ ！！！</value>
+!!! ??????????! !!!</value>
   </data>
   <data name="N_DeleteSelectedItemsWithFile" xml:space="preserve">
-    <value>删除选中的项目及其文件</value>
+    <value>???????????</value>
   </data>
   <data name="P_DuplicateKTVFoundResult" xml:space="preserve">
-    <value>{0} 首歌有重复文件，文件总数：{1}</value>
+    <value>{0} ???????,????:{1}</value>
   </data>
   <data name="N_LRC" xml:space="preserve">
-    <value>歌词</value>
+    <value>??</value>
   </data>
   <data name="N_NoMatchLRCFound" xml:space="preserve">
-    <value>未找到包含指定歌词的歌曲</value>
+    <value>????????????</value>
   </data>
   <data name="N_NoMoreMatchLRCFound" xml:space="preserve">
-    <value>未找到更多包含指定歌词的歌曲</value>
+    <value>??????????????</value>
   </data>
   <data name="N_SearchLRC" xml:space="preserve">
-    <value>搜索歌词</value>
+    <value>????</value>
   </data>
   <data name="P_FailedToCallLRCService" xml:space="preserve">
-    <value>调用歌词搜索服务失败，错误信息：
+    <value>??????????,????:
 {0}</value>
   </data>
   <data name="P_FailedToInitLRCService" xml:space="preserve">
-    <value>启动歌词搜索服务失败，错误信息：
+    <value>??????????,????:
 {0}</value>
   </data>
   <data name="E_CantFindPlayerInFolder" xml:space="preserve">
-    <value>未在指定位置找到播放器！</value>
+    <value>???????????!</value>
   </data>
   <data name="N_ShowAllSongOfTheSinger" xml:space="preserve">
-    <value>显示所有该歌手的歌曲</value>
+    <value>??????????</value>
   </data>
   <data name="N_BuildingKTVIndex" xml:space="preserve">
-    <value>正在创建歌曲索引，请稍候...</value>
+    <value>????????,???...</value>
   </data>
   <data name="N_BuildingSingerIndex" xml:space="preserve">
-    <value>正在创建歌手索引，请稍候...</value>
+    <value>????????,???...</value>
   </data>
   <data name="N_LRCFont" xml:space="preserve">
-    <value>歌词字体</value>
+    <value>????</value>
   </data>
   <data name="N_LRCFontColor" xml:space="preserve">
-    <value>歌词颜色</value>
+    <value>????</value>
   </data>
   <data name="N_LRCFontSize" xml:space="preserve">
-    <value>歌词字体大小</value>
+    <value>??????</value>
   </data>
   <data name="N_LRCViewSetting" xml:space="preserve">
-    <value>歌词显示设置</value>
+    <value>??????</value>
   </data>
   <data name="N_MPlayerSetting" xml:space="preserve">
-    <value>MPlayer配置</value>
+    <value>MPlayer??</value>
   </data>
   <data name="N_PlayerView" xml:space="preserve">
-    <value>显示界面</value>
+    <value>????</value>
   </data>
   <data name="N_IndexMismatchWarning" xml:space="preserve">
-    <value>索引和数据库不匹配，需要重建索引，请稍候。</value>
+    <value>?????????,??????,????</value>
   </data>
   <data name="N_ReplaceStringInKTVName" xml:space="preserve">
-    <value>替换歌曲名中的字符串</value>
+    <value>??????????</value>
   </data>
   <data name="P_EntriesUpdatedWithNewStringInPath" xml:space="preserve">
-    <value>{0} 个条目的路径已用新的字符串更新：</value>
+    <value>{0} ???????????????:</value>
   </data>
   <data name="P_KTVNameUpdatedWithNewString" xml:space="preserve">
-    <value>{0} 首歌曲的名字已更新。</value>
+    <value>{0} ??????????</value>
   </data>
   <data name="P_SmartRemoteServiceFailedToInit" xml:space="preserve">
-    <value>SmartRemote遥控服务启动失败，用管理员模式运行程序可能可以避免这个错误。错误信息：
+    <value>SmartRemote????????,?????????????????????????:
 {0}</value>
   </data>
   <data name="N_CompressDatabase" xml:space="preserve">
-    <value>压缩数据库</value>
+    <value>?????</value>
   </data>
   <data name="N_ReplaceStringInSingerName" xml:space="preserve">
-    <value>替换歌手名字中的字符串...</value>
+    <value>???????????...</value>
   </data>
   <data name="P_FailedToCompactDatabase" xml:space="preserve">
-    <value>压缩数据库失败，错误信息：
+    <value>???????,????:
 {0}</value>
   </data>
   <data name="N_KTVTypeAlreadyExist" xml:space="preserve">
-    <value>改类型名字已存在，不能添加重复的KTV类型。</value>
+    <value>????????,???????KTV???</value>
   </data>
   <data name="N_KTVTypeIsEmpty" xml:space="preserve">
-    <value>KTV类型不能为空。</value>
+    <value>KTV???????</value>
   </data>
   <data name="N_KTVTypeTooLong" xml:space="preserve">
-    <value>改类型名字太长，名字不得超过32个字符。</value>
+    <value>???????,??????32????</value>
   </data>
   <data name="N_ShowSearchOptionText" xml:space="preserve">
-    <value>显示搜索选项的文字信息</value>
+    <value>???????????</value>
   </data>
   <data name="N_SetSingerToSelectedKTVs" xml:space="preserve">
-    <value>更改选中KTV的歌手为...</value>
+    <value>????KTV????...</value>
   </data>
   <data name="N_SetLanguageToSelectedKTVs" xml:space="preserve">
-    <value>修改选中KTV的语言</value>
+    <value>????KTV???</value>
   </data>
   <data name="N_SetTypeToSelectedKTVs" xml:space="preserve">
-    <value>修改选中KTV的类型</value>
+    <value>????KTV???</value>
   </data>
   <data name="N_MPlayerAutoNormVolume" xml:space="preserve">
-    <value>自动调整音量</value>
+    <value>??????</value>
   </data>
   <data name="N_MPlayerUseSelectedAudioDevice" xml:space="preserve">
-    <value>使用指定音频输出设备</value>
+    <value>??????????</value>
   </data>
   <data name="N_MPlayerUseSoftVolume" xml:space="preserve">
-    <value>使用软件音量</value>
+    <value>??????</value>
   </data>
   <data name="N_MPlayerUseSoftVolumeToolTip" xml:space="preserve">
-    <value>以百分比设置最大音量增益。200可以将音量增倍。</value>
+    <value>?????????????200????????</value>
   </data>
   <data name="N_ScanAudioDevices" xml:space="preserve">
-    <value>扫描音频设备</value>
+    <value>??????</value>
   </data>
   <data name="N_ShowSearchHistory" xml:space="preserve">
-    <value>在搜索框下方显示搜索历史</value>
+    <value>????????????</value>
   </data>
   <data name="N_RunProgramAsAdmin4AutoStart" xml:space="preserve">
-    <value>未能设置程序自动启动，需要用管理员帐户运行程序。请右键点击okeoke.net.exe，然后选择“以管理员方式运行”。</value>
+    <value>??????????,??????????????????okeoke.net.exe,????"????????"?</value>
   </data>
   <data name="N_FailedToFindAudioDevices" xml:space="preserve">
-    <value>未能找到任何音频输出设备。</value>
+    <value>?????????????</value>
   </data>
   <data name="P_FoundAudioDevices" xml:space="preserve">
-    <value>成功找到 {0} 个音频输出设备。</value>
+    <value>???? {0} ????????</value>
   </data>
   <data name="N_ClearAll" xml:space="preserve">
-    <value>清除所有项目</value>
+    <value>??????</value>
   </data>
   <data name="N_AdminPassword" xml:space="preserve">
-    <value>管理员密码</value>
+    <value>?????</value>
   </data>
   <data name="N_ChangeAdminPassword" xml:space="preserve">
-    <value>更改密码</value>
+    <value>????</value>
   </data>
   <data name="N_EnableAdminPassword" xml:space="preserve">
-    <value>支持管理员密码保护</value>
+    <value>?????????</value>
   </data>
   <data name="N_EnableAdminPasswordDetail" xml:space="preserve">
-    <value>打开管理员密码保护功能后，所有的程序设置和数据库管理功能都将需要管理员密码验证，从而避免用户的误操作。</value>
+    <value>????????????,??????????????????????????,???????????</value>
   </data>
   <data name="N_NewPassword" xml:space="preserve">
-    <value>新密码</value>
+    <value>???</value>
   </data>
   <data name="N_NewPasswordAgain" xml:space="preserve">
-    <value>确认新密码</value>
+    <value>?????</value>
   </data>
   <data name="N_OldPassword" xml:space="preserve">
-    <value>旧密码</value>
+    <value>???</value>
   </data>
   <data name="N_PasswordNotCorrect" xml:space="preserve">
-    <value>您输入的密码不正确！</value>
+    <value>?????????!</value>
   </data>
   <data name="N_PasswordsDoNotMatch" xml:space="preserve">
-    <value>两次输入的密码不符！</value>
+    <value>?????????!</value>
   </data>
   <data name="N_VerifyAdminPassword" xml:space="preserve">
-    <value>确认管理员密码</value>
+    <value>???????</value>
   </data>
   <data name="N_MediaPlayerVersionWarning" xml:space="preserve">
-    <value>您机器上安装的Windows Media Player版本太旧了，版本10之前的Windows Media Player不支持某些媒体文件的回放，比如midi和mp3文件。如果不升级该软件，程序将无法播放掌声等音效。您可以在微软的网站上免费下载升级Windows Media Player.</value>
+    <value>???????Windows Media Player?????,??10???Windows Media Player????????????,??midi?mp3???????????,?????????????????????????????Windows Media Player.</value>
   </data>
   <data name="N_LoginFacebookAccount" xml:space="preserve">
-    <value>用Facebook帐户登录</value>
+    <value>?Facebook????</value>
   </data>
   <data name="N_NotEnoughDiskSpace" xml:space="preserve">
-    <value>磁盘空间不足，请增加可用磁盘空间后再重试。</value>
+    <value>??????,??????????????</value>
   </data>
   <data name="N_MPlayerVideoSetting" xml:space="preserve">
-    <value>视频</value>
+    <value>??</value>
   </data>
   <data name="N_UseMPlayer2" xml:space="preserve">
-    <value>用MPlayer2作为媒体播放器</value>
+    <value>?MPlayer2???????</value>
   </data>
   <data name="N_MPlayerPerformanceSetting" xml:space="preserve">
-    <value>性能</value>
+    <value>??</value>
   </data>
   <data name="N_DuplicatedKTVListSaved" xml:space="preserve">
-    <value>成功保存当前重复歌曲列表。</value>
+    <value>?????????????</value>
   </data>
   <data name="N_RemoveDuplicatedKTVByLoadFromSaved" xml:space="preserve">
-    <value>载入之前保持的列表...</value>
+    <value>?????????...</value>
   </data>
   <data name="N_RemoveDuplicatedKTVByLoadFromSavedToolTip" xml:space="preserve">
-    <value>载入之前保持的列表，然后继续选择要删除的重复KTV文件。</value>
+    <value>?????????,????????????KTV???</value>
   </data>
   <data name="N_RemoveDuplicatedKTVByRescanDB" xml:space="preserve">
-    <value>重新扫描数据库...</value>
+    <value>???????...</value>
   </data>
   <data name="P_FailedToLoadSaveDuplicates" xml:space="preserve">
-    <value>载入已保存重复歌曲信息失败，错误信息：
+    <value>?????????????,????:
 {0}</value>
   </data>
   <data name="P_FailedToSaveDuplicates" xml:space="preserve">
-    <value>保存重复歌曲信息失败，错误信息：
+    <value>??????????,????:
 {0}</value>
   </data>
   <data name="N_FailedToGetMediaFormat" xml:space="preserve">
-    <value>读取文件格式失败，文件可能无法正常播放：</value>
+    <value>????????,??????????:</value>
   </data>
   <data name="N_RebuildSearchIndex" xml:space="preserve">
-    <value>重建搜索索引</value>
+    <value>??????</value>
   </data>
   <data name="N_ScanningFontPleaseWait" xml:space="preserve">
-    <value>MPlayer正在扫描系统字体，请稍候...</value>
+    <value>MPlayer????????,???...</value>
   </data>
   <data name="N_FailedToLoginFacebook" xml:space="preserve">
-    <value>未能成功登录您的Facebook帐户。</value>
+    <value>????????Facebook???</value>
   </data>
   <data name="N_PostSongMessageInFacebookSucceeded" xml:space="preserve">
-    <value>成功发布Facebook消息，您的朋友现在可以开始欣赏您录制的歌曲。</value>
+    <value>????Facebook??,???????????????????</value>
   </data>
   <data name="N_ShareUploadedSongInFacebook" xml:space="preserve">
-    <value>在Facebook中分享选中的录音</value>
+    <value>?Facebook????????</value>
   </data>
   <data name="P_FacebookSongMessage" xml:space="preserve">
-    <value>听听我用OkeOke.net录的新歌！{0} ({1})</value>
+    <value>????OkeOke.net????!{0} ({1})</value>
   </data>
   <data name="P_FailedToPostMessageInFacebook" xml:space="preserve">
-    <value>发布Facebook消息失败，错误信息：
+    <value>??Facebook????,????:
 {0}</value>
   </data>
   <data name="N_AutoPostFacebookAfterSongUploaded" xml:space="preserve">
-    <value>录制歌曲上载后自动在Facebook上发布消息</value>
+    <value>??????????Facebook?????</value>
   </data>
   <data name="P_AutoPostFacebookAfterSongUploadedWarning" xml:space="preserve">
-    <value>{0}， 感谢您使用OkeOke.net卡拉OK软件！
+    <value>{0}, ?????OkeOke.net??OK??!
 
-录制歌曲上载后，程序会自动在Facebook上发布消息让你的朋友欣赏您唱的歌。如果您不希望使用这个功能，您可以在程序设置里关闭这个功能。</value>
+???????,??????Facebook?????????????????????????????,????????????????</value>
   </data>
   <data name="N_FacebookMessagePosted" xml:space="preserve">
-    <value>Facebook消息发布</value>
+    <value>Facebook????</value>
   </data>
   <data name="P_UploadedSongRemoved" xml:space="preserve">
-    <value>完成删除{0}首已上载的歌曲。</value>
+    <value>????{0}????????</value>
   </data>
   <data name="N_FacebookAccountNotEditable" xml:space="preserve">
-    <value>您要修改的帐户是Facebook帐户，程序不支持修改Facebook帐户信息。</value>
+    <value>????????Facebook??,???????Facebook?????</value>
   </data>
   <data name="P_NewFacebookAccountWelcome" xml:space="preserve">
-    <value>{0}，感谢您使用OkeOke.net卡拉OK程序。现在您可以录制并上载您自己的歌曲，然后和您在Facebook的朋友分享！</value>
+    <value>{0},?????OkeOke.net??OK???????????????????,?????Facebook?????!</value>
   </data>
   <data name="N_AccessDBErrorNeedAdminMode" xml:space="preserve">
-    <value>读取数据库失败，您可能需要以管理员模式运行程序。
-您愿意尝试用管理员模式运行程序么？</value>
+    <value>???????,????????????????
+?????????????????</value>
   </data>
   <data name="N_DBCorrupted" xml:space="preserve">
-    <value>数据库文件（MyOkeDB.sdf）可能损坏，您可能可以在Backup文件夹中找到这个数据库文件的备份。请尝试恢复该数据库文件再启动程序。
+    <value>?????(MyOkeDB.sdf)????,??????Backup??????????????????????????????????
 
-程序将退出。</value>
+??????</value>
   </data>
   <data name="N_Welcome" xml:space="preserve">
-    <value>欢迎</value>
+    <value>??</value>
   </data>
   <data name="P_FailedToLoginFacebook" xml:space="preserve">
-    <value>登录Facebook失败，请稍候重试。
-错误信息：
+    <value>??Facebook??,??????
+????:
 {0}</value>
   </data>
   <data name="N_ClickOpenPopupMenu" xml:space="preserve">
-    <value>鼠标单击打开弹出菜单</value>
+    <value>??????????</value>
   </data>
   <data name="N_RestartWarning" xml:space="preserve">
-    <value>程序需要重新启动以应用新的设置。点击确认按钮重新启动程序。</value>
+    <value>?????????????????????????????</value>
   </data>
   <data name="N_TurnMuteOff" xml:space="preserve">
-    <value>关闭静音</value>
+    <value>????</value>
   </data>
   <data name="N_TurnMuteOn" xml:space="preserve">
-    <value>打开静音</value>
+    <value>????</value>
   </data>
   <data name="N_ChildWindowScale" xml:space="preserve">
-    <value>子窗口放大系数</value>
+    <value>???????</value>
   </data>
   <data name="N_ControlButtonSize" xml:space="preserve">
-    <value>主控制按钮大小</value>
+    <value>???????</value>
   </data>
   <data name="N_PlayListButtonSize" xml:space="preserve">
-    <value>播放列表按钮大小</value>
+    <value>????????</value>
   </data>
   <data name="N_RestartQuestion" xml:space="preserve">
-    <value>程序需要重新启动以应用新的设置。是否重新启动程序？</value>
+    <value>?????????????????????????</value>
   </data>
   <data name="N_ShowDetailAudioTracks" xml:space="preserve">
-    <value>在切换音轨按钮上显示详细的音轨选择菜单</value>
+    <value>???????????????????</value>
   </data>
   <data name="N_GroupKTVBySingerInWebPage" xml:space="preserve">
-    <value>将找到的歌曲按歌手归类</value>
+    <value>???????????</value>
   </data>
   <data name="N_EnablePostingPlayerMessage" xml:space="preserve">
-    <value>支持在播放器中显示用户输入的信息。</value>
+    <value>?????????????????</value>
   </data>
   <data name="N_EnableSingleClickToAddItem" xml:space="preserve">
-    <value>允许单击将选中项目添加到播放列表</value>
+    <value>????????????????</value>
   </data>
   <data name="N_MaxCols" xml:space="preserve">
-    <value>最大列数</value>
+    <value>????</value>
   </data>
   <data name="N_MaxRows" xml:space="preserve">
-    <value>最大行数</value>
+    <value>????</value>
   </data>
   <data name="N_MinHeight" xml:space="preserve">
-    <value>最小高度</value>
+    <value>????</value>
   </data>
   <data name="N_MinWidth" xml:space="preserve">
-    <value>最小宽度</value>
+    <value>????</value>
   </data>
   <data name="N_SingerImage" xml:space="preserve">
-    <value>歌手照片</value>
+    <value>????</value>
   </data>
   <data name="N_SingerList" xml:space="preserve">
-    <value>歌手列表</value>
+    <value>????</value>
   </data>
   <data name="N_EnableTouchscreenKeyboard" xml:space="preserve">
-    <value>支持触摸屏式键盘输入</value>
+    <value>??????????</value>
   </data>
   <data name="N_PostMessageInPlayer" xml:space="preserve">
-    <value>在播放器中显示信息：</value>
+    <value>?????????:</value>
   </data>
   <data name="N_TouchscreenHandwritingWidth" xml:space="preserve">
-    <value>手写板宽度</value>
+    <value>?????</value>
   </data>
   <data name="N_TouchscreenKeyboardHeight" xml:space="preserve">
-    <value>键盘高度</value>
+    <value>????</value>
   </data>
   <data name="N_ClearKTVHitCount" xml:space="preserve">
-    <value>清除KTV点播记录</value>
+    <value>??KTV????</value>
   </data>
   <data name="N_Help" xml:space="preserve">
-    <value>帮助</value>
+    <value>??</value>
   </data>
   <data name="N_EnableDebug" xml:space="preserve">
-    <value>打开调试模式以记录更多程序运行信息。</value>
+    <value>??????????????????</value>
   </data>
   <data name="N_ShowControlButtonText" xml:space="preserve">
-    <value>显示底部控制按钮的文字信息。</value>
+    <value>??????????????</value>
   </data>
   <data name="N_ShowHelpButton" xml:space="preserve">
-    <value>在顶部控制栏中显示帮助按钮。</value>
+    <value>??????????????</value>
   </data>
   <data name="N_DeleteDatabaseRecord" xml:space="preserve">
-    <value>删除数据库记录</value>
+    <value>???????</value>
   </data>
   <data name="N_DeleteDatabaseRecordAndFile" xml:space="preserve">
-    <value>删除数据库记录及媒体文件</value>
+    <value>????????????</value>
   </data>
   <data name="N_EnableDeleteMediaFile" xml:space="preserve">
-    <value>允许删除KTV等媒体文件</value>
+    <value>????KTV?????</value>
   </data>
   <data name="N_DeleteMediaFileWarning" xml:space="preserve">
-    <value>选中的媒体文件将被完全删除，无法恢复！您确定要删除这些媒体文件？</value>
+    <value>?????????????,????!?????????????</value>
   </data>
   <data name="P_DeleteDatabaseRecordAndFileFailed" xml:space="preserve">
-    <value>删除数据库记录和文件失败，错误信息:
+    <value>????????????,????:
 {0}</value>
   </data>
   <data name="P_DeleteDatabaseRecordAndFileFinished" xml:space="preserve">
-    <value>{0}条数据库记录被删除。
-{1}个媒体文件被删除。</value>
+    <value>{0}??????????
+{1}?????????</value>
   </data>
   <data name="P_DeleteDatabaseRecordFailed" xml:space="preserve">
-    <value>删除数据库记录失败，错误信息:
+    <value>?????????,????:
 {0}</value>
   </data>
   <data name="P_DeleteDatabaseRecordFinished" xml:space="preserve">
-    <value>{0}条数据库记录被删除。</value>
+    <value>{0}??????????</value>
   </data>
   <data name="P_FailedToDeleteFileCount" xml:space="preserve">
-    <value>{0}个媒体文件删除失败。</value>
+    <value>{0}??????????</value>
   </data>
   <data name="N_ButtonTitleAccompaniment" xml:space="preserve">
-    <value>伴奏</value>
+    <value>??</value>
   </data>
   <data name="N_ButtonTitleMessage" xml:space="preserve">
-    <value>消息</value>
+    <value>??</value>
   </data>
   <data name="N_ButtonTitleOriginal" xml:space="preserve">
-    <value>原唱</value>
+    <value>??</value>
   </data>
   <data name="N_ButtonTitlePause" xml:space="preserve">
-    <value>暂停</value>
+    <value>??</value>
   </data>
   <data name="N_ButtonTitlePlay" xml:space="preserve">
-    <value>播放</value>
+    <value>??</value>
   </data>
   <data name="N_ButtonTitlePlayList" xml:space="preserve">
-    <value>列表</value>
+    <value>??</value>
   </data>
   <data name="N_ButtonTitleRecord" xml:space="preserve">
-    <value>录音</value>
+    <value>??</value>
   </data>
   <data name="N_ButtonTitleReplay" xml:space="preserve">
-    <value>重播</value>
+    <value>??</value>
   </data>
   <data name="N_ButtonTitleSinger" xml:space="preserve">
-    <value>歌手</value>
+    <value>??</value>
   </data>
   <data name="N_ButtonTitleSkip" xml:space="preserve">
-    <value>切歌</value>
+    <value>??</value>
   </data>
   <data name="N_ButtonTitleSong" xml:space="preserve">
-    <value>歌曲</value>
+    <value>??</value>
   </data>
   <data name="N_ButtonTitleSoundEffect" xml:space="preserve">
-    <value>音效</value>
+    <value>??</value>
   </data>
   <data name="N_ButtonTitleSoundVolume" xml:space="preserve">
-    <value>声音</value>
+    <value>??</value>
   </data>
   <data name="N_FontSize" xml:space="preserve">
-    <value>字体大小：</value>
+    <value>????:</value>
   </data>
   <data name="N_First" xml:space="preserve">
-    <value>前</value>
+    <value>?</value>
   </data>
   <data name="N_AutoAdjustListColumnWidth" xml:space="preserve">
-    <value>让程序自动调整列表列宽</value>
+    <value>???????????</value>
   </data>
   <data name="N_BottomSliderHeight" xml:space="preserve">
-    <value>底部进度条高度</value>
+    <value>???????</value>
   </data>
   <data name="N_Video" xml:space="preserve">
-    <value>摄像</value>
+    <value>??</value>
   </data>
   <data name="N_ReplaceSingerEllipsis" xml:space="preserve">
-    <value>替换为歌手...</value>
+    <value>?????...</value>
   </data>
   <data name="P_TooManyDuplicatesWarning" xml:space="preserve">
-    <value>共有{0}首歌有重复个曲名，为保证程序运行的效率，程序先列出前1000首重复的歌。您可以在处理完这1000首歌后再重复该步骤以删除其它重复歌曲。</value>
+    <value>??{0}????????,??????????,??????1000??????????????1000???????????????????</value>
   </data>
   <data name="N_MPlayerAutoHideMouse" xml:space="preserve">
-    <value>在播放器中自动隐藏鼠标。</value>
+    <value>????????????</value>
   </data>
   <data name="N_MPlayerAutoAdjustVideoAdapter" xml:space="preserve">
-    <value>允许MPlayer自动选择视频输出（对播放器在副屏无图像有帮助）</value>
+    <value>??MPlayer????????(?????????????)</value>
   </data>
   <data name="N_GoBack" xml:space="preserve">
-    <value>前一次搜索</value>
+    <value>?????</value>
   </data>
   <data name="N_GoNext" xml:space="preserve">
-    <value>下一次搜索</value>
+    <value>?????</value>
   </data>
   <data name="N_AutoSaveCurrentPlayList" xml:space="preserve">
-    <value>播放列表改变后自动列表保存至硬盘。</value>
+    <value>?????????????????</value>
   </data>
   <data name="N_FailedToAccessDBFile" xml:space="preserve">
-    <value>程序读取数据库失败：
+    <value>?????????:
 {0}
-请确认没有其它程序正在使用这个文件，或者尝试用管理员帐户运行程序。</value>
+?????????????????,???????????????</value>
   </data>
   <data name="N_HideSingerKTVButtons" xml:space="preserve">
-    <value>隐藏底部控制栏中的歌手和歌曲搜索按钮。</value>
+    <value>???????????????????</value>
   </data>
   <data name="N_BuildDatabaseCache" xml:space="preserve">
-    <value>创建数据库缓存...</value>
+    <value>???????...</value>
   </data>
   <data name="N_EnableSmartRemoteServer" xml:space="preserve">
-    <value>打开智能遥控服务器</value>
+    <value>?????????</value>
   </data>
   <data name="N_SmartRemote" xml:space="preserve">
-    <value>智能遥控</value>
+    <value>????</value>
   </data>
   <data name="N_SmartRemotePort" xml:space="preserve">
-    <value>智能遥控端口</value>
+    <value>??????</value>
   </data>
   <data name="N_WhatIsSmartRemote" xml:space="preserve">
-    <value>什么是智能遥控？</value>
+    <value>????????</value>
   </data>
   <data name="N_FailedToLoadMicrosoftInkWarning" xml:space="preserve">
-    <value>载入Microsoft.Ink动态链接库失败，手写功能被禁用。</value>
+    <value>??Microsoft.Ink???????,????????</value>
   </data>
   <data name="E_EnterNumberInRange" xml:space="preserve">
-    <value>请输入在指定范围内的数字：</value>
+    <value>????????????:</value>
   </data>
   <data name="E_IllegalCharOrError" xml:space="preserve">
-    <value>非法字符或错误 </value>
+    <value>??????? </value>
   </data>
   <data name="EN_EnableRandomAddSong" xml:space="preserve">
-    <value>支持随机点播歌曲</value>
+    <value>????????</value>
   </data>
   <data name="EN_PlayOrgAudio4RandomAddedSong" xml:space="preserve">
-    <value>播放随机点播歌曲的原唱</value>
+    <value>???????????</value>
   </data>
   <data name="N_Letter8More" xml:space="preserve">
-    <value>超过八个字</value>
+    <value>?????</value>
   </data>
   <data name="N_MPlayerDisableVolumeFadeIn" xml:space="preserve">
-    <value>禁止播放器声音淡入效果</value>
+    <value>???????????</value>
   </data>
   <data name="N_AddRemoveSinger" xml:space="preserve">
-    <value>添加删除歌手</value>
+    <value>??????</value>
   </data>
   <data name="N_HideSearchOptionPanel" xml:space="preserve">
-    <value>隐藏搜索选项</value>
+    <value>??????</value>
   </data>
   <data name="N_ResetPitchBeforePlaying" xml:space="preserve">
-    <value>播放新文件前清除音调设置</value>
+    <value>????????????</value>
   </data>
   <data name="N_ExportKTV" xml:space="preserve">
-    <value>导出KTV...</value>
+    <value>??KTV...</value>
   </data>
   <data name="N_ExportKTVToolTip" xml:space="preserve">
-    <value>导出所有KTV记录至文本文件</value>
+    <value>????KTV???????</value>
   </data>
   <data name="N_ExportMediaClip" xml:space="preserve">
-    <value>导出视频影音...</value>
+    <value>??????...</value>
   </data>
   <data name="N_ExportMediaClipToolTip" xml:space="preserve">
-    <value>导出所有视频影音记录至文本文件</value>
+    <value>???????????????</value>
   </data>
   <data name="N_ManageTag" xml:space="preserve">
-    <value>管理标签...</value>
+    <value>????...</value>
   </data>
   <data name="N_AddSelected" xml:space="preserve">
-    <value>点播</value>
+    <value>??</value>
   </data>
   <data name="N_NextPage" xml:space="preserve">
-    <value>下一页</value>
+    <value>???</value>
   </data>
   <data name="N_PreviousPage" xml:space="preserve">
-    <value>上一页</value>
+    <value>???</value>
   </data>
   <data name="N_KTVQuickSearch" xml:space="preserve">
-    <value>快搜</value>
+    <value>??</value>
   </data>
   <data name="N_InstallDotNet45" xml:space="preserve">
-    <value>新版本需要先安装.net 4.5。请先访问微软的网站下载安装.net 4.5。</value>
+    <value>????????.net 4.5??????????????.net 4.5?</value>
   </data>
   <data name="N_KeyboardLayoutTaiwanQWER" xml:space="preserve">
-    <value>台湾注音</value>
+    <value>????</value>
   </data>
   <data name="N_Page" xml:space="preserve">
-    <value>页</value>
+    <value>?</value>
   </data>
   <data name="N_EqButton" xml:space="preserve">
-    <value>均衡器</value>
+    <value>???</value>
   </data>
   <data name="N_PlayListButton" xml:space="preserve">
-    <value>播放列表</value>
+    <value>????</value>
   </data>
   <data name="N_RecordButton" xml:space="preserve">
-    <value>录音</value>
+    <value>??</value>
   </data>
   <data name="N_ShowHideControlButton" xml:space="preserve">
-    <value>显示隐藏控制按钮</value>
+    <value>????????</value>
   </data>
   <data name="N_SingerKTVButtons" xml:space="preserve">
-    <value>歌手/歌曲</value>
+    <value>??/??</value>
   </data>
   <data name="N_VolumeButton" xml:space="preserve">
-    <value>音量</value>
+    <value>??</value>
   </data>
   <data name="N_ControlBarExtraHeight" xml:space="preserve">
-    <value>控制栏额外高度</value>
+    <value>???????</value>
   </data>
   <data name="N_CommercialMode" xml:space="preserve">
-    <value>商业模式</value>
+    <value>????</value>
   </data>
   <data name="N_CommercialPlayerScreen" xml:space="preserve">
-    <value>播放器所在显示器</value>
+    <value>????????</value>
   </data>
   <data name="N_CommercialTitle" xml:space="preserve">
-    <value>窗口标题</value>
+    <value>????</value>
   </data>
   <data name="N_EnableCommercialMode" xml:space="preserve">
-    <value>运行商业模式</value>
+    <value>??????</value>
   </data>
   <data name="N_RegistrationCode" xml:space="preserve">
-    <value>注册码</value>
+    <value>???</value>
   </data>
   <data name="N_SecretConfigurationCode" xml:space="preserve">
-    <value>在搜索框中输入以下文字打开设置窗口</value>
+    <value>?????????????????</value>
   </data>
   <data name="N_SecretExitCode" xml:space="preserve">
-    <value>在搜索框中输入以下文字以退出程序</value>
+    <value>????????????????</value>
   </data>
   <data name="N_WhatsCommercialMode" xml:space="preserve">
-    <value>商业模式让程序以不同的界面运行程序。用户将不能查看或更改任何系统和歌曲设置。您也可以设置任意的窗口标题，比如您的公司名称。如果没有合法的注册码，每首歌只能播放1分钟。请联系support@okeoke.net获取更多信息。</value>
+    <value>???????????????????????????????????????????????????,???????????????????,???????1??????letsokok@gmail.com???????</value>
   </data>
   <data name="N_InvalidEx" xml:space="preserve">
-    <value>错误！</value>
+    <value>??!</value>
   </data>
   <data name="N_ClearFilterText" xml:space="preserve">
-    <value>清除搜索文字</value>
+    <value>??????</value>
   </data>
   <data name="N_ShowClearSearchTextButton" xml:space="preserve">
-    <value>显示清除搜索文字按钮</value>
+    <value>??????????</value>
   </data>
   <data name="N_HideClock" xml:space="preserve">
-    <value>隐藏标题栏上的时钟。</value>
+    <value>??????????</value>
   </data>
   <data name="N_Edit" xml:space="preserve">
-    <value>修改</value>
+    <value>??</value>
   </data>
   <data name="N_HideLyricsSearchButton" xml:space="preserve">
-    <value>隐藏歌词搜索按钮</value>
+    <value>????????</value>
   </data>
   <data name="N_UIShowHideSetting" xml:space="preserve">
-    <value>显示/隐藏</value>
+    <value>??/??</value>
   </data>
   <data name="N_UIThemeSetting" xml:space="preserve">
-    <value>主题</value>
+    <value>??</value>
   </data>
   <data name="N_ListviewSortDisabled" xml:space="preserve">
-    <value>点击列表列标头时不排序。</value>
+    <value>????????????</value>
   </data>
   <data name="N_OrderByDateAdded" xml:space="preserve">
-    <value>搜索结果按添加日期排序。</value>
+    <value>????????????</value>
   </data>
 </root>

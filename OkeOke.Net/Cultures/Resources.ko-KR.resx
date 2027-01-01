@@ -1923,7 +1923,7 @@ Windows 7 궁극적인 또는 엔터프라이즈를 실행 하지 않는 경우 
     <value>트위터</value>
   </data>
 	<data name="N_SQLceError" xml:space="preserve">
-    <value>오류가 발생 했습니다 SQL Compact Edition, 관련 프로그램을 종료 하려면 있다. 만약 거기에 다른 버전의 Microsoft SQL Compact Edition 설치를 참조 설치 된 프로그램을 확인 하십시오. 그렇다면, 그것을 제거 하 고 다시 시도 하십시오. 만약 당신이 어떠한 질문, support@okeoke.net 프로그램의 폴더에 파일 log.txt에 대 한 이메일을 보내십시오.</value>
+    <value>오류가 발생 했습니다 SQL Compact Edition, 관련 프로그램을 종료 하려면 있다. 만약 거기에 다른 버전의 Microsoft SQL Compact Edition 설치를 참조 설치 된 프로그램을 확인 하십시오. 그렇다면, 그것을 제거 하 고 다시 시도 하십시오. 만약 당신이 어떠한 질문, letsokok@gmail.com 프로그램의 폴더에 파일 log.txt에 대 한 이메일을 보내십시오.</value>
   </data>
 	<data name="P_CreateAccountFailedWithError" xml:space="preserve">
     <value>온라인 계정을 만들려면 작업 오류와 함께 실패: {0}</value>

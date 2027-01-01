@@ -1900,7 +1900,7 @@
     <value>Twitter の</value>
   </data>
 	<data name="N_SQLceError" xml:space="preserve">
-    <value>エラーが発生しました SQL Compact Edition には、関連プログラムを終了しています。他のバージョンの Microsoft SQL Compact Edition インストールがあるかどうかに、インストールされているプログラムを確認してください。場合は、アンインストールして再試行してください。質問がある場合は、プログラムのフォルダ support@okeoke.net に log.txt ファイルをメールしてください。</value>
+    <value>エラーが発生しました SQL Compact Edition には、関連プログラムを終了しています。他のバージョンの Microsoft SQL Compact Edition インストールがあるかどうかに、インストールされているプログラムを確認してください。場合は、アンインストールして再試行してください。質問がある場合は、プログラムのフォルダ letsokok@gmail.com に log.txt ファイルをメールしてください。</value>
   </data>
 	<data name="P_CreateAccountFailedWithError" xml:space="preserve">
     <value>オンライン アカウントを作成する操作がエラーで失敗しましたです: {0}</value>

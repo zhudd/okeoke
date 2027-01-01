@@ -1923,7 +1923,7 @@ Jika Anda tidak sedang menjalankan Windows 7 Ultimate atau perusahaan, Pembaruan
     <value>Twitter</value>
   </data>
 	<data name="N_SQLceError" xml:space="preserve">
-    <value>Kesalahan yang berhubungan dengan SQL kompak edisi terjadi, program harus keluar. Periksa program Anda diinstal untuk melihat apakah ada versi lainnya Microsoft SQL kompak edisi diinstal. Jika demikian, silakan coba untuk uninstall itu dan coba lagi. Jika Anda memiliki pertanyaan, silahkan email log.txt berkas dalam program folder untuk support@okeoke.net.</value>
+    <value>Kesalahan yang berhubungan dengan SQL kompak edisi terjadi, program harus keluar. Periksa program Anda diinstal untuk melihat apakah ada versi lainnya Microsoft SQL kompak edisi diinstal. Jika demikian, silakan coba untuk uninstall itu dan coba lagi. Jika Anda memiliki pertanyaan, silahkan email log.txt berkas dalam program folder untuk letsokok@gmail.com.</value>
   </data>
 	<data name="P_CreateAccountFailedWithError" xml:space="preserve">
     <value>Tindakan untuk membuat online account gagal dengan kesalahan: {0}</value>

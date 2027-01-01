@@ -1025,7 +1025,7 @@ namespace OkeOke.Net
                      {
                         if (AdminSetting.Instance.IsCommercialMode && e.Position > 60 && !CheckAppStatus())
                         {
-                           MessageBox.Show("This copy of application is not registered. Player will stop after playing 1 min.\nPlease contact support@okeoke.net on how to register the application.");
+                           MessageBox.Show("This copy of application is not registered. Player will stop after playing 1 min.\nPlease contact letsokok@gmail.com on how to register the application.");
                            StaticAccessor.PlayListManager.PlayNext();
                         }
 

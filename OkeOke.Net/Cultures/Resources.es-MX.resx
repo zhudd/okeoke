@@ -1923,7 +1923,7 @@ Si no está ejecutando Windows 7 Ultimate o Enterprise, Windows Update no permit
     <value>Twitter</value>
   </data>
 	<data name="N_SQLceError" xml:space="preserve">
-    <value>Un error relacionado con SQL Compact Edition se produjo, el programa tiene que salir. Compruebe su programa instalado para ver si existe cualquier otra versión de Microsoft SQL Compact Edition instalado. Si es así, intente desinstalar y volver a intentarlo. Si tiene alguna pregunta, envía un correo electrónico archivo log.txt en la carpeta del programa a support@okeoke.net.</value>
+    <value>Un error relacionado con SQL Compact Edition se produjo, el programa tiene que salir. Compruebe su programa instalado para ver si existe cualquier otra versión de Microsoft SQL Compact Edition instalado. Si es así, intente desinstalar y volver a intentarlo. Si tiene alguna pregunta, envía un correo electrónico archivo log.txt en la carpeta del programa a letsokok@gmail.com.</value>
   </data>
 	<data name="P_CreateAccountFailedWithError" xml:space="preserve">
     <value>La acción para crear la cuenta en línea ha fallado con el error: {0}</value>

@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Text;
@@ -247,7 +247,7 @@ namespace OkeOke.Net
                 //      ex.Message +
                 //      ex.StackTrace;
 
-                //   string error = client.SendFeedback("support@okeoke.net", _errorReport, "App.Current.Shutdown!!!" + ex.Message, out code, out success);
+                //   string error = client.SendFeedback("letsokok@gmail.com", _errorReport, "App.Current.Shutdown!!!" + ex.Message, out code, out success);
                 //}
                 //catch { }
 

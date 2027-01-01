@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Text;
@@ -580,7 +580,7 @@ namespace OkeOke.Net
             //List<string> images = new List<string>();
             //for (int i = 0; i <= 9; i++)
             //{
-            //   images.Add(string.Format(@"photos\蒋志光.jpg"));
+            //   images.Add(string.Format(@"photos\???.jpg"));
             //}
 
             //container.Images = images;
@@ -2050,7 +2050,7 @@ namespace OkeOke.Net
                Microsoft.Win32.RegistryKey rkApp = Microsoft.Win32.Registry.CurrentUser.OpenSubKey("SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Run", true);
                if (rkApp == null)
                {
-                  MessageBox.Show("Failed to locate proper settings in registry, please contact support@okeoke.net to resolve this issue.",
+                  MessageBox.Show("Failed to locate proper settings in registry, please contact letsokok@gmail.com to resolve this issue.",
                      OkeOke.Net.Properties.Resources.N_Error, MessageBoxButton.OK, MessageBoxImage.Error);
                }
                else

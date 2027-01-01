@@ -1914,7 +1914,7 @@ Nếu bạn không phải chạy Windows 7 Ultimate hoặc các doanh nghiệp, 
     <value>Twitter</value>
   </data>
   <data name="N_SQLceError" xml:space="preserve">
-    <value>Một lỗi liên quan đến SQL Compact Edition xảy ra, các chương trình đã thoát ra. Vui lòng kiểm tra chương trình đã cài đặt của bạn để xem nếu có bất kỳ phiên bản khác của Microsoft SQL Compact Edition được cài đặt. Nếu vậy, hãy thử gỡ bỏ cài đặt nó và thử lại. Nếu bạn có bất kỳ câu hỏi, xin vui lòng gửi email log.txt tập tin trong thư mục chương trình để support@okeoke.net.</value>
+    <value>Một lỗi liên quan đến SQL Compact Edition xảy ra, các chương trình đã thoát ra. Vui lòng kiểm tra chương trình đã cài đặt của bạn để xem nếu có bất kỳ phiên bản khác của Microsoft SQL Compact Edition được cài đặt. Nếu vậy, hãy thử gỡ bỏ cài đặt nó và thử lại. Nếu bạn có bất kỳ câu hỏi, xin vui lòng gửi email log.txt tập tin trong thư mục chương trình để letsokok@gmail.com.</value>
   </data>
   <data name="P_CreateAccountFailedWithError" xml:space="preserve">
     <value>Các hành động để tạo tài khoản trực tuyến đã thất bại với lỗi: {0}</value>
