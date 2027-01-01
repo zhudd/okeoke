@@ -1,0 +1,30 @@
+﻿NewAge.mdb密码：20030701light
+
+
+karaoke := CreateKaraokeObject;
+karaoke.internalnumber := ;  // ????
+karaoke.rows := 2;
+karaoke := CreateKaraokeObject;
+karaoke.clear;
+
+// ??????(????)
+karaoke.tag('??', '002286');
+karaoke.tag('??', '');
+karaoke.tag('??', '');
+karaoke.tag('??', '0');
+karaoke.tag('??', '??');
+karaoke.tag('??', '??');
+karaoke.tag('??', 'false');
+karaoke.tag('??', '??');
+karaoke.tag('??', 'true');
+karaoke.tag('??', '0');
+karaoke.tag('??', '3');
+karaoke.tag('??', '0');
+karaoke.tag('??', '0');
+karaoke.tag('??', '2009-06-28');
+karaoke.tag('????', '');
+karaoke.mtvmode :=true;
+karaoke.videofilename := '';
+karaoke.audiofilename := '*.wav';
+karaoke.XSDVideoMode := 4;
+karaoke.CommonVideo := '002286.MPG';

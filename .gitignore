@@ -18,3 +18,5 @@ log.txt
 *.snk
 Thumbs.db
 Desktop.ini
+
+*.vspscc
