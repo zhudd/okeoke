@@ -1,0 +1,20 @@
+# Visual Studio / .NET build outputs
+[Bb]in/
+[Bb]inRelease/
+[Oo]bj/
+packages/
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.cache
+*.pdb
+*.tmp
+*.log
+log.txt
+*.scc
+*.pfx
+*.snk
+Thumbs.db
+Desktop.ini

@@ -1,0 +1,30 @@
+<ResourceDictionary
+	xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+	xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:c="clr-namespace:OkeOke.SDK.Controls;assembly=OkeOke.SDK"
+    >
+    
+    <!--set font size-->
+    <Style TargetType="{x:Type TextBlock}">
+        <Setter Property="FontSize" Value="18" />
+    </Style>
+
+    <Style TargetType="{x:Type ComboBox}">
+        <Setter Property="FontSize" Value="18" />
+    </Style>
+
+    <!-- Add User Button Style -->
+    <!--<Style x:Key="AddUserButtonStyle"
+				 TargetType="{x:Type c:ImageButton}">
+        <Setter Property="ImageNormal"
+						Value="images/Users.png"/>
+        <Setter Property="ImageHover"
+						Value="images/Users.png"/>
+        <Setter Property="ImagePressed"
+						Value="images/Users.png"/>
+    </Style>-->
+
+    <SolidColorBrush x:Key="UserConfigurationPanelTextColor"  Color="Beige" />
+
+
+</ResourceDictionary>

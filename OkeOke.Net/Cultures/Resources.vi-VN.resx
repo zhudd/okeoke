@@ -1,0 +1,3070 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="N_TestString" xml:space="preserve">
+    <value>thử nghiệm</value>
+  </data>
+  <data name="N_WindowTitle" xml:space="preserve">
+    <value>OkeOke.Net</value>
+  </data>
+  <data name="N_User" xml:space="preserve">
+    <value>Người sử dụng</value>
+  </data>
+  <data name="EP_AccessDBFailed" xml:space="preserve">
+    <value>Không thể truy cập vào cơ sở dữ liệu {0}. Một cơ sở dữ liệu có sản phẩm nào sẽ được tạo ra. Hãy dùng thuật sĩ để thêm bộ tệp phương tiện vào cơ sở dữ liệu.</value>
+  </data>
+  <data name="E_DBNotFound" xml:space="preserve">
+    <value>Cơ sở dữ liệu không tìm thấy</value>
+  </data>
+  <data name="E_GetConfigFailed" xml:space="preserve">
+    <value>Không thể đọc thiết đặt ứng dụng, thiết lập mặc định sẽ được sử dụng!</value>
+  </data>
+  <data name="N_Clear" xml:space="preserve">
+    <value>Rõ ràng</value>
+  </data>
+  <data name="N_Keyword" xml:space="preserve">
+    <value>Từ khóa</value>
+  </data>
+  <data name="N_SingerName" xml:space="preserve">
+    <value>Ca sĩ tên</value>
+  </data>
+  <data name="N_SingerType" xml:space="preserve">
+    <value>Ca sĩ loại</value>
+  </data>
+  <data name="N_SongType" xml:space="preserve">
+    <value>Bài hát kiểu</value>
+  </data>
+  <data name="N_Tag" xml:space="preserve">
+    <value>Từ khóa</value>
+  </data>
+  <data name="N_Type" xml:space="preserve">
+    <value>Type</value>
+  </data>
+  <data name="N_MediaClip" xml:space="preserve">
+    <value>Media Clip</value>
+  </data>
+  <data name="N_MyFavorite" xml:space="preserve">
+    <value>Yêu thích của tôi</value>
+  </data>
+  <data name="N_MyPerformance" xml:space="preserve">
+    <value>Hiệu suất của tôi</value>
+  </data>
+  <data name="N_QuickSearch" xml:space="preserve">
+    <value>Tìm kiếm nhanh</value>
+  </data>
+  <data name="N_SearchBySinger" xml:space="preserve">
+    <value>Tìm kiếm của nữ ca sĩ</value>
+  </data>
+  <data name="N_FoundColumn" xml:space="preserve">
+    <value>Loài này có:</value>
+  </data>
+  <data name="N_SearchEllipsis" xml:space="preserve">
+    <value>Tìm kiếm...</value>
+  </data>
+  <data name="N_All" xml:space="preserve">
+    <value>&lt;Tất cả các&gt;</value>
+  </data>
+  <data name="N_Female" xml:space="preserve">
+    <value>Phụ nữ</value>
+  </data>
+  <data name="N_Group" xml:space="preserve">
+    <value>Nhóm</value>
+  </data>
+  <data name="N_Male" xml:space="preserve">
+    <value>Phái nam</value>
+  </data>
+  <data name="N_Other" xml:space="preserve">
+    <value>Khác</value>
+  </data>
+  <data name="N_Unknown" xml:space="preserve">
+    <value>Unknown</value>
+  </data>
+  <data name="EN_Karaoke" xml:space="preserve">
+    <value>Karaoke</value>
+  </data>
+  <data name="EN_OrderedReplay" xml:space="preserve">
+    <value>Đã ra lệnh Replay</value>
+  </data>
+  <data name="EN_RandomReplay" xml:space="preserve">
+    <value>Phát lại ngẫu nhiên</value>
+  </data>
+  <data name="N_KTVType" xml:space="preserve">
+    <value>KTV loại</value>
+  </data>
+  <data name="N_Active" xml:space="preserve">
+    <value>Hoạt động</value>
+  </data>
+  <data name="N_AddUser" xml:space="preserve">
+    <value>Thêm người dùng</value>
+  </data>
+  <data name="N_AutoDisableMIC" xml:space="preserve">
+    <value>Tự động vô hiệu hoá MIC khi ghi âm không</value>
+  </data>
+  <data name="N_AutoVKeyBD" xml:space="preserve">
+    <value>Tự động hiển thị bàn phím ảo</value>
+  </data>
+  <data name="N_Cancel" xml:space="preserve">
+    <value>Hủy bỏ</value>
+  </data>
+  <data name="N_Close" xml:space="preserve">
+    <value>Đóng</value>
+  </data>
+  <data name="N_DefaultUser" xml:space="preserve">
+    <value>Người dùng mặc định</value>
+  </data>
+  <data name="N_Disabled" xml:space="preserve">
+    <value>Người khuyết tật</value>
+  </data>
+  <data name="N_Duration" xml:space="preserve">
+    <value>Thời lượng</value>
+  </data>
+  <data name="N_Email" xml:space="preserve">
+    <value>Thư điện tử</value>
+  </data>
+  <data name="N_Found" xml:space="preserve">
+    <value>Được tìm thấy</value>
+  </data>
+  <data name="N_Index" xml:space="preserve">
+    <value>Chỉ số</value>
+  </data>
+  <data name="N_IsOnline" xml:space="preserve">
+    <value>Trực tuyến</value>
+  </data>
+  <data name="N_KTVName" xml:space="preserve">
+    <value>KTV tên</value>
+  </data>
+  <data name="N_KTVOption" xml:space="preserve">
+    <value>KTV Tùy chọn</value>
+  </data>
+  <data name="N_MasterDatabase" xml:space="preserve">
+    <value>Master cơ sở dữ liệu</value>
+  </data>
+  <data name="N_MPlayerLocation" xml:space="preserve">
+    <value>Vị trí MPlayer</value>
+  </data>
+  <data name="N_MyDatabase" xml:space="preserve">
+    <value>Cơ sở dữ liệu của tôi</value>
+  </data>
+  <data name="N_Name" xml:space="preserve">
+    <value>Tên</value>
+  </data>
+  <data name="N_PlayerMonitor" xml:space="preserve">
+    <value>Màn hình máy nghe nhạc</value>
+  </data>
+  <data name="N_PlayMode" xml:space="preserve">
+    <value>Phát chế độ</value>
+  </data>
+  <data name="N_RecordFolder" xml:space="preserve">
+    <value>Thư mục hồ sơ</value>
+  </data>
+  <data name="N_Save" xml:space="preserve">
+    <value>Tiết kiệm</value>
+  </data>
+  <data name="N_Search" xml:space="preserve">
+    <value>Tìm kiếm</value>
+  </data>
+  <data name="N_Singer" xml:space="preserve">
+    <value>Ca sĩ</value>
+  </data>
+  <data name="N_SingerOption" xml:space="preserve">
+    <value>Ca sĩ Option</value>
+  </data>
+  <data name="N_ShowUncopedKTV" xml:space="preserve">
+    <value>Hiển thị uncopied KTV</value>
+  </data>
+  <data name="N_AboutOkeOkeNet" xml:space="preserve">
+    <value>Về OkeOke.Net</value>
+  </data>
+  <data name="N_AddKTV" xml:space="preserve">
+    <value>Thêm KTV</value>
+  </data>
+  <data name="N_AddKTVDetail" xml:space="preserve">
+    <value>Thêm bộ KTV vào cơ sở dữ liệu</value>
+  </data>
+  <data name="N_AddMediaToPlayList" xml:space="preserve">
+    <value>Thêm phương tiện được chọn danh sách chơi</value>
+  </data>
+  <data name="N_CloseApplication" xml:space="preserve">
+    <value>Đóng ứng dụng
+</value>
+  </data>
+  <data name="N_ConfigAppSetting" xml:space="preserve">
+    <value>Cấu hình thiết đặt ứng dụng</value>
+  </data>
+  <data name="N_Delete" xml:space="preserve">
+    <value>Xóa bỏ</value>
+  </data>
+  <data name="N_DeletePlayItem" xml:space="preserve">
+    <value>Xóa được lựa chọn trong danh sách chơi</value>
+  </data>
+  <data name="N_DisableRecord" xml:space="preserve">
+    <value>Vô hiệu hóa hồ sơ</value>
+  </data>
+  <data name="N_DisableRecordDetail" xml:space="preserve">
+    <value>Tắt chức năng ghi âm</value>
+  </data>
+  <data name="N_EditUserInfo" xml:space="preserve">
+    <value>Chỉnh sửa thông tin người dùng</value>
+  </data>
+  <data name="N_EnableRecord" xml:space="preserve">
+    <value>Cho phép ghi</value>
+  </data>
+  <data name="N_EnableRecordDetail" xml:space="preserve">
+    <value>Bật chức năng ghi âm</value>
+  </data>
+  <data name="N_EnableVKbd" xml:space="preserve">
+    <value>Kích hoạt tính năng bàn phím ảo</value>
+  </data>
+  <data name="N_ManageDatabase" xml:space="preserve">
+    <value>Quản lý cơ sở dữ liệu</value>
+  </data>
+  <data name="N_ManageUser" xml:space="preserve">
+    <value>Quản lý người dùng</value>
+  </data>
+  <data name="N_MoreOptions" xml:space="preserve">
+    <value>Click vào đây để xem nhiều tùy chọn hơn</value>
+  </data>
+  <data name="N_MoveDown" xml:space="preserve">
+    <value>Di chuyển</value>
+  </data>
+  <data name="N_MoveDownDetail" xml:space="preserve">
+    <value>Di chuyển các lựa chọn trong danh sách chơi</value>
+  </data>
+  <data name="N_MoveToTop" xml:space="preserve">
+    <value>Di chuyển sang mục kế tiếp</value>
+  </data>
+  <data name="N_MoveToTopDetail" xml:space="preserve">
+    <value>Di chuyển được kế tiếp phát khoản mục được chọn</value>
+  </data>
+  <data name="N_MoveUp" xml:space="preserve">
+    <value>Di chuyển lên</value>
+  </data>
+  <data name="N_MoveUpDetail" xml:space="preserve">
+    <value>Di chuyển các lựa chọn lên trong danh sách chơi</value>
+  </data>
+  <data name="N_OkeOkeNet" xml:space="preserve">
+    <value>OkeOke.Net</value>
+  </data>
+  <data name="N_Pause" xml:space="preserve">
+    <value>Tạm dừng</value>
+  </data>
+  <data name="N_Play" xml:space="preserve">
+    <value>Play</value>
+  </data>
+  <data name="N_Skip" xml:space="preserve">
+    <value>Bỏ qua</value>
+  </data>
+  <data name="N_SwitchAudio" xml:space="preserve">
+    <value>Chuyển đổi Audio</value>
+  </data>
+  <data name="N_SwitchAudioDetail" xml:space="preserve">
+    <value>Swith kênh/rãnh âm thanh</value>
+  </data>
+  <data name="N_AddUserDetail" xml:space="preserve">
+    <value>Tạo người dùng mới</value>
+  </data>
+  <data name="N_ManageDatabaseDetail" xml:space="preserve">
+    <value>Xem và chỉnh sửa cơ sở dữ liệu</value>
+  </data>
+  <data name="N_ManageUserDetail" xml:space="preserve">
+    <value>Xem và chỉnh sửa thông tin người dùng</value>
+  </data>
+  <data name="N_PlayDetail" xml:space="preserve">
+    <value>Phát khoản mục được chọn hiện tại</value>
+  </data>
+  <data name="N_SkipDetail" xml:space="preserve">
+    <value>Bỏ qua khoản mục đang chơi hiện tại</value>
+  </data>
+  <data name="N_PauseDetail" xml:space="preserve">
+    <value>Tạm dừng chơi khoản mục</value>
+  </data>
+  <data name="N_Add" xml:space="preserve">
+    <value>Thêm</value>
+  </data>
+  <data name="N_CultureNameMapping" xml:space="preserve">
+    <value>Ánh xạ tên văn hóa</value>
+  </data>
+  <data name="N_KTV" xml:space="preserve">
+    <value>KTV</value>
+  </data>
+  <data name="N_KTVPickHistory" xml:space="preserve">
+    <value>KTV Pick History</value>
+  </data>
+  <data name="N_MyPerformanceTag" xml:space="preserve">
+    <value>Từ khóa hiệu suất của tôi</value>
+  </data>
+  <data name="N_Remove" xml:space="preserve">
+    <value>Loại bỏ</value>
+  </data>
+  <data name="N_AccompanimentAudio" xml:space="preserve">
+    <value>Âm thanh đi kèm</value>
+  </data>
+  <data name="N_Acronym" xml:space="preserve">
+    <value>Chữ viết tắt</value>
+  </data>
+  <data name="N_AudioTrackNum" xml:space="preserve">
+    <value>Số của rãnh Audio</value>
+  </data>
+  <data name="N_Codec" xml:space="preserve">
+    <value>Codec</value>
+  </data>
+  <data name="N_Height" xml:space="preserve">
+    <value>Chiều cao</value>
+  </data>
+  <data name="N_Language" xml:space="preserve">
+    <value>Ngôn ngữ</value>
+  </data>
+  <data name="N_Length" xml:space="preserve">
+    <value>Chiều dài</value>
+  </data>
+  <data name="N_Note" xml:space="preserve">
+    <value>Lưu ý</value>
+  </data>
+  <data name="N_OriginalAudio" xml:space="preserve">
+    <value>Bản gốc âm thanh</value>
+  </data>
+  <data name="N_Path" xml:space="preserve">
+    <value>Đường dẫn</value>
+  </data>
+  <data name="N_Width" xml:space="preserve">
+    <value>Chiều rộng</value>
+  </data>
+  <data name="N_Alias" xml:space="preserve">
+    <value>Bí danh</value>
+  </data>
+  <data name="N_AudioDelay" xml:space="preserve">
+    <value>Chậm trễ âm thanh</value>
+  </data>
+  <data name="N_DateRecorded" xml:space="preserve">
+    <value>Ngày ghi</value>
+  </data>
+  <data name="N_Rating" xml:space="preserve">
+    <value>Đánh giá</value>
+  </data>
+  <data name="N_VolumeAdjust" xml:space="preserve">
+    <value>Điều chỉnh âm lượng</value>
+  </data>
+  <data name="N_Culture" xml:space="preserve">
+    <value>Văn hóa</value>
+  </data>
+  <data name="N_LastPickedDateTime" xml:space="preserve">
+    <value>Thời gian qua đã chọn</value>
+  </data>
+  <data name="N_OriginalWord" xml:space="preserve">
+    <value>Từ bản gốc</value>
+  </data>
+  <data name="N_PickCount" xml:space="preserve">
+    <value>PickCount</value>
+  </data>
+  <data name="N_SourceLanguageName" xml:space="preserve">
+    <value>Ngôn ngữ tên</value>
+  </data>
+  <data name="N_TargetLanguageName" xml:space="preserve">
+    <value>Ngôn ngữ giao diện người dùng</value>
+  </data>
+  <data name="N_TranslatedName" xml:space="preserve">
+    <value>Dịch tên</value>
+  </data>
+  <data name="N_TranslatedWord" xml:space="preserve">
+    <value>Từ đã dịch</value>
+  </data>
+  <data name="N_AudioTrack" xml:space="preserve">
+    <value>Rãnh âm thanh</value>
+  </data>
+  <data name="N_LeftAudioChannel" xml:space="preserve">
+    <value>Kênh âm thanh trái</value>
+  </data>
+  <data name="N_RightAudioChannel" xml:space="preserve">
+    <value>Right Audio Channel</value>
+  </data>
+  <data name="N_MultipleSingers" xml:space="preserve">
+    <value>Nhiều ca sĩ</value>
+  </data>
+  <data name="N_Solo" xml:space="preserve">
+    <value>Solo</value>
+  </data>
+  <data name="N_Threesome" xml:space="preserve">
+    <value>Threesome</value>
+  </data>
+  <data name="N_Twosome" xml:space="preserve">
+    <value>Twosome</value>
+  </data>
+  <data name="N_RemoveAllTag" xml:space="preserve">
+    <value>Loại bỏ tất cả</value>
+  </data>
+  <data name="N_RemoveSelectedTag" xml:space="preserve">
+    <value>Loại bỏ lựa chọn</value>
+  </data>
+  <data name="N_ShowMediaClipSelection" xml:space="preserve">
+    <value>Hiển thị bảng lựa chọn phương tiện truyền thông Clip</value>
+  </data>
+  <data name="N_ShowMyPerformanceSelection" xml:space="preserve">
+    <value>Cho thấy hiệu suất của tôi lựa chọn bảng</value>
+  </data>
+  <data name="N_NotMaximizePlayer" xml:space="preserve">
+    <value>Không phải tối đa hóa chơi tự động</value>
+  </data>
+  <data name="N_PrimaryDisplay" xml:space="preserve">
+    <value>Tăng tối đa người chơi trong màn hình chính</value>
+  </data>
+  <data name="N_SecondaryDisplay" xml:space="preserve">
+    <value>Tăng tối đa người chơi trong màn hình phụ</value>
+  </data>
+  <data name="N_ShowAll" xml:space="preserve">
+    <value>Hiển thị tất cả</value>
+  </data>
+  <data name="N_Guest" xml:space="preserve">
+    <value>Khách mời</value>
+  </data>
+  <data name="N_ItemModified" xml:space="preserve">
+    <value>Mục lần</value>
+  </data>
+  <data name="N_SaveChangeQuestion" xml:space="preserve">
+    <value>Khoản mục được cải, bạn có muốn lưu các thay đổi?</value>
+  </data>
+  <data name="N_DetailsEllipsis" xml:space="preserve">
+    <value>Chi tiết...</value>
+  </data>
+  <data name="P_PlayItemFailedMsg" xml:space="preserve">
+    <value>Khoản mục không thể phát, không thể tìm {0} trong cơ sở dữ liệu!</value>
+  </data>
+  <data name="N_PlayItemFailed" xml:space="preserve">
+    <value>Phát khoản mục đã thất bại</value>
+  </data>
+  <data name="N_AddNewTag" xml:space="preserve">
+    <value>Thêm từ khóa mới</value>
+  </data>
+  <data name="EP_InitMPlayerFailed" xml:space="preserve">
+    <value>Thất bại khi khởi tạo mPlayer, thông báo lỗi: {0}</value>
+  </data>
+  <data name="N_InitMPlayerFailed" xml:space="preserve">
+    <value>Đang khởi tạo mPlayer Failed</value>
+  </data>
+  <data name="N_AddMoreKTV" xml:space="preserve">
+    <value>Thêm bộ KTV</value>
+  </data>
+  <data name="N_FileLocationsScanOptions" xml:space="preserve">
+    <value>Tùy chọn quét và tập tin địa điểm</value>
+  </data>
+  <data name="N_FileTypes" xml:space="preserve">
+    <value>Loại tệp</value>
+  </data>
+  <data name="N_Folder" xml:space="preserve">
+    <value>Thư mục</value>
+  </data>
+  <data name="N_HideDiskLabelEtc" xml:space="preserve">
+    <value>Ẩn nhãn đĩa cho các tập tin trong cùng một đĩa OkeOke.Net</value>
+  </data>
+  <data name="N_IgnoreFilesInDB" xml:space="preserve">
+    <value>Bỏ qua tệp đã tồn tại trong cơ sở dữ liệu</value>
+  </data>
+  <data name="N_IncludeSubfolders" xml:space="preserve">
+    <value>Bao gồm cặp con</value>
+  </data>
+  <data name="N_Start" xml:space="preserve">
+    <value>Bắt đầu</value>
+  </data>
+  <data name="N_Stop" xml:space="preserve">
+    <value>Dừng</value>
+  </data>
+  <data name="N_TagAlreadyExist" xml:space="preserve">
+    <value>Từ khóa đã tồn tại</value>
+  </data>
+  <data name="P_TagAlreadyExist" xml:space="preserve">
+    <value>Thẻ {0} đã tồn tại. Không có thẻ có cùng tên sẽ được tạo ra. Bạn có muốn sử dụng từ khóa tồn tại?</value>
+  </data>
+  <data name="N_AddMoreMediaClip" xml:space="preserve">
+    <value>Thêm bộ Media Clips</value>
+  </data>
+  <data name="N_AddFileNotInMasterDB" xml:space="preserve">
+    <value>Thêm tập tin không được lập chỉ mục trong cơ sở dữ liệu tổng thể</value>
+  </data>
+  <data name="N_AddMediaClips" xml:space="preserve">
+    <value>Thêm Media Clips</value>
+  </data>
+  <data name="N_AddMediaClipsDetail" xml:space="preserve">
+    <value>Thêm nhiều phương tiện truyền thông clip để cơ sở dữ liệu</value>
+  </data>
+  <data name="E_CantFindFolder" xml:space="preserve">
+    <value>Không thể tìm thấy thư mục đã chỉ định!</value>
+  </data>
+  <data name="E_CantFindPlayerInFolder" xml:space="preserve">
+    <value>Không thể tìm thấy người chơi ở vị trí đã chỉ rõ!</value>
+  </data>
+  <data name="E_PlayerNotExecutable" xml:space="preserve">
+    <value>Người chơi phải là một tập tin thực thi!</value>
+  </data>
+  <data name="N_IncludeSubfoldersQ" xml:space="preserve">
+    <value>Bao gồm thư mục phụ không?</value>
+  </data>
+  <data name="N_MasterDatabaseToolTip" xml:space="preserve">
+    <value>Cơ sở dữ liệu có chứa tất cả thông tin phương tiện nguyên</value>
+  </data>
+  <data name="N_MyDatabaseToolTip" xml:space="preserve">
+    <value>Cơ sở dữ liệu có chứa tất cả các phương tiện truyền thông địa phương thông tin</value>
+  </data>
+  <data name="N_NeedOneFolderOrFile" xml:space="preserve">
+    <value>Hãy thêm ít nhất một thư mục hoặc tập tin để được quét.</value>
+  </data>
+  <data name="N_NewUser" xml:space="preserve">
+    <value>Người dùng mới</value>
+  </data>
+  <data name="N_NoFolderOrFileSpecified" xml:space="preserve">
+    <value>Không có thư mục đích hoặc tệp đã chỉ rõ</value>
+  </data>
+  <data name="N_RecordFolderToolTip" xml:space="preserve">
+    <value>Thư mục được sử dụng để lưu các bài hát được ghi lại</value>
+  </data>
+  <data name="N_SelectPlayer" xml:space="preserve">
+    <value>Chọn máy nghe nhạc</value>
+  </data>
+  <data name="N_SelectMasterOkeDB" xml:space="preserve">
+    <value>Chọn Master OkeOke cơ sở dữ liệu</value>
+  </data>
+  <data name="N_SelectMyOkeDB" xml:space="preserve">
+    <value>Chọn cơ sở dữ liệu OkeOke của tôi</value>
+  </data>
+  <data name="N_OriginalSinger" xml:space="preserve">
+    <value>Ca sĩ gốc</value>
+  </data>
+  <data name="N_SongName" xml:space="preserve">
+    <value>Tên bài hát</value>
+  </data>
+  <data name="N_Enter" xml:space="preserve">
+    <value>Nhập</value>
+  </data>
+  <data name="N_WordSpace" xml:space="preserve">
+    <value>Không gian</value>
+  </data>
+  <data name="N_UserName" xml:space="preserve">
+    <value>Tên người dùng</value>
+  </data>
+  <data name="N_RecordFailed" xml:space="preserve">
+    <value>Ghi âm không thành công</value>
+  </data>
+  <data name="N_ConfigurationError" xml:space="preserve">
+    <value>Lỗi cấu hình</value>
+  </data>
+  <data name="N_NoRecordedKTVFolderConfigured" xml:space="preserve">
+    <value>Bạn đã không thiết lập thư mục để lưu bản ghi âm, nhưng xin vui lòng làm điều đó trước khi cố gắng để enbale ghi âm.</value>
+  </data>
+  <data name="EP_ImporterInitFailed" xml:space="preserve">
+    <value>Đang khởi tạo nhà nhập khẩu plugin không thành công, thông báo lỗi: {0}</value>
+  </data>
+  <data name="N_KTVImporterPlugin" xml:space="preserve">
+    <value>KTV Importer Plugin</value>
+  </data>
+  <data name="N_None" xml:space="preserve">
+    <value>None</value>
+  </data>
+  <data name="EP_PluginInitFailed" xml:space="preserve">
+    <value>Plugin không thể khởi tạo, thông báo lỗi: {0}</value>
+  </data>
+  <data name="EP_PluginInitFailedTitle" xml:space="preserve">
+    <value>Khởi tạo thất bại</value>
+  </data>
+  <data name="N_SelectKTVFolder" xml:space="preserve">
+    <value>Hãy chọn cặp có chứa tệp KTV</value>
+  </data>
+  <data name="N_SelectMediaClipFolder" xml:space="preserve">
+    <value>Hãy chọn cặp chứa đoạn phim truyền thông</value>
+  </data>
+  <data name="N_SelectedFiles" xml:space="preserve">
+    <value>Tệp đã chọn</value>
+  </data>
+  <data name="N_SelectedFolders" xml:space="preserve">
+    <value>Cặp đã chọn</value>
+  </data>
+  <data name="N_File" xml:space="preserve">
+    <value>Tập tin</value>
+  </data>
+  <data name="N_AddedKTV" xml:space="preserve">
+    <value>Thêm vào KTVs</value>
+  </data>
+  <data name="N_AddedMediaClip" xml:space="preserve">
+    <value>Thêm Media Clips</value>
+  </data>
+  <data name="N_ViewDetail" xml:space="preserve">
+    <value>Xem chi tiết</value>
+  </data>
+  <data name="N_RunAutoUpgrade" xml:space="preserve">
+    <value>Phiên bản mới hơn có sẵn, bạn có muốn chạy tự động nâng cấp?</value>
+  </data>
+  <data name="N_FileName" xml:space="preserve">
+    <value>Tên tệp</value>
+  </data>
+  <data name="N_Error" xml:space="preserve">
+    <value>Lỗi</value>
+  </data>
+  <data name="N_MoreThan1MatchSingerFound" xml:space="preserve">
+    <value>Tìm thấy nhiều hơn một ca sĩ kết hợp từ khoá trong tên hoặc từ viết tắt.</value>
+  </data>
+  <data name="N_NoMatchSingerFound" xml:space="preserve">
+    <value>Không tìm thấy bất kỳ ca sĩ kết hợp từ khoá trong tên hoặc từ viết tắt.</value>
+  </data>
+  <data name="N_Warning" xml:space="preserve">
+    <value>Cảnh báo</value>
+  </data>
+  <data name="N_DeleteSelectedItems" xml:space="preserve">
+    <value>Xóa bỏ khoản mục đã chọn</value>
+  </data>
+  <data name="N_SureToDelectKTVs" xml:space="preserve">
+    <value>Bạn có chắc chắn xoá đã chọn KTVs?</value>
+  </data>
+  <data name="N_SureToDelectSingers" xml:space="preserve">
+    <value>Bạn có chắc chắn xoá ca sĩ đã chọn?</value>
+  </data>
+  <data name="N_AdjustEqualizerAndPitch" xml:space="preserve">
+    <value>Điều chỉnh bộ chỉnh âm và Pitch</value>
+  </data>
+  <data name="N_CheckUpgrade" xml:space="preserve">
+    <value>Kiểm tra nâng cấp</value>
+  </data>
+  <data name="N_CheckUpgradeAvailability" xml:space="preserve">
+    <value>Kiểm tra xem nâng cấp có sẵn</value>
+  </data>
+  <data name="N_Replay" xml:space="preserve">
+    <value>Replay</value>
+  </data>
+  <data name="N_ReplayCurrentItem" xml:space="preserve">
+    <value>Phát lại hiện tại mục</value>
+  </data>
+  <data name="N_Reset" xml:space="preserve">
+    <value>Thiết lập lại</value>
+  </data>
+  <data name="N_UpgradeNotAvailable" xml:space="preserve">
+    <value>Bạn đang chạy phiên bản mới nhất, không có nâng cấp cần thiết.</value>
+  </data>
+  <data name="P_CheckUpgradeFailed" xml:space="preserve">
+    <value>Kiểm tra nâng cấp thất bại với lỗi: {0}</value>
+  </data>
+  <data name="N_Equalizer" xml:space="preserve">
+    <value>Bộ chỉnh âm</value>
+  </data>
+  <data name="N_Pitch" xml:space="preserve">
+    <value>Pitch</value>
+  </data>
+  <data name="E_DotNetNotInstalled" xml:space="preserve">
+    <value>Chương trình yêu cầu.NET Framework 3,5 SP1 hoặc ở trên, mà không được tìm thấy trong hệ thống của bạn. Chương trình sẽ thoát ra.</value>
+  </data>
+  <data name="E_SQLceNotInstalled" xml:space="preserve">
+    <value>Chương trình yêu cầu SQL Server Compact Edition 3.5 SP1 hoặc ở trên, mà không được tìm thấy trong hệ thống của bạn. Chương trình sẽ thoát ra.</value>
+  </data>
+  <data name="N_AudioFilterSetting" xml:space="preserve">
+    <value>Thiết đặt bộ lọc âm thanh</value>
+  </data>
+  <data name="N_Enable51Audio" xml:space="preserve">
+    <value>Kích hoạt tính năng âm thanh đầu ra để hệ thống âm thanh 5.1</value>
+  </data>
+  <data name="N_AccOrgNotConfigured" xml:space="preserve">
+    <value>Khoản mục hiện tại không có đi cùng và cấu hình âm thanh gốc. Tự động chuyển đổi âm thanh bị thất bại. Hãy thử chọn rãnh âm thanh/kênh bằng tay.</value>
+  </data>
+  <data name="N_VoiceRemoval" xml:space="preserve">
+    <value>Loại bỏ các giọng nói</value>
+  </data>
+  <data name="E_LoadPlayListFailed" xml:space="preserve">
+    <value>Không nạp danh sách chơi, lỗi: {0}</value>
+  </data>
+  <data name="E_SavePlayListFailed" xml:space="preserve">
+    <value>Không lưu danh sách chơi, lỗi: {0}</value>
+  </data>
+  <data name="N_ConfirmSaveAs" xml:space="preserve">
+    <value>Xác nhận lưu như</value>
+  </data>
+  <data name="N_LoadPlayList" xml:space="preserve">
+    <value>Nạp danh sách chơi</value>
+  </data>
+  <data name="N_SavePlayList" xml:space="preserve">
+    <value>Lưu danh sách chơi</value>
+  </data>
+  <data name="P_FileExistWarning" xml:space="preserve">
+    <value>{0} đã tồn tại. Bạn có muốn thay thế nó?</value>
+  </data>
+  <data name="N_LoadRecentPlayList" xml:space="preserve">
+    <value>Nạp danh sách phát gần đây</value>
+  </data>
+  <data name="N_UserNotFound" xml:space="preserve">
+    <value>Người dùng không tìm thấy</value>
+  </data>
+  <data name="E_FailedtoInitDB" xml:space="preserve">
+    <value>Không thể khởi tạo cơ sở dữ liệu truy cập. Hãy kiểm chứng rằng bạn đã cài đặt SQLce 3.5 SP2.</value>
+  </data>
+  <data name="N_CreateNewLocalUser" xml:space="preserve">
+    <value>Tạo trương mục người dùng cục bộ mới</value>
+  </data>
+  <data name="N_CreateNewOnlineUser" xml:space="preserve">
+    <value>Tạo trương mục người dùng trực tuyến</value>
+  </data>
+  <data name="N_LoadOnlineUser" xml:space="preserve">
+    <value>Đăng nhập với trương mục người dùng trực tuyến hiện có</value>
+  </data>
+  <data name="N_Next" xml:space="preserve">
+    <value>Tiếp theo</value>
+  </data>
+  <data name="N_SelectAccountType" xml:space="preserve">
+    <value>Chọn loại trương mục</value>
+  </data>
+  <data name="N_AckUserAgreement" xml:space="preserve">
+    <value>Đồng ý sau người dùng thỏa thuận</value>
+  </data>
+  <data name="N_Agree" xml:space="preserve">
+    <value>Đồng ý</value>
+  </data>
+  <data name="N_EnterNewLocalAccInfo" xml:space="preserve">
+    <value>Vui lòng nhập thông tin trương mục.</value>
+  </data>
+  <data name="N_EnterNewOnlineAccInfo" xml:space="preserve">
+    <value>Vui lòng nhập thông tin trương mục trực tuyến mới:</value>
+  </data>
+  <data name="N_EnterOnlineAccInfo" xml:space="preserve">
+    <value>Vui lòng nhập thông tin đăng nhập tài khoản trực tuyến hiện có:</value>
+  </data>
+  <data name="N_EnterVerificationCode" xml:space="preserve">
+    <value>Vui lòng kiểm tra email của bạn để lấy mã xác minh.</value>
+  </data>
+  <data name="N_NickName" xml:space="preserve">
+    <value>Nick Name</value>
+  </data>
+  <data name="N_Password" xml:space="preserve">
+    <value>Mật khẩu</value>
+  </data>
+  <data name="N_PasswordAgain" xml:space="preserve">
+    <value>Xác nhận mật khẩu</value>
+  </data>
+  <data name="N_RemainLogin" xml:space="preserve">
+    <value>Vẫn đăng nhập vào máy tính</value>
+  </data>
+  <data name="N_UserAgreement" xml:space="preserve">
+    <value>Người dùng thỏa thuận</value>
+  </data>
+  <data name="N_VerificationCode" xml:space="preserve">
+    <value>Mã xác minh</value>
+  </data>
+  <data name="N_UserNameAlreadyEixisted" xml:space="preserve">
+    <value>Tên đã được sử dụng bởi người dùng khác. Hãy dùng tên khác.</value>
+  </data>
+  <data name="E_TokenNotValid" xml:space="preserve">
+    <value>Mã xác minh bạn đưa vào là không hợp lệ.</value>
+  </data>
+  <data name="N_AccountNotFound" xml:space="preserve">
+    <value>Các máy chủ web không thể tìm thấy trương mục người dùng.</value>
+  </data>
+  <data name="N_ComputerBlocked" xml:space="preserve">
+    <value>Máy tính này đã bị chặn từ bất kỳ dịch vụ, xin vui lòng liên hệ hỗ trợ nếu bạn nghĩ rằng đây là một sai lầm.</value>
+  </data>
+  <data name="N_CreateAccountFailed" xml:space="preserve">
+    <value>Thất bại khi tạo tài khoản. Xin vui lòng liên hệ với hỗ trợ để khắc phục lỗi này.</value>
+  </data>
+  <data name="N_EmailAlreadyExist" xml:space="preserve">
+    <value>Email này đã được dùng bởi người dùng khác. Hãy sử dụng email khác nhau.</value>
+  </data>
+  <data name="N_ServerNotRead" xml:space="preserve">
+    <value>Các máy chủ web là không sẵn sàng cho các dịch vụ.</value>
+  </data>
+  <data name="N_TokenNotMatch" xml:space="preserve">
+    <value>Mã xác minh không khớp.</value>
+  </data>
+  <data name="E_EmailUserChangeBoth" xml:space="preserve">
+    <value>Bạn không thể thay đổi tên người dùng và thư điện tử tại cùng tên, hãy thử một lần nữa.</value>
+  </data>
+  <data name="E_PasswordNotMatch" xml:space="preserve">
+    <value>Hai mật khẩu bạn đã nhập không khớp với, hãy thử một lần nữa.</value>
+  </data>
+  <data name="N_of" xml:space="preserve">
+    <value>của</value>
+  </data>
+  <data name="N_processed" xml:space="preserve">
+    <value>xử lý</value>
+  </data>
+  <data name="N_Progress" xml:space="preserve">
+    <value>Tiến độ</value>
+  </data>
+  <data name="N_Status" xml:space="preserve">
+    <value>Tình trạng</value>
+  </data>
+  <data name="N_DiskLabelTool" xml:space="preserve">
+    <value>Công cụ nhãn đĩa</value>
+  </data>
+  <data name="N_NewDiskLabel" xml:space="preserve">
+    <value>Nhãn đĩa mới</value>
+  </data>
+  <data name="N_OldDiskLabel" xml:space="preserve">
+    <value>Nhãn đĩa cũ</value>
+  </data>
+  <data name="E_InvalidDiskLabel" xml:space="preserve">
+    <value>Nhãn đĩa không hợp lệ!</value>
+  </data>
+  <data name="N_ActionFinished" xml:space="preserve">
+    <value>Hành động đã hoàn thành</value>
+  </data>
+  <data name="N_Convert" xml:space="preserve">
+    <value>Chuyển đổi</value>
+  </data>
+  <data name="P_EntriesUpdatedWithNewDiskLabel" xml:space="preserve">
+    <value>{0} mục được Cập Nhật với nhãn đĩa mới.</value>
+  </data>
+  <data name="P_KTVUpdatedWithNewDiskLabel" xml:space="preserve">
+    <value>KTV: {0}</value>
+  </data>
+  <data name="P_MediaClipUpdatedWithNewDiskLabel" xml:space="preserve">
+    <value>MediaClips: {0}</value>
+  </data>
+  <data name="P_MyPerfUpdatedWithNewDiskLabel" xml:space="preserve">
+    <value>Hiệu suất của tôi: {0}</value>
+  </data>
+  <data name="P_FailedtoRecord" xml:space="preserve">
+    <value>Thất bại khi bắt đầu quay, thông báo lỗi: {0}</value>
+  </data>
+  <data name="E_NoRecordingDeviceFound" xml:space="preserve">
+    <value>Không có thiết bị ghi âm này có</value>
+  </data>
+  <data name="N_ConfirmToExit" xml:space="preserve">
+    <value>Xác nhận để xuất cảnh</value>
+  </data>
+  <data name="N_StillUploading" xml:space="preserve">
+    <value>Tải lên chưa hoàn tất, bạn có chắc bạn muốn ra khỏi không?</value>
+  </data>
+  <data name="N_UploadEllipsis" xml:space="preserve">
+    <value>Tải lên...</value>
+  </data>
+  <data name="N_Failed" xml:space="preserve">
+    <value>Thất bại</value>
+  </data>
+  <data name="N_Finished" xml:space="preserve">
+    <value>Đã hoàn thành</value>
+  </data>
+  <data name="N_Pending" xml:space="preserve">
+    <value>Đang chờ giải quyết</value>
+  </data>
+  <data name="N_Actions" xml:space="preserve">
+    <value>Hành động</value>
+  </data>
+  <data name="N_AreYouSure" xml:space="preserve">
+    <value>Bạn có chắc không?</value>
+  </data>
+  <data name="N_ConfirmToDeleteSelectedItems" xml:space="preserve">
+    <value>Xác nhận xóa bỏ khoản mục đã chọn</value>
+  </data>
+  <data name="N_CopyPath" xml:space="preserve">
+    <value>Sao chép đường dẫn tệp</value>
+  </data>
+  <data name="N_CopyUrl" xml:space="preserve">
+    <value>Sao chép Url</value>
+  </data>
+  <data name="N_CreateEmbeddedHtml" xml:space="preserve">
+    <value>Tạo nhúng Html</value>
+  </data>
+  <data name="N_DeleteUploaded" xml:space="preserve">
+    <value>Xóa các tập tin được tải lên</value>
+  </data>
+  <data name="P_FailedToDelete" xml:space="preserve">
+    <value>Thất bại khi xoá tập tin {0}</value>
+  </data>
+  <data name="N_LoginFist" xml:space="preserve">
+    <value>Vui lòng đăng nhập tài khoản trực tuyến của bạn trước khi cố gắng để làm chiến dịch trực tuyến.</value>
+  </data>
+  <data name="N_NotLoginYet" xml:space="preserve">
+    <value>Tài khoản không đăng nhập</value>
+  </data>
+  <data name="N_ConfirmToRemoveOnlineItems" xml:space="preserve">
+    <value>Bạn có chắc bạn muốn loại bỏ bài hát được tải lên từ OkeOke.net?</value>
+  </data>
+  <data name="N_Url" xml:space="preserve">
+    <value>Địa chỉ web</value>
+  </data>
+  <data name="N_Uploading" xml:space="preserve">
+    <value>Tải lên</value>
+  </data>
+  <data name="N_AddSelectedItemToPlayList" xml:space="preserve">
+    <value>Thêm khoản mục đã chọn vào danh sách chơi</value>
+  </data>
+  <data name="N_AdvancedSearchKTV_Singer" xml:space="preserve">
+    <value>Tìm kiếm nâng cao, tìm ca sĩ</value>
+  </data>
+  <data name="N_AdvancedSearchKTV_Song" xml:space="preserve">
+    <value>Tìm kiếm nâng cao, tìm thấy bài hát</value>
+  </data>
+  <data name="N_Backword10Seconds" xml:space="preserve">
+    <value>Backword 10 giây</value>
+  </data>
+  <data name="N_Forward10Seconds" xml:space="preserve">
+    <value>Chuyển tiếp 10 giây</value>
+  </data>
+  <data name="N_MaximizePlayer" xml:space="preserve">
+    <value>Tăng tối đa người chơi</value>
+  </data>
+  <data name="N_PausePlayCurrent" xml:space="preserve">
+    <value>Khoản mục hiện tại tạm dừng/Play</value>
+  </data>
+  <data name="N_PlayItem_MoveDown" xml:space="preserve">
+    <value>Di chuyển xuống PlayItem</value>
+  </data>
+  <data name="N_PlayItem_MoveToTop" xml:space="preserve">
+    <value>Di chuyển PlayItem đầu trang</value>
+  </data>
+  <data name="N_PlayItem_MoveUp" xml:space="preserve">
+    <value>Di chuyển PlayItem Up</value>
+  </data>
+  <data name="N_QuickSearchKTV" xml:space="preserve">
+    <value>Tìm kiếm nhanh cho KTV</value>
+  </data>
+  <data name="N_QuickSearchMediaClip" xml:space="preserve">
+    <value>Tìm kiếm Media Clips</value>
+  </data>
+  <data name="N_QuickSearchMyPerformance" xml:space="preserve">
+    <value>Tìm kiếm hiệu suất của tôi</value>
+  </data>
+  <data name="N_ReplayCurrent" xml:space="preserve">
+    <value>Phát lại hiện tại mục</value>
+  </data>
+  <data name="N_ShowHideMainWindow" xml:space="preserve">
+    <value>Hiện/ẩn cửa sổ chính</value>
+  </data>
+  <data name="N_ShowShortCutConfig" xml:space="preserve">
+    <value>Hiển thị cấu hình phím tắt</value>
+  </data>
+  <data name="N_SkipCurrent" xml:space="preserve">
+    <value>Khoản mục hiện tại skip</value>
+  </data>
+  <data name="N_VolumeDown" xml:space="preserve">
+    <value>Từ chối Volume</value>
+  </data>
+  <data name="N_VolumeUp" xml:space="preserve">
+    <value>Bật âm lượng lên</value>
+  </data>
+  <data name="N_GoToPlayList" xml:space="preserve">
+    <value>Hãy vào danh sách chơi</value>
+  </data>
+  <data name="N_ArrowDown" xml:space="preserve">
+    <value>Mũi tên xuống</value>
+  </data>
+  <data name="N_ArrowLeft" xml:space="preserve">
+    <value>Mũi tên trái</value>
+  </data>
+  <data name="N_ArrowRight" xml:space="preserve">
+    <value>Mũi tên bên phải</value>
+  </data>
+  <data name="N_ArrowUp" xml:space="preserve">
+    <value>Mũi tên lên</value>
+  </data>
+  <data name="N_ConfigureShortcut" xml:space="preserve">
+    <value>Cấu hình phím tắt</value>
+  </data>
+  <data name="N_PageDown" xml:space="preserve">
+    <value>Page Down</value>
+  </data>
+  <data name="N_PageUp" xml:space="preserve">
+    <value>Trang lên</value>
+  </data>
+  <data name="N_PitchDown" xml:space="preserve">
+    <value>Từ chối Pitch</value>
+  </data>
+  <data name="N_PitchUp" xml:space="preserve">
+    <value>Vặn Pitch</value>
+  </data>
+  <data name="N_ShortcutKeyUsed" xml:space="preserve">
+    <value>Key sử dụng đã</value>
+  </data>
+  <data name="N_Tab" xml:space="preserve">
+    <value>Tab</value>
+  </data>
+  <data name="P_ShortcutKeyUsedWarning" xml:space="preserve">
+    <value>Điều quan trọng bạn nhập đã được sử dụng cho một phím tắt {0}. Gán một khóa ngẫu nhiên để tắt {1} không?</value>
+  </data>
+  <data name="N_AreYouSureToLoadDefaultShortcuts" xml:space="preserve">
+    <value>Bạn có chắc chắn muốn tải cài đặt phím tắt mặc định không?</value>
+  </data>
+  <data name="N_MuteOnOff" xml:space="preserve">
+    <value>Bật/tắt tắt tiếng</value>
+  </data>
+  <data name="N_MustAgreeEULA" xml:space="preserve">
+    <value>Bạn phải đồng ý thỏa thuận cấp phép người dùng cuối có thể tạo một tài khoản trực tuyến.</value>
+  </data>
+  <data name="N_KeyDisabledDetail" xml:space="preserve">
+    <value>Điều quan trọng bạn nhập được dành riêng cho một phím tắt, và không có thể sửa đổi. Hãy thử các phím khác.</value>
+  </data>
+  <data name="N_SaveMPlayerOutput" xml:space="preserve">
+    <value>Tiết kiệm sản lượng MPlayer</value>
+  </data>
+  <data name="N_StretchFullScreen" xml:space="preserve">
+    <value>Kéo dãn ảnh trong chế độ toàn màn hình</value>
+  </data>
+  <data name="N_DelayGetMediaDetail" xml:space="preserve">
+    <value>Hoãn truy xuất tập tin phương tiện chi tiết cho hiệu suất tốt hơn</value>
+  </data>
+  <data name="N_DefaultAccAid" xml:space="preserve">
+    <value>Mặc định đi kèm với âm thanh rãnh</value>
+  </data>
+  <data name="N_DefaultLanguage" xml:space="preserve">
+    <value>Ngôn ngữ mặc định</value>
+  </data>
+  <data name="N_DefaultOrgAid" xml:space="preserve">
+    <value>Mặc định ban đầu theo dõi âm thanh</value>
+  </data>
+  <data name="N_FileNameOrPath" xml:space="preserve">
+    <value>Tên tệp hoặc đường dẫn</value>
+  </data>
+  <data name="N_FileNamePattern" xml:space="preserve">
+    <value>Mô hình tên tệp</value>
+  </data>
+  <data name="N_FileNamePatternMatch" xml:space="preserve">
+    <value>Tập tin tên mô hình Match</value>
+  </data>
+  <data name="N_OK" xml:space="preserve">
+    <value>Ok</value>
+  </data>
+  <data name="N_SingerNameSeperator" xml:space="preserve">
+    <value>Ca sĩ tên Seperator</value>
+  </data>
+  <data name="N_Test" xml:space="preserve">
+    <value>thử nghiệm</value>
+  </data>
+  <data name="N_UseFolderAsSinger" xml:space="preserve">
+    <value>Người sử dụng phụ huynh cặp tên nghệ sĩ</value>
+  </data>
+  <data name="N_OtherInfoPattern" xml:space="preserve">
+    <value>&lt;OtherInfo&gt;</value>
+  </data>
+  <data name="N_PatternSample" xml:space="preserve">
+    <value>&lt;singer&gt;_&lt;song&gt;_&lt;otherinfo&gt;&lt;/otherinfo&gt;&lt;/song&gt;&lt;/singer&gt;</value>
+  </data>
+  <data name="N_SingerPattern" xml:space="preserve">
+    <value>&lt;Singer&gt;</value>
+  </data>
+  <data name="N_SongPattern" xml:space="preserve">
+    <value>&lt;Song&gt;</value>
+  </data>
+  <data name="N_DefaultType" xml:space="preserve">
+    <value>Loại mặc định</value>
+  </data>
+  <data name="N_NamePatternConfig" xml:space="preserve">
+    <value>Tên khuôn mẫu cấu hình</value>
+  </data>
+  <data name="N_WhyOnlineUser" xml:space="preserve">
+    <value>Tạo một người sử dụng trực tuyến được dễ dàng, và nó sẽ cho phép bạn tải lên bài hát của bạn được ghi lại cho www.okeoke.net và chia sẻ với bạn bè của bạn cho miễn phí!</value>
+  </data>
+  <data name="N_MixWithAccAudio" xml:space="preserve">
+    <value>Ghi âm trộn với đi kèm với âm thanh</value>
+  </data>
+  <data name="N_PleaseWait" xml:space="preserve">
+    <value>Hãy chờ...</value>
+  </data>
+  <data name="N_SaveAccompanyAudio" xml:space="preserve">
+    <value>Lưu đi kèm với âm thanh...</value>
+  </data>
+  <data name="N_SaveOriginalAudio" xml:space="preserve">
+    <value>Lưu âm thanh gốc...</value>
+  </data>
+  <data name="P_SaveAccAudioToFile" xml:space="preserve">
+    <value>Lưu âm thanh đi kèm của bài hát "{0}" để nộp "{1}"</value>
+  </data>
+  <data name="P_SaveOrgAudioToFile" xml:space="preserve">
+    <value>Lưu âm thanh gốc của bài hát "{0}" để nộp "{1}"</value>
+  </data>
+  <data name="P_MixAudioFile" xml:space="preserve">
+    <value>Kết hợp ghi âm "{2}" với âm thanh đi kèm cho bài hát "{0}", phải nộp "{1}"</value>
+  </data>
+  <data name="N_AccVolume" xml:space="preserve">
+    <value>Đi kèm với âm lượng</value>
+  </data>
+  <data name="N_AllpassFilter" xml:space="preserve">
+    <value>Allpass lọc</value>
+  </data>
+  <data name="N_ApplyEffectsToRecording" xml:space="preserve">
+    <value>Áp dụng hiệu ứng để ghi...</value>
+  </data>
+  <data name="N_Bass" xml:space="preserve">
+    <value>Bass</value>
+  </data>
+  <data name="N_BassAndTreble" xml:space="preserve">
+    <value>Cú ăn ba &amp; bass</value>
+  </data>
+  <data name="N_CentralFrequency" xml:space="preserve">
+    <value>Tần số miền trung</value>
+  </data>
+  <data name="N_Chorus" xml:space="preserve">
+    <value>Điệp khúc</value>
+  </data>
+  <data name="N_ChorusOptions" xml:space="preserve">
+    <value>Điệp khúc lựa chọn</value>
+  </data>
+  <data name="N_Contrast" xml:space="preserve">
+    <value>Độ tương phản</value>
+  </data>
+  <data name="N_Decay" xml:space="preserve">
+    <value>Decay</value>
+  </data>
+  <data name="N_Delay" xml:space="preserve">
+    <value>Delay</value>
+  </data>
+  <data name="N_Depth" xml:space="preserve">
+    <value>Độ sâu</value>
+  </data>
+  <data name="N_Echo" xml:space="preserve">
+    <value>Echo</value>
+  </data>
+  <data name="N_EchoOptions" xml:space="preserve">
+    <value>Echo Options</value>
+  </data>
+  <data name="N_EnableAllpassFilter" xml:space="preserve">
+    <value>Kích hoạt tính năng lọc Allpass</value>
+  </data>
+  <data name="N_EnableChorus" xml:space="preserve">
+    <value>Kích hoạt tính năng Chorus</value>
+  </data>
+  <data name="N_EnableContrastFilter" xml:space="preserve">
+    <value>Kích hoạt tính năng lọc tương phản</value>
+  </data>
+  <data name="N_EnableEcho" xml:space="preserve">
+    <value>Kích hoạt tính năng Echo</value>
+  </data>
+  <data name="N_EnableNoiseReduction" xml:space="preserve">
+    <value>Kích hoạt tính năng giảm tiếng ồn</value>
+  </data>
+  <data name="N_EnhancementAmount" xml:space="preserve">
+    <value>Số tiền nâng cao</value>
+  </data>
+  <data name="N_Example" xml:space="preserve">
+    <value>Ví dụ</value>
+  </data>
+  <data name="N_Examples" xml:space="preserve">
+    <value>Các ví dụ</value>
+  </data>
+  <data name="N_GainIn" xml:space="preserve">
+    <value>Đạt được trong</value>
+  </data>
+  <data name="N_GainOut" xml:space="preserve">
+    <value>Đạt được ra</value>
+  </data>
+  <data name="N_GettingNoiseProfile" xml:space="preserve">
+    <value>Nhận được tiếng ồn hồ sơ...</value>
+  </data>
+  <data name="N_LongerDelay" xml:space="preserve">
+    <value>Trì hoãn lâu hơn</value>
+  </data>
+  <data name="N_MixingFiles" xml:space="preserve">
+    <value>Trộn tập tin...</value>
+  </data>
+  <data name="N_Modulation" xml:space="preserve">
+    <value>Điều chế</value>
+  </data>
+  <data name="N_MountainDelay" xml:space="preserve">
+    <value>Núi Delay</value>
+  </data>
+  <data name="N_NoiseReductionAmount" xml:space="preserve">
+    <value>Số lượng</value>
+  </data>
+  <data name="N_OneDelay" xml:space="preserve">
+    <value>Một trong những sự chậm trễ</value>
+  </data>
+  <data name="N_Option1" xml:space="preserve">
+    <value>Lựa chọn 1</value>
+  </data>
+  <data name="N_Option2" xml:space="preserve">
+    <value>Tùy chọn 2</value>
+  </data>
+  <data name="N_Option3" xml:space="preserve">
+    <value>Tùy chọn 3</value>
+  </data>
+  <data name="N_Preview" xml:space="preserve">
+    <value>Xem trước</value>
+  </data>
+  <data name="N_RecordingVolume" xml:space="preserve">
+    <value>Ghi âm lượng</value>
+  </data>
+  <data name="N_ReduceNoise" xml:space="preserve">
+    <value>Làm giảm tiếng ồn</value>
+  </data>
+  <data name="N_s" xml:space="preserve">
+    <value>s</value>
+  </data>
+  <data name="N_ShortDelay" xml:space="preserve">
+    <value>Chậm trễ ngắn</value>
+  </data>
+  <data name="N_Speed" xml:space="preserve">
+    <value>Tốc độ</value>
+  </data>
+  <data name="N_StartTime" xml:space="preserve">
+    <value>Thời gian bắt đầu</value>
+  </data>
+  <data name="N_ThreeDelays" xml:space="preserve">
+    <value>Ba chậm trễ</value>
+  </data>
+  <data name="N_Treble" xml:space="preserve">
+    <value>Cú ăn ba</value>
+  </data>
+  <data name="N_TrimAccompanyAudio" xml:space="preserve">
+    <value>Trang trí đi kèm với âm thanh...</value>
+  </data>
+  <data name="N_TwoDelays" xml:space="preserve">
+    <value>Hai sự chậm trễ</value>
+  </data>
+  <data name="N_Chorus1" xml:space="preserve">
+    <value>Điệp khúc 1</value>
+  </data>
+  <data name="N_Chorus2" xml:space="preserve">
+    <value>Điệp khúc 2</value>
+  </data>
+  <data name="N_Chorus3" xml:space="preserve">
+    <value>Điệp khúc 3</value>
+  </data>
+  <data name="N_Echo1" xml:space="preserve">
+    <value>Echo 1</value>
+  </data>
+  <data name="N_Echo2" xml:space="preserve">
+    <value>Echo 2</value>
+  </data>
+  <data name="N_Echo3" xml:space="preserve">
+    <value>Echo 3</value>
+  </data>
+  <data name="N_LoadProgramDefaultMixerSetting" xml:space="preserve">
+    <value>Nạp cài đặt chương trình mặc định máy trộn</value>
+  </data>
+  <data name="N_SaveMixerSetting" xml:space="preserve">
+    <value>Lưu cài đặt Mixer</value>
+  </data>
+  <data name="N_SettingActions" xml:space="preserve">
+    <value>Thiết đặt hành động</value>
+  </data>
+  <data name="N_MixWithAccAudioEllipsis" xml:space="preserve">
+    <value>Ghi âm trộn với đi kèm với âm thanh...</value>
+  </data>
+  <data name="N_OutputFile" xml:space="preserve">
+    <value>Tệp đầu ra</value>
+  </data>
+  <data name="N_Sinusoidal" xml:space="preserve">
+    <value>Sinusoidal</value>
+  </data>
+  <data name="N_Triangular" xml:space="preserve">
+    <value>Tam giác</value>
+  </data>
+  <data name="N_MatchAnySubstring" xml:space="preserve">
+    <value>Phù hợp với bất kỳ phần nào của một chuỗi</value>
+  </data>
+  <data name="N_MatchFromStart" xml:space="preserve">
+    <value>Phù hợp với từ khởi đầu của một chuỗi </value>
+  </data>
+  <data name="N_MatchWholeString" xml:space="preserve">
+    <value>Phù hợp với toàn bộ chuỗi chỉ</value>
+  </data>
+  <data name="N_AboutSearchMode" xml:space="preserve">
+    <value>Về chế độ tìm kiếm</value>
+  </data>
+  <data name="N_AboutSearchModeDetails" xml:space="preserve">
+    <value>Trong hộp tìm kiếm, bạn có thể nhập nhiều từ khóa cách nhau bằng không gian trống để phù hợp với tên/từ viết tắt hoặc một bài hát/ca sĩ. Từ khóa là quản. Chức năng tìm kiếm được cung cấp trong ba chế độ, phù hợp với toàn bộ chuỗi, trận đấu từ bắt và phù hợp với bất kỳ chuỗi con. Chế độ mặc định là phù hợp với từ bắt đầu. Sau đây là các chi tiết về từng chế độ.
+
+Phù hợp với toàn bộ chuỗi: Chuỗi mục tiêu phải khớp với từ khóa toàn bộ để đủ điều kiện một trận đấu. Ví dụ, "táo" phù hợp với từ khóa "apple", nhưng không phải "ứng dụng".
+
+Trận đấu từ khi bắt đầu: Một phần sự khởi đầu của chuỗi mục tiêu phải khớp với từ khóa để đủ điều kiện một trận đấu. Ví dụ, "táo" phù hợp với từ khóa "ứng dụng", nhưng không phải "pple".
+
+Phù hợp với bất kỳ chuỗi con: Chuỗi mục tiêu nên có chứa các từ khóa bắt đầu từ vị trí nào. Ví dụ, "táo" phù hợp với cả hai từ khóa "ứng dụng" và "pple".
+
+Bạn cũng có thể sử dụng ký tự đặc biệt, trong đó có?, * và ", để xác định một từ khóa.? phù hợp với bất kỳ nhân vật duy nhất * phù hợp với bất kỳ chuỗi, và "định nghĩa đầu hoặc cuối của một chuỗi. Ví dụ, để tìm kiếm đang chạy ở chế độ "Phù hợp với toàn bộ chuỗi", "Apple" phù hợp với từ khóa: "" app *","????? ","? pp * "và" * p * ""</value>
+  </data>
+  <data name="N_LoadSavedMixerSetting" xml:space="preserve">
+    <value>Load lưu thiết đặt máy trộn</value>
+  </data>
+  <data name="N_Readme" xml:space="preserve">
+    <value>Readme</value>
+  </data>
+  <data name="N_ChangeLocaleVista" xml:space="preserve">
+    <value>Chạy "vùng và ngôn ngữ" chọn hành chính tab. chọn thay đổi vùng hệ thống, hãy thử miền địa phương cho những chữ cái không phải tiếng Anh trong tập tin tên áp dụng sự thay đổi, bạn sẽ cần phải khởi động lại máy.</value>
+  </data>
+  <data name="N_ChangeLocaleXP" xml:space="preserve">
+    <value>Mở Pa-nen chạy trong khu vực và ngôn ngữ lựa chọn lựa chọn nâng cao từ khóa trong danh sách thả xuống, chọn thử miền địa phương cho những chữ cái không phải tiếng Anh trong tên tập tin áp dụng sự thay đổi, bạn sẽ cần phải khởi động lại máy.</value>
+  </data>
+  <data name="N_LocaleWarning" xml:space="preserve">
+    <value>Hệ thống thiết lập miền địa phương có thể hỗ trợ tên tệp bạn muốn chơi trong chế độ dòng lệnh. Hãy thử sau bước để cấu hình của bạn bản địa hệ thống:</value>
+  </data>
+  <data name="N_EnableHttpServer" xml:space="preserve">
+    <value>Kích hoạt tính năng điều khiển từ xa thông qua trang web</value>
+  </data>
+  <data name="N_Port" xml:space="preserve">
+    <value>Port</value>
+  </data>
+  <data name="N_WebAddress" xml:space="preserve">
+    <value>Địa chỉ web</value>
+  </data>
+  <data name="N_Apply" xml:space="preserve">
+    <value>Áp dụng</value>
+  </data>
+  <data name="N_PlayList" xml:space="preserve">
+    <value>Danh sách chơi</value>
+  </data>
+  <data name="N_PlaySelected" xml:space="preserve">
+    <value>Chơi được chọn</value>
+  </data>
+  <data name="N_Song" xml:space="preserve">
+    <value>Bài hát</value>
+  </data>
+  <data name="N_PausePlay" xml:space="preserve">
+    <value>Tạm dừng/Play</value>
+  </data>
+  <data name="N_SelectOneItemOnly" xml:space="preserve">
+    <value>Vui lòng chọn ony một mục.</value>
+  </data>
+  <data name="N_AdjustVolume" xml:space="preserve">
+    <value>Điều chỉnh âm lượng</value>
+  </data>
+  <data name="N_MinusSign" xml:space="preserve">
+    <value>-</value>
+  </data>
+  <data name="N_PlusSign" xml:space="preserve">
+    <value>+</value>
+  </data>
+  <data name="N_Volume" xml:space="preserve">
+    <value>Khối lượng</value>
+  </data>
+  <data name="N_SelectOneItemAtLeast" xml:space="preserve">
+    <value>Hãy chọn ít nhất một mục!</value>
+  </data>
+  <data name="N_Export" xml:space="preserve">
+    <value>Xuất khẩu</value>
+  </data>
+  <data name="N_MoveDownInWeb" xml:space="preserve">
+    <value>Xuống</value>
+  </data>
+  <data name="N_MoveUpInWeb" xml:space="preserve">
+    <value>Lên</value>
+  </data>
+  <data name="N_SwitchToListBox" xml:space="preserve">
+    <value>Swith nhóm xem</value>
+  </data>
+  <data name="N_SwitchToListView" xml:space="preserve">
+    <value>Swith để xem danh sách</value>
+  </data>
+  <data name="N_SampleFileName" xml:space="preserve">
+    <value>Mẫu tên tệp</value>
+  </data>
+  <data name="N_DateCreated" xml:space="preserve">
+    <value>Ngày tháng tạo</value>
+  </data>
+  <data name="N_DateLastHit" xml:space="preserve">
+    <value>Ngày cuối đã chọn</value>
+  </data>
+  <data name="N_HitCount" xml:space="preserve">
+    <value>Chọn Count</value>
+  </data>
+  <data name="N_ShowHideColumns" xml:space="preserve">
+    <value>Hiện/ẩn cột</value>
+  </data>
+  <data name="N_AutoRandomPlay" xml:space="preserve">
+    <value>Chơi Karaoke ngẫu nhiên khi khởi động</value>
+  </data>
+  <data name="N_SmartMatchDetail" xml:space="preserve">
+    <value>Giải nén thông minh tên ca sĩ và tên bài hát</value>
+  </data>
+  <data name="N_DontAskMeAgain" xml:space="preserve">
+    <value>Đừng hỏi tôi nữa.</value>
+  </data>
+  <data name="N_No" xml:space="preserve">
+    <value>Không</value>
+  </data>
+  <data name="N_RandomPlayStoppedNoSongFound" xml:space="preserve">
+    <value>Có thể không tìm thấy bất kỳ bài hát, chơi ngẫu nhiên được ngừng lại.</value>
+  </data>
+  <data name="N_StopRandomPlayQ" xml:space="preserve">
+    <value>Bạn có muốn dừng chơi ngẫu nhiên?</value>
+  </data>
+  <data name="N_Yes" xml:space="preserve">
+    <value>Có</value>
+  </data>
+  <data name="N_SearchingForFiles" xml:space="preserve">
+    <value>Tìm kiếm tệp...</value>
+  </data>
+  <data name="P_FoundFiles" xml:space="preserve">
+    <value>Hàng {0} tập tin</value>
+  </data>
+  <data name="N_SureToDelectMediaClips" xml:space="preserve">
+    <value>Bạn có chắc để xóa phương tiện được chọn clip?</value>
+  </data>
+  <data name="N_ConvertDBToZhHant" xml:space="preserve">
+    <value>Chuyển đổi sang tiếng Trung Phồn thể</value>
+  </data>
+  <data name="N_ConvertDBToZhHans" xml:space="preserve">
+    <value>Chuyển đổi sang tiếng Trung</value>
+  </data>
+  <data name="N_SingerExistInDB" xml:space="preserve">
+    <value>Ca sĩ đã tồn tại trong cơ sở dữ liệu. Xin vui lòng chỉnh sửa hồ sơ hiện có.</value>
+  </data>
+  <data name="N_SingerExistInMasterDB" xml:space="preserve">
+    <value>Ca sĩ đã tồn tại trong cơ sở dữ liệu tổng thể. Xin vui lòng chỉnh sửa hồ sơ hiện có.</value>
+  </data>
+  <data name="N_ShareDBUpdate" xml:space="preserve">
+    <value>Chia sẻ thông tin Cập Nhật cơ sở dữ liệu</value>
+  </data>
+  <data name="N_ShareDBUpdateDetails" xml:space="preserve">
+    <value>Hãy chia sẻ!
+
+Phiên bản mới này cho phép bạn chia sẻ một phần của ca sĩ/KTV cơ sở dữ liệu của bạn với những người dùng khác trên khắp thế giới. Nó làm cho tinh thần của chia sẻ nó a better world, trong khi đó, sự riêng tư của bạn rất tôn trọng: những gì sẽ được chia sẻ: KTV tên, chữ viết tắt, kích thước, thiết lập âm thanh, kiểu và ca sĩ tên, bí danh, từ viết tắt, giới tính, ngoài ra, tên người dùng sẽ được hiển thị trong danh sách tín dụng.
+Điều gì sẽ không được chia sẻ: tên/đường dẫn tệp, thẻ và ghi chú của KTV và ca sĩ, bất kỳ thông tin về ghi âm và đoạn hình ảnh mà bạn tìm thấy một typo trong chữ viết tắt của một ca sĩ, phương tiện truyền thông của bạn chính xác của nó và lưu nó. Ngày hôm sau, mọi người dùng trên toàn thế giới có KTV của ca sĩ này sẽ nhận được bản Cập Nhật, không phải là mát mẻ đó? Như nhiều người dùng đóng góp, rất sớm bạn sẽ có thể tải về một file KTV từ internet và chương trình sẽ tự động tìm hiểu các ca sĩ là ai và kênh âm thanh có âm thanh đi kèm nếu tập tin này đã được sử dụng bởi người dùng khác.
+
+Nhưng dù sao, nếu bạn quyết định không để chia sẻ, bạn có thể tắt tính năng này trong cài đặt ứng dụng, và chương trình sẽ vẫn làm việc như nó nên. Tuy nhiên, bạn sẽ không thể nhận được các bản Cập Nhật từ những người dùng khác.</value>
+  </data>
+  <data name="N_EnableShareDBUpdate" xml:space="preserve">
+    <value>Kích hoạt tính năng chia sẻ cơ sở dữ liệu thông tin Cập Nhật</value>
+  </data>
+  <data name="N_PortIsTaken" xml:space="preserve">
+    <value>Cổng không sẵn dùng</value>
+  </data>
+  <data name="P_PortIsTakenDetail" xml:space="preserve">
+    <value>Port {0} là chưa có sẵn. Xin vui lòng để cài đặt ứng dụng để thay đổi cổng khác để kích hoạt chức năng điều khiển từ xa Http.</value>
+  </data>
+  <data name="E_InvalidHttpPort" xml:space="preserve">
+    <value>Cổng bạn đưa vào là không hợp lệ. Một cổng http phải là một số từ 0 đến 65536.</value>
+  </data>
+  <data name="N_NoKTVFound" xml:space="preserve">
+    <value>KTV không tìm thấy</value>
+  </data>
+  <data name="N_NoKTVFoundDetails" xml:space="preserve">
+    <value>Không tìm thấy file KTV được tìm thấy.</value>
+  </data>
+  <data name="N_NoMediaClipFound" xml:space="preserve">
+    <value>Không có phương tiện truyền thông Clip được tìm thấy</value>
+  </data>
+  <data name="N_NoMediaClipFoundDetails" xml:space="preserve">
+    <value>Không có phương tiện truyền thông clip được tìm thấy.</value>
+  </data>
+  <data name="N_AcceptAll" xml:space="preserve">
+    <value>Chấp nhận tất cả</value>
+  </data>
+  <data name="N_AcceptSelectedUpdates" xml:space="preserve">
+    <value>Chấp nhận thông tin Cập Nhật được chọn</value>
+  </data>
+  <data name="N_KTVAndSingerUpdates" xml:space="preserve">
+    <value>KTV và ca sĩ Updates</value>
+  </data>
+  <data name="N_KTVUpdates" xml:space="preserve">
+    <value>KTV Updates</value>
+  </data>
+  <data name="N_RejectAll" xml:space="preserve">
+    <value>Từ chối tất cả</value>
+  </data>
+  <data name="N_RejectSelectedUpdates" xml:space="preserve">
+    <value>Từ chối bản Cập Nhật được chọn</value>
+  </data>
+  <data name="N_SingerUpdates" xml:space="preserve">
+    <value>Ca sĩ Updates</value>
+  </data>
+  <data name="N_Accept" xml:space="preserve">
+    <value>Chấp nhận</value>
+  </data>
+  <data name="N_IgnoreDBUpdateInChinese" xml:space="preserve">
+    <value>Bạn có muốn bỏ qua bất kỳ cơ sở dữ liệu Cập Nhật chứa các ký tự Trung Quốc? Điều này là rất hữu ích để giảm bớt không cần thiết hiệu suất trúng nếu bạn không cần nội dung Trung Quốc.</value>
+  </data>
+  <data name="N_IgnoreDBUpdateInChineseTitle" xml:space="preserve">
+    <value>Bỏ qua bản cập nhật cơ sở dữ liệu bằng tiếng Trung Quốc</value>
+  </data>
+  <data name="N_OtherFileTypes" xml:space="preserve">
+    <value>Loại tập tin khác</value>
+  </data>
+  <data name="N_Applause" xml:space="preserve">
+    <value>Vỗ tay</value>
+  </data>
+  <data name="N_Drum" xml:space="preserve">
+    <value>Drum</value>
+  </data>
+  <data name="N_Horn" xml:space="preserve">
+    <value>Horn</value>
+  </data>
+  <data name="N_Scream" xml:space="preserve">
+    <value>Scream</value>
+  </data>
+  <data name="N_Whisler" xml:space="preserve">
+    <value>Whisler</value>
+  </data>
+  <data name="N_MPlayerVolume" xml:space="preserve">
+    <value>Máy nghe nhạc âm lượng</value>
+  </data>
+  <data name="N_SoundEffectVolume" xml:space="preserve">
+    <value>Khối lượng hiệu ứng âm thanh</value>
+  </data>
+  <data name="N_FrameRate" xml:space="preserve">
+    <value>Tỷ lệ khung hình</value>
+  </data>
+  <data name="N_ComputerID" xml:space="preserve">
+    <value>Máy tính ID</value>
+  </data>
+  <data name="N_Version" xml:space="preserve">
+    <value>Phiên bản</value>
+  </data>
+  <data name="N_QQGroup" xml:space="preserve">
+    <value>QQ Group</value>
+  </data>
+  <data name="N_RefreshingAddedKTV" xml:space="preserve">
+    <value>Làm mới được thêm vào danh sách KTV...</value>
+  </data>
+  <data name="N_UpdatingDatabase" xml:space="preserve">
+    <value>Đang cập nhật cơ sở dữ liệu...</value>
+  </data>
+  <data name="N_InitializeImporterPlugin" xml:space="preserve">
+    <value>Khởi tạo bộ chuyển nhập plugin...</value>
+  </data>
+  <data name="N_WaitingForMasterDBFinishUpdating" xml:space="preserve">
+    <value>Đang đợi chủ cơ sở dữ liệu để hoàn thành việc Cập Nhật...</value>
+  </data>
+  <data name="N_WaitingForMasterDBFinishUpdatingFailed" xml:space="preserve">
+    <value>Không thể chờ cho chủ cơ sở dữ liệu để hoàn thành việc Cập Nhật!</value>
+  </data>
+  <data name="N_Contributer" xml:space="preserve">
+    <value>Tới</value>
+  </data>
+  <data name="N_Header" xml:space="preserve">
+    <value>Karaoke @ okeoke.net</value>
+  </data>
+  <data name="N_Maximize" xml:space="preserve">
+    <value>Tối đa hóa</value>
+  </data>
+  <data name="N_Minimize" xml:space="preserve">
+    <value>Giảm thiểu</value>
+  </data>
+  <data name="N_Restore" xml:space="preserve">
+    <value>Khôi phục</value>
+  </data>
+  <data name="N_KTVQuickSearch" xml:space="preserve">
+    <value>KTV tìm kiếm nhanh</value>
+  </data>
+  <data name="N_KTVSearchBySinger" xml:space="preserve">
+    <value>Bài hát cho ca sĩ</value>
+  </data>
+  <data name="N_SearchMediaClip" xml:space="preserve">
+    <value>Tìm kiếm truyền thông Clip</value>
+  </data>
+  <data name="N_SearchMyPerformance" xml:space="preserve">
+    <value>Tìm kiếm MyPerformance</value>
+  </data>
+  <data name="N_BitRate" xml:space="preserve">
+    <value>Bitrate</value>
+  </data>
+  <data name="N_Kbps" xml:space="preserve">
+    <value>Kbps</value>
+  </data>
+  <data name="N_RecordSetting" xml:space="preserve">
+    <value>Thiết lập kỷ lục</value>
+  </data>
+  <data name="N_LoadAudioFilterSetting" xml:space="preserve">
+    <value>Nạp thiết đặt</value>
+  </data>
+  <data name="N_SaveAndApply" xml:space="preserve">
+    <value>Lưu &amp; áp dụng</value>
+  </data>
+  <data name="N_EmptySettingName" xml:space="preserve">
+    <value>Thiết đặt tên có sản phẩm nào</value>
+  </data>
+  <data name="N_OverwriteSettingWarning" xml:space="preserve">
+    <value>Một thiết lập với tên này đã tồn tại. Bạn có muốn ghi đè lên rằng cài đặt?</value>
+  </data>
+  <data name="N_SettingAlreadyExists" xml:space="preserve">
+    <value>Thiết lập đã tồn tại</value>
+  </data>
+  <data name="N_SettingNameIsEmpty" xml:space="preserve">
+    <value>Thiết đặt tên không thể rỗng!</value>
+  </data>
+  <data name="N_MergeWithKTVVideoFile" xml:space="preserve">
+    <value>Kết hợp với tập tin Video KTV...</value>
+  </data>
+  <data name="N_Success" xml:space="preserve">
+    <value>Thành công</value>
+  </data>
+  <data name="P_FileNotFoundWarning" xml:space="preserve">
+    <value>Không tìm thấy tệp: {0}</value>
+  </data>
+  <data name="P_MergeFileFailed" xml:space="preserve">
+    <value>Nhập tệp đã thất bại với lỗi {0}</value>
+  </data>
+  <data name="P_MergeFiles4MyPerform" xml:space="preserve">
+    <value>Việc sáp nhập các tập tin âm thanh và video cho hiệu suất của tôi: {0}</value>
+  </data>
+  <data name="P_MergeFileSucceeded" xml:space="preserve">
+    <value>Nhập tệp đã thành công, tập tin được lưu với {0}</value>
+  </data>
+  <data name="P_ConfirmDeleteSetting" xml:space="preserve">
+    <value>Bạn có muốn xóa thiết {0}?</value>
+  </data>
+  <data name="N_DefaultKTVSetting" xml:space="preserve">
+    <value>KTV thiết lập mặc định</value>
+  </data>
+  <data name="N_KTVDetails" xml:space="preserve">
+    <value>KTV chi tiết</value>
+  </data>
+  <data name="N_MediaClipDetails" xml:space="preserve">
+    <value>Media Clip Details</value>
+  </data>
+  <data name="N_MyPerformanceDetails" xml:space="preserve">
+    <value>Chi tiết hiệu năng của tôi</value>
+  </data>
+  <data name="N_SingerDetails" xml:space="preserve">
+    <value>Ca sĩ chi tiết</value>
+  </data>
+  <data name="N_AddNewLanguage" xml:space="preserve">
+    <value>Thêm ngôn ngữ mới</value>
+  </data>
+  <data name="N_SelectLanguage" xml:space="preserve">
+    <value>Chọn ngôn ngữ:</value>
+  </data>
+  <data name="E_LanguageAlreadyExisted" xml:space="preserve">
+    <value>Ngôn ngữ đã tồn tại: {0}</value>
+  </data>
+  <data name="N_LanguageAlreadyExisted" xml:space="preserve">
+    <value>Ngôn ngữ đã tồn tại</value>
+  </data>
+  <data name="N_UpdateLanguageName" xml:space="preserve">
+    <value>Bản Cập Nhật ngôn ngữ tên</value>
+  </data>
+  <data name="N_UpdateLanguageNameInOtherUILanguage" xml:space="preserve">
+    <value>Xin vui lòng cập nhật các tên ngôn ngữ vừa được thêm vào trong ngôn ngữ giao diện người dùng khác.</value>
+  </data>
+  <data name="N_DateRecordedFormat" xml:space="preserve">
+    <value>Ngày ghi lại định dạng</value>
+  </data>
+  <data name="N_HomeVideoSetting" xml:space="preserve">
+    <value>Thiết đặt Video gia đình</value>
+  </data>
+  <data name="N_NameRecordingDevice" xml:space="preserve">
+    <value>Xin vui lòng đặt tên thiết bị ghi âm đầu tiên!</value>
+  </data>
+  <data name="N_FailedToParse" xml:space="preserve">
+    <value>&lt;Thất bại trong việc phân tích cú pháp&gt;</value>
+  </data>
+  <data name="N_RemoveLanguage" xml:space="preserve">
+    <value>Loại bỏ ngôn ngữ</value>
+  </data>
+  <data name="N_MergeWithOtherVideoFile" xml:space="preserve">
+    <value>Hợp nhất với tập tin Video...</value>
+  </data>
+  <data name="N_SaveMergedFileAs" xml:space="preserve">
+    <value>Lưu tệp sáp nhập như</value>
+  </data>
+  <data name="N_SelectVideoFile" xml:space="preserve">
+    <value>Chọn tập tin Video</value>
+  </data>
+  <data name="N_OriginalAudioVolume" xml:space="preserve">
+    <value>Bản gốc âm thanh âm lượng</value>
+  </data>
+  <data name="N_Tools" xml:space="preserve">
+    <value>Công cụ</value>
+  </data>
+  <data name="N_RemoveItemsWithMissingFile" xml:space="preserve">
+    <value>Xoá mục với tệp thiếu</value>
+  </data>
+  <data name="N_RemoveItemsWithMissingFileToolTip" xml:space="preserve">
+    <value>Xoá các mục mà tập tin không còn tồn tại.</value>
+  </data>
+  <data name="N_Result" xml:space="preserve">
+    <value>Kết quả</value>
+  </data>
+  <data name="P_RemoveKTVRecords" xml:space="preserve">
+    <value>{0} KTV hồ sơ bị loại bỏ.</value>
+  </data>
+  <data name="P_RemoveMediaClipRecords" xml:space="preserve">
+    <value>{0} Media Clip hồ sơ bị loại bỏ.</value>
+  </data>
+  <data name="N_NextItem" xml:space="preserve">
+    <value>Tiếp theo</value>
+  </data>
+  <data name="N_NextKTV" xml:space="preserve">
+    <value>Tiếp theo</value>
+  </data>
+  <data name="N_Pixel" xml:space="preserve">
+    <value>Pixel</value>
+  </data>
+  <data name="N_WebPageHeight" xml:space="preserve">
+    <value>Chiều cao của trang web</value>
+  </data>
+  <data name="N_WebPageWidth" xml:space="preserve">
+    <value>Chiều rộng của trang web</value>
+  </data>
+  <data name="N_ItemsPerPage" xml:space="preserve">
+    <value>Khoản mục trên một trang</value>
+  </data>
+  <data name="N_EnableMultiThread" xml:space="preserve">
+    <value>Enable multi-thread cho MPlayer khi chơi H.264 mã hóa truyền thông</value>
+  </data>
+  <data name="N_NewOnlineAccountWelcome" xml:space="preserve">
+    <value>Cảm ơn bạn đã tạo tài khoản trực tuyến của bạn. Vui lòng kiểm tra email của bạn cho email xác minh. Sau khi bạn đã xác minh địa chỉ email của bạn, bạn có thể bắt đầu việc tải lên và chia sẻ của riêng bạn ghi âm thông qua okeoke.net</value>
+  </data>
+  <data name="N_DisableHardwareAcceleration" xml:space="preserve">
+    <value>Vô hiệu hoá tăng tốc phần cứng</value>
+  </data>
+  <data name="N_GeneralSetting" xml:space="preserve">
+    <value>Tổng quát</value>
+  </data>
+  <data name="N_MessageBold" xml:space="preserve">
+    <value>Sử dụng phông chữ in đậm</value>
+  </data>
+  <data name="N_MessageColor" xml:space="preserve">
+    <value>Thông điệp màu</value>
+  </data>
+  <data name="N_MessageFont" xml:space="preserve">
+    <value>Thông điệp phông</value>
+  </data>
+  <data name="N_PlayerSetting" xml:space="preserve">
+    <value>Máy nghe nhạc</value>
+  </data>
+  <data name="N_RemoteAndShortcutSetting" xml:space="preserve">
+    <value>Từ xa &amp; lối tắt</value>
+  </data>
+  <data name="N_UseDirectX" xml:space="preserve">
+    <value>Sử dụng DirectX như trình điều khiển video cho mplayer</value>
+  </data>
+  <data name="N_DefaultColors" xml:space="preserve">
+    <value>Mặc định màu sắc</value>
+  </data>
+  <data name="N_MessageLocation" xml:space="preserve">
+    <value>Thông báo vị trí</value>
+  </data>
+  <data name="N_MessageSize" xml:space="preserve">
+    <value>Kích thước tin nhắn</value>
+  </data>
+  <data name="N_MoreColors" xml:space="preserve">
+    <value>Nhiều màu sắc</value>
+  </data>
+  <data name="N_LowerLeftCorner" xml:space="preserve">
+    <value>Thấp hơn ở góc bên trái</value>
+  </data>
+  <data name="N_UpperLeftCorner" xml:space="preserve">
+    <value>Góc trên bên trái</value>
+  </data>
+  <data name="N_LockPlayList" xml:space="preserve">
+    <value>Danh sách chơi khóa</value>
+  </data>
+  <data name="N_UnlockPlayList" xml:space="preserve">
+    <value>Mở khóa danh sách chơi</value>
+  </data>
+  <data name="N_MessageDuration" xml:space="preserve">
+    <value>Thời lượng tin nhắn</value>
+  </data>
+  <data name="N_Second" xml:space="preserve">
+    <value>Second(s)</value>
+  </data>
+  <data name="N_MoreLanguage" xml:space="preserve">
+    <value>Thêm ngôn ngữ?</value>
+  </data>
+  <data name="N_Space" xml:space="preserve">
+    <value>Không gian</value>
+  </data>
+  <data name="N_Erase" xml:space="preserve">
+    <value>Xóa</value>
+  </data>
+  <data name="N_LanguageNotSupported4Recognization" xml:space="preserve">
+    <value>Bộ nhận dạng được chọn không tải, hãy sử dụng một trong những khác nhau.</value>
+  </data>
+  <data name="N_NoRecognizerAvailable" xml:space="preserve">
+    <value>Bộ nhận dạng chữ viết tay không có sẵn trong máy tính của bạn, xin vui lòng bấm vào đây để tìm hiểu làm thế nào để kích hoạt tính năng nhận dạng chữ viết.</value>
+  </data>
+  <data name="N_HowToEnableRecognizer" xml:space="preserve">
+    <value>Làm thế nào để kích hoạt bộ nhận dạng</value>
+  </data>
+  <data name="N_HowToEnableRecognizerDetail" xml:space="preserve">
+    <value>Làm thế nào để kích hoạt tính năng nhận dạng chữ viết chức năng chức năng nhận dạng chữ viết tay yêu cầu hỗ trợ từ hệ điều hành. Đối với hệ thống điều hành Windows khác nhau, các bước là khác nhau.
+
+Đối với Windows XP, Windows Server 2003, sau hai gói là bắt buộc, lưu ý rằng bạn cần phải instakk một lần đầu tiên trước khi cố gắng cài đặt những thứ hai: Tablet PC Platform SDK http://www.microsoft.com/downloads/en/details.aspx?familyid=b46d4b83-a821-40bc-aa85-c9ee3d6e9699&amp;displaylang=en Microsoft Windows XP Tablet PC Edition 2005 Recognizer Pack http://www.microsoft.com/downloads/details.aspx?displaylang=en&amp;FamilyID=080184dd-5e92-4464-b907-10762e9f918b cho Windows VistaWindows 7, và Windows Server 2008, quá trình có thể dễ dàng hơn, nhưng vẫn còn yêu cầu một số bước hướng dẫn sử dụng Windows Server 2008 là một trong những đơn giản nhất để cấu hình, bạn chỉ cần cài đặt dịch vụ mực và chữ viết tay. Để làm điều đó, mở trình quản lý máy chủ bằng cách nhấp vào biểu tượng người quản lý máy chủ từ khay khởi động nhanh. Tính năng trình đơn, nhấp vào thêm tính năng. Hãy chắc chắn rằng bạn chọn hộp kiểm dịch vụ viết tay và mực in. 
+
+Đối với Windows Vista và Windows 7, nếu bạn không cần để hỗ trợ các ngôn ngữ khác với ngôn ngữ hệ điều hành, bạn không cần phải cấu hình bất cứ điều gì. Nếu bạn muốn hỗ trợ ngôn ngữ khác, ví dụ như, nhận diện Hàn Quốc thuộc Anh OS, bạn cần phải theo các bước sau.
+
+Phiên bản khác nhau của Windows 7 yêu cầu các bước khác nhau. Cho Ultimate và Enterprise, bạn cần phải kích hoạt nó thông qua các bản cập nhật Windows. 
+Mở Windows Update, nhấp vào kiểm tra bản Cập Nhật, bạn sẽ thấy một liên kết như "Cập Nhật tùy chọn 35 đang có sẵn", nhấp vào liên kết, chọn các gói ngôn ngữ bạn muốn hỗ trợ, và hoàn tất cài đặt bản Cập Nhật.
+
+Nếu bạn không phải chạy Windows 7 Ultimate hoặc các doanh nghiệp, Windows Update không thể cho phép bạn tải xuống gói ngôn ngữ. Bạn có thể thử làm theo các bước được mô tả trong blog sau đây: http://c-sharp-snippets.blogspot.com/2009/09/getting-chinese-handwriting-recognition.html có cũng là một công cụ được gọi là Vistalizator, goole nó tìm thấy tài liệu tham khảo thêm.</value>
+  </data>
+  <data name="N_ShortMessageDuration" xml:space="preserve">
+    <value>Thời đoạn tin nhắn ngắn</value>
+  </data>
+  <data name="N_SoundEffect" xml:space="preserve">
+    <value>Hiệu ứng âm thanh</value>
+  </data>
+  <data name="N_CurrentPlaying" xml:space="preserve">
+    <value>Hiện tại chơi</value>
+  </data>
+  <data name="N_RandomItem" xml:space="preserve">
+    <value>Ngẫu nhiên mục</value>
+  </data>
+  <data name="N_PassShortFileNameToMPlayer" xml:space="preserve">
+    <value>Chuyển tên tập tin ngắn (8.3) cho MPlayer (hữu ích cho tên tập tin ngôn ngữ khác nhau)</value>
+  </data>
+  <data name="N_DefaultUnlockPlayListInNoneKaraokeMode" xml:space="preserve">
+    <value>Theo mặc định, không khóa danh sách chơi trong chế độ không Karaoke</value>
+  </data>
+  <data name="N_ApplyButtonInAudioEffectWarning" xml:space="preserve">
+    <value>Bạn cần phải bấm vào nút áp dụng để áp dụng những thay đổi thiết đặt Eq và Pitch.</value>
+  </data>
+  <data name="N_DoYouKnow" xml:space="preserve">
+    <value>Bạn có biết?</value>
+  </data>
+  <data name="N_FacebookGroup" xml:space="preserve">
+    <value>Facebook Group</value>
+  </data>
+  <data name="N_Twitter" xml:space="preserve">
+    <value>Twitter</value>
+  </data>
+  <data name="N_SQLceError" xml:space="preserve">
+    <value>Một lỗi liên quan đến SQL Compact Edition xảy ra, các chương trình đã thoát ra. Vui lòng kiểm tra chương trình đã cài đặt của bạn để xem nếu có bất kỳ phiên bản khác của Microsoft SQL Compact Edition được cài đặt. Nếu vậy, hãy thử gỡ bỏ cài đặt nó và thử lại. Nếu bạn có bất kỳ câu hỏi, xin vui lòng gửi email log.txt tập tin trong thư mục chương trình để support@okeoke.net.</value>
+  </data>
+  <data name="P_CreateAccountFailedWithError" xml:space="preserve">
+    <value>Các hành động để tạo tài khoản trực tuyến đã thất bại với lỗi: {0}</value>
+  </data>
+  <data name="N_InvalidEmail" xml:space="preserve">
+    <value>Địa chỉ email là không hợp lệ.</value>
+  </data>
+  <data name="N_InvalidUserName" xml:space="preserve">
+    <value>Tên người dùng không thể để trống.</value>
+  </data>
+  <data name="N_HowToAddMoreLanguage" xml:space="preserve">
+    <value>Bạn có muốn cung cấp cho bạn hỗ trợ để bản địa hoá chương trình này trong nhiều ngôn ngữ, như tiếng Indonesia, Japaness, tiếng Việt, bạn tên nó. Xin vui lòng thực hiện theo liên kết này để bắt đầu đóng góp. 
+http://www.okeoke.net/MoreLanguage.html Liên kết sẽ hướng bạn đến một bảng tính google. Bảng tính có chứa tất cả các nguồn lực dây chương trình được sử dụng cho mỗi ngôn ngữ. Nếu bạn muốn thêm một ngôn ngữ mới, cảm thấy tự do để thêm một cột mới, với tên ngôn ngữ trong tiêu đề, sau đó bắt đầu dịch chuỗi trong cột "en-US" (tiếng Anh). 
+
+Nếu bạn tìm thấy bất kỳ lỗi dịch thuật, xin vui lòng không xóa giá trị ban đầu, thay vào đó, phụ thêm chuỗi đúng với "[của bạn dịch]". Bằng cách đó tôi biết chuỗi đó lần.
+
+Với cách tiếp cận này, tôi hy vọng anime chương trình cho một ngôn ngữ mới có thể hiệu quả hơn, như các công việc có thể được chia sẻ trên nhiều người sử dụng. Cuối cùng, xin vui lòng gửi email cho tôi tên gì bạn muốn được liệt kê trong lời cảm ơn, và ngôn ngữ bạn giúp dịch!
+
+Bạn có muốn hãy xem bảng tính bây giờ không?</value>
+  </data>
+  <data name="E_StringTobeReplaceCantBeEmpty" xml:space="preserve">
+    <value>Văn bản được thay thế có thể không được có sản phẩm nào!</value>
+  </data>
+  <data name="N_FindWhat" xml:space="preserve">
+    <value>Tìm gì</value>
+  </data>
+  <data name="N_ReplaceAll" xml:space="preserve">
+    <value>Thay thế tất cả</value>
+  </data>
+  <data name="N_ReplaceStringInFilePath" xml:space="preserve">
+    <value>Thay thế văn bản trong đường dẫn của tệp</value>
+  </data>
+  <data name="N_ReplaceStringInFilePathToolTip" xml:space="preserve">
+    <value>Chức năng này sẽ giúp để thay đổi tên đường dẫn tệp khi tập tin được di chuyển tới vị trí khác. Chú ý! Các hành động sẽ ảnh hưởng đến tất cả các tập tin với văn bản phù hợp.</value>
+  </data>
+  <data name="N_ReplaceWith" xml:space="preserve">
+    <value>Thay thế với</value>
+  </data>
+  <data name="N_DisableLoopFilter" xml:space="preserve">
+    <value>Vô hiệu hoá bộ lọc vòng lặp cho HD video</value>
+  </data>
+  <data name="N_IntegratePlayerInMainUI" xml:space="preserve">
+    <value>Tích hợp máy nghe nhạc trong giao diện người dùng chính</value>
+  </data>
+  <data name="N_UseCoreAVC4HDVideo" xml:space="preserve">
+    <value>Sử dụng CoreAVC cho HD Video</value>
+  </data>
+  <data name="N_SavePlayListQuestion" xml:space="preserve">
+    <value>Bạn có muốn lưu danh sách chơi hiện tại?</value>
+  </data>
+  <data name="N_NSearchResults" xml:space="preserve">
+    <value>kết quả tìm kiếm</value>
+  </data>
+  <data name="N_ShowAllSearchResults" xml:space="preserve">
+    <value>Tải tất cả các kết quả tìm kiếm.</value>
+  </data>
+  <data name="N_ShowFirst" xml:space="preserve">
+    <value>Hiển thị đầu tiên</value>
+  </data>
+  <data name="N_RecordingEnabled" xml:space="preserve">
+    <value>Chức năng ghi âm được kích hoạt</value>
+  </data>
+  <data name="N_RecordingFuncDetail" xml:space="preserve">
+    <value>Chức năng ghi âm được kích hoạt. 
+Khi bài hát tiếp theo bắt đầu chơi, chương trình sẽ bắt đầu quay tự động. Khi bài hát kết thúc chơi, chương trình sẽ lưu các ghi âm vào thư mục "{0}", và thêm một bản ghi trong bảng hiệu suất của tôi.</value>
+  </data>
+  <data name="N_UseIntegratedPlayerToPreview" xml:space="preserve">
+    <value>Sử dụng tích hợp máy nghe nhạc để xem trước các phương tiện thông tin âm thầm</value>
+  </data>
+  <data name="N_search_Results" xml:space="preserve">
+    <value>kết quả tìm kiếm</value>
+  </data>
+  <data name="N_Show_first" xml:space="preserve">
+    <value>Hiển thị đầu tiên</value>
+  </data>
+  <data name="N_WebPageBodyFontSize" xml:space="preserve">
+    <value>Cỡ chữ của tiêu đề trang web</value>
+  </data>
+  <data name="N_WebPageInputFontSize" xml:space="preserve">
+    <value>Cỡ chữ của nội dung trang web</value>
+  </data>
+  <data name="N_DisableMultiSelectInWebPage" xml:space="preserve">
+    <value>Vô hiệu hoá nhiều lựa chọn (có thể giúp iPhone)</value>
+  </data>
+  <data name="N_ResetWebServer" xml:space="preserve">
+    <value>Đặt lại máy chủ Web</value>
+  </data>
+  <data name="N_RemoveDuplicatedKTV" xml:space="preserve">
+    <value>Xoá lặp KTV</value>
+  </data>
+  <data name="N_RemoveDuplicatedKTVToolTip" xml:space="preserve">
+    <value>Xóa tập tin trùng lặp là dành cho các bài hát cùng.</value>
+  </data>
+  <data name="N_RemoveDuplicatedKTVWarning" xml:space="preserve">
+    <value>Tệp đã chọn sẽ bị xóa từ đĩa của bạn. Các tệp sẽ bị xóa vĩnh viễn!
+Bạn có muốn tiếp tục không?</value>
+  </data>
+  <data name="N_FileSizeInMB" xml:space="preserve">
+    <value>Tệp Size(MB)</value>
+  </data>
+  <data name="N_ScanDB4DuplicatedKTVFiles" xml:space="preserve">
+    <value>Việc quét cơ sở dữ liệu cho các tập tin trùng lặp KTV</value>
+  </data>
+  <data name="P_DeleteDuplicatedKTVCancelled" xml:space="preserve">
+    <value>Đang xóa bỏ tập tin trùng lặp KTV bị hủy bỏ.
+{0} KTV ghi gỡ bỏ từ cơ sở dữ liệu {1} tập tin đã xóa từ ổ đĩa cứng</value>
+  </data>
+  <data name="P_DeleteDuplicatedKTVFailed" xml:space="preserve">
+    <value>Xóa các tập tin trùng lặp KTV không thành công, thông báo lỗi: {0}</value>
+  </data>
+  <data name="P_DeleteDuplicatedKTVFinished" xml:space="preserve">
+    <value>Xóa các tập tin KTV trùng lặp hoàn thành.
+{0} KTV ghi gỡ bỏ từ cơ sở dữ liệu {1} tập tin đã xóa từ ổ đĩa cứng</value>
+  </data>
+  <data name="P_DeletingFile" xml:space="preserve">
+    <value>Xóa bỏ tệp: {0}</value>
+  </data>
+  <data name="P_DeletingKTVRecord" xml:space="preserve">
+    <value>Đang xóa bỏ hồ sơ KTV: {0}</value>
+  </data>
+  <data name="N_CheckSelectedItems" xml:space="preserve">
+    <value>Kiểm tra xem khoản mục đã chọn</value>
+  </data>
+  <data name="N_UncheckSelectedItems" xml:space="preserve">
+    <value>Bỏ chọn khoản mục được chọn</value>
+  </data>
+  <data name="N_DoubleClickToPlay" xml:space="preserve">
+    <value>Bấm đúp để chơi KTV</value>
+  </data>
+  <data name="N_FileSizeInByte" xml:space="preserve">
+    <value>Kích thước (Byte)</value>
+  </data>
+  <data name="N_KeepFileInFolder" xml:space="preserve">
+    <value>Không xóa các tập tin trong thư mục sau đây:</value>
+  </data>
+  <data name="N_Setting" xml:space="preserve">
+    <value>Thiết lập</value>
+  </data>
+  <data name="N_SQLceNeedToBeInstalled" xml:space="preserve">
+    <value>Một lỗi liên quan đến SQL ce đã xảy ra. Bạn có thể cần phải cài đặt Microsoft SQLce. Bạn có muốn truy cập vào trang web của Microsoft tải về cài đặt kit (khoảng 5 MB)?</value>
+  </data>
+  <data name="N_ErrorReport" xml:space="preserve">
+    <value>Thông tin được bao gồm trong báo cáo lỗi:</value>
+  </data>
+  <data name="N_ErrorReportQuestion" xml:space="preserve">
+    <value>Chương trình chạy vào một số lỗi không mong muốn. Bạn có muốn báo cáo lỗi này? Bạn có thể để lại địa chỉ thư điện tử cho phép hỗ trợ của chúng tôi để theo dõi với bạn về vấn đề này.</value>
+  </data>
+  <data name="N_RunProgramInSystemDiskWarning" xml:space="preserve">
+    <value>Có vẻ như bạn đang chạy chương trình từ đĩa hệ thống. Hệ thống điều hành của bạn có bảo vệ trên đĩa hệ thống và có thể ngừng okeoke.net chạy đúng. Bạn cần phải chạy okeoke.net như quản trị (nhấp chuột phải vào okeoke.net, chọn "Chạy như quản trị viên"), hoặc di chuyển chương trình này vào đĩa khác.</value>
+  </data>
+  <data name="N_PreferPerformance" xml:space="preserve">
+    <value>Loại bỏ một số hình ảnh động để nâng cao hiệu suất.</value>
+  </data>
+  <data name="EP_CannotFindFiles" xml:space="preserve">
+    <value>Không tìm thấy sau (các) tệp: {0}</value>
+  </data>
+  <data name="P_CantBeLongerThan" xml:space="preserve">
+    <value> không thể dài hơn {0} ký tự.</value>
+  </data>
+  <data name="P_AirRemoteServiceFailedToInit" xml:space="preserve">
+    <value>Dịch vụ từ xa hàng không thất bại trong việc khởi tạo với lỗi sau: {0}</value>
+  </data>
+  <data name="N_HowErrorOccurs" xml:space="preserve">
+    <value>Làm thế nào xảy ra lỗi</value>
+  </data>
+  <data name="N_HowErrorOccursSample" xml:space="preserve">
+    <value>Xin vui lòng cung cấp bất kỳ chi tiết về cách thức lỗi xảy ra. Ví dụ, chỉnh sửa KTV tên vv.</value>
+  </data>
+  <data name="N_NewType" xml:space="preserve">
+    <value>Kiểu mới</value>
+  </data>
+  <data name="N_SureToDelectKTVTypes" xml:space="preserve">
+    <value>Bạn có chắc chắn phải xóa các loại được chọn không?</value>
+  </data>
+  <data name="N_AddNewType" xml:space="preserve">
+    <value>Thêm loại mới</value>
+  </data>
+  <data name="N_AirRemote" xml:space="preserve">
+    <value>Khí từ xa</value>
+  </data>
+  <data name="N_AirRemotePort" xml:space="preserve">
+    <value>Không khí từ xa cảng</value>
+  </data>
+  <data name="N_EnableAirRemoteServer" xml:space="preserve">
+    <value>Cho phép máy chủ từ xa Air</value>
+  </data>
+  <data name="N_RemoteByHttpServer" xml:space="preserve">
+    <value>Từ xa bằng cách sử dụng trang web</value>
+  </data>
+  <data name="N_RunAsAirRemoteClient" xml:space="preserve">
+    <value>thử nghiệm</value>
+  </data>
+  <data name="N_ServerName" xml:space="preserve">
+    <value>Tên máy chủ</value>
+  </data>
+  <data name="N_WhatIsAirRemote" xml:space="preserve">
+    <value>Không khí từ xa là gì?</value>
+  </data>
+  <data name="N_AirRemoteModeChangeRestartWarning" xml:space="preserve">
+    <value>Chương trình cần phải được khởi động lại bây giờ áp dụng chế độ từ xa không khí thay đổi. Nút bấm OK để khởi động lại chương trình.</value>
+  </data>
+  <data name="N_DeinterlaceSetting" xml:space="preserve">
+    <value>Deinterlace Setting</value>
+  </data>
+  <data name="N_MessageFontSetting" xml:space="preserve">
+    <value>Thông điệp cài đặt phông chữ</value>
+  </data>
+  <data name="N_StartingAirRemoteServer" xml:space="preserve">
+    <value>Bắt đầu phục vụ từ xa không khí...</value>
+  </data>
+  <data name="P_DownloadingDatabase" xml:space="preserve">
+    <value>Tải về cơ sở dữ liệu từ máy chủ '{0}'...</value>
+  </data>
+  <data name="P_GettingPlayListLoadHistory" xml:space="preserve">
+    <value>Nhận lịch sử tải danh sách chơi từ hệ phục vụ '{0}'...</value>
+  </data>
+  <data name="P_GettingPlayMode" xml:space="preserve">
+    <value>Bắt chế độ chơi từ hệ phục vụ '{0}'...</value>
+  </data>
+  <data name="P_GettingSavedPlayList" xml:space="preserve">
+    <value>Bắt lưu chơi danh sách từ hệ phục vụ '{0}'...</value>
+  </data>
+  <data name="P_StartingAirRemoteClient" xml:space="preserve">
+    <value>Khởi khách hàng không khí từ xa kết nối tới hệ phục vụ '{0}'...</value>
+  </data>
+  <data name="N_HttpServerDisabled4AirRemoteClient" xml:space="preserve">
+    <value>Từ xa thông qua các trang web bị vô hiệu hóa vì chương trình đang chạy như là khách hàng từ xa không khí.</value>
+  </data>
+  <data name="N_EnableSmoothAudioSwitch" xml:space="preserve">
+    <value>Cho phép chuyển đổi âm thanh theo dõi/kênh mà không cần tạm dừng</value>
+  </data>
+  <data name="N_FileNotFound" xml:space="preserve">
+    <value>Không tìm thấy tệp</value>
+  </data>
+  <data name="N_NoDuplicateKTVFound" xml:space="preserve">
+    <value>Không tìm thấy file KTV với tên bài hát cùng một loài này.</value>
+  </data>
+  <data name="N_NoDuplicateKTVFoundTitle" xml:space="preserve">
+    <value>Không có bản sao KTV được tìm thấy</value>
+  </data>
+  <data name="N_SelectedPlayItem" xml:space="preserve">
+    <value>khoản mục đã chọn chơi</value>
+  </data>
+  <data name="P_FailedToAuthorizeApplication" xml:space="preserve">
+    <value>Phép okeoke ứng dụng đã bị thất bại với lỗi: {0}</value>
+  </data>
+  <data name="P_FileNotFound" xml:space="preserve">
+    <value>Không tìm thấy sau khi tập tin {0}</value>
+  </data>
+  <data name="N_MPlayerUseEmbeddedFonts" xml:space="preserve">
+    <value>Cho phép khai thác MKV nhúng fonts cho phụ đề</value>
+  </data>
+  <data name="N_WebpageSetting" xml:space="preserve">
+    <value>Thiết lập trang web</value>
+  </data>
+  <data name="N_TempFolderWarning" xml:space="preserve">
+    <value>Chương trình là không nên để chạy trong thư mục tạm thời hệ điều hành. Lỗi không mong muốn có thể xảy ra do thiết lập bảo mật của cặp như vậy.
+Bạn có muốn thoát khỏi chương trình và di chuyển nó đến một vị trí khác?</value>
+  </data>
+  <data name="P_ActionFailedWithError" xml:space="preserve">
+    <value>Hành động đã thất bại với lỗi: {0}</value>
+  </data>
+  <data name="P_InitStreamPlayClientFailed" xml:space="preserve">
+    <value>Thất bại khi khởi tạo Stream chơi khách hàng, thông báo lỗi: {0}</value>
+  </data>
+  <data name="P_FailedToMoveMixedFile" xml:space="preserve">
+    <value>Thất bại khi chuyển tệp hỗn hợp vào tập tin đã lưu, thông báo lỗi: {0}</value>
+  </data>
+  <data name="N_StreamPlay" xml:space="preserve">
+    <value>Dòng Play</value>
+  </data>
+  <data name="N_StreamPlayHost" xml:space="preserve">
+    <value>Tên máy chủ dòng Play</value>
+  </data>
+  <data name="N_StreamPlayHostPort" xml:space="preserve">
+    <value>Stream Play Server Port</value>
+  </data>
+  <data name="N_StreamPlayLocalHost" xml:space="preserve">
+    <value>Tên máy địa phương</value>
+  </data>
+  <data name="N_TestStreamPlayServer" xml:space="preserve">
+    <value>Kết nối máy chủ thử nghiệm dòng Play</value>
+  </data>
+  <data name="N_UseStreamPlayServer" xml:space="preserve">
+    <value>Sử dụng Stream chơi phục vụ để làm phương tiện truyền thông phát lại</value>
+  </data>
+  <data name="N_StreamPlayLocalPort" xml:space="preserve">
+    <value>Local cảng</value>
+  </data>
+  <data name="N_StreamPlayTestSucceeded" xml:space="preserve">
+    <value>Cố gắng kết nối với dòng chơi máy chủ thử nghiệm thành công.</value>
+  </data>
+  <data name="P_StreamPlayTestFailedLocalNotAvailable" xml:space="preserve">
+    <value>Dòng chơi máy chủ có thể được kết nối. Tuy nhiên, nó không thể nói chuyện với máy địa phương, thông báo lỗi: {0} Hãy thử để kiểm tra máy địa phương tên đúng, hãy thử địa chỉ IP của máy nếu tên máy không hoạt động. Ngoài ra, hãy chắc chắn rằng cảng địa phương đang mở trong thiết lập tường lửa máy địa phương.</value>
+  </data>
+  <data name="P_StreamPlayTestFailedServerNotAvailable" xml:space="preserve">
+    <value>Cố gắng kết nối với dòng chơi Server Test thất bại với lỗi sau: {0} Hãy cố gắng đảm bảo rằng dòng chơi máy chủ đang chạy, tên và cổng của nó là chính xác. Hãy thử địa chỉ IP của máy chủ nếu tên máy không hoạt động. Ngoài ra, hãy chắc chắn rằng cổng máy chủ được mở tại của mình thiết lập tường lửa.</value>
+  </data>
+  <data name="N_MPlayerEnableSubtitle" xml:space="preserve">
+    <value>Kích hoạt tính năng mplayer hiển thị được xây dựng trong phụ đề </value>
+  </data>
+  <data name="N_SaveCurrentPlayListBeforeExit" xml:space="preserve">
+    <value>Lưu danh sách chơi hiện tại trước khi thoát khỏi chương trình</value>
+  </data>
+  <data name="N_MPlayerDisableOSD" xml:space="preserve">
+    <value>Vô hiệu hoá MPlayer trên màn hình màn, ví dụ như, âm thanh</value>
+  </data>
+  <data name="N_MPlayerEnableFrameDrop" xml:space="preserve">
+    <value>Skip hiển thị một số khung hình để duy trì A / V đồng bộ trên hệ thống chậm</value>
+  </data>
+  <data name="P_Direct3dFailureWarning" xml:space="preserve">
+    <value>Quý vị có bất kỳ vấn đề để phát tệp video? Hãy thử bật sau tuøy choïn trong ứng dụng thiết lập-&gt; Player Setting {0}</value>
+  </data>
+  <data name="N_DBUpdateResult" xml:space="preserve">
+    <value>Cơ sở dữ liệu Cập Nhật xong</value>
+  </data>
+  <data name="P_DBUpdateResultDetails" xml:space="preserve">
+    <value>Cập Nhật cơ sở dữ liệu xong: {0} KTV hồ sơ đã là Cập Nhật {1} ca sĩ hồ sơ được Cập Nhật</value>
+  </data>
+  <data name="P_PlayerNotFound" xml:space="preserve">
+    <value>Không tìm thấy máy nghe nhạc với đường dẫn sau: {0}</value>
+  </data>
+  <data name="N_Seek" xml:space="preserve">
+    <value>Tìm kiếm</value>
+  </data>
+  <data name="N_HandwritingNotSupported" xml:space="preserve">
+    <value>Chức năng viết tay không được nạp, xem để giúp tập tin (readme.html) để tìm hiểu làm thế nào để kích hoạt chức năng viết tay.</value>
+  </data>
+  <data name="N_SelectAll" xml:space="preserve">
+    <value>Chọn tất cả</value>
+  </data>
+  <data name="N_CannotDeleteUnknownSinger" xml:space="preserve">
+    <value>Xin vui lòng không xóa ca sĩ chưa biết, nó được dành riêng.</value>
+  </data>
+  <data name="N_RemoveSearchOptions" xml:space="preserve">
+    <value>Hủy bỏ tùy chọn</value>
+  </data>
+  <data name="N_Letter1" xml:space="preserve">
+    <value>Một trong những từ</value>
+  </data>
+  <data name="N_Letter2" xml:space="preserve">
+    <value>Hai từ</value>
+  </data>
+  <data name="N_Letter3" xml:space="preserve">
+    <value>Ba từ</value>
+  </data>
+  <data name="N_Letter4" xml:space="preserve">
+    <value>Bốn từ</value>
+  </data>
+  <data name="N_Letter5" xml:space="preserve">
+    <value>Năm từ</value>
+  </data>
+  <data name="N_Letter6" xml:space="preserve">
+    <value>Sáu từ</value>
+  </data>
+  <data name="N_Letter7" xml:space="preserve">
+    <value>Bảy Words</value>
+  </data>
+  <data name="N_Letter8" xml:space="preserve">
+    <value>Tám từ</value>
+  </data>
+  <data name="N_LetterCount" xml:space="preserve">
+    <value>Số từ</value>
+  </data>
+  <data name="N_MainUIFontSize" xml:space="preserve">
+    <value>Chính người sử dụng giao diện kích thước phông chữ</value>
+  </data>
+  <data name="N_MainUITheme" xml:space="preserve">
+    <value>Chủ đề giao diện người dùng chính</value>
+  </data>
+  <data name="N_BackgroundImageOpacity" xml:space="preserve">
+    <value>Bối cảnh hình ảnh Opacity</value>
+  </data>
+  <data name="N_BackgroundImage" xml:space="preserve">
+    <value>Hình nền</value>
+  </data>
+  <data name="N_AddFiles" xml:space="preserve">
+    <value>Thêm tệp vào cơ sở dữ liệu</value>
+  </data>
+  <data name="N_AddNewLocalUser" xml:space="preserve">
+    <value>Thêm người dùng địa phương mới</value>
+  </data>
+  <data name="N_ClickHereToAddKTV" xml:space="preserve">
+    <value>Click vào đây để thêm KTV tệp</value>
+  </data>
+  <data name="N_ClickHereToAddMediaClip" xml:space="preserve">
+    <value>Click vào đây để thêm các tập tin Media Clip</value>
+  </data>
+  <data name="N_ConfigureUserInterface" xml:space="preserve">
+    <value>Cấu hình giao diện người dùng</value>
+  </data>
+  <data name="N_ConfigureUserInterfaceDetail" xml:space="preserve">
+    <value>Thay đổi sau khi cài đặt cấu hình giao diện người dùng. Bạn luôn có thể thiết lập Applicatino để thay đổi các thiết đặt sau.</value>
+  </data>
+  <data name="N_CreateOnlineAccount" xml:space="preserve">
+    <value>Tạo tài khoản trực tuyến</value>
+  </data>
+  <data name="N_LoginOnlineAccount" xml:space="preserve">
+    <value>Đăng nhập tài khoản trực tuyến</value>
+  </data>
+  <data name="N_NextStep" xml:space="preserve">
+    <value>Tiếp theo &gt;</value>
+  </data>
+  <data name="N_PreviousStep" xml:space="preserve">
+    <value>&lt; Trước</value>
+  </data>
+  <data name="N_RunSetupTool" xml:space="preserve">
+    <value>Chạy thiết lập công cụ</value>
+  </data>
+  <data name="N_RunSetupToolDetail" xml:space="preserve">
+    <value>Để kích hoạt tính năng tự động Cập Nhật và chức năng từ xa, các chương trình cần phải mở một số cổng mạng cho phép kết nối mạng. Để làm điều đó, một công cụ thiết lập được yêu cầu được thực hiện trước khi chương trình có thể hoạt động đầy đủ. Xin vui lòng bấm vào nút tiếp theo để tiếp tục với chạy công cụ thiết lập. Nếu bạn đang chạy Vista hoặc Windows 7, bạn có thể thấy một UAC cảnh báo, xin vui lòng cho phép setuptool.exe để chạy.</value>
+  </data>
+  <data name="N_UserInterface" xml:space="preserve">
+    <value>Giao diện người dùng</value>
+  </data>
+  <data name="N_StreamPlayHostNotSet" xml:space="preserve">
+    <value>Dòng chơi chủ nhà không được cấu hình.</value>
+  </data>
+  <data name="N_StreamPlayClientNotReady" xml:space="preserve">
+    <value>Kết nối đến máy chủ Stream chơi không sẵn sàng. Vui lòng kiểm tra kết nối trong ứng dụng thiết lập.</value>
+  </data>
+  <data name="N_SelectUserType" xml:space="preserve">
+    <value>Chọn loại người dùng</value>
+  </data>
+  <data name="N_UserNameCantBeEmpty" xml:space="preserve">
+    <value>Tên người dùng không thể rỗng.</value>
+  </data>
+  <data name="N_AddFileDetail" xml:space="preserve">
+    <value>Chúc mừng! Bạn đã hoàn tất cấu hình ứng dụng. Hãy nhớ rằng bạn luôn có thể thay đổi các thiết đặt cấu hình ứng dụng.
+Bây giờ bạn có thể bắt đầu thêm karaoke file hoặc tập tin phương tiện cho cơ sở dữ liệu, hãy bấm vào một trong hai nút để bắt đầu theo sau. Bạn sẽ được nhắc chọn một thư mục mà các cửa hàng các tập tin.</value>
+  </data>
+  <data name="N_ThemeBlueDefault" xml:space="preserve">
+    <value>Xanh mặc định</value>
+  </data>
+  <data name="N_ThemeBubbleCreme" xml:space="preserve">
+    <value>Bong bóng Creme</value>
+  </data>
+  <data name="N_ThemeBureauBlack" xml:space="preserve">
+    <value>Cục đen</value>
+  </data>
+  <data name="N_ThemeBureauBlue" xml:space="preserve">
+    <value>Cục Blue</value>
+  </data>
+  <data name="N_ThemeExpressionDark" xml:space="preserve">
+    <value>Biểu thức Dark</value>
+  </data>
+  <data name="N_ThemeRainierOrange" xml:space="preserve">
+    <value>Rainier Orange</value>
+  </data>
+  <data name="N_ThemeRainierPurple" xml:space="preserve">
+    <value>Rainier tím</value>
+  </data>
+  <data name="N_ThemeRainierRadialBlue" xml:space="preserve">
+    <value>Rainier xuyên tâm Blue</value>
+  </data>
+  <data name="N_ThemeShinyBlue" xml:space="preserve">
+    <value>Shiny Blue</value>
+  </data>
+  <data name="N_ThemeShinyDarkGreen" xml:space="preserve">
+    <value>Màu xanh lá cây sáng bóng tối</value>
+  </data>
+  <data name="N_ThemeShinyDarkPurple" xml:space="preserve">
+    <value>Sáng bóng tối tím</value>
+  </data>
+  <data name="N_ThemeShinyDarkTeal" xml:space="preserve">
+    <value>Sáng bóng tối Teal </value>
+  </data>
+  <data name="N_ThemeShinyRed" xml:space="preserve">
+    <value>ShinyRed</value>
+  </data>
+  <data name="N_ThemeTwilightBlue" xml:space="preserve">
+    <value>Chạng vạng Blue</value>
+  </data>
+  <data name="N_ThemeUXMusingsBubblyBlue" xml:space="preserve">
+    <value>UXMusings Bubbly Blue</value>
+  </data>
+  <data name="N_ThemeUXMusingsRoughGreen" xml:space="preserve">
+    <value>UXMusings Rough Green</value>
+  </data>
+  <data name="N_ThemeUXMusingsRoughRed" xml:space="preserve">
+    <value>UXMusings Rough đỏ</value>
+  </data>
+  <data name="N_ThemeWhistlerBlue" xml:space="preserve">
+    <value>Whistler Blue</value>
+  </data>
+  <data name="N_HowToChangePhoto" xml:space="preserve">
+    <value>Làm thế nào để thay đổi hình ảnh?</value>
+  </data>
+  <data name="N_HowToChangePhotoDetail" xml:space="preserve">
+    <value>Sự thay đổi của ca sĩ ảnh dễ dàng.
+Sao chép các hình ảnh bạn mong muốn trong thư mục "hình ảnh", hãy chắc chắn rằng tên tập tin phù hợp với các ca sĩ tên, và bạn đã làm xong! 
+Chương trình chỉ hỗ trợ jpg, png và bmp tập tin hình ảnh.</value>
+  </data>
+  <data name="N_InitializingApplication" xml:space="preserve">
+    <value>Khởi tạo ứng dụng... Hãy chờ.</value>
+  </data>
+  <data name="N_AutoStartOnMachineBoot" xml:space="preserve">
+    <value>Tự động chạy chương trình khi máy bắt đầu.</value>
+  </data>
+  <data name="N_MainUIMonitor" xml:space="preserve">
+    <value>Màn hình cho chính giao diện người dùng</value>
+  </data>
+  <data name="N_Feedback" xml:space="preserve">
+    <value>Thông tin phản hồi</value>
+  </data>
+  <data name="N_Send" xml:space="preserve">
+    <value>Gửi</value>
+  </data>
+  <data name="N_NotMaximizeMainUI" xml:space="preserve">
+    <value>Không phải tối đa hóa chính giao diện người dùng tự động</value>
+  </data>
+  <data name="N_PrimaryDisplay4MainUI" xml:space="preserve">
+    <value>Tối đa hóa chính UI trong màn hình chính</value>
+  </data>
+  <data name="N_SecondaryDisplay4MainUI" xml:space="preserve">
+    <value>Tối đa hóa chính UI trong màn hình phụ</value>
+  </data>
+  <data name="N_AdjustVolumeEllipses" xml:space="preserve">
+    <value>Điều chỉnh âm lượng...</value>
+  </data>
+  <data name="N_NumberOfKTVSelected" xml:space="preserve">
+    <value>Số KTV đã chọn: </value>
+  </data>
+  <data name="N_HidePlayList" xml:space="preserve">
+    <value>Ẩn danh sách chơi</value>
+  </data>
+  <data name="N_ShowPlayList" xml:space="preserve">
+    <value>Hiển thị danh sách chơi</value>
+  </data>
+  <data name="N_MoveInvalidKTVFile" xml:space="preserve">
+    <value>Di chuyển tệp KTV không hợp lệ</value>
+  </data>
+  <data name="N_MoveInvalidKTVFileToFolder" xml:space="preserve">
+    <value>Di chuyển không hợp lệ KTV tệp vào cặp: </value>
+  </data>
+  <data name="N_MoveInvalidKTVFileToolTip" xml:space="preserve">
+    <value>Di chuyển không hợp lệ KTV tệp vào thư mục khác, ví dụ, di chuyển tập tin được mã hóa truyền thông không thể chơi</value>
+  </data>
+  <data name="E_FolderCannotBeEmpty" xml:space="preserve">
+    <value>Cặp không thể để trống. Hãy chỉ ra thư mục tiêu tập tin sẽ được chuyển tới.</value>
+  </data>
+  <data name="P_MoveInvalidKTVCancelled" xml:space="preserve">
+    <value>Hành động để di chuyển không hợp lệ KTV tệp đã bị hủy bỏ.
+{0} KTV hồ sơ đã được xoá khỏi cơ sở dữ liệu {1} KTV tập tin đã được chuyển tới thư mục đích</value>
+  </data>
+  <data name="P_MoveInvalidKTVFailed" xml:space="preserve">
+    <value>Hành động để di chuyển tệp KTV không hợp lệ đã không thành công, thông báo lỗi: {0}</value>
+  </data>
+  <data name="P_MoveInvalidKTVFinished" xml:space="preserve">
+    <value>Hành động để di chuyển các tệp KTV không hợp lệ đã được hoàn tất.
+{0} KTV hồ sơ đã được xoá khỏi cơ sở dữ liệu {1} KTV tập tin đã được chuyển tới thư mục đích</value>
+  </data>
+  <data name="N_KeepPathWhenMoveFile" xml:space="preserve">
+    <value>Giữ cấu trúc đường dẫn tập tin khi di chuyển tệp</value>
+  </data>
+  <data name="N_Copy" xml:space="preserve">
+    <value>Bản sao</value>
+  </data>
+  <data name="N_MoveInvalidMediaFileToFolder" xml:space="preserve">
+    <value>Di chuyển không hợp lệ KTV tệp vào cặp: </value>
+  </data>
+  <data name="P_FoundInvalidKTV" xml:space="preserve">
+    <value>Tìm thấy KTV không hợp lệ: {0}</value>
+  </data>
+  <data name="P_MoveInvalidKTV" xml:space="preserve">
+    <value>Di chuyển KTV không hợp lệ: {0}</value>
+  </data>
+  <data name="N_KeyboardLayoutABCD" xml:space="preserve">
+    <value>ABCD</value>
+  </data>
+  <data name="N_KeyboardLayoutQWER" xml:space="preserve">
+    <value>QWER</value>
+  </data>
+  <data name="N_FileNotExistItemFound" xml:space="preserve">
+    <value>Có tồn tại KTV mục tập tin của nó không thể được vị trí. 
+Hãy cố gắng chạy "công cụ-&gt; loại bỏ khoản mục với thiếu File" đầu tiên, và sau đó thử xóa bỏ khoản mục trùng lặp.</value>
+  </data>
+  <data name="N_SearchForRecordWithMissingFile" xml:space="preserve">
+    <value>Tìm kiếm hồ sơ với tệp bị thiếu...</value>
+  </data>
+  <data name="P_SearchFileInFolder" xml:space="preserve">
+    <value>Tìm kiếm các tập tin trong thư mục: {0}</value>
+  </data>
+  <data name="N_SwitchOrgAccAudioSetting" xml:space="preserve">
+    <value>Chuyển đổi bản gốc &amp; đi kèm với thiết đặt âm thanh</value>
+  </data>
+  <data name="N_AudioCompressor" xml:space="preserve">
+    <value>Nén âm thanh</value>
+  </data>
+  <data name="N_AudioDevice" xml:space="preserve">
+    <value>Thiết bị đầu vào âm thanh</value>
+  </data>
+  <data name="N_ForceToSaveVideoIn320X240" xml:space="preserve">
+    <value>Lực lượng để lưu video với kích thước 320 x 240</value>
+  </data>
+  <data name="N_RecordingSetting" xml:space="preserve">
+    <value>Ghi âm</value>
+  </data>
+  <data name="N_VideoCompressor" xml:space="preserve">
+    <value>Nén video</value>
+  </data>
+  <data name="N_VideoDevice" xml:space="preserve">
+    <value>Thiết bị đầu vào video</value>
+  </data>
+  <data name="N_VideoPath" xml:space="preserve">
+    <value>Tệp video</value>
+  </data>
+  <data name="N_CaptureFailed" xml:space="preserve">
+    <value>Thất bại khi bắt đầu quay. Hãy chọn một thiết bị video và/hoặc âm thanh trong ứng dụng thiết lập.</value>
+  </data>
+  <data name="N_VideoMixNotSupported" xml:space="preserve">
+    <value>Chức năng để trộn ghi video với âm thanh đi kèm không được hỗ trợ được nêu ra, vui lòng chờ cho phiên bản kế tiếp. Xin lỗi...</value>
+  </data>
+  <data name="P_AudioCompressorNotSupported" xml:space="preserve">
+    <value>Nén âm thanh không được hỗ trợ. Hãy thay đổi thiết đặt thu âm.
+
+Thông báo lỗi: {0}</value>
+  </data>
+  <data name="P_AudioDeviceNotSupported" xml:space="preserve">
+    <value>Thiết bị âm thanh không được hỗ trợ. Hãy thay đổi thiết đặt thu âm.
+
+Thông báo lỗi: {0}</value>
+  </data>
+  <data name="P_VideoCompressorNotSupported" xml:space="preserve">
+    <value>Nén video không được hỗ trợ. Hãy thay đổi thiết đặt thu âm.
+
+Thông báo lỗi: {0}</value>
+  </data>
+  <data name="P_VideoDeviceNotSupported" xml:space="preserve">
+    <value>Thiết bị video không được hỗ trợ. Hãy thay đổi thiết đặt thu âm.
+
+Thông báo lỗi: {0}</value>
+  </data>
+  <data name="N_RecordingDeviceInUse" xml:space="preserve">
+    <value>Không thể bắt đầu ghi âm, ghi âm thiết ứng dụng khác.</value>
+  </data>
+  <data name="P_VideoAudioFailedToStart" xml:space="preserve">
+    <value>Thiết bị ghi âm không thể khởi động. Hãy thay đổi thiết đặt thu âm.
+
+Thông báo lỗi: {0}</value>
+  </data>
+  <data name="P_PathTooLongError" xml:space="preserve">
+    <value>Đường dẫn cơ sở dữ liệu là quá dài. Chiều dài tối đa là 260 ký tự. Hãy di chuyển chương trình vào vị trí khác và thử lại.
+
+Đường dẫn cơ sở dữ liệu hiện tại: {0}</value>
+  </data>
+  <data name="P_DownloadDatabaseFailed" xml:space="preserve">
+    <value>Không tải về cơ sở dữ liệu từ máy chủ '{0}'. Hãy kiểm tra thiết đặt không khí từ xa và khởi động lại chương trình.</value>
+  </data>
+  <data name="N_AddSingerToSelectedKTVs" xml:space="preserve">
+    <value>Thêm ca sĩ đã chọn KTVs...</value>
+  </data>
+  <data name="N_SelectSinger" xml:space="preserve">
+    <value>Chọn ca sĩ</value>
+  </data>
+  <data name="N_ConfirmToDeleteSelectedItemsWithFile" xml:space="preserve">
+    <value>Bạn có chắc chắn xoá các khoản mục đã chọn và các tập tin?
+
+!!! Không thể khôi phục tập tin đã xóa!!!</value>
+  </data>
+  <data name="N_DeleteSelectedItemsWithFile" xml:space="preserve">
+    <value>Xoá bỏ chọn khoản mục và tập tin</value>
+  </data>
+  <data name="P_DuplicateKTVFoundResult" xml:space="preserve">
+    <value>{0} ktv có tính trùng, tổng số các tập tin: {1}</value>
+  </data>
+  <data name="N_LRC" xml:space="preserve">
+    <value>Lời bài hát</value>
+  </data>
+  <data name="N_NoMatchLRCFound" xml:space="preserve">
+    <value>Không có hồ sơ có thể được tìm thấy với được đưa ra lời</value>
+  </data>
+  <data name="N_NoMoreMatchLRCFound" xml:space="preserve">
+    <value>Không có hồ sơ bộ có thể được tìm thấy với được đưa ra lời</value>
+  </data>
+  <data name="N_SearchLRC" xml:space="preserve">
+    <value>Tìm kiếm Lyrics</value>
+  </data>
+  <data name="P_FailedToCallLRCService" xml:space="preserve">
+    <value>Thất bại khi gọi Lyrics dịch vụ, thông báo lỗi: {0}</value>
+  </data>
+  <data name="P_FailedToInitLRCService" xml:space="preserve">
+    <value>Thất bại khi khởi tạo lời dịch vụ, thông báo lỗi: {0}</value>
+  </data>
+  <data name="N_ShowAllSongOfTheSinger" xml:space="preserve">
+    <value>Hiển thị tất cả các bài hát của ca sĩ</value>
+  </data>
+  <data name="N_BuildingKTVIndex" xml:space="preserve">
+    <value>Chỉ mục tìm kiếm của tòa nhà KTV...</value>
+  </data>
+  <data name="N_BuildingSingerIndex" xml:space="preserve">
+    <value>Chỉ mục tìm kiếm của tòa nhà ca sĩ...</value>
+  </data>
+  <data name="N_LRCFont" xml:space="preserve">
+    <value>Lời Font</value>
+  </data>
+  <data name="N_LRCFontColor" xml:space="preserve">
+    <value>Lời Font màu</value>
+  </data>
+  <data name="N_LRCFontSize" xml:space="preserve">
+    <value>Lời Font Size</value>
+  </data>
+  <data name="N_LRCViewSetting" xml:space="preserve">
+    <value>Thiết đặt xem lời</value>
+  </data>
+  <data name="N_MPlayerSetting" xml:space="preserve">
+    <value>Cài đặt MPlayer</value>
+  </data>
+  <data name="N_PlayerView" xml:space="preserve">
+    <value>Cầu thủ View</value>
+  </data>
+  <data name="N_IndexMismatchWarning" xml:space="preserve">
+    <value>Chỉ mục tìm kiếm không phù hợp với cơ sở dữ liệu, các chỉ số cần phải được xây dựng lại.</value>
+  </data>
+  <data name="N_ReplaceStringInKTVName" xml:space="preserve">
+    <value>Thay thế dây trong KTV tên</value>
+  </data>
+  <data name="P_EntriesUpdatedWithNewStringInPath" xml:space="preserve">
+    <value>{0} mới Cập Nhật với chuỗi mới trong đường dẫn:</value>
+  </data>
+  <data name="P_KTVNameUpdatedWithNewString" xml:space="preserve">
+    <value>{0} KTV tên được Cập Nhật với chuỗi mới.</value>
+  </data>
+  <data name="P_SmartRemoteServiceFailedToInit" xml:space="preserve">
+    <value>Dịch vụ từ xa thông minh không thể khởi tạo với sau error: {0}</value>
+  </data>
+  <data name="N_CompressDatabase" xml:space="preserve">
+    <value>Nén cơ sở dữ liệu</value>
+  </data>
+  <data name="N_ReplaceStringInSingerName" xml:space="preserve">
+    <value>Thay thế dây trong ca sĩ tên</value>
+  </data>
+  <data name="P_FailedToCompactDatabase" xml:space="preserve">
+    <value>Thất bại trong việc nén database, error: {0}</value>
+  </data>
+  <data name="N_KTVTypeAlreadyExist" xml:space="preserve">
+    <value>Có đã có một loại KTV có cùng tên.</value>
+  </data>
+  <data name="N_KTVTypeIsEmpty" xml:space="preserve">
+    <value>KTV loại tên không thể rỗng.</value>
+  </data>
+  <data name="N_KTVTypeTooLong" xml:space="preserve">
+    <value>Cho KTV loại tên là quá dài. Không thể dài hơn 32 ký tự.</value>
+  </data>
+  <data name="N_ShowSearchOptionText" xml:space="preserve">
+    <value>Hiển thị văn bản chi tiết của mỗi tùy chọn tìm kiếm</value>
+  </data>
+  <data name="N_SetSingerToSelectedKTVs" xml:space="preserve">
+    <value>Thiết lập ca sĩ để được chọn KTVs...</value>
+  </data>
+  <data name="N_SetLanguageToSelectedKTVs" xml:space="preserve">
+    <value>Thiết lập ngôn ngữ đã chọn KTVs</value>
+  </data>
+  <data name="N_SetTypeToSelectedKTVs" xml:space="preserve">
+    <value>Thiết lập kiểu để lựa chọn KTVs</value>
+  </data>
+  <data name="N_MPlayerAutoNormVolume" xml:space="preserve">
+    <value>Khối lượng bình thường hoá theo mặc định</value>
+  </data>
+  <data name="N_MPlayerUseSelectedAudioDevice" xml:space="preserve">
+    <value>Sử dụng thiết bị ra âm thanh đã chỉ rõ</value>
+  </data>
+  <data name="N_MPlayerUseSoftVolume" xml:space="preserve">
+    <value>Sử dụng phần mềm điều khiển âm lượng</value>
+  </data>
+  <data name="N_MPlayerUseSoftVolumeToolTip" xml:space="preserve">
+    <value>Đặt mức tối đa khuếch đại trong phần trăm. Giá trị là 200 sẽ cho phép bạn điều chỉnh âm lượng lên đến tối đa là tăng gấp đôi mức độ hiện tại. </value>
+  </data>
+  <data name="N_ScanAudioDevices" xml:space="preserve">
+    <value>Quét thiết bị âm thanh</value>
+  </data>
+  <data name="N_ShowSearchHistory" xml:space="preserve">
+    <value>Hiển thị lịch sử tìm kiếm dưới hộp văn bản tìm kiếm.</value>
+  </data>
+  <data name="N_RunProgramAsAdmin4AutoStart" xml:space="preserve">
+    <value>Không thể thiết lập chương trình để tự động bắt đầu. Bạn cần phải chạy chương trình như quản trị viên để cho phép các chương trình để thực hiện thay đổi đó. Hãy thử kích chuột phải vào okeoke.net.exe, và chọn Run As Administrator.</value>
+  </data>
+  <data name="N_FailedToFindAudioDevices" xml:space="preserve">
+    <value>Không tìm thấy bất kỳ thiết bị ra âm thanh.</value>
+  </data>
+  <data name="P_FoundAudioDevices" xml:space="preserve">
+    <value>Thành công tìm thấy {0} thiết bị ra âm thanh.</value>
+  </data>
+  <data name="N_ClearAll" xml:space="preserve">
+    <value>Xóa tất cả</value>
+  </data>
+  <data name="N_AdminPassword" xml:space="preserve">
+    <value>Mật khẩu quản trị viên</value>
+  </data>
+  <data name="N_ChangeAdminPassword" xml:space="preserve">
+    <value>Thay đổi mật khẩu</value>
+  </data>
+  <data name="N_EnableAdminPassword" xml:space="preserve">
+    <value>Cho phép mật khẩu quản trị viên</value>
+  </data>
+  <data name="N_EnableAdminPasswordDetail" xml:space="preserve">
+    <value>Cho phép Mật khẩu quản trị viên cho phép bạn bảo vệ các thiết đặt ứng dụng và cơ sở dữ liệu của bạn từ bất ngờ thay đổi từ người dùng</value>
+  </data>
+  <data name="N_NewPasswordAgain" xml:space="preserve">
+    <value>Xác nhận mật khẩu mới</value>
+  </data>
+  <data name="N_OldPassword" xml:space="preserve">
+    <value>Mật khẩu cũ</value>
+  </data>
+  <data name="N_PasswordNotCorrect" xml:space="preserve">
+    <value> Mật khẩu bạn đưa vào là không đúng!</value>
+  </data>
+  <data name="N_PasswordsDoNotMatch" xml:space="preserve">
+    <value>Hai mật khẩu bạn nhập không khớp.</value>
+  </data>
+  <data name="N_VerifyAdminPassword" xml:space="preserve">
+    <value> Kiểm chứng mật khẩu quản trị viên</value>
+  </data>
+  <data name="N_KTVTag" xml:space="preserve">
+    <value>KTV Tag</value>
+  </data>
+  <data name="N_MediaClipTag" xml:space="preserve">
+    <value>Media Clip Tag</value>
+  </data>
+  <data name="N_SingerTag" xml:space="preserve">
+    <value>Ca sĩ Tag</value>
+  </data>
+  <data name="N_AutoUpgrade" xml:space="preserve">
+    <value>Tự động nâng cấp</value>
+  </data>
+  <data name="N_MediaPlayerVersionWarning" xml:space="preserve">
+    <value>Các phiên bản của Windows Media Player đang chạy trong máy tính của bạn cũ hơn phiên bản 10. Điều này phiên bản cũ không hỗ trợ phát lại các tập tin midi và các tập tin được sử dụng cho các hiệu ứng âm thanh, như tiếng vỗ tay. Bạn có thể nâng cấp Windows Media Player miễn phí tại trang web của Microsoft.</value>
+  </data>
+  <data name="N_LoginFacebookAccount" xml:space="preserve">
+    <value>Đăng nhập với tài khoản Facebook</value>
+  </data>
+  <data name="N_NotEnoughDiskSpace" xml:space="preserve">
+    <value>Không còn đủ không gian đĩa. Hãy tăng khoảng trống đĩa và thử lại.</value>
+  </data>
+  <data name="N_MPlayerVideoSetting" xml:space="preserve">
+    <value>Video</value>
+  </data>
+  <data name="N_UseMPlayer2" xml:space="preserve">
+    <value>Sử dụng MPlayer2 như máy nghe nhạc</value>
+  </data>
+  <data name="N_MPlayerPerformanceSetting" xml:space="preserve">
+    <value>Hiệu suất</value>
+  </data>
+  <data name="N_DuplicatedKTVListSaved" xml:space="preserve">
+    <value>Danh sách hiện tại của nhân đôi KTV được lưu thành công.</value>
+  </data>
+  <data name="N_RemoveDuplicatedKTVByLoadFromSaved" xml:space="preserve">
+    <value>Tải trước đó lưu danh sách...</value>
+  </data>
+  <data name="N_RemoveDuplicatedKTVByLoadFromSavedToolTip" xml:space="preserve">
+    <value>Tải trước đó đã lưu danh sách, và tiếp tục cấu hình những gì nhân đôi KTV tệp bị xóa bỏ.</value>
+  </data>
+  <data name="N_RemoveDuplicatedKTVByRescanDB" xml:space="preserve">
+    <value>Rescan cơ sở dữ liệu...</value>
+  </data>
+  <data name="P_FailedToLoadSaveDuplicates" xml:space="preserve">
+    <value>Không nạp được lưu nhân đôi KTV mục. Lỗi message: {0}</value>
+  </data>
+  <data name="P_FailedToSaveDuplicates" xml:space="preserve">
+    <value>Không lưu KTV mục trùng lặp. Lỗi message: {0}</value>
+  </data>
+  <data name="N_FailedToGetMediaFormat" xml:space="preserve">
+    <value>Thất bại trong việc nhận được định dạng phương tiện truyền thông, các tập tin có thể không được chơi một cách chính xác:</value>
+  </data>
+  <data name="N_ScanningFontPleaseWait" xml:space="preserve">
+    <value>MPlayer đang quét font hệ thống, vui lòng chờ...</value>
+  </data>
+  <data name="N_RebuildSearchIndex" xml:space="preserve">
+    <value>Xây dựng lại các chỉ mục tìm kiếm</value>
+  </data>
+  <data name="N_FailedToLoginFacebook" xml:space="preserve">
+    <value>Không thể đăng nhập tài khoản Facebook của bạn.</value>
+  </data>
+  <data name="N_PostSongMessageInFacebookSucceeded" xml:space="preserve">
+    <value>Bài hát được ghi nhận của bạn bây giờ được chia sẻ với bạn bè của bạn trong Facebook.</value>
+  </data>
+  <data name="N_ShareUploadedSongInFacebook" xml:space="preserve">
+    <value>Chia sẻ bài hát được tải lên trong Facebook</value>
+  </data>
+  <data name="P_FacebookSongMessage" xml:space="preserve">
+    <value>Kiểm tra bài hát mới của tôi ghi lại trong OkeOke.net: {0} ({1})</value>
+  </data>
+  <data name="P_FailedToPostMessageInFacebook" xml:space="preserve">
+    <value>Thất bại trong việc gửi tin nhắn trong Facebook, lỗi message: {0}</value>
+  </data>
+  <data name="N_AutoPostFacebookAfterSongUploaded" xml:space="preserve">
+    <value>Tự động gửi tin nhắn trên Facebook sau khi một bài hát được ghi nhận tải lên.</value>
+  </data>
+  <data name="N_FacebookMessagePosted" xml:space="preserve">
+    <value>Facebook thông báo gửi</value>
+  </data>
+  <data name="P_UploadedSongRemoved" xml:space="preserve">
+    <value>{0} đã tải lên bài hát gỡ bỏ.</value>
+  </data>
+  <data name="N_SearchOption" xml:space="preserve">
+    <value>Tùy chọn tìm kiếm</value>
+  </data>
+  <data name="N_NewPassword" xml:space="preserve">
+    <value>Mật khẩu mới</value>
+  </data>
+  <data name="P_AutoPostFacebookAfterSongUploadedWarning" xml:space="preserve">
+    <value>{0}, cảm ơn bạn đã sử dụng OkeOke.net Karaoke!
+
+Xin vui lòng được nhận thấy rằng, sau khi một bài hát được ghi nhận tải lên, chương trình sẽ gửi một thông báo với các liên kết của bài hát được tải lên trên Facebook tự động. Nếu bạn không muốn tính năng này, bạn có thể tắt nó đi trong ứng dụng thiết lập.</value>
+  </data>
+  <data name="N_FacebookAccountNotEditable" xml:space="preserve">
+    <value>Đô thị này có các tài khoản được chọn một tài khoản Facebook, bạn không thể chỉnh sửa tài khoản này trong chương trình này.</value>
+  </data>
+  <data name="P_NewFacebookAccountWelcome" xml:space="preserve">
+    <value>{0}, cảm ơn bạn đã sử dụng OkeOke.net Karaoke. Bây giờ bạn có thể ghi lại, và tải lên bài hát riêng của bạn thông qua okeoke.net và chia sẻ với bạn bè Facebook của bạn.</value>
+  </data>
+  <data name="N_DBCorrupted" xml:space="preserve">
+    <value>Các tập tin cơ sở dữ liệu có thể bị hỏng. Bạn có thể tìm thấy một bản sao lưu cơ sở dữ liệu (MyOkeDB.sdf) trong thư mục sao lưu. Hãy cố gắng khôi phục lại các tập tin cơ sở dữ liệu và khởi động lại chương trình.
+
+Chương trình thoát.</value>
+  </data>
+  <data name="N_Welcome" xml:space="preserve">
+    <value>Chào mừng</value>
+  </data>
+  <data name="P_FailedToLoginFacebook" xml:space="preserve">
+    <value>Không thể đăng nhập Facebook, xin vui lòng thử lại sau.
+Lỗi message: {0}</value>
+  </data>
+  <data name="N_ClickOpenPopupMenu" xml:space="preserve">
+    <value>Bấm để mở trình đơn popup.</value>
+  </data>
+  <data name="N_RestartWarning" xml:space="preserve">
+    <value>Chương trình cần phải được khởi động lại bây giờ để áp dụng thay đổi. Nút bấm OK để khởi động lại chương trình.</value>
+  </data>
+  <data name="N_TurnMuteOff" xml:space="preserve">
+    <value>Bật tiếng</value>
+  </data>
+  <data name="N_TurnMuteOn" xml:space="preserve">
+    <value>Taét aâm</value>
+  </data>
+  <data name="N_ChildWindowScale" xml:space="preserve">
+    <value>Tỷ lệ lúp con cửa sổ</value>
+  </data>
+  <data name="N_ControlButtonSize" xml:space="preserve">
+    <value>Điều khiển nút kích thước</value>
+  </data>
+  <data name="N_PlayListButtonSize" xml:space="preserve">
+    <value>Chơi danh sách nút kích thước</value>
+  </data>
+  <data name="N_RestartQuestion" xml:space="preserve">
+    <value>Chương trình cần phải được khởi động lại bây giờ để áp dụng thay đổi. Bạn có muốn khởi động lại chương trình bây giờ?</value>
+  </data>
+  <data name="N_ShowDetailAudioTracks" xml:space="preserve">
+    <value>Hiển thị chi tiết bài nhạc âm thanh trình đơn trên đầu trang của nút chuyển đổi âm thanh</value>
+  </data>
+  <data name="N_GroupKTVBySingerInWebPage" xml:space="preserve">
+    <value>Nhóm KTV của nữ ca sĩ</value>
+  </data>
+  <data name="N_EnablePostingPlayerMessage" xml:space="preserve">
+    <value>Kích hoạt tính năng gửi bài người dùng nhập vào tin nhắn trong máy nghe nhạc</value>
+  </data>
+  <data name="N_EnableSingleClickToAddItem" xml:space="preserve">
+    <value>Cho phép thêm khoản mục đến chơi danh sách bằng nhấp chuột duy nhất.</value>
+  </data>
+  <data name="N_MaxCols" xml:space="preserve">
+    <value>Max cột</value>
+  </data>
+  <data name="N_MaxRows" xml:space="preserve">
+    <value>Max hàng</value>
+  </data>
+  <data name="N_MinHeight" xml:space="preserve">
+    <value>Chiều cao min</value>
+  </data>
+  <data name="N_MinWidth" xml:space="preserve">
+    <value>Chiều rộng min</value>
+  </data>
+  <data name="N_SingerImage" xml:space="preserve">
+    <value>Hình ảnh ca sĩ</value>
+  </data>
+  <data name="N_SingerList" xml:space="preserve">
+    <value>Danh sách ca sĩ</value>
+  </data>
+  <data name="N_EnableTouchscreenKeyboard" xml:space="preserve">
+    <value>Kích hoạt tính năng màn hình cảm ứng kiểu bàn phím</value>
+  </data>
+  <data name="N_PostMessageInPlayer" xml:space="preserve">
+    <value>Bài báo trong máy nghe nhạc:</value>
+  </data>
+  <data name="N_TouchscreenHandwritingWidth" xml:space="preserve">
+    <value>Chiều rộng bảng chữ viết tay</value>
+  </data>
+  <data name="N_TouchscreenKeyboardHeight" xml:space="preserve">
+    <value>Chiều cao bàn phím</value>
+  </data>
+  <data name="N_ClearKTVHitCount" xml:space="preserve">
+    <value>Rõ ràng KTV Hit Count</value>
+  </data>
+  <data name="N_Help" xml:space="preserve">
+    <value>Trợ giúp</value>
+  </data>
+  <data name="N_EnableDebug" xml:space="preserve">
+    <value>Cho phép chế độ gỡ lỗi cho chương trình đăng nhập thêm thông tin.</value>
+  </data>
+  <data name="N_ShowControlButtonText" xml:space="preserve">
+    <value>Hiển thị tên của nút điều khiển trong thanh công cụ dưới cùng.</value>
+  </data>
+  <data name="N_ShowHelpButton" xml:space="preserve">
+    <value>Hiển thị trợ giúp nút trên thanh công cụ hàng đầu.</value>
+  </data>
+  <data name="N_DeleteDatabaseRecord" xml:space="preserve">
+    <value>Xoá bản ghi cơ sở dữ liệu</value>
+  </data>
+  <data name="N_DeleteDatabaseRecordAndFile" xml:space="preserve">
+    <value>Xóa bỏ cơ sở dữ liệu hồ sơ và tập tin</value>
+  </data>
+  <data name="N_EnableDeleteMediaFile" xml:space="preserve">
+    <value>Cho phép xóa các tệp đa phương tiện.</value>
+  </data>
+  <data name="N_DeleteMediaFileWarning" xml:space="preserve">
+    <value>Các tệp đã chọn sẽ bị xóa vĩnh viễn! Bạn có chắc bạn muốn xóa bỏ tệp không?</value>
+  </data>
+  <data name="P_DeleteDatabaseRecordAndFileFailed" xml:space="preserve">
+    <value>Cố gắng để xóa bản ghi cơ sở dữ liệu và tập tin không thành công với error: {0}</value>
+  </data>
+  <data name="P_DeleteDatabaseRecordAndFileFinished" xml:space="preserve">
+    <value>{0} cơ sở dữ liệu record(s) bị xóa bỏ.
+{1} truyền tệp bị xóa bỏ.</value>
+  </data>
+  <data name="P_DeleteDatabaseRecordFailed" xml:space="preserve">
+    <value>Cố gắng để xóa bỏ cơ sở dữ liệu hồ sơ không thành công với error: {0}</value>
+  </data>
+  <data name="P_DeleteDatabaseRecordFinished" xml:space="preserve">
+    <value>{0} cơ sở dữ liệu record(s) bị xóa bỏ.</value>
+  </data>
+  <data name="P_FailedToDeleteFileCount" xml:space="preserve">
+    <value>{0} media file (s) không thể bị xóa bỏ.</value>
+  </data>
+  <data name="N_ButtonTitleAccompaniment" xml:space="preserve">
+    <value>Đi kèm</value>
+  </data>
+  <data name="N_ButtonTitleMessage" xml:space="preserve">
+    <value>Tin nhắn</value>
+  </data>
+  <data name="N_ButtonTitleOriginal" xml:space="preserve">
+    <value>Ban đầu</value>
+  </data>
+  <data name="N_ButtonTitlePause" xml:space="preserve">
+    <value>Tạm dừng</value>
+  </data>
+  <data name="N_ButtonTitlePlay" xml:space="preserve">
+    <value>Chơi</value>
+  </data>
+  <data name="N_ButtonTitlePlayList" xml:space="preserve">
+    <value>Danh sách</value>
+  </data>
+  <data name="N_ButtonTitleRecord" xml:space="preserve">
+    <value>Kỷ lục</value>
+  </data>
+  <data name="N_ButtonTitleReplay" xml:space="preserve">
+    <value>Phát lại</value>
+  </data>
+  <data name="N_ButtonTitleSinger" xml:space="preserve">
+    <value>Ca sĩ</value>
+  </data>
+  <data name="N_ButtonTitleSkip" xml:space="preserve">
+    <value>Bỏ qua</value>
+  </data>
+  <data name="N_ButtonTitleSong" xml:space="preserve">
+    <value>Bài hát</value>
+  </data>
+  <data name="N_ButtonTitleSoundEffect" xml:space="preserve">
+    <value>Có hiệu lực</value>
+  </data>
+  <data name="N_ButtonTitleSoundVolume" xml:space="preserve">
+    <value>Âm thanh</value>
+  </data>
+  <data name="N_FontSize" xml:space="preserve">
+    <value>Cỡ phông:</value>
+  </data>
+  <data name="N_First" xml:space="preserve">
+    <value>Đầu tiên</value>
+  </data>
+  <data name="N_AutoAdjustListColumnWidth" xml:space="preserve">
+    <value>Cho phép chương trình tự động điều chỉnh độ rộng cột danh sách.</value>
+  </data>
+  <data name="N_BottomSliderHeight" xml:space="preserve">
+    <value>Chiều cao trượt dưới cùng</value>
+  </data>
+  <data name="N_Video" xml:space="preserve">
+    <value>Video</value>
+  </data>
+  <data name="N_ReplaceSingerEllipsis" xml:space="preserve">
+    <value>Thay thế với ca sĩ...</value>
+  </data>
+  <data name="P_TooManyDuplicatesWarning" xml:space="preserve">
+    <value>Tổng số {0} bài hát được tìm thấy với nhân đôi tên. Vì lý do hiệu suất, đầu tiên 1000 tập tin được liệt kê. Bạn có thể rescan cơ sở dữ liệu để xóa bài trùng lặp khác sau khi chế biến những bài hát 1000.</value>
+  </data>
+  <data name="N_MPlayerAutoHideMouse" xml:space="preserve">
+    <value>Tự động ẩn con trỏ chuột trong máy nghe nhạc.</value>
+  </data>
+  <data name="N_MPlayerAutoAdjustVideoAdapter" xml:space="preserve">
+    <value>Cho phép MPlayer chọn tự động bộ điều hợp video (hữu ích nếu cầu thủ đi đen trong màn hình thứ hai).</value>
+  </data>
+  <data name="N_GoBack" xml:space="preserve">
+    <value>Cuối cùng tìm kiếm</value>
+  </data>
+  <data name="N_GoNext" xml:space="preserve">
+    <value>Tìm kiếm tiếp theo</value>
+  </data>
+  <data name="N_AutoSaveCurrentPlayList" xml:space="preserve">
+    <value>Tự động lưu danh sách chơi hiện tại sau khi danh sách được thay đổi.</value>
+  </data>
+  <data name="N_FailedToAccessDBFile" xml:space="preserve">
+    <value>Chương trình không thể truy cập vào cơ sở dữ liệu tập tin: {0} xin vui lòng đảm bảo rằng có là có quá trình khác đang dùng tệp này, hoặc cố gắng để chạy chương trình như quản trị viên.</value>
+  </data>
+  <data name="N_HideSingerKTVButtons" xml:space="preserve">
+    <value>Ẩn các ca sĩ và KTV nút tìm kiếm trong thanh kiểm soát dưới cùng.</value>
+  </data>
+  <data name="N_BuildDatabaseCache" xml:space="preserve">
+    <value>Xây dựng cơ sở dữ liệu bộ nhớ cache...</value>
+  </data>
+  <data name="N_EnableSmartRemoteServer" xml:space="preserve">
+    <value>Cho phép máy chủ từ xa thông minh</value>
+  </data>
+  <data name="N_SmartRemote" xml:space="preserve">
+    <value>Từ xa thông minh</value>
+  </data>
+  <data name="N_SmartRemotePort" xml:space="preserve">
+    <value>Cổng từ xa thông minh</value>
+  </data>
+  <data name="N_WhatIsSmartRemote" xml:space="preserve">
+    <value>Từ xa thông minh là gì?</value>
+  </data>
+  <data name="N_FailedToLoadMicrosoftInkWarning" xml:space="preserve">
+    <value>Không thể nạp thư viện Microsoft.Ink, chức năng nhận dạng chữ viết tay bị tắt.</value>
+  </data>
+  <data name="E_EnterNumberInRange" xml:space="preserve">
+    <value>Vui lòng nhập một số trong khoảng </value>
+  </data>
+  <data name="E_IllegalCharOrError" xml:space="preserve">
+    <value>Nhân vật bất hợp pháp hoặc </value>
+  </data>
+  <data name="EN_EnableRandomAddSong" xml:space="preserve">
+    <value>Kích hoạt tính năng ngẫu nhiên thêm bài hát để chơi danh sách</value>
+  </data>
+  <data name="EN_PlayOrgAudio4RandomAddedSong" xml:space="preserve">
+    <value>Phát âm thanh gốc cho bài hát ngẫu nhiên nhất</value>
+  </data>
+  <data name="N_Letter8More" xml:space="preserve">
+    <value>Hơn tám từ</value>
+  </data>
+  <data name="N_MPlayerDisableVolumeFadeIn" xml:space="preserve">
+    <value>Vô hiệu hoá máy nghe nhạc âm lượng fade-in có hiệu lực</value>
+  </data>
+  <data name="N_AddRemoveSinger" xml:space="preserve">
+    <value>Thêm hoặc loại bỏ ca sĩ</value>
+  </data>
+</root>

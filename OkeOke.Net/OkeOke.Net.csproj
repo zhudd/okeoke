@@ -1,0 +1,1678 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>9.0.30729</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{F53360DC-955E-41EF-A01B-03CCC017D644}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>OkeOke.Net</RootNamespace>
+    <AssemblyName>OkeOke.Net</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <ProjectTypeGuids>{60dc8134-eba5-43b8-bcc9-bb4bc16c2548};{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}</ProjectTypeGuids>
+    <WarningLevel>4</WarningLevel>
+    <SccProjectName>
+    </SccProjectName>
+    <SccLocalPath>
+    </SccLocalPath>
+    <SccAuxPath>
+    </SccAuxPath>
+    <SccProvider>
+    </SccProvider>
+    <ApplicationIcon>Microphone-Normal.ico</ApplicationIcon>
+    <FileUpgradeFlags>
+    </FileUpgradeFlags>
+    <UpgradeBackupLocation />
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <PublishUrl>publish\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Disk</InstallFrom>
+    <UpdateEnabled>false</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <ApplicationRevision>0</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>..\bin\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <PlatformTarget>x86</PlatformTarget>
+    <CodeAnalysisRuleSet>AllRules.ruleset</CodeAnalysisRuleSet>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>..\binRelease\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <PlatformTarget>x86</PlatformTarget>
+    <CodeAnalysisRuleSet>AllRules.ruleset</CodeAnalysisRuleSet>
+  </PropertyGroup>
+  <PropertyGroup>
+    <SignAssembly>false</SignAssembly>
+  </PropertyGroup>
+  <PropertyGroup>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+  </PropertyGroup>
+  <PropertyGroup>
+    <StartupObject>OkeOke.Net.App</StartupObject>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="ChineseConverter, Version=1.0.0.0, Culture=neutral, PublicKeyToken=9ecab500adebae88, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\Library\ChineseConverter.dll</HintPath>
+    </Reference>
+    <Reference Include="Facebook">
+      <HintPath>..\Library\Facebook.dll</HintPath>
+    </Reference>
+    <Reference Include="HttpServer, Version=1.0.0.0, Culture=neutral, PublicKeyToken=d7063c47c583695a, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\Library\HttpServer.dll</HintPath>
+    </Reference>
+    <Reference Include="IACore, Version=1.7.6223.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\Library\IACore.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="IAWinFX">
+      <HintPath>..\Library\IAWinFX.dll</HintPath>
+    </Reference>
+    <Reference Include="Ionic.Zip.Reduced, Version=1.9.1.5, Culture=neutral, PublicKeyToken=edbe51ad942a3f5c, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\Library\Ionic.Zip.Reduced.dll</HintPath>
+    </Reference>
+    <Reference Include="Lucene.Net, Version=2.9.2.2, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\Library\Lucene.Net.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Contracts">
+      <HintPath>..\Library\Microsoft.Contracts.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Ink, Version=6.1.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=x86">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\Library\Microsoft.Ink.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="PresentationFramework.Luna">
+    </Reference>
+    <Reference Include="PresentationFramework.Royale" />
+    <Reference Include="RibbonControlsLibrary, Version=3.5.31016.1, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\Library\RibbonControlsLibrary.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core">
+    </Reference>
+    <Reference Include="System.Data.Linq">
+    </Reference>
+    <Reference Include="System.Data.SqlServerCe, Version=3.5.1.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\OkeOke.SDK\Library\System.Data.SqlServerCe.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Management" />
+    <Reference Include="System.Printing" />
+    <Reference Include="System.Runtime.Serialization">
+    </Reference>
+    <Reference Include="System.ServiceModel">
+    </Reference>
+    <Reference Include="System.ServiceModel.Web" />
+    <Reference Include="Xceed.Wpf.AvalonDock, Version=5.0.0.0, Culture=neutral, PublicKeyToken=3e4669d2f30244f4, processorArchitecture=MSIL">
+      <HintPath>..\packages\Extended.Wpf.Toolkit.5.0.0\lib\net40\Xceed.Wpf.AvalonDock.dll</HintPath>
+    </Reference>
+    <Reference Include="Xceed.Wpf.AvalonDock.Themes.Aero, Version=5.0.0.0, Culture=neutral, PublicKeyToken=3e4669d2f30244f4, processorArchitecture=MSIL">
+      <HintPath>..\packages\Extended.Wpf.Toolkit.5.0.0\lib\net40\Xceed.Wpf.AvalonDock.Themes.Aero.dll</HintPath>
+    </Reference>
+    <Reference Include="Xceed.Wpf.AvalonDock.Themes.Metro, Version=5.0.0.0, Culture=neutral, PublicKeyToken=3e4669d2f30244f4, processorArchitecture=MSIL">
+      <HintPath>..\packages\Extended.Wpf.Toolkit.5.0.0\lib\net40\Xceed.Wpf.AvalonDock.Themes.Metro.dll</HintPath>
+    </Reference>
+    <Reference Include="Xceed.Wpf.AvalonDock.Themes.VS2010, Version=5.0.0.0, Culture=neutral, PublicKeyToken=3e4669d2f30244f4, processorArchitecture=MSIL">
+      <HintPath>..\packages\Extended.Wpf.Toolkit.5.0.0\lib\net40\Xceed.Wpf.AvalonDock.Themes.VS2010.dll</HintPath>
+    </Reference>
+    <Reference Include="Xceed.Wpf.Toolkit, Version=5.0.0.0, Culture=neutral, PublicKeyToken=3e4669d2f30244f4, processorArchitecture=MSIL">
+      <HintPath>..\packages\Extended.Wpf.Toolkit.5.0.0\lib\net40\Xceed.Wpf.Toolkit.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Windows.Controls.Input.Toolkit, Version=3.5.40128.1, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\Library\System.Windows.Controls.Input.Toolkit.dll</HintPath>
+    </Reference>
+    <Reference Include="WPFToolkit, Version=3.5.40128.1, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\Library\WPFToolkit.dll</HintPath>
+      <Aliases>wpftoolkit</Aliases>
+    </Reference>
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml.Linq">
+    </Reference>
+    <Reference Include="System.Data.DataSetExtensions">
+    </Reference>
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+    <Reference Include="UIAutomationProvider">
+    </Reference>
+    <Reference Include="WindowsBase">
+    </Reference>
+    <Reference Include="PresentationCore">
+    </Reference>
+    <Reference Include="System.Xaml" />
+    <Reference Include="PresentationFramework">
+    </Reference>
+    <Reference Include="WindowsFormsIntegration" />
+
+  </ItemGroup>
+  <ItemGroup>
+    <ApplicationDefinition Include="App.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </ApplicationDefinition>
+    <Compile Include="Controls\DraggableListView.cs" />
+    <Compile Include="Controls\ManageSinger4KTVWindow.xaml.cs">
+      <DependentUpon>ManageSinger4KTVWindow.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\Search\KTVNameSearchControl.xaml.cs">
+      <DependentUpon>KTVNameSearchControl.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\UserManagementWindow.xaml.cs">
+      <DependentUpon>UserManagementWindow.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Converters\TotalSearchResultCountConverter.cs" />
+    <Compile Include="Converters\FavButtonVisibilityConverter.cs" />
+    <Compile Include="Converters\SongIDNotInMyFavConverter.cs" />
+    <Compile Include="Converters\PlayModeSelectionConverter.cs" />
+    <Compile Include="Converters\CultureNativeNameConverter.cs" />
+    <Compile Include="Converters\MultiSingerNameConverter.cs" />
+    <Compile Include="DataModel\PlayListPage.cs" />
+    <Compile Include="DataModel\Search\SelectedKTVNameSearchOption.cs" />
+    <Compile Include="DataModel\Search\KTVNameSearchOption.cs" />
+    <Compile Include="DataModel\Search\KTVNameSearchResult.cs" />
+    <Compile Include="Utilities\BroadcastService.cs" />
+    <Compile Include="Controls\HelpWindow.xaml.cs">
+      <DependentUpon>HelpWindow.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\BusyIndicator.cs" />
+    <Compile Include="Controls\ChangePasswordWindow.xaml.cs">
+      <DependentUpon>ChangePasswordWindow.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\ChildWindow.cs" />
+    <Compile Include="Controls\TagUtil.cs" />
+    <Compile Include="Controls\VirtualKeyboardPanel.cs" />
+    <Compile Include="Controls\KTVTypeWindow.xaml.cs">
+      <DependentUpon>KTVTypeWindow.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\LRCSearchWindow.xaml.cs">
+      <DependentUpon>LRCSearchWindow.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\SelectSingerWindow.xaml.cs">
+      <DependentUpon>SelectSingerWindow.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\DeleteKTVWithMissingFileWindow.xaml.cs">
+      <DependentUpon>DeleteKTVWithMissingFileWindow.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\MoveEncryptedKTVFileWindow.xaml.cs">
+      <DependentUpon>MoveEncryptedKTVFileWindow.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\FeedbackWindow.xaml.cs">
+      <DependentUpon>FeedbackWindow.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\GroupVolumeAdjustWindow.xaml.cs">
+      <DependentUpon>GroupVolumeAdjustWindow.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\UserWizard\FacebookLoginDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Controls\UserWizard\FacebookLoginDialog.Designer.cs">
+      <DependentUpon>FacebookLoginDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\VerifyPasswordWindow.xaml.cs">
+      <DependentUpon>VerifyPasswordWindow.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\VirtualKeyboardControl.cs" />
+    <Compile Include="Controls\Search\SingerSearchControl.xaml.cs">
+      <DependentUpon>SingerSearchControl.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\Search\SearchOptionPanel.xaml.cs">
+      <DependentUpon>SearchOptionPanel.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\DeleteDuplicateKTVSettingWindow.xaml.cs">
+      <DependentUpon>DeleteDuplicateKTVSettingWindow.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\DragCollectionControl.xaml.cs">
+      <DependentUpon>DragCollectionControl.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\DragDrop\DragAdorner.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Controls\DragDrop\DragHelper.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Controls\DragDrop\ListViewDragDropDataProvider.cs" />
+    <Compile Include="Controls\DragDrop\DropHelper.cs" />
+    <Compile Include="Controls\DragDrop\ListBoxDragDropDataProvider.cs" />
+    <Compile Include="Controls\ErrorReportWindow.xaml.cs">
+      <DependentUpon>ErrorReportWindow.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\MPlayerOverlay.xaml.cs">
+      <DependentUpon>MPlayerOverlay.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\MPlayerOverlayWF.cs" />
+    <Compile Include="Controls\DeleteDuplicatedKTVWindow.xaml.cs">
+      <DependentUpon>DeleteDuplicatedKTVWindow.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\Search\KTVSearchControl.xaml.cs">
+      <DependentUpon>KTVSearchControl.xaml</DependentUpon>
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Controls\Search\MediaClipSearchControl.xaml.cs">
+      <DependentUpon>MediaClipSearchControl.xaml</DependentUpon>
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Controls\Search\MyPerformanceSearchControl.xaml.cs">
+      <DependentUpon>MyPerformanceSearchControl.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\Search\ResultBrowserControl.xaml.cs">
+      <DependentUpon>ResultBrowserControl.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\SetupWizard\WizardButtonPanel.xaml.cs">
+      <DependentUpon>WizardButtonPanel.xaml</DependentUpon>
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Controls\SetupWizard\WizardData.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Controls\SetupWizard\WizardDialogBox.xaml.cs">
+      <DependentUpon>WizardDialogBox.xaml</DependentUpon>
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Controls\SetupWizard\wizardlauncher.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Controls\SetupWizard\WizardPageAddFile.xaml.cs">
+      <DependentUpon>WizardPageAddFile.xaml</DependentUpon>
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Controls\SetupWizard\WizardPageConfigUI.xaml.cs">
+      <DependentUpon>WizardPageConfigUI.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\SetupWizard\WizardPageCreateLocalAccount.xaml.cs">
+      <DependentUpon>WizardPageCreateLocalAccount.xaml</DependentUpon>
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Controls\SetupWizard\WizardPageCreateOnlineAccount.xaml.cs">
+      <DependentUpon>WizardPageCreateOnlineAccount.xaml</DependentUpon>
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Controls\SetupWizard\WizardPageCreateOnlineAccountFinished.xaml.cs">
+      <DependentUpon>WizardPageCreateOnlineAccountFinished.xaml</DependentUpon>
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Controls\SetupWizard\WizardPageLoginOnlineAccount.xaml.cs">
+      <DependentUpon>WizardPageLoginOnlineAccount.xaml</DependentUpon>
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Controls\SetupWizard\WizardPageRunSetupTool.xaml.cs">
+      <DependentUpon>WizardPageRunSetupTool.xaml</DependentUpon>
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Controls\SetupWizard\WizardPageSelectUserType.xaml.cs">
+      <DependentUpon>WizardPageSelectUserType.xaml</DependentUpon>
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Controls\SetupWizard\wizardresult.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Controls\SetupWizard\wizardreturneventargs.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Controls\SetupWizard\wizardreturneventhandler.cs" />
+    <Compile Include="Controls\VisualStates.BusyIndicator.cs" />
+    <Compile Include="Converters\AutoMaxMainUIConverter.cs" />
+    <Compile Include="Converters\True2HiddenConverter.cs" />
+    <Compile Include="Converters\SelectedSinger2SearchTypeVisibilityConverter.cs" />
+    <Compile Include="Converters\SelectedSingerButton4KTVVisibilityConverter.cs" />
+    <Compile Include="Converters\SelectedAudioDeviceConverter.cs" />
+    <Compile Include="Converters\FilterNameConverter.cs" />
+    <Compile Include="Converters\SelectedSingerTag4KTVVisibilityConverter.cs" />
+    <Compile Include="Converters\SongIDInMyFavConverter.cs" />
+    <Compile Include="Converters\ThemeNameConverter.cs" />
+    <Compile Include="Converters\ImageSourceFromFileConverter.cs" />
+    <Compile Include="Converters\LanguageNameWidthConverter.cs" />
+    <Compile Include="Converters\ThemeConverter.cs" />
+    <Compile Include="Converters\SingerListBoxColConverter.cs" />
+    <Compile Include="Converters\SingerListBoxRowConverter.cs" />
+    <Compile Include="Converters\TagOptionTextVisibilityConverter.cs" />
+    <Compile Include="Converters\OptionBackgroundConverter.cs" />
+    <Compile Include="Converters\SearchControlVisibilityConverter.cs" />
+    <Compile Include="Converters\PrevButtonEnabledConverter.cs" />
+    <Compile Include="Converters\NextButtonEnabledConverter.cs" />
+    <Compile Include="Converters\SelectedTagImageConverter.cs" />
+    <Compile Include="Converters\SelectedSingerTypeImageConverter.cs" />
+    <Compile Include="Converters\SelectedLanguageImageConverter.cs" />
+    <Compile Include="Converters\SelectedKTVTypeImageConverter.cs" />
+    <Compile Include="Converters\SelectedNameLetterCountImageConverter.cs" />
+    <Compile Include="Converters\SelectedSearchTypeImageConverter.cs" />
+    <Compile Include="Converters\NameLetterCountConverter.cs" />
+    <Compile Include="Converters\SelectedTagConverter.cs" />
+    <Compile Include="Converters\SelectedSingerTagConverter.cs" />
+    <Compile Include="Converters\SelectedKTVTagConverter.cs" />
+    <Compile Include="Converters\SelectedLanguageConverter.cs" />
+    <Compile Include="Converters\SelectedKTVTypeConverter.cs" />
+    <Compile Include="Converters\SelectedSingerTypeConverter.cs" />
+    <Compile Include="Converters\SearchOptionVisibilityConverter.cs" />
+    <Compile Include="Converters\Double2Rounded1DecimalConverter.cs" />
+    <Compile Include="Converters\Double2RoundedStringConverter.cs" />
+    <Compile Include="Converters\OrgVolumeControlVisibilityConverter.cs" />
+    <Compile Include="Converters\TrueFalse2VisibilityConverter.cs" />
+    <Compile Include="Converters\False2VisibilityConverter.cs" />
+    <Compile Include="Converters\True2VisibilityConverter.cs" />
+    <Compile Include="Converters\SongIDInPlayList2CheckConverter.cs" />
+    <Compile Include="Converters\DeinterlaceSetting2ToolTipConverter.cs" />
+    <Compile Include="Converters\DeinterlaceSettingConverter.cs" />
+    <Compile Include="Converters\LongToStringConverter.cs" />
+    <Compile Include="Cultures\Resources.th-TH.Designer.cs">
+      <DependentUpon>Resources.th-TH.resx</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Cultures\Resources.es-MX.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.es-MX.resx</DependentUpon>
+    </Compile>
+    <Compile Include="Cultures\Resources.id-ID.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.id-ID.resx</DependentUpon>
+    </Compile>
+    <Compile Include="Cultures\Resources.ja-JP.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.ja-JP.resx</DependentUpon>
+    </Compile>
+    <Compile Include="Cultures\Resources.ko-KR.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.ko-KR.resx</DependentUpon>
+    </Compile>
+    <Compile Include="Cultures\Resources.ru-RU.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.ru-RU.resx</DependentUpon>
+    </Compile>
+    <Compile Include="Cultures\Resources.vi-VN.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.vi-VN.resx</DependentUpon>
+    </Compile>
+    <Compile Include="DataModel\LRCContract.cs" />
+    <Compile Include="DataModel\MediaInfoCache.cs" />
+    <Compile Include="DataModel\Search\SelectedMediaClipSearchOption.cs" />
+    <Compile Include="DataModel\Search\SelectedMyPerformanceSearchOption.cs" />
+    <Compile Include="DataModel\Search\SelectedSingerSearchOption.cs" />
+    <Compile Include="DataModel\Search\SelectedKTVSearchOption.cs" />
+    <Compile Include="DataModel\Search\SearchOptionHistory.cs" />
+    <Compile Include="DataModel\Search\SearchOption.cs" />
+    <Compile Include="DataModel\Search\SearchTypeChangedEventArgs.cs" />
+    <Compile Include="KTVRoom_Resize.cs" />
+    <Compile Include="DataModel\ApplicationMenuItems.cs" />
+    <Compile Include="KTVRoom_Remote.cs" />
+    <Compile Include="KTVRoom_Search.cs" />
+    <Compile Include="KTVRoom_StreamPlay.cs" />
+    <Compile Include="KTVRoom_Events.cs" />
+    <Compile Include="DataModel\Search\SingerSearchResult.cs" />
+    <Compile Include="DataModel\Search\MyPerformanceSearchResult.cs" />
+    <Compile Include="DataModel\Search\KTVSearchResult.cs" />
+    <Compile Include="DataModel\Search\MediaClipSearchResult.cs" />
+    <Compile Include="DataModel\Search\SearchResult.cs" />
+    <Compile Include="DataModel\Search\enums.cs" />
+    <Compile Include="DataModel\Search\ImageObject.cs" />
+    <Compile Include="DataModel\Search\KTVSearchOption.cs" />
+    <Compile Include="DataModel\Search\MediaClipSearchOption.cs" />
+    <Compile Include="DataModel\Search\MyPerformanceSearchOption.cs" />
+    <Compile Include="DataModel\Search\NotifyPropertyChangedBase.cs" />
+    <Compile Include="DataModel\Search\Search.cs" />
+    <Compile Include="DataModel\Search\SingerSearchOption.cs" />
+    <Compile Include="DataModel\Search\BaseSearchOption.cs" />
+    <Compile Include="Utilities\AdminAuthHelper.cs" />
+    <Compile Include="Utilities\AirRemote\AirRemoteClient.cs" />
+    <Compile Include="Utilities\AirRemote\AirRemoteClientWrapper.cs" />
+    <Compile Include="Utilities\AirRemote\ControlStatus.cs" />
+    <Compile Include="Utilities\AirRemote\ProxyCache.cs" />
+    <Compile Include="Utilities\AirRemote\RemoteServiceAccessor.cs" />
+    <Compile Include="Utilities\AirRemote\StreamData.cs" />
+    <Compile Include="Utilities\AppStartHelper.cs" />
+    <Compile Include="Utilities\AsioHelper.cs" />
+    <Compile Include="Utilities\AudioMixer.cs" />
+    <Compile Include="Utilities\AudioSelection.cs" />
+    <Compile Include="Utilities\Broadcast.cs" />
+    <Compile Include="Utilities\BusyModel.cs" />
+    <Compile Include="Utilities\DelegateCommand.cs" />
+    <Compile Include="Utilities\DesktopHelper.cs" />
+    <Compile Include="Utilities\DuplicatedKTVs.cs" />
+    <Compile Include="Utilities\Execute.cs" />
+    <Compile Include="Utilities\Extentions.cs" />
+    <Compile Include="Utilities\AirRemote\IAirRemoteService.cs" />
+    <Compile Include="Utilities\AirRemote\AirRemoteService.cs" />
+    <Compile Include="Utilities\AirRemote\AirRemoteServiceHost.cs" />
+    <Compile Include="Utilities\FacebookHelper.cs" />
+    <Compile Include="Utilities\FirewallToolExecuter.cs" />
+    <Compile Include="Utilities\ImageBuilder.cs" />
+    <Compile Include="Utilities\ItemsControlExtension.cs" />
+    <Compile Include="Utilities\LRCService\LRCService.cs" />
+    <Compile Include="Utilities\LRCService\LRCServiceClientWrapper.cs" />
+    <Compile Include="Utilities\LRCService\LRCServiceAccessor.cs" />
+    <Compile Include="Utilities\LuceneSearchHelper.cs" />
+    <Compile Include="Controls\MyDataGrid.cs" />
+    <Compile Include="Utilities\MyPerformanceHelper.cs" />
+    <Compile Include="Utilities\PhotoNameCache.cs" />
+    <Compile Include="Utilities\PhotoUpdateHelper.cs" />
+    <Compile Include="Utilities\PlayList\PlayItem.cs" />
+    <Compile Include="Utilities\PlayList\PlayListLoadHistory.cs" />
+    <Compile Include="Utilities\PlayList\SavedPlayList.cs" />
+    <Compile Include="Utilities\SearchHelper.cs" />
+    <Compile Include="Utilities\AdminSetting.cs" />
+    <Compile Include="Utilities\SmartRemote\CompletedAsyncResult.cs" />
+    <Compile Include="Utilities\SmartRemote\IPolicyRetriever.cs" />
+    <Compile Include="Utilities\SmartRemote\ISmartRemoteEvents.cs" />
+    <Compile Include="Utilities\SmartRemote\IEventService.cs" />
+    <Compile Include="Utilities\SmartRemote\SearchSetting\MyPerformanceSearchSetting.cs" />
+    <Compile Include="Utilities\SmartRemote\SearchSetting\MediaClipSearchSetting.cs" />
+    <Compile Include="Utilities\SmartRemote\SearchSetting\SingerSearchSetting.cs" />
+    <Compile Include="Utilities\SmartRemote\SearchSetting\KTVSearchSetting.cs" />
+    <Compile Include="Utilities\SmartRemote\SearchSetting\SearchSettingBase.cs" />
+    <Compile Include="Utilities\SmartRemote\SmartRemoteEventHandler.cs" />
+    <Compile Include="Utilities\SmartRemote\SmartRemoteService.cs" />
+    <Compile Include="Utilities\SmartRemote\SmartRemoteServiceHost.cs" />
+    <Compile Include="Utilities\SmartRemote\ISmartRemoteService.cs" />
+    <Compile Include="Utilities\StreamPlayService\StreamPlayHttpServer.cs" />
+    <Compile Include="Utilities\StreamPlayService\StreamPlayServiceAccessor.cs" />
+    <Compile Include="Utilities\StreamPlayService\StreamPlayClient.cs" />
+    <Compile Include="Utilities\StreamPlayService\StreamPlayClientWrapper.cs" />
+    <Compile Include="Utilities\SystemInformation.cs" />
+    <Compile Include="Utilities\TempFileRemover.cs" />
+    <Compile Include="Utilities\UIHelper.cs" />
+    <Compile Include="Utilities\UserAccountHelper.cs" />
+    <Compile Include="Utilities\Win32.cs" />
+    <Compile Include="ValidationRules\DoubleValueRangeRule.cs" />
+    <Compile Include="ValidationRules\NumberRangeRule.cs" />
+    <Compile Include="VideoRecord\CaptureWindow.xaml.cs">
+      <DependentUpon>CaptureWindow.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="VideoRecord\DirectX.Capture\AudioCapabilities.cs" />
+    <Compile Include="VideoRecord\DirectX.Capture\AudioSource.cs" />
+    <Compile Include="VideoRecord\DirectX.Capture\Capture.cs" />
+    <Compile Include="VideoRecord\DirectX.Capture\CrossbarSource.cs" />
+    <Compile Include="VideoRecord\DirectX.Capture\DeviceInUseException.cs" />
+    <Compile Include="VideoRecord\DirectX.Capture\DirectShowPropertyPage.cs" />
+    <Compile Include="VideoRecord\DirectX.Capture\Filter.cs" />
+    <Compile Include="VideoRecord\DirectX.Capture\FilterCollection.cs" />
+    <Compile Include="VideoRecord\DirectX.Capture\Filters.cs" />
+    <Compile Include="VideoRecord\DirectX.Capture\PropertyPage.cs" />
+    <Compile Include="VideoRecord\DirectX.Capture\PropertyPageCollection.cs" />
+    <Compile Include="VideoRecord\DirectX.Capture\Source.cs" />
+    <Compile Include="VideoRecord\DirectX.Capture\SourceCollection.cs" />
+    <Compile Include="VideoRecord\DirectX.Capture\Tuner.cs" />
+    <Compile Include="VideoRecord\DirectX.Capture\VfwCompressorPropertyPage.cs" />
+    <Compile Include="VideoRecord\DirectX.Capture\VideoCapabilities.cs" />
+    <Compile Include="VideoRecord\DShowNET\DsBugWO.cs" />
+    <Compile Include="VideoRecord\DShowNET\DsControl.cs" />
+    <Compile Include="VideoRecord\DShowNET\DsCore.cs" />
+    <Compile Include="VideoRecord\DShowNET\DsDevice.cs" />
+    <Compile Include="VideoRecord\DShowNET\DsDVD.cs" />
+    <Compile Include="VideoRecord\DShowNET\DsExtend.cs" />
+    <Compile Include="VideoRecord\DShowNET\DsUtils.cs" />
+    <Compile Include="VideoRecord\DShowNET\DsUuids.cs" />
+    <Compile Include="VideoRecord\DShowNET\DsVmr9.cs" />
+    <Compile Include="VideoRecord\DShowNET\DsVmRender.cs" />
+    <Compile Include="VideoRecord\DShowNET\QEdit.cs" />
+    <Compile Include="VideoRecord\MainWindow.xaml.cs">
+      <DependentUpon>MainWindow.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Window2.xaml.cs">
+      <DependentUpon>Window2.xaml</DependentUpon>
+    </Compile>
+    <Page Include="AboutBox.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Controls\ManageSinger4KTVWindow.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Controls\HelpWindow.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Controls\AddLanguageWindow.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Controls\AddKTVWindow.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Controls\AddNewTag.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Controls\AddOkerWindow.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Controls\AdjustAudioFilterWindow.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Controls\ConfigShortcutWindow.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Controls\ConfigurationWindow.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Controls\AdjustAudioFilterControl.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Controls\ChangePasswordWindow.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Controls\KTVTypeWindow.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Controls\LRCSearchWindow.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Controls\Search\KTVNameSearchControl.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Controls\SelectSingerWindow.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Controls\DeleteKTVWithMissingFileWindow.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Controls\MoveEncryptedKTVFileWindow.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Controls\FeedbackWindow.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Controls\GroupVolumeAdjustWindow.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Controls\Search\SingerSearchControl.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Controls\Search\SearchOptionPanel.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Controls\DeleteDuplicateKTVSettingWindow.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Controls\DragCollectionControl.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Controls\ErrorReportWindow.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Controls\ReplaceStringWindow.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Controls\MPlayerOverlay.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Controls\Search\KTVSearchControl.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Controls\Search\MediaClipSearchControl.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Controls\Search\MyPerformanceSearchControl.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Controls\Search\ResultBrowserControl.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Controls\SetupWizard\WizardButtonPanel.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Controls\SetupWizard\WizardDialogBox.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Controls\SetupWizard\WizardPageAddFile.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Controls\SetupWizard\WizardPageConfigUI.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Controls\SetupWizard\WizardPageCreateLocalAccount.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Controls\SetupWizard\WizardPageCreateOnlineAccount.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Controls\SetupWizard\WizardPageCreateOnlineAccountFinished.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Controls\SetupWizard\WizardPageLoginOnlineAccount.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Controls\SetupWizard\WizardPageRunSetupTool.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Controls\SetupWizard\WizardPageSelectUserType.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Controls\UserManagementWindow.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Controls\VerifyPasswordWindow.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Controls\WorkInProgressWindow.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Controls\CustomColorPicker.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Controls\CustomColorSelector.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Controls\HandwritingRecognizer.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Controls\HowToEnableRecognizerWindow.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Controls\RemoveLanguageWindow.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Controls\MEncoderWorkerWindow.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Controls\DBPendingUpdatesWindow.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Controls\DiskLabelToolWindow.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Controls\EditOkerWindow.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Controls\FileTypeSelector.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Controls\KRoom\ApplicationButton.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Controls\KRoom\ImageCollectionContainer.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Controls\KRoom\ImageHolder.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Controls\KRoom\MacButton.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Controls\KRoom\MacLabel.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Controls\KRoom\WindowButton.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Controls\MessageBoxEx.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Controls\Mixer\ChorusOptionUserControl.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Controls\Mixer\EchoOptionUserControl.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Controls\Mixer\MixerSettingUserControl.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Controls\Mixer\MixerWindow.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Controls\MyPerformanceDetailWindow.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Controls\MyPerformanceDetails.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Controls\MediaClipDetailWindow.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Controls\MediaClipDetails.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Controls\DBManageWindow.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Controls\KTVDetails.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Controls\KTVDetailWindow.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Controls\PlayListPanel.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Controls\SearchControl.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Controls\SingerDetails.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Controls\SingerDetailWindow.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Controls\TagSelectionControl.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Controls\UserDetails.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Controls\UserWizard\LoginOnlineAccountControl.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Controls\UserWizard\NewOnlineAccountControl.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Controls\UserWizard\UserTypeSelector.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Controls\UserWizard\VerificationCodeInputControl.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Controls\WorkerWindow.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Controls\DeleteDuplicatedKTVWindow.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="ImportPlugins\NamePatternImporter\FileNameWindow.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="ImportPlugins\NamePatternImporter\NamePatternConfigWindow.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="KTVRoom.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="ResourceDictionary1.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Resources\ToolBarButton.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="TestWindow.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Themes\AppCommands.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Themes\BusyIndicator.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Themes\ContextMenu.generic.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Themes\ChildWindow.generic.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Themes\VirtualKeyboardPanel.generic.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Themes\NavigationWindow.generic.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Themes\VirtualKeyboardControl.generic.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Themes\ListBox.generic.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Themes\ListView2.generic.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Themes\ListViewWithDiffRow.generic.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Themes\SearchOptionExpander.generic.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Themes\ListView.generic.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Themes\MainWindow.generic.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Themes\Generic.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Themes\Shared.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Themes\Slider.generic.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Themes\ToolbarButton.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Themes\UserConfigurationPanel.generic.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="VideoRecord\CaptureWindow.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="VideoRecord\MainWindow.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Window2.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Resource Include="Themes\VirtualKeyboard.generic.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Resource>
+    <Page Include="Uploader\UploadWindow.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Compile Include="App.xaml.cs">
+      <DependentUpon>App.xaml</DependentUpon>
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Controls\AddLanguageWindow.xaml.cs">
+      <DependentUpon>AddLanguageWindow.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\AdjustAudioFilterControl.xaml.cs">
+      <DependentUpon>AdjustAudioFilterControl.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\ContentAdorner.cs" />
+    <Compile Include="Controls\ReplaceStringWindow.xaml.cs">
+      <DependentUpon>ReplaceStringWindow.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\WorkInProgressWindow.xaml.cs">
+      <DependentUpon>WorkInProgressWindow.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\CustomColorPicker.xaml.cs">
+      <DependentUpon>CustomColorPicker.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\CustomColorSelector.xaml.cs">
+      <DependentUpon>CustomColorSelector.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\HandwritingRecognizer.xaml.cs">
+      <DependentUpon>HandwritingRecognizer.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\HowToEnableRecognizerWindow.xaml.cs">
+      <DependentUpon>HowToEnableRecognizerWindow.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\RemoveLanguageWindow.xaml.cs">
+      <DependentUpon>RemoveLanguageWindow.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\MEncoderWorkerWindow.xaml.cs">
+      <DependentUpon>MEncoderWorkerWindow.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\DBPendingUpdatesWindow.xaml.cs">
+      <DependentUpon>DBPendingUpdatesWindow.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\FileTypeSelector.xaml.cs">
+      <DependentUpon>FileTypeSelector.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\KRoom\ApplicationButton.xaml.cs">
+      <DependentUpon>ApplicationButton.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\KRoom\ImageCollectionContainer.xaml.cs">
+      <DependentUpon>ImageCollectionContainer.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\KRoom\ImageHolder.xaml.cs">
+      <DependentUpon>ImageHolder.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\KRoom\MacButton.xaml.cs">
+      <DependentUpon>MacButton.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\KRoom\MacLabel.xaml.cs">
+      <DependentUpon>MacLabel.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\KRoom\PhotoSlideShow.cs" />
+    <Compile Include="Controls\KRoom\WindowButton.xaml.cs">
+      <DependentUpon>WindowButton.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Converters\ChineseNameConverter.cs" />
+    <Compile Include="Converters\ColorToSolidColorBrushConverter.cs" />
+    <Compile Include="Converters\ColorHexToColorConverter.cs" />
+    <Compile Include="Converters\BoolFlipConverter.cs" />
+    <Compile Include="Converters\PopupVerticalOffsetConverter.cs" />
+    <Compile Include="Converters\NameToFontFamilyConverter.cs" />
+    <Compile Include="Converters\FontFamilyToNameConverter.cs" />
+    <Compile Include="Converters\MessageLocationConverter.cs" />
+    <Compile Include="Converters\DurationConverter.cs" />
+    <Compile Include="Converters\NumericTruncateConverter.cs" />
+    <Compile Include="Converters\PopupVisibilityConverter.cs" />
+    <Compile Include="Converters\RectConverter.cs" />
+    <Compile Include="Converters\SingerNameInMasterDBConverter.cs" />
+    <Compile Include="Converters\KTVTypeInMasterDBConverter.cs" />
+    <Compile Include="Converters\UpdatedItemConverter.cs" />
+    <Compile Include="KTVRoom.App.cs" />
+    <Compile Include="KTVRoom.xaml.cs">
+      <DependentUpon>KTVRoom.xaml</DependentUpon>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="AboutBox.xaml.cs">
+      <DependentUpon>AboutBox.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="AppCommands.cs" />
+    <Compile Include="Controls\AddKTVWindow.xaml.cs">
+      <DependentUpon>AddKTVWindow.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\AddNewTag.xaml.cs">
+      <DependentUpon>AddNewTag.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\AddOkerWindow.xaml.cs">
+      <DependentUpon>AddOkerWindow.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\AdjustAudioFilterWindow.xaml.cs">
+      <DependentUpon>AdjustAudioFilterWindow.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\ConfigShortcutWindow.xaml.cs">
+      <DependentUpon>ConfigShortcutWindow.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\ConfigurationWindow.xaml.cs">
+      <DependentUpon>ConfigurationWindow.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\DiskLabelToolWindow.xaml.cs">
+      <DependentUpon>DiskLabelToolWindow.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\EditOkerWindow.xaml.cs">
+      <DependentUpon>EditOkerWindow.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\GridExtention.cs" />
+    <Compile Include="Controls\MessageBoxEx.xaml.cs">
+      <DependentUpon>MessageBoxEx.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\Mixer\ChorusOptionUserControl.xaml.cs">
+      <DependentUpon>ChorusOptionUserControl.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\Mixer\EchoOptionUserControl.xaml.cs">
+      <DependentUpon>EchoOptionUserControl.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\Mixer\MixerSettingUserControl.xaml.cs">
+      <DependentUpon>MixerSettingUserControl.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\Mixer\MixerWindow.xaml.cs">
+      <DependentUpon>MixerWindow.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\MyPerformanceDetailWindow.xaml.cs">
+      <DependentUpon>MyPerformanceDetailWindow.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\MyPerformanceDetails.xaml.cs">
+      <DependentUpon>MyPerformanceDetails.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\MediaClipDetailWindow.xaml.cs">
+      <DependentUpon>MediaClipDetailWindow.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\MediaClipDetails.xaml.cs">
+      <DependentUpon>MediaClipDetails.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\DBManageWindow.xaml.cs">
+      <DependentUpon>DBManageWindow.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\KTVDetails.xaml.cs">
+      <DependentUpon>KTVDetails.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\KTVDetailWindow.xaml.cs">
+      <DependentUpon>KTVDetailWindow.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\MediaSelectionBase.cs" />
+    <Compile Include="Controls\PlayListPanel.xaml.cs">
+      <DependentUpon>PlayListPanel.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\RowMapTo.cs" />
+    <Compile Include="Controls\SearchControl.xaml.cs">
+      <DependentUpon>SearchControl.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\SingerDetails.xaml.cs">
+      <DependentUpon>SingerDetails.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\SingerDetailWindow.xaml.cs">
+      <DependentUpon>SingerDetailWindow.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\SortListView.cs" />
+    <Compile Include="Controls\SortViewColumn.cs" />
+    <Compile Include="Controls\TagSelectionControl.xaml.cs">
+      <DependentUpon>TagSelectionControl.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\UserDetails.xaml.cs">
+      <DependentUpon>UserDetails.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\UserWizard\LoginOnlineAccountControl.xaml.cs">
+      <DependentUpon>LoginOnlineAccountControl.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\UserWizard\NewOnlineAccountControl.xaml.cs">
+      <DependentUpon>NewOnlineAccountControl.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\UserWizard\UserTypeSelector.xaml.cs">
+      <DependentUpon>UserTypeSelector.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\UserWizard\VerificationCodeInputControl.xaml.cs">
+      <DependentUpon>VerificationCodeInputControl.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\VirtualKeyboard.cs" />
+    <Compile Include="Controls\WorkerWindow.xaml.cs">
+      <DependentUpon>WorkerWindow.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Converters\ColumnViewportConverter.cs" />
+    <Compile Include="Converters\ConvertersHolder.cs" />
+    <Compile Include="Converters\AudioIDConverter.cs" />
+    <Compile Include="Converters\AutoMaxPlayerConverter.cs" />
+    <Compile Include="Converters\DateTimeToDateConverter.cs" />
+    <Compile Include="Converters\QuickSearchOptionConverter.cs" />
+    <Compile Include="Converters\ModulationConverter.cs" />
+    <Compile Include="Converters\UploadStatusConverter.cs" />
+    <Compile Include="Converters\ListViewRowBackgroundConverter.cs" />
+    <Compile Include="Converters\OkerID2OkerConverter.cs" />
+    <Compile Include="Converters\KTVID2SongNameConverter.cs" />
+    <Compile Include="Converters\MyPerformOriginalSingerConverter.cs" />
+    <Compile Include="Converters\OkerNameStringConverter.cs" />
+    <Compile Include="Converters\MyPerformSongNameConverter.cs" />
+    <Compile Include="Converters\PlayItemOkerConverter.cs" />
+    <Compile Include="Converters\PlayItemLengthConverter.cs" />
+    <Compile Include="Converters\PlayItemKTVNameConverter.cs" />
+    <Compile Include="Converters\LocalizedTagNameConverter.cs" />
+    <Compile Include="Converters\TagTypeConverter.cs" />
+    <Compile Include="Converters\LanguageNameConverter.cs" />
+    <Compile Include="Converters\CultureNameConverter.cs" />
+    <Compile Include="Converters\MyPerformNameConverter.cs" />
+    <Compile Include="Converters\MediaClipNameConverter.cs" />
+    <Compile Include="Converters\TagNameConverter.cs" />
+    <Compile Include="Converters\KTVID2KTVConverter.cs" />
+    <Compile Include="Converters\PlayItemSingerConverter.cs" />
+    <Compile Include="Converters\PlayItemIndexConverter.cs" />
+    <Compile Include="Converters\SingerTypeConverter.cs" />
+    <Compile Include="Converters\PlayModeNameConverter.cs" />
+    <Compile Include="Converters\PlayModeConverter.cs" />
+    <Compile Include="Converters\DoubleConverter.cs" />
+    <Compile Include="Converters\KTVTypeConverter.cs" />
+    <Compile Include="Converters\OkerNameConverter.cs" />
+    <Compile Include="Converters\SingerNameConverter.cs" />
+    <Compile Include="Cultures\Resources.zh-Hans1.Designer.cs">
+      <DependentUpon>Resources.zh-Hans.resx</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Cultures\Resources.en.Designer.cs">
+      <DependentUpon>Resources.en.resx</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Cultures\CultureResources.cs" />
+    <Compile Include="Cultures\Resources.Designer.cs">
+      <DependentUpon>Resources.resx</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Cultures\Resources.zh-HANT.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.zh-HANT.resx</DependentUpon>
+    </Compile>
+    <Compile Include="ImportPlugins\NamePatternImporter\FileNameWindow.xaml.cs">
+      <DependentUpon>FileNameWindow.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="ImportPlugins\NamePatternImporter\NamePatternConfig.cs" />
+    <Compile Include="ImportPlugins\NamePatternImporter\NamePatternConfigWindow.xaml.cs">
+      <DependentUpon>NamePatternConfigWindow.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="ImportPlugins\NamePatternImporter\NamePatternImporter.cs" />
+    <Compile Include="Utilities\PlayList\PlayListManager.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <Compile Include="StaticAccessor.cs" />
+    <Compile Include="TestCode.cs" />
+    <Compile Include="TestWindow.xaml.cs">
+      <DependentUpon>TestWindow.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Uploader\OkerIdentity.cs" />
+    <Compile Include="Uploader\OkerIdentityAccess.cs" />
+    <Compile Include="Uploader\StreamWithProgress.cs" />
+    <Compile Include="Uploader\Uploader.cs" />
+    <Compile Include="Uploader\UploadItem.cs" />
+    <Compile Include="Uploader\UploadWindow.xaml.cs">
+      <DependentUpon>UploadWindow.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Utilities\AudioHelper.cs" />
+    <Compile Include="Utilities\BackupHelper.cs" />
+    <Compile Include="Utilities\CheckUpgrade.cs" />
+    <Compile Include="Controls\SliderPreviewHelper.cs" />
+    <Compile Include="Utilities\DBManageHelper.cs" />
+    <Compile Include="Utilities\DBUpdateManager.cs" />
+    <Compile Include="Utilities\ExceptionHandler.cs" />
+    <Compile Include="Utilities\HttpAction.cs" />
+    <Compile Include="Utilities\HttpHelper.cs" />
+    <Compile Include="Utilities\ImporterAccessor.cs" />
+    <Compile Include="Utilities\LocalLog.cs" />
+    <Compile Include="Utilities\Shortcuts.cs" />
+    <Compile Include="Utilities\SystemValidator.cs" />
+    <Compile Include="ValidationRules\OkeDBRule.cs" />
+    <Compile Include="ValidationRules\DiskFolderRule.cs" />
+    <Compile Include="ValidationRules\PlayerLocationRule.cs" />
+    <Compile Include="WebService\AccountService.cs" />
+    <Compile Include="WebService\StreamingService.cs" />
+    <Compile Include="WebService\WebServiceHelper.cs" />
+    <EmbeddedResource Include="Controls\UserWizard\FacebookLoginDialog.resx">
+      <DependentUpon>FacebookLoginDialog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cultures\Resources.sv-SE.resx" />
+    <EmbeddedResource Include="Cultures\Resources.th-TH.resx">
+      <Generator>ResXFileCodeGeneratorEx</Generator>
+      <LastGenOutput>Resources.th-TH.Designer.cs</LastGenOutput>
+      <CustomToolNamespace>OkeOke.Net.Properties</CustomToolNamespace>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cultures\Resources.en.resx">
+      <Generator>ResXFileCodeGeneratorEx</Generator>
+      <LastGenOutput>Resources.en.Designer.cs</LastGenOutput>
+      <CustomToolNamespace>OkeOke.Net.Properties</CustomToolNamespace>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cultures\Resources.es-MX.resx">
+      <Generator>ResXFileCodeGeneratorEx</Generator>
+      <LastGenOutput>Resources.es-MX.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cultures\Resources.id-ID.resx">
+      <Generator>ResXFileCodeGeneratorEx</Generator>
+      <LastGenOutput>Resources.id-ID.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cultures\Resources.ja-JP.resx">
+      <Generator>ResXFileCodeGeneratorEx</Generator>
+      <LastGenOutput>Resources.ja-JP.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cultures\Resources.ko-KR.resx">
+      <Generator>ResXFileCodeGeneratorEx</Generator>
+      <LastGenOutput>Resources.ko-KR.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cultures\Resources.resx">
+      <Generator>ResXFileCodeGeneratorEx</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <CustomToolNamespace>OkeOke.Net.Properties</CustomToolNamespace>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <None Include="App.config">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="app.manifest" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <AppDesigner Include="Properties\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Themes\images\users.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Themes\images\search.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\OkeOke.Common\OkeOke.Common.csproj">
+      <Project>{99CC86A3-46ED-40EB-B76D-97E14DF454AD}</Project>
+      <Name>OkeOke.Common</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\OkeOke.SDK\OkeOke.SDK.csproj">
+      <Project>{B846F799-D419-4EAC-8A12-D6B7D525B8DC}</Project>
+      <Name>OkeOke.SDK</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\OkeOke.ZMPlayer\OkeOke.ZMPlayer.csproj">
+      <Project>{272B951F-8DFF-4323-B7C5-5BFC91096009}</Project>
+      <Name>OkeOke.ZMPlayer</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\WPF.Themes\WPF.Themes.csproj">
+      <Project>{CD3CD636-D63E-4BD5-9FE9-2B63DA6F0616}</Project>
+      <Name>WPF.Themes</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Resources\Acknowledgement.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Microphone-Normal.ico" />
+    <Resource Include="History.txt" />
+    <Resource Include="Themes\images\ColorPanel.png" />
+    <Content Include="readme.html">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Acknowledgement.htm">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Resource Include="Themes\images\Microphone32x32.png" />
+    <SplashScreen Include="Themes\images\Microphone256x256.png" />
+    <Resource Include="Themes\images\sound.png" />
+    <Resource Include="Themes\images\accept.png" />
+    <None Include="SoundEffects\applause.mp3">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <None Include="SoundEffects\drum.mp3">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <None Include="SoundEffects\horn.mp3">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <None Include="SoundEffects\scream.mp3">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <None Include="SoundEffects\whisler.mp3">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <Resource Include="Themes\images\pin_blue.png" />
+    <Resource Include="temp.txt" />
+    <Resource Include="Themes\images\lock.png" />
+    <Resource Include="Themes\images\unlock.png" />
+    <Resource Include="Themes\images\pen.png" />
+    <Resource Include="Themes\images\pen2.png" />
+    <Resource Include="Themes\images\Pause2.png" />
+    <Resource Include="Themes\images\Replay2.png" />
+    <Resource Include="Themes\images\Audio2.png" />
+    <Resource Include="Themes\images\Play2.png" />
+    <Resource Include="Themes\images\Drum.png" />
+    <Resource Include="Themes\images\horn.png" />
+    <Resource Include="Themes\images\scream.png" />
+    <Resource Include="Themes\images\whisler.png" />
+    <Resource Include="Themes\images\noSound.png" />
+    <Resource Include="Themes\images\checked.png" />
+    <Resource Include="Themes\images\unchecked.png" />
+    <Resource Include="Themes\images\database.png" />
+    <Resource Include="Themes\images\check_24.png" />
+    <Resource Include="Themes\images\playing.png" />
+    <Resource Include="Themes\images\mixer.png" />
+    <Resource Include="Themes\images\audio_volume_high_16x16.png" />
+    <Resource Include="Themes\images\movie_16x16.png" />
+    <Resource Include="Themes\images\eraser32x32.png" />
+    <Resource Include="Themes\images\KTVQuickSearch.png" />
+    <Resource Include="Themes\images\SearchMediaClip.png" />
+    <Resource Include="Themes\images\SearchMyPerformance.png" />
+    <Resource Include="Themes\images\SearchSinger.png" />
+    <Resource Include="Themes\images\SelectAll.png" />
+    <Resource Include="Themes\images\Singer.png" />
+    <Resource Include="Themes\images\Number-1-icon.png" />
+    <Resource Include="Themes\images\Number-2-icon.png" />
+    <Resource Include="Themes\images\Number-3-icon.png" />
+    <Resource Include="Themes\images\Number-4-icon.png" />
+    <Resource Include="Themes\images\Number-5-icon.png" />
+    <Resource Include="Themes\images\Number-6-icon.png" />
+    <Resource Include="Themes\images\Number-7-icon.png" />
+    <Resource Include="Themes\images\Number-8-icon.png" />
+    <Resource Include="Themes\images\numberall.png" />
+    <Resource Include="Themes\images\TypeCouple.png" />
+    <Resource Include="Themes\images\TypeDanceMusic.png" />
+    <Resource Include="Themes\images\TypeDefault.png" />
+    <Resource Include="Themes\images\TypeOldArmy.png" />
+    <Resource Include="Themes\images\TypePop.png" />
+    <Resource Include="Themes\images\TypeTradMusic.png" />
+    <Resource Include="Themes\images\TypeAll.png" />
+    <Resource Include="Themes\images\LanguageAll.png" />
+    <Resource Include="Themes\images\LanguageCantonese.png" />
+    <Resource Include="Themes\images\LanguageEnglish.png" />
+    <Resource Include="Themes\images\LanguageJapanese.png" />
+    <Resource Include="Themes\images\LanguageKorean.png" />
+    <Resource Include="Themes\images\LanguageMandarine.png" />
+    <Resource Include="Themes\images\LanguageTaiYu.png" />
+    <Resource Include="Themes\images\SingerTypeFemale.png" />
+    <Resource Include="Themes\images\SingerTypeGroup.png" />
+    <Resource Include="Themes\images\SingerTypeMale.png" />
+    <Resource Include="Themes\images\SingerTypeUnknown.png" />
+    <Resource Include="Themes\images\SingerTypeAll.png" />
+    <Resource Include="Themes\images\TypeLocalMusic.png" />
+    <Resource Include="Themes\images\TagAll.png" />
+    <Resource Include="Themes\images\TagFavorite.png" />
+    <Resource Include="Themes\images\TagMultipleSingers.png" />
+    <Resource Include="Themes\images\TagSolo.png" />
+    <Resource Include="Themes\images\TagThreesome.png" />
+    <Resource Include="Themes\images\TagTwosome.png" />
+    <Resource Include="Themes\images\Arrow_back.png" />
+    <Resource Include="Themes\images\Arrow_Next.png" />
+    <Resource Include="Themes\images\KTVtag.png" />
+    <Resource Include="Themes\images\KTVTagAll.png" />
+    <Resource Include="Themes\images\Singertag.png" />
+    <Resource Include="Themes\images\SingerTagAll.png" />
+    <Resource Include="Themes\images\tag.png" />
+    <Resource Include="Themes\images\MediaClipTagAll.png" />
+    <Resource Include="Themes\images\MyPerformanceTagAll.png" />
+    <Resource Include="Themes\images\TagMediaClip.png" />
+    <Resource Include="Themes\images\TagMyPerformance.png" />
+    <Resource Include="Themes\images\arrow_left.png" />
+    <Resource Include="Themes\images\arrow_right.png" />
+    <Resource Include="Themes\images\frame_glossy.png" />
+    <Resource Include="Themes\images\keyboard.png" />
+    <Resource Include="Themes\images\Feedback.png" />
+    <Resource Include="Themes\images\movefile.png" />
+    <Resource Include="Themes\images\SearchLRC.png" />
+    <Resource Include="Themes\images\LanguageIndonesian.png" />
+    <Resource Include="Themes\images\LanguageMalaysia.png" />
+    <Resource Include="Themes\images\LanguageRussia.png" />
+    <Resource Include="Themes\images\LanguageSpanish.png" />
+    <Resource Include="Themes\images\LanguageThai.png" />
+    <Resource Include="Themes\images\LanguageVietnamese.png" />
+    <Resource Include="Themes\images\hands.png" />
+    <Resource Include="Themes\images\TagFavoriteKTV.png" />
+    <Resource Include="Themes\images\TagFavoriteSinger.png" />
+    <Resource Include="Themes\images\save.png" />
+    <Resource Include="Themes\images\message.png" />
+    <Resource Include="Themes\images\arrow_down.png" />
+    <Resource Include="Themes\images\arrow_up.png" />
+    <Resource Include="Themes\images\arrow_uptotop.png" />
+    <Resource Include="Themes\images\delete_large.png" />
+    <Resource Include="Themes\images\audio_volume_high.png" />
+    <Resource Include="Themes\images\movies.png" />
+    <Resource Include="Themes\images\KTV.png" />
+    <Resource Include="Themes\images\NextSearch.png" />
+    <Resource Include="Themes\images\PrevSearch.png" />
+    <Resource Include="Themes\images\AudioOrg.png" />
+    <Resource Include="Themes\images\Number-8-more-icon.png" />
+    <Resource Include="Themes\images\audio_volume_mute.png" />
+    <Resource Include="Themes\images\Minus.png" />
+    <Resource Include="Themes\images\Plus.png" />
+    <Resource Include="Themes\images\TagNotFavorite.png" />
+    <Content Include="uninstall.txt">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="UserAgreement.txt">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <EmbeddedResource Include="Cultures\Resources.ru-RU.resx">
+      <Generator>ResXFileCodeGeneratorEx</Generator>
+      <LastGenOutput>Resources.ru-RU.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cultures\Resources.vi-VN.resx">
+      <Generator>ResXFileCodeGeneratorEx</Generator>
+      <LastGenOutput>Resources.vi-VN.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Utilities\Webpages\PlayList.htm">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Utilities\Webpages\MyPerformance.htm">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Utilities\Webpages\MediaClip.htm">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Utilities\Webpages\KTV.htm">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Utilities\Webpages\light.htm" />
+    <EmbeddedResource Include="Utilities\Webpages\Silverlight.js" />
+    <Content Include="Utilities\Webpages\test.htm" />
+    <Resource Include="VideoRecord\DirectX.Capture\DirectX.Capture.xml" />
+    <Content Include="????.htm">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Resource Include="Themes\images\PlayList.png" />
+    <Resource Include="Themes\images\Install.png" />
+    <Resource Include="Themes\images\RePlay.png" />
+    <Resource Include="Themes\images\Eq.png" />
+    <Resource Include="Themes\images\AddMediaClip.png" />
+    <EmbeddedResource Include="Cultures\Resources.zh-Hans.resx">
+      <Generator>ResXFileCodeGeneratorEx</Generator>
+      <LastGenOutput>Resources.zh-Hans1.Designer.cs</LastGenOutput>
+      <CustomToolNamespace>OkeOke.Net.Properties</CustomToolNamespace>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cultures\Resources.zh-HANT.resx">
+      <SubType>Designer</SubType>
+      <Generator>ResXFileCodeGeneratorEx</Generator>
+      <LastGenOutput>Resources.zh-HANT.Designer.cs</LastGenOutput>
+      <CustomToolNamespace>OkeOke.Net.Properties</CustomToolNamespace>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Resources\Microphone.ico" />
+    <Resource Include="Themes\images\Eraser.png" />
+    <Resource Include="Themes\images\Eraser_Hover.png" />
+    <Resource Include="Themes\images\Eraser_Pressed.png" />
+    <Resource Include="Themes\images\AddToList.png" />
+    <Resource Include="Themes\images\AddKTV.png" />
+    <Resource Include="Themes\images\keyboard_key.png" />
+    <Resource Include="Themes\images\Delete.png" />
+    <Resource Include="Themes\images\UpToTop.png" />
+    <Resource Include="Themes\images\AddUser.png" />
+    <Resource Include="Themes\images\Audio.png" />
+    <Resource Include="Themes\images\Down.png" />
+    <Resource Include="Themes\images\EditUser.png" />
+    <Resource Include="Themes\images\NoRecord.png" />
+    <Resource Include="Themes\images\Pause.png" />
+    <Resource Include="Themes\images\Play.png" />
+    <Resource Include="Themes\images\record.png" />
+    <Resource Include="Themes\images\Skip.png" />
+    <Resource Include="Themes\images\Up.png" />
+    <Resource Include="Themes\images\Microphone.png" />
+    <Resource Include="Themes\images\settings.png" />
+    <Resource Include="Themes\images\settings_s.png" />
+    <Resource Include="Themes\images\TurnOff.png" />
+    <Resource Include="Themes\images\About_s.png" />
+    <Resource Include="Themes\images\MediaFiles.png" />
+    <Resource Include="Themes\images\MediaFiles_s.png" />
+    <Resource Include="Themes\images\user.png" />
+    <Resource Include="Themes\images\Help.png" />
+    <Resource Include="Themes\images\About.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include=".NETFramework,Version=v4.8">
+      <Visible>False</Visible>
+      <ProductName>Microsoft .NET Framework 4.8 %28x86 and x64%29</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <ItemGroup />
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <PropertyGroup>
+    <PreBuildEvent>
+    </PreBuildEvent>
+  </PropertyGroup>
+  <PropertyGroup>
+    <PostBuildEvent></PostBuildEvent>
+  </PropertyGroup>
+  <Target Name="CopyMPlayerToOutput" AfterTargets="Build">
+    <ItemGroup>
+      <MPlayerFiles Include="..\Library\MPlayer\**\*" />
+      <ImageAssetFiles Include="..\Library\Images\**\*" />
+    </ItemGroup>
+    <Copy SourceFiles="@(MPlayerFiles)" DestinationFiles="@(MPlayerFiles->'$(OutDir)MPlayer\%(RecursiveDir)%(Filename)%(Extension)')" SkipUnchangedFiles="true" />
+    <Copy SourceFiles="@(ImageAssetFiles)" DestinationFiles="@(ImageAssetFiles->'$(OutDir)Images\%(RecursiveDir)%(Filename)%(Extension)')" SkipUnchangedFiles="true" />
+  </Target>
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

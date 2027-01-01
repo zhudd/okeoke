@@ -1,0 +1,13 @@
+﻿<Window x:Class="OkeOke.Net.Controls.CaptureWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        WindowStyle="ToolWindow"
+        Topmost="True"
+        Visibility="Hidden"
+        Title="{Binding Path=N_Video, Source={StaticResource Resources}}" Height="240" Width="320">
+    <DockPanel>
+        <WindowsFormsHost Name="winformHost" >
+
+        </WindowsFormsHost>
+    </DockPanel>
+</Window>

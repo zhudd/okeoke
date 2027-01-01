@@ -1,0 +1,3070 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+	<xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+		<xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+		<xsd:element name="root" msdata:IsDataSet="true">
+			<xsd:complexType>
+				<xsd:choice maxOccurs="unbounded">
+					<xsd:element name="metadata">
+						<xsd:complexType>
+							<xsd:sequence>
+								<xsd:element name="value" type="xsd:string" minOccurs="0" />
+							</xsd:sequence>
+							<xsd:attribute name="name" use="required" type="xsd:string" />
+							<xsd:attribute name="type" type="xsd:string" />
+							<xsd:attribute name="mimetype" type="xsd:string" />
+							<xsd:attribute ref="xml:space" />
+						</xsd:complexType>
+					</xsd:element>
+					<xsd:element name="assembly">
+						<xsd:complexType>
+							<xsd:attribute name="alias" type="xsd:string" />
+							<xsd:attribute name="name" type="xsd:string" />
+						</xsd:complexType>
+					</xsd:element>
+					<xsd:element name="data">
+						<xsd:complexType>
+							<xsd:sequence>
+								<xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+								<xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+							</xsd:sequence>
+							<xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+							<xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+							<xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+							<xsd:attribute ref="xml:space" />
+						</xsd:complexType>
+					</xsd:element>
+					<xsd:element name="resheader">
+						<xsd:complexType>
+							<xsd:sequence>
+								<xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+							</xsd:sequence>
+							<xsd:attribute name="name" type="xsd:string" use="required" />
+						</xsd:complexType>
+					</xsd:element>
+				</xsd:choice>
+			</xsd:complexType>
+		</xsd:element>
+	</xsd:schema>
+	<resheader name="resmimetype">
+		<value>text/microsoft-resx</value>
+	</resheader>
+	<resheader name="version">
+		<value>2.0</value>
+	</resheader>
+	<resheader name="reader">
+		<value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+	</resheader>
+	<resheader name="writer">
+		<value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+	</resheader>
+	<data name="N_TestString" xml:space="preserve">
+    <value>uji</value>
+  </data>
+	<data name="N_WindowTitle" xml:space="preserve">
+    <value>OkeOke.Net</value>
+  </data>
+	<data name="N_User" xml:space="preserve">
+    <value>Pengguna</value>
+  </data>
+	<data name="EP_AccessDBFailed" xml:space="preserve">
+    <value>Gagal mengakses database {0}. Database kosong akan dibuat. Harap gunakan wizard untuk menambahkan lebih file media ke database.</value>
+  </data>
+	<data name="E_DBNotFound" xml:space="preserve">
+    <value>Database Tidak Ditemukan</value>
+  </data>
+	<data name="E_GetConfigFailed" xml:space="preserve">
+    <value>Gagal membaca pengaturan aplikasi, pengaturan default akan digunakan!</value>
+  </data>
+	<data name="N_Clear" xml:space="preserve">
+    <value>Jelas</value>
+  </data>
+	<data name="N_Keyword" xml:space="preserve">
+    <value>Kata Kunci</value>
+  </data>
+	<data name="N_SingerName" xml:space="preserve">
+    <value>Nama penyanyi</value>
+  </data>
+	<data name="N_SingerType" xml:space="preserve">
+    <value>Tipe Penyanyi</value>
+  </data>
+	<data name="N_SongType" xml:space="preserve">
+    <value>Lagu jenis</value>
+  </data>
+	<data name="N_Tag" xml:space="preserve">
+    <value>Tag</value>
+  </data>
+	<data name="N_Type" xml:space="preserve">
+    <value>Jenis</value>
+  </data>
+	<data name="N_MediaClip" xml:space="preserve">
+    <value>Klip Media </value>
+  </data>
+	<data name="N_MyFavorite" xml:space="preserve">
+    <value>Favorit saya</value>
+  </data>
+	<data name="N_MyPerformance" xml:space="preserve">
+    <value>Penampilanku</value>
+  </data>
+	<data name="N_QuickSearch" xml:space="preserve">
+    <value>Pencarian cepat</value>
+  </data>
+	<data name="N_SearchBySinger" xml:space="preserve">
+    <value>Pencarian oleh penyanyi</value>
+  </data>
+	<data name="N_FoundColumn" xml:space="preserve">
+    <value>Ditemukan:</value>
+  </data>
+	<data name="N_SearchEllipsis" xml:space="preserve">
+    <value>Pencarian...</value>
+  </data>
+	<data name="N_All" xml:space="preserve">
+    <value>&lt;Semua&gt;</value>
+  </data>
+	<data name="N_Female" xml:space="preserve">
+    <value>Perempuan</value>
+  </data>
+	<data name="N_Group" xml:space="preserve">
+    <value>Grup</value>
+  </data>
+	<data name="N_Male" xml:space="preserve">
+    <value>Laki-laki</value>
+  </data>
+	<data name="N_Other" xml:space="preserve">
+    <value>Lain</value>
+  </data>
+	<data name="N_Unknown" xml:space="preserve">
+    <value>Tidak diketahui</value>
+  </data>
+	<data name="EN_Karaoke" xml:space="preserve">
+    <value>Karaoke</value>
+  </data>
+	<data name="EN_OrderedReplay" xml:space="preserve">
+    <value>Mainkan Urut</value>
+  </data>
+	<data name="EN_RandomReplay" xml:space="preserve">
+    <value>Mainkan Acak</value>
+  </data>
+	<data name="N_KTVType" xml:space="preserve">
+    <value>Tipe KTV</value>
+  </data>
+	<data name="N_Active" xml:space="preserve">
+    <value>Aktif</value>
+  </data>
+	<data name="N_AddUser" xml:space="preserve">
+    <value>Tambah pengguna</value>
+  </data>
+	<data name="N_AutoDisableMIC" xml:space="preserve">
+    <value>Secara otomatis menonaktifkan MIC saat tidak merekam</value>
+  </data>
+	<data name="N_AutoVKeyBD" xml:space="preserve">
+    <value>Secara otomatis menunjukkan virtual keyboard</value>
+  </data>
+	<data name="N_Cancel" xml:space="preserve">
+    <value>Batal</value>
+  </data>
+	<data name="N_Close" xml:space="preserve">
+    <value>Tutup</value>
+  </data>
+	<data name="N_DefaultUser" xml:space="preserve">
+    <value>Default User</value>
+  </data>
+	<data name="N_Disabled" xml:space="preserve">
+    <value>Penyandang cacat</value>
+  </data>
+	<data name="N_Duration" xml:space="preserve">
+    <value>Durasi</value>
+  </data>
+	<data name="N_Email" xml:space="preserve">
+    <value>Email</value>
+  </data>
+	<data name="N_Found" xml:space="preserve">
+    <value>Ditemukan</value>
+  </data>
+	<data name="N_Index" xml:space="preserve">
+    <value>Indeks</value>
+  </data>
+	<data name="N_IsOnline" xml:space="preserve">
+    <value>Online</value>
+  </data>
+	<data name="N_KTVName" xml:space="preserve">
+    <value>Nama KTV</value>
+  </data>
+	<data name="N_KTVOption" xml:space="preserve">
+    <value>KTV pilihan</value>
+  </data>
+	<data name="N_MasterDatabase" xml:space="preserve">
+    <value>Master Database</value>
+  </data>
+	<data name="N_MPlayerLocation" xml:space="preserve">
+    <value>MPlayer lokasi</value>
+  </data>
+	<data name="N_MyDatabase" xml:space="preserve">
+    <value>Database saya</value>
+  </data>
+	<data name="N_Name" xml:space="preserve">
+    <value>Nama</value>
+  </data>
+	<data name="N_PlayerMonitor" xml:space="preserve">
+    <value>Pemain Monitor</value>
+  </data>
+	<data name="N_PlayMode" xml:space="preserve">
+    <value>Mode putar</value>
+  </data>
+	<data name="N_RecordFolder" xml:space="preserve">
+    <value>Catatan Folder</value>
+  </data>
+	<data name="N_Save" xml:space="preserve">
+    <value>Simpan</value>
+  </data>
+	<data name="N_Search" xml:space="preserve">
+    <value>Pencarian</value>
+  </data>
+	<data name="N_Singer" xml:space="preserve">
+    <value>Penyanyi</value>
+  </data>
+	<data name="N_SingerOption" xml:space="preserve">
+    <value>Penyanyi pilihan</value>
+  </data>
+	<data name="N_ShowUncopedKTV" xml:space="preserve">
+    <value>Menunjukkan uncopied KTV</value>
+  </data>
+	<data name="N_AboutOkeOkeNet" xml:space="preserve">
+    <value>Tentang OkeOke.Net</value>
+  </data>
+	<data name="N_AddKTV" xml:space="preserve">
+    <value>Menambahkan KTV</value>
+  </data>
+	<data name="N_AddKTVDetail" xml:space="preserve">
+    <value>Menambahkan lebih KTV ke database</value>
+  </data>
+	<data name="N_AddMediaToPlayList" xml:space="preserve">
+    <value>Tambahkan Media yang dipilih ke daftar putar</value>
+  </data>
+	<data name="N_CloseApplication" xml:space="preserve">
+    <value>Menutup aplikasi
+</value>
+  </data>
+	<data name="N_ConfigAppSetting" xml:space="preserve">
+    <value>Mengkonfigurasi pengaturan aplikasi</value>
+  </data>
+	<data name="N_Delete" xml:space="preserve">
+    <value>Hapus</value>
+  </data>
+	<data name="N_DeletePlayItem" xml:space="preserve">
+    <value>Menghapus gambar yang dipilih dalam daftar putar</value>
+  </data>
+	<data name="N_DisableRecord" xml:space="preserve">
+    <value>Nyalakan/matikan rekaman</value>
+  </data>
+	<data name="N_DisableRecordDetail" xml:space="preserve">
+    <value>Menonaktifkan fungsi perekaman</value>
+  </data>
+	<data name="N_EditUserInfo" xml:space="preserve">
+    <value>Mengedit informasi pengguna</value>
+  </data>
+	<data name="N_EnableRecord" xml:space="preserve">
+    <value>Mengaktifkan catatan</value>
+  </data>
+	<data name="N_EnableRecordDetail" xml:space="preserve">
+    <value>Mengaktifkan fungsi perekaman</value>
+  </data>
+	<data name="N_EnableVKbd" xml:space="preserve">
+    <value>Mengaktifkan Virtual Keyboard</value>
+  </data>
+	<data name="N_ManageDatabase" xml:space="preserve">
+    <value>Mengelola Database</value>
+  </data>
+	<data name="N_ManageUser" xml:space="preserve">
+    <value>Mengelola pengguna</value>
+  </data>
+	<data name="N_MoreOptions" xml:space="preserve">
+    <value>Klik di sini untuk melihat lebih banyak pilihan</value>
+  </data>
+	<data name="N_MoveDown" xml:space="preserve">
+    <value>Pindahkan ke bawah</value>
+  </data>
+	<data name="N_MoveDownDetail" xml:space="preserve">
+    <value>Pindahkan dipilih ke bawah dalam daftar putar</value>
+  </data>
+	<data name="N_MoveToTop" xml:space="preserve">
+    <value>Pindah ke Item berikutnya</value>
+  </data>
+	<data name="N_MoveToTopDetail" xml:space="preserve">
+    <value>Bergerak dipilih menjadi berikutnya bermain item</value>
+  </data>
+	<data name="N_MoveUp" xml:space="preserve">
+    <value>Naik</value>
+  </data>
+	<data name="N_MoveUpDetail" xml:space="preserve">
+    <value>Naik dipilih dalam daftar putar</value>
+  </data>
+	<data name="N_OkeOkeNet" xml:space="preserve">
+    <value>OkeOke.Net</value>
+  </data>
+	<data name="N_Pause" xml:space="preserve">
+    <value>Jeda</value>
+  </data>
+	<data name="N_Play" xml:space="preserve">
+    <value>Bermain</value>
+  </data>
+	<data name="N_Skip" xml:space="preserve">
+    <value>Skip</value>
+  </data>
+	<data name="N_SwitchAudio" xml:space="preserve">
+    <value>Switch Audio</value>
+  </data>
+	<data name="N_SwitchAudioDetail" xml:space="preserve">
+    <value>Ganti channel audio/track</value>
+  </data>
+	<data name="N_AddUserDetail" xml:space="preserve">
+    <value>Membuat pengguna baru</value>
+  </data>
+	<data name="N_ManageDatabaseDetail" xml:space="preserve">
+    <value>Lihat dan edit database</value>
+  </data>
+	<data name="N_ManageUserDetail" xml:space="preserve">
+    <value>Melihat dan mengedit informasi pengguna</value>
+  </data>
+	<data name="N_PlayDetail" xml:space="preserve">
+    <value>Bermain saat ini item yang dipilih</value>
+  </data>
+	<data name="N_SkipDetail" xml:space="preserve">
+    <value>Skip saat ini bermain item</value>
+  </data>
+	<data name="N_PauseDetail" xml:space="preserve">
+    <value>Berhenti bermain item</value>
+  </data>
+	<data name="N_Add" xml:space="preserve">
+    <value>Tambahkan</value>
+  </data>
+	<data name="N_CultureNameMapping" xml:space="preserve">
+    <value>Pemetaan nama budaya</value>
+  </data>
+	<data name="N_KTV" xml:space="preserve">
+    <value>KTV</value>
+  </data>
+	<data name="N_KTVPickHistory" xml:space="preserve">
+    <value>KTV Pick sejarah</value>
+  </data>
+	<data name="N_KTVTag" xml:space="preserve">
+    <value>KTV Tag</value>
+  </data>
+	<data name="N_MediaClipTag" xml:space="preserve">
+    <value>Media klip Tag</value>
+  </data>
+	<data name="N_MyPerformanceTag" xml:space="preserve">
+    <value>Tag kinerja saya</value>
+  </data>
+	<data name="N_Remove" xml:space="preserve">
+    <value>Hapus</value>
+  </data>
+	<data name="N_AccompanimentAudio" xml:space="preserve">
+    <value>Iringan Audio</value>
+  </data>
+	<data name="N_Acronym" xml:space="preserve">
+    <value>Akronim</value>
+  </data>
+	<data name="N_AudioTrackNum" xml:space="preserve">
+    <value>Jumlah Audio Track</value>
+  </data>
+	<data name="N_Codec" xml:space="preserve">
+    <value>Codec</value>
+  </data>
+	<data name="N_Height" xml:space="preserve">
+    <value>Tinggi</value>
+  </data>
+	<data name="N_Language" xml:space="preserve">
+    <value>Bahasa</value>
+  </data>
+	<data name="N_Length" xml:space="preserve">
+    <value>Panjang</value>
+  </data>
+	<data name="N_Note" xml:space="preserve">
+    <value>Catatan</value>
+  </data>
+	<data name="N_OriginalAudio" xml:space="preserve">
+    <value>Audio asli</value>
+  </data>
+	<data name="N_Path" xml:space="preserve">
+    <value>Jalan</value>
+  </data>
+	<data name="N_Width" xml:space="preserve">
+    <value>Lebar</value>
+  </data>
+	<data name="N_Alias" xml:space="preserve">
+    <value>Alias</value>
+  </data>
+	<data name="N_AudioDelay" xml:space="preserve">
+    <value>Tunda audio</value>
+  </data>
+	<data name="N_DateRecorded" xml:space="preserve">
+    <value>Tanggal yang tercatat</value>
+  </data>
+	<data name="N_Rating" xml:space="preserve">
+    <value>Rating</value>
+  </data>
+	<data name="N_VolumeAdjust" xml:space="preserve">
+    <value>Menyesuaikan volume</value>
+  </data>
+	<data name="N_Culture" xml:space="preserve">
+    <value>Budaya</value>
+  </data>
+	<data name="N_LastPickedDateTime" xml:space="preserve">
+    <value>Terakhir kali mengambil</value>
+  </data>
+	<data name="N_OriginalWord" xml:space="preserve">
+    <value>Kata aslinya</value>
+  </data>
+	<data name="N_PickCount" xml:space="preserve">
+    <value>PickCount</value>
+  </data>
+	<data name="N_SingerTag" xml:space="preserve">
+    <value>Penyanyi Tag</value>
+  </data>
+	<data name="N_SourceLanguageName" xml:space="preserve">
+    <value>Nama bahasa</value>
+  </data>
+	<data name="N_TargetLanguageName" xml:space="preserve">
+    <value>UI bahasa</value>
+  </data>
+	<data name="N_TranslatedName" xml:space="preserve">
+    <value>Nama yang diterjemahkan</value>
+  </data>
+	<data name="N_TranslatedWord" xml:space="preserve">
+    <value>Kata yang diterjemahkan</value>
+  </data>
+	<data name="N_AudioTrack" xml:space="preserve">
+    <value>Audio Track</value>
+  </data>
+	<data name="N_LeftAudioChannel" xml:space="preserve">
+    <value>Channel Audio kiri</value>
+  </data>
+	<data name="N_RightAudioChannel" xml:space="preserve">
+    <value>Channel Audio kanan</value>
+  </data>
+	<data name="N_MultipleSingers" xml:space="preserve">
+    <value>Beberapa penyanyi</value>
+  </data>
+	<data name="N_Solo" xml:space="preserve">
+    <value>Solo</value>
+  </data>
+	<data name="N_Threesome" xml:space="preserve">
+    <value>Threesome</value>
+  </data>
+	<data name="N_Twosome" xml:space="preserve">
+    <value>Dua orang pemain</value>
+  </data>
+	<data name="N_RemoveAllTag" xml:space="preserve">
+    <value>Hapus semua</value>
+  </data>
+	<data name="N_RemoveSelectedTag" xml:space="preserve">
+    <value>Hapus yang dipilih</value>
+  </data>
+	<data name="N_ShowMediaClipSelection" xml:space="preserve">
+    <value>Tampilkan panel seleksi Media klip</value>
+  </data>
+	<data name="N_ShowMyPerformanceSelection" xml:space="preserve">
+    <value>Menunjukkan kinerja My panel seleksi</value>
+  </data>
+	<data name="N_NotMaximizePlayer" xml:space="preserve">
+    <value>Tidak memaksimalkan pemain secara otomatis</value>
+  </data>
+	<data name="N_PrimaryDisplay" xml:space="preserve">
+    <value>Memaksimalkan pemain di layar utama</value>
+  </data>
+	<data name="N_SecondaryDisplay" xml:space="preserve">
+    <value>Memaksimalkan pemain di layar sekunder</value>
+  </data>
+	<data name="N_ShowAll" xml:space="preserve">
+    <value>Tampilkan semua</value>
+  </data>
+	<data name="N_Guest" xml:space="preserve">
+    <value>Tamu</value>
+  </data>
+	<data name="N_ItemModified" xml:space="preserve">
+    <value>Item diubah</value>
+  </data>
+	<data name="N_SaveChangeQuestion" xml:space="preserve">
+    <value>Item yang diubah, apakah Anda ingin menyimpan perubahan?</value>
+  </data>
+	<data name="N_DetailsEllipsis" xml:space="preserve">
+    <value>Rincian...</value>
+  </data>
+	<data name="P_PlayItemFailedMsg" xml:space="preserve">
+    <value>Bermain item yang gagal, tidak dapat menemukan {0} dalam database!</value>
+  </data>
+	<data name="N_PlayItemFailed" xml:space="preserve">
+    <value>Bermain Item gagal</value>
+  </data>
+	<data name="N_AddNewTag" xml:space="preserve">
+    <value>Tambahkan Tag baru</value>
+  </data>
+	<data name="EP_InitMPlayerFailed" xml:space="preserve">
+    <value>Gagal untuk menginisialisasi mPlayer, pesan kesalahan: {0}</value>
+  </data>
+	<data name="N_InitMPlayerFailed" xml:space="preserve">
+    <value>Inisialisasi mPlayer gagal</value>
+  </data>
+	<data name="N_AddMoreKTV" xml:space="preserve">
+    <value>Menambahkan lebih KTV</value>
+  </data>
+	<data name="N_FileLocationsScanOptions" xml:space="preserve">
+    <value>Lokasi file dan Scan pilihan</value>
+  </data>
+	<data name="N_FileTypes" xml:space="preserve">
+    <value>Jenis file</value>
+  </data>
+	<data name="N_Folder" xml:space="preserve">
+    <value>Folder</value>
+  </data>
+	<data name="N_HideDiskLabelEtc" xml:space="preserve">
+    <value>Sembunyikan label disk untuk file di disk yang sama OkeOke.Net</value>
+  </data>
+	<data name="N_IgnoreFilesInDB" xml:space="preserve">
+    <value>Abaikan file sudah ada dalam database</value>
+  </data>
+	<data name="N_IncludeSubfolders" xml:space="preserve">
+    <value>Termasuk subfolder</value>
+  </data>
+	<data name="N_Start" xml:space="preserve">
+    <value>Mulai</value>
+  </data>
+	<data name="N_Stop" xml:space="preserve">
+    <value>Stop</value>
+  </data>
+	<data name="N_TagAlreadyExist" xml:space="preserve">
+    <value>Tag sudah ada</value>
+  </data>
+	<data name="P_TagAlreadyExist" xml:space="preserve">
+    <value>Tag {0} sudah ada. Tidak ada tag dengan nama yang sama akan dibuat. Apakah Anda ingin menggunakan tag yang ada?</value>
+  </data>
+	<data name="N_AddMoreMediaClip" xml:space="preserve">
+    <value>Menambahkan lebih banyak Media klip</value>
+  </data>
+	<data name="N_AddFileNotInMasterDB" xml:space="preserve">
+    <value>Menambahkan file tidak diindeks dalam master database</value>
+  </data>
+	<data name="N_AddMediaClips" xml:space="preserve">
+    <value>Tambahkan Media klip</value>
+  </data>
+	<data name="N_AddMediaClipsDetail" xml:space="preserve">
+    <value>Menambahkan lebih banyak media klip untuk database</value>
+  </data>
+	<data name="E_CantFindFolder" xml:space="preserve">
+    <value>Tidak dapat menemukan folder tertentu!</value>
+  </data>
+	<data name="E_CantFindPlayerInFolder" xml:space="preserve">
+    <value>Tidak dapat menemukan pemain di lokasi tertentu!</value>
+  </data>
+	<data name="E_PlayerNotExecutable" xml:space="preserve">
+    <value>Pemain harus executable!</value>
+  </data>
+	<data name="N_IncludeSubfoldersQ" xml:space="preserve">
+    <value>Apakah yang ingin Anda sertakan sub folder?</value>
+  </data>
+	<data name="N_MasterDatabaseToolTip" xml:space="preserve">
+    <value>Database berisi semua mentah media informasi</value>
+  </data>
+	<data name="N_MyDatabaseToolTip" xml:space="preserve">
+    <value>Database berisi semua informasi media lokal</value>
+  </data>
+	<data name="N_NeedOneFolderOrFile" xml:space="preserve">
+    <value>Harap tambahkan setidaknya satu folder atau file untuk di-scan.</value>
+  </data>
+	<data name="N_NewUser" xml:space="preserve">
+    <value>Pengguna baru</value>
+  </data>
+	<data name="N_NoFolderOrFileSpecified" xml:space="preserve">
+    <value>Tidak ada Target Folder atau File yang ditentukan</value>
+  </data>
+	<data name="N_RecordFolderToolTip" xml:space="preserve">
+    <value>Folder digunakan untuk menyimpan lagu rekaman Anda</value>
+  </data>
+	<data name="N_SelectPlayer" xml:space="preserve">
+    <value>Pilih pemain</value>
+  </data>
+	<data name="N_SelectMasterOkeDB" xml:space="preserve">
+    <value>Pilih Master OkeOke Database</value>
+  </data>
+	<data name="N_SelectMyOkeDB" xml:space="preserve">
+    <value>Pilih Database OkeOke saya</value>
+  </data>
+	<data name="N_OriginalSinger" xml:space="preserve">
+    <value>Asli penyanyi</value>
+  </data>
+	<data name="N_SongName" xml:space="preserve">
+    <value>Judul lagu</value>
+  </data>
+	<data name="N_Enter" xml:space="preserve">
+    <value>Masukkan</value>
+  </data>
+	<data name="N_WordSpace" xml:space="preserve">
+    <value>Ruang</value>
+  </data>
+	<data name="N_UserName" xml:space="preserve">
+    <value>Nama pengguna</value>
+  </data>
+	<data name="N_RecordFailed" xml:space="preserve">
+    <value>Rekaman gagal</value>
+  </data>
+	<data name="N_ConfigurationError" xml:space="preserve">
+    <value>Kesalahan konfigurasi</value>
+  </data>
+	<data name="N_NoRecordedKTVFolderConfigured" xml:space="preserve">
+    <value>Anda tidak memiliki mengatur folder untuk menyimpan rekaman belum, silahkan melakukannya sebelum mencoba untuk enbale rekaman.</value>
+  </data>
+	<data name="EP_ImporterInitFailed" xml:space="preserve">
+    <value>Inisialisasi importir plugin gagal, pesan kesalahan: {0}</value>
+  </data>
+	<data name="N_KTVImporterPlugin" xml:space="preserve">
+    <value>KTV importir Plugin</value>
+  </data>
+	<data name="N_None" xml:space="preserve">
+    <value>Tidak ada</value>
+  </data>
+	<data name="EP_PluginInitFailed" xml:space="preserve">
+    <value>Plugin gagal untuk menginisialisasi, pesan kesalahan: {0}</value>
+  </data>
+	<data name="EP_PluginInitFailedTitle" xml:space="preserve">
+    <value>Inisialisasi gagal</value>
+  </data>
+	<data name="N_SelectKTVFolder" xml:space="preserve">
+    <value>Pilih folder yang berisi KTV</value>
+  </data>
+	<data name="N_SelectMediaClipFolder" xml:space="preserve">
+    <value>Pilih folder yang berisi media klip</value>
+  </data>
+	<data name="N_SelectedFiles" xml:space="preserve">
+    <value>File yang dipilih</value>
+  </data>
+	<data name="N_SelectedFolders" xml:space="preserve">
+    <value>Folder yang di pilih</value>
+  </data>
+	<data name="N_File" xml:space="preserve">
+    <value>File</value>
+  </data>
+	<data name="N_AddedKTV" xml:space="preserve">
+    <value>Ditambahkan KTVs</value>
+  </data>
+	<data name="N_AddedMediaClip" xml:space="preserve">
+    <value>Ditambahkan Media klip</value>
+  </data>
+	<data name="N_ViewDetail" xml:space="preserve">
+    <value>Lihat Detail</value>
+  </data>
+	<data name="N_RunAutoUpgrade" xml:space="preserve">
+    <value>Versi yang lebih baru tersedia, apakah Anda ingin menjalankan upgrade otomatis?</value>
+  </data>
+	<data name="N_FileName" xml:space="preserve">
+    <value>Nama file</value>
+  </data>
+	<data name="N_Error" xml:space="preserve">
+    <value>Kesalahan</value>
+  </data>
+	<data name="N_MoreThan1MatchSingerFound" xml:space="preserve">
+    <value>Ditemukan lebih dari satu penyanyi dengan pencocokan kata kunci dalam nama atau akronim.</value>
+  </data>
+	<data name="N_NoMatchSingerFound" xml:space="preserve">
+    <value>Gagal untuk menemukan apapun penyanyi dengan pencocokan kata kunci dalam nama atau akronim.</value>
+  </data>
+	<data name="N_Warning" xml:space="preserve">
+    <value>Peringatan</value>
+  </data>
+	<data name="N_DeleteSelectedItems" xml:space="preserve">
+    <value>Menghapus item yang dipilih</value>
+  </data>
+	<data name="N_SureToDelectKTVs" xml:space="preserve">
+    <value>Apakah Anda yakin untuk menghapus dipilih KTVs?</value>
+  </data>
+	<data name="N_SureToDelectSingers" xml:space="preserve">
+    <value>Apakah Anda yakin untuk menghapus dipilih penyanyi?</value>
+  </data>
+	<data name="N_AdjustEqualizerAndPitch" xml:space="preserve">
+    <value>Atur equalizer dan pitch</value>
+  </data>
+	<data name="N_CheckUpgrade" xml:space="preserve">
+    <value>Periksa Upgrade</value>
+  </data>
+	<data name="N_CheckUpgradeAvailability" xml:space="preserve">
+    <value>Periksa apakah upgrade tersedia</value>
+  </data>
+	<data name="N_Replay" xml:space="preserve">
+    <value>Replay</value>
+  </data>
+	<data name="N_ReplayCurrentItem" xml:space="preserve">
+    <value>Replay item yang saat ini</value>
+  </data>
+	<data name="N_Reset" xml:space="preserve">
+    <value>Reset</value>
+  </data>
+	<data name="N_UpgradeNotAvailable" xml:space="preserve">
+    <value>Anda sedang menjalankan versi terbaru, tidak ada upgrade yang diperlukan.</value>
+  </data>
+	<data name="P_CheckUpgradeFailed" xml:space="preserve">
+    <value>Periksa upgrade gagal dengan kesalahan: {0}</value>
+  </data>
+	<data name="N_Equalizer" xml:space="preserve">
+    <value>Equalizer</value>
+  </data>
+	<data name="N_Pitch" xml:space="preserve">
+    <value>Pitch</value>
+  </data>
+	<data name="E_DotNetNotInstalled" xml:space="preserve">
+    <value>Program memerlukan.NET Framework 3.5 SP1 atau di atas, yang tidak ditemukan di sistem Anda. Program akan keluar.</value>
+  </data>
+	<data name="E_SQLceNotInstalled" xml:space="preserve">
+    <value>Program memerlukan SQL Server Compact Edition 3.5 SP1 atau di atas, yang tidak ditemukan di sistem Anda. Program akan keluar.</value>
+  </data>
+	<data name="N_AudioFilterSetting" xml:space="preserve">
+    <value>Audio Filter pengaturan</value>
+  </data>
+	<data name="N_Enable51Audio" xml:space="preserve">
+    <value>Mengaktifkan Audio Output untuk 5.1 sistem suara</value>
+  </data>
+	<data name="N_AccOrgNotConfigured" xml:space="preserve">
+    <value>Item yang saat ini tidak memiliki menemani dan audio asli dikonfigurasi. Otomatis beralih audio gagal. Silakan coba untuk memilih lagu/saluran audio secara manual.</value>
+  </data>
+	<data name="N_VoiceRemoval" xml:space="preserve">
+    <value>Suara penghapusan</value>
+  </data>
+	<data name="E_LoadPlayListFailed" xml:space="preserve">
+    <value>Gagal memuat daftar putar, kesalahan: {0}</value>
+  </data>
+	<data name="E_SavePlayListFailed" xml:space="preserve">
+    <value>Gagal menyimpan daftar putar, kesalahan: {0}</value>
+  </data>
+	<data name="N_ConfirmSaveAs" xml:space="preserve">
+    <value>Mengkonfirmasi Simpan sebagai</value>
+  </data>
+	<data name="N_LoadPlayList" xml:space="preserve">
+    <value>Daftar putar beban</value>
+  </data>
+	<data name="N_SavePlayList" xml:space="preserve">
+    <value>Menyimpan daftar putar</value>
+  </data>
+	<data name="P_FileExistWarning" xml:space="preserve">
+    <value>{0} sudah ada. Apakah Anda ingin menggantinya?</value>
+  </data>
+	<data name="N_LoadRecentPlayList" xml:space="preserve">
+    <value>Daftar putar terakhir beban</value>
+  </data>
+	<data name="N_UserNotFound" xml:space="preserve">
+    <value>Pengguna tidak ditemukan</value>
+  </data>
+	<data name="E_FailedtoInitDB" xml:space="preserve">
+    <value>Gagal untuk menginisialisasi akses database. Silakan verifikasi bahwa Anda telah menginstal SQLce 3.5 SP2.</value>
+  </data>
+	<data name="N_CreateNewLocalUser" xml:space="preserve">
+    <value>Membuat account pengguna lokal baru</value>
+  </data>
+	<data name="N_CreateNewOnlineUser" xml:space="preserve">
+    <value>Membuat account pengguna online</value>
+  </data>
+	<data name="N_LoadOnlineUser" xml:space="preserve">
+    <value>Log in dengan account pengguna online</value>
+  </data>
+	<data name="N_Next" xml:space="preserve">
+    <value>Berikutnya</value>
+  </data>
+	<data name="N_SelectAccountType" xml:space="preserve">
+    <value>Pilih jenis account</value>
+  </data>
+	<data name="N_AckUserAgreement" xml:space="preserve">
+    <value>Setuju setelah Perjanjian pengguna</value>
+  </data>
+	<data name="N_Agree" xml:space="preserve">
+    <value>Setuju</value>
+  </data>
+	<data name="N_EnterNewLocalAccInfo" xml:space="preserve">
+    <value>Harap masukkan informasi account.</value>
+  </data>
+	<data name="N_EnterNewOnlineAccInfo" xml:space="preserve">
+    <value>Silakan masukkan informasi untuk account online baru:</value>
+  </data>
+	<data name="N_EnterOnlineAccInfo" xml:space="preserve">
+    <value>Silakan masukkan informasi login account online yang ada:</value>
+  </data>
+	<data name="N_EnterVerificationCode" xml:space="preserve">
+    <value>Silakan cek email Anda untuk mengambil kode verifikasi.</value>
+  </data>
+	<data name="N_NickName" xml:space="preserve">
+    <value>Nama Nick</value>
+  </data>
+	<data name="N_Password" xml:space="preserve">
+    <value>Password</value>
+  </data>
+	<data name="N_PasswordAgain" xml:space="preserve">
+    <value>Konfirmasi password</value>
+  </data>
+	<data name="N_RemainLogin" xml:space="preserve">
+    <value>Tetap login di komputer</value>
+  </data>
+	<data name="N_UserAgreement" xml:space="preserve">
+    <value>Perjanjian pengguna</value>
+  </data>
+	<data name="N_VerificationCode" xml:space="preserve">
+    <value>Kode verifikasi</value>
+  </data>
+	<data name="N_UserNameAlreadyEixisted" xml:space="preserve">
+    <value>Nama sudah digunakan oleh pengguna lain. Silakan gunakan nama yang berbeda.</value>
+  </data>
+	<data name="E_TokenNotValid" xml:space="preserve">
+    <value>Kode verifikasi yang Anda masukkan tidak sah.</value>
+  </data>
+	<data name="N_AccountNotFound" xml:space="preserve">
+    <value>Web server tidak dapat menemukan account pengguna.</value>
+  </data>
+	<data name="N_ComputerBlocked" xml:space="preserve">
+    <value>Komputer ini diblokir dari layanan apapun, silakan kontak dukungan jika Anda pikir ini adalah kesalahan.</value>
+  </data>
+	<data name="N_CreateAccountFailed" xml:space="preserve">
+    <value>Gagal untuk membuat account. Hubungi dukungan untuk memperbaiki kesalahan ini.</value>
+  </data>
+	<data name="N_EmailAlreadyExist" xml:space="preserve">
+    <value>Email sudah digunakan oleh pengguna lain. Gunakan email yang berbeda.</value>
+  </data>
+	<data name="N_ServerNotRead" xml:space="preserve">
+    <value>Web server ini tidak siap untuk layanan.</value>
+  </data>
+	<data name="N_TokenNotMatch" xml:space="preserve">
+    <value>Kode verifikasi yang tidak cocok.</value>
+  </data>
+	<data name="E_EmailUserChangeBoth" xml:space="preserve">
+    <value>Anda tidak dapat mengubah nama email dan pengguna pada nama yang sama, silakan coba lagi.</value>
+  </data>
+	<data name="E_PasswordNotMatch" xml:space="preserve">
+    <value>Dua password yang Anda masukkan tidak sesuai, silakan coba lagi.</value>
+  </data>
+	<data name="N_of" xml:space="preserve">
+    <value>dari</value>
+  </data>
+	<data name="N_processed" xml:space="preserve">
+    <value>diproses</value>
+  </data>
+	<data name="N_Progress" xml:space="preserve">
+    <value>Kemajuan</value>
+  </data>
+	<data name="N_Status" xml:space="preserve">
+    <value>Status</value>
+  </data>
+	<data name="N_DiskLabelTool" xml:space="preserve">
+    <value>Alat Label disk</value>
+  </data>
+	<data name="N_NewDiskLabel" xml:space="preserve">
+    <value>Label Disk baru</value>
+  </data>
+	<data name="N_OldDiskLabel" xml:space="preserve">
+    <value>Label Disk lama</value>
+  </data>
+	<data name="E_InvalidDiskLabel" xml:space="preserve">
+    <value>Label Disk yang tidak sah!</value>
+  </data>
+	<data name="N_ActionFinished" xml:space="preserve">
+    <value>Tindakan selesai</value>
+  </data>
+	<data name="N_Convert" xml:space="preserve">
+    <value>Mengkonversi</value>
+  </data>
+	<data name="P_EntriesUpdatedWithNewDiskLabel" xml:space="preserve">
+    <value>{0} entri diperbarui dengan label disk baru.</value>
+  </data>
+	<data name="P_KTVUpdatedWithNewDiskLabel" xml:space="preserve">
+    <value>KTV: {0}</value>
+  </data>
+	<data name="P_MediaClipUpdatedWithNewDiskLabel" xml:space="preserve">
+    <value>MediaClips: {0}</value>
+  </data>
+	<data name="P_MyPerfUpdatedWithNewDiskLabel" xml:space="preserve">
+    <value>Kinerja saya: {0}</value>
+  </data>
+	<data name="P_FailedtoRecord" xml:space="preserve">
+    <value>Gagal untuk mulai merekam, pesan kesalahan: {0}</value>
+  </data>
+	<data name="E_NoRecordingDeviceFound" xml:space="preserve">
+    <value>Alat perekam tidak ditemukan</value>
+  </data>
+	<data name="N_ConfirmToExit" xml:space="preserve">
+    <value>Konfirmasi keluar</value>
+  </data>
+	<data name="N_StillUploading" xml:space="preserve">
+    <value>Meng-upload belum selesai, apakah Anda yakin ingin keluar sepenuhnya?</value>
+  </data>
+	<data name="N_UploadEllipsis" xml:space="preserve">
+    <value>Meng-upload...</value>
+  </data>
+	<data name="N_Failed" xml:space="preserve">
+    <value>Gagal</value>
+  </data>
+	<data name="N_Finished" xml:space="preserve">
+    <value>Selesai</value>
+  </data>
+	<data name="N_Pending" xml:space="preserve">
+    <value>Tertunda</value>
+  </data>
+	<data name="N_Actions" xml:space="preserve">
+    <value>Tindakan</value>
+  </data>
+	<data name="N_AreYouSure" xml:space="preserve">
+    <value>Kamu yakin?</value>
+  </data>
+	<data name="N_ConfirmToDeleteSelectedItems" xml:space="preserve">
+    <value>Konfirmasi Hapus memilih item</value>
+  </data>
+	<data name="N_CopyPath" xml:space="preserve">
+    <value>Salinan Path File</value>
+  </data>
+	<data name="N_CopyUrl" xml:space="preserve">
+    <value>Menyalin Url</value>
+  </data>
+	<data name="N_CreateEmbeddedHtml" xml:space="preserve">
+    <value>Membuat Html tertanam</value>
+  </data>
+	<data name="N_DeleteUploaded" xml:space="preserve">
+    <value>Menghapus file upload</value>
+  </data>
+	<data name="P_FailedToDelete" xml:space="preserve">
+    <value>Gagal untuk menghapus file {0}</value>
+  </data>
+	<data name="N_LoginFist" xml:space="preserve">
+    <value>Silahkan login account online Anda sebelum mencoba untuk melakukan operasi online.</value>
+  </data>
+	<data name="N_NotLoginYet" xml:space="preserve">
+    <value>Rekening tidak Login</value>
+  </data>
+	<data name="N_ConfirmToRemoveOnlineItems" xml:space="preserve">
+    <value>Apakah Anda yakin Anda ingin menghapus upload lagu dari OkeOke.net?</value>
+  </data>
+	<data name="N_Url" xml:space="preserve">
+    <value>Alamat web</value>
+  </data>
+	<data name="N_Uploading" xml:space="preserve">
+    <value>Meng-upload</value>
+  </data>
+	<data name="N_AddSelectedItemToPlayList" xml:space="preserve">
+    <value>Tambahkan Item dipilih ke PlayList</value>
+  </data>
+	<data name="N_AdvancedSearchKTV_Singer" xml:space="preserve">
+    <value>Penelusuran Lanjutan, menemukan penyanyi</value>
+  </data>
+	<data name="N_AdvancedSearchKTV_Song" xml:space="preserve">
+    <value>Penelusuran Lanjutan, menemukan lagu</value>
+  </data>
+	<data name="N_Backword10Seconds" xml:space="preserve">
+    <value>Mengandung backword 10 detik</value>
+  </data>
+	<data name="N_Forward10Seconds" xml:space="preserve">
+    <value>Maju 10 detik</value>
+  </data>
+	<data name="N_MaximizePlayer" xml:space="preserve">
+    <value>Memaksimalkan pemain</value>
+  </data>
+	<data name="N_PausePlayCurrent" xml:space="preserve">
+    <value>Hentikan/mainkan item ini</value>
+  </data>
+	<data name="N_PlayItem_MoveDown" xml:space="preserve">
+    <value>Bergerak PlayItem Down</value>
+  </data>
+	<data name="N_PlayItem_MoveToTop" xml:space="preserve">
+    <value>Memindahkan PlayItem ke atas</value>
+  </data>
+	<data name="N_PlayItem_MoveUp" xml:space="preserve">
+    <value>Bergerak PlayItem Up</value>
+  </data>
+	<data name="N_QuickSearchKTV" xml:space="preserve">
+    <value>Pencarian cepat untuk KTV</value>
+  </data>
+	<data name="N_QuickSearchMediaClip" xml:space="preserve">
+    <value>Cari Media klip</value>
+  </data>
+	<data name="N_QuickSearchMyPerformance" xml:space="preserve">
+    <value>Cari kinerja saya</value>
+  </data>
+	<data name="N_ReplayCurrent" xml:space="preserve">
+    <value>Ulangi item ini</value>
+  </data>
+	<data name="N_ShowHideMainWindow" xml:space="preserve">
+    <value>Tampilkan/Sembunyikan Window utama</value>
+  </data>
+	<data name="N_ShowShortCutConfig" xml:space="preserve">
+    <value>Tampilkan Shortcut konfigurasi</value>
+  </data>
+	<data name="N_SkipCurrent" xml:space="preserve">
+    <value>Lewati laguini</value>
+  </data>
+	<data name="N_VolumeDown" xml:space="preserve">
+    <value>Mengecilkan Volume</value>
+  </data>
+	<data name="N_VolumeUp" xml:space="preserve">
+    <value>Muncul Volume</value>
+  </data>
+	<data name="N_GoToPlayList" xml:space="preserve">
+    <value>Pergi ke PlayList</value>
+  </data>
+	<data name="N_ArrowDown" xml:space="preserve">
+    <value>Arrow Down</value>
+  </data>
+	<data name="N_ArrowLeft" xml:space="preserve">
+    <value>Panah kiri</value>
+  </data>
+	<data name="N_ArrowRight" xml:space="preserve">
+    <value>Panah kanan</value>
+  </data>
+	<data name="N_ArrowUp" xml:space="preserve">
+    <value>Arrow Up</value>
+  </data>
+	<data name="N_ConfigureShortcut" xml:space="preserve">
+    <value>Mengkonfigurasi pintas</value>
+  </data>
+	<data name="N_PageDown" xml:space="preserve">
+    <value>Page Down</value>
+  </data>
+	<data name="N_PageUp" xml:space="preserve">
+    <value>Page Up</value>
+  </data>
+	<data name="N_PitchDown" xml:space="preserve">
+    <value>Mengubah Pitch turun</value>
+  </data>
+	<data name="N_PitchUp" xml:space="preserve">
+    <value>Muncul Pitch</value>
+  </data>
+	<data name="N_ShortcutKeyUsed" xml:space="preserve">
+    <value>Kunci yang digunakan sudah</value>
+  </data>
+	<data name="N_Tab" xml:space="preserve">
+    <value>Tab</value>
+  </data>
+	<data name="P_ShortcutKeyUsedWarning" xml:space="preserve">
+    <value>Tombol yang Anda masukkan sudah digunakan untuk lain pintas {0}. Apakah Anda ingin menetapkan tombol acak lain untuk jalan pintas {1}?</value>
+  </data>
+	<data name="N_AreYouSureToLoadDefaultShortcuts" xml:space="preserve">
+    <value>Apakah Anda yakin bahwa Anda ingin memuat pengaturan default Shortcut?</value>
+  </data>
+	<data name="N_MuteOnOff" xml:space="preserve">
+    <value>Mengaktifkan/menonaktifkan Mute</value>
+  </data>
+	<data name="N_MustAgreeEULA" xml:space="preserve">
+    <value>Anda harus menyetujui perjanjian lisensi pengguna akhir untuk dapat membuat rekening online.</value>
+  </data>
+	<data name="N_KeyDisabledDetail" xml:space="preserve">
+    <value>Tombol yang Anda masukkan disediakan untuk jalan pintas yang lain, dan tidak dapat diubah. Silakan coba kunci lain.</value>
+  </data>
+	<data name="N_SaveMPlayerOutput" xml:space="preserve">
+    <value>Menyimpan MPlayer Output</value>
+  </data>
+	<data name="N_StretchFullScreen" xml:space="preserve">
+    <value>Peregangan gambar dalam modus FullScreen</value>
+  </data>
+	<data name="N_DelayGetMediaDetail" xml:space="preserve">
+    <value>Menunda mengambil media file detail untuk performa yang lebih baik</value>
+  </data>
+	<data name="N_DefaultAccAid" xml:space="preserve">
+    <value>Default menemani Audio Track</value>
+  </data>
+	<data name="N_DefaultLanguage" xml:space="preserve">
+    <value>Bahasa default</value>
+  </data>
+	<data name="N_DefaultOrgAid" xml:space="preserve">
+    <value>Standar asli Audio Track</value>
+  </data>
+	<data name="N_FileNameOrPath" xml:space="preserve">
+    <value>Nama file atau Path</value>
+  </data>
+	<data name="N_FileNamePattern" xml:space="preserve">
+    <value>Berkas pola nama</value>
+  </data>
+	<data name="N_FileNamePatternMatch" xml:space="preserve">
+    <value>Nama berkas pola pertandingan</value>
+  </data>
+	<data name="N_OK" xml:space="preserve">
+    <value>Oke</value>
+  </data>
+	<data name="N_SingerNameSeperator" xml:space="preserve">
+    <value>Seperator nama penyanyi</value>
+  </data>
+	<data name="N_Test" xml:space="preserve">
+    <value>uji</value>
+  </data>
+	<data name="N_UseFolderAsSinger" xml:space="preserve">
+    <value>Nama folder induk pengguna sebagai penyanyi</value>
+  </data>
+	<data name="N_OtherInfoPattern" xml:space="preserve">
+    <value>&lt;OtherInfo&gt;</value>
+  </data>
+	<data name="N_PatternSample" xml:space="preserve">
+    <value>&lt;singer&gt;_&lt;song&gt;_&lt;otherinfo&gt;&lt;/otherinfo&gt;&lt;/song&gt;&lt;/singer&gt;</value>
+  </data>
+	<data name="N_SingerPattern" xml:space="preserve">
+    <value>&lt;Singer&gt;</value>
+  </data>
+	<data name="N_SongPattern" xml:space="preserve">
+    <value>&lt;Song&gt;</value>
+  </data>
+	<data name="N_DefaultType" xml:space="preserve">
+    <value>Jenis default</value>
+  </data>
+	<data name="N_NamePatternConfig" xml:space="preserve">
+    <value>Nama pola konfigurasi</value>
+  </data>
+	<data name="N_WhyOnlineUser" xml:space="preserve">
+    <value>Membuat pengguna online mudah, dan itu akan memungkinkan Anda untuk meng-upload rekaman lagu untuk www.okeoke.net dan berbagi dengan teman Anda gratis!</value>
+  </data>
+	<data name="N_MixWithAccAudio" xml:space="preserve">
+    <value>Campuran rekaman dengan menemani Audio</value>
+  </data>
+	<data name="N_PleaseWait" xml:space="preserve">
+    <value>Harap tunggu...</value>
+  </data>
+	<data name="N_SaveAccompanyAudio" xml:space="preserve">
+    <value>Simpan menemani Audio...</value>
+  </data>
+	<data name="N_SaveOriginalAudio" xml:space="preserve">
+    <value>Simpan Audio asli...</value>
+  </data>
+	<data name="P_SaveAccAudioToFile" xml:space="preserve">
+    <value>Simpan audio menemani lagu "{0}" untuk mengajukan "{1}"</value>
+  </data>
+	<data name="P_SaveOrgAudioToFile" xml:space="preserve">
+    <value>Simpan audio asli lagu "{0}" untuk mengajukan "{1}"</value>
+  </data>
+	<data name="P_MixAudioFile" xml:space="preserve">
+    <value>Campuran merekam "{2}" dengan iringan audio untuk lagu "{0}", untuk mengajukan "{1}"</value>
+  </data>
+	<data name="N_AccVolume" xml:space="preserve">
+    <value>Menemani Volume</value>
+  </data>
+	<data name="N_AllpassFilter" xml:space="preserve">
+    <value>Allpass Filter</value>
+  </data>
+	<data name="N_ApplyEffectsToRecording" xml:space="preserve">
+    <value>Menerapkan efek rekaman...</value>
+  </data>
+	<data name="N_Bass" xml:space="preserve">
+    <value>Bass</value>
+  </data>
+	<data name="N_BassAndTreble" xml:space="preserve">
+    <value>Bass &amp; Treble</value>
+  </data>
+	<data name="N_CentralFrequency" xml:space="preserve">
+    <value>Frekuensi tengah</value>
+  </data>
+	<data name="N_Chorus" xml:space="preserve">
+    <value>Paduan suara</value>
+  </data>
+	<data name="N_ChorusOptions" xml:space="preserve">
+    <value>Paduan suara pilihan</value>
+  </data>
+	<data name="N_Contrast" xml:space="preserve">
+    <value>Kontras</value>
+  </data>
+	<data name="N_Decay" xml:space="preserve">
+    <value>Peluruhan</value>
+  </data>
+	<data name="N_Delay" xml:space="preserve">
+    <value>Penundaan</value>
+  </data>
+	<data name="N_Depth" xml:space="preserve">
+    <value>Kedalaman</value>
+  </data>
+	<data name="N_Echo" xml:space="preserve">
+    <value>Echo</value>
+  </data>
+	<data name="N_EchoOptions" xml:space="preserve">
+    <value>Echo pilihan</value>
+  </data>
+	<data name="N_EnableAllpassFilter" xml:space="preserve">
+    <value>Mengaktifkan Allpass Filter</value>
+  </data>
+	<data name="N_EnableChorus" xml:space="preserve">
+    <value>Mengaktifkan paduan suara</value>
+  </data>
+	<data name="N_EnableContrastFilter" xml:space="preserve">
+    <value>Mengaktifkan Filter kontras</value>
+  </data>
+	<data name="N_EnableEcho" xml:space="preserve">
+    <value>Mengaktifkan Echo</value>
+  </data>
+	<data name="N_EnableNoiseReduction" xml:space="preserve">
+    <value>Mengaktifkan reduksi kebisingan</value>
+  </data>
+	<data name="N_EnhancementAmount" xml:space="preserve">
+    <value>Peningkatan jumlah</value>
+  </data>
+	<data name="N_Example" xml:space="preserve">
+    <value>Contoh</value>
+  </data>
+	<data name="N_Examples" xml:space="preserve">
+    <value>Contoh</value>
+  </data>
+	<data name="N_GainIn" xml:space="preserve">
+    <value>Keuntungan dalam</value>
+  </data>
+	<data name="N_GainOut" xml:space="preserve">
+    <value>Mendapatkan keluar</value>
+  </data>
+	<data name="N_GettingNoiseProfile" xml:space="preserve">
+    <value>Mendapatkan kebisingan profil...</value>
+  </data>
+	<data name="N_LongerDelay" xml:space="preserve">
+    <value>Lama menunda</value>
+  </data>
+	<data name="N_MixingFiles" xml:space="preserve">
+    <value>Pencampuran file...</value>
+  </data>
+	<data name="N_Modulation" xml:space="preserve">
+    <value>Modulasi</value>
+  </data>
+	<data name="N_MountainDelay" xml:space="preserve">
+    <value>Gunung penundaan</value>
+  </data>
+	<data name="N_NoiseReductionAmount" xml:space="preserve">
+    <value>Jumlah</value>
+  </data>
+	<data name="N_OneDelay" xml:space="preserve">
+    <value>Satu penundaan</value>
+  </data>
+	<data name="N_Option1" xml:space="preserve">
+    <value>Opsi 1</value>
+  </data>
+	<data name="N_Option2" xml:space="preserve">
+    <value>Opsi 2</value>
+  </data>
+	<data name="N_Option3" xml:space="preserve">
+    <value>Opsi 3</value>
+  </data>
+	<data name="N_Preview" xml:space="preserve">
+    <value>Pratinjau</value>
+  </data>
+	<data name="N_RecordingVolume" xml:space="preserve">
+    <value>Rekaman Volume</value>
+  </data>
+	<data name="N_ReduceNoise" xml:space="preserve">
+    <value>Mengurangi kebisingan</value>
+  </data>
+	<data name="N_s" xml:space="preserve">
+    <value>s</value>
+  </data>
+	<data name="N_ShortDelay" xml:space="preserve">
+    <value>Penundaan singkat</value>
+  </data>
+	<data name="N_Speed" xml:space="preserve">
+    <value>Kecepatan</value>
+  </data>
+	<data name="N_StartTime" xml:space="preserve">
+    <value>Waktu mulai</value>
+  </data>
+	<data name="N_ThreeDelays" xml:space="preserve">
+    <value>Penundaan tiga</value>
+  </data>
+	<data name="N_Treble" xml:space="preserve">
+    <value>Treble</value>
+  </data>
+	<data name="N_TrimAccompanyAudio" xml:space="preserve">
+    <value>Pemangkasan menemani audio...</value>
+  </data>
+	<data name="N_TwoDelays" xml:space="preserve">
+    <value>Dua penundaan</value>
+  </data>
+	<data name="N_Chorus1" xml:space="preserve">
+    <value>Paduan suara 1</value>
+  </data>
+	<data name="N_Chorus2" xml:space="preserve">
+    <value>Paduan suara 2</value>
+  </data>
+	<data name="N_Chorus3" xml:space="preserve">
+    <value>Paduan suara 3</value>
+  </data>
+	<data name="N_Echo1" xml:space="preserve">
+    <value>Echo 1</value>
+  </data>
+	<data name="N_Echo2" xml:space="preserve">
+    <value>Echo 2</value>
+  </data>
+	<data name="N_Echo3" xml:space="preserve">
+    <value>Echo 3</value>
+  </data>
+	<data name="N_LoadProgramDefaultMixerSetting" xml:space="preserve">
+    <value>Memuat Program pengaturan Default Mixer</value>
+  </data>
+	<data name="N_SaveMixerSetting" xml:space="preserve">
+    <value>Simpan pengaturan Mixer</value>
+  </data>
+	<data name="N_SettingActions" xml:space="preserve">
+    <value>Menetapkan tindakan</value>
+  </data>
+	<data name="N_MixWithAccAudioEllipsis" xml:space="preserve">
+    <value>Campuran rekaman dengan menemani Audio...</value>
+  </data>
+	<data name="N_OutputFile" xml:space="preserve">
+    <value>Output File</value>
+  </data>
+	<data name="N_Sinusoidal" xml:space="preserve">
+    <value>Sinusoid</value>
+  </data>
+	<data name="N_Triangular" xml:space="preserve">
+    <value>Segitiga</value>
+  </data>
+	<data name="N_MatchAnySubstring" xml:space="preserve">
+    <value>Cocok setiap bagian dari string</value>
+  </data>
+	<data name="N_MatchFromStart" xml:space="preserve">
+    <value>Cocok dari awal dari string </value>
+  </data>
+	<data name="N_MatchWholeString" xml:space="preserve">
+    <value>Pertandingan seluruh string hanya</value>
+  </data>
+	<data name="N_AboutSearchMode" xml:space="preserve">
+    <value>Tentang Search Mode</value>
+  </data>
+	<data name="N_AboutSearchModeDetails" xml:space="preserve">
+    <value>Di kotak pencarian, Anda dapat memasukkan beberapa kata kunci yang dipisahkan oleh ruang kosong untuk mencocokkan nama/akronim atau lagu/penyanyi. Kata kunci case-insensitive. Fungsi pencarian disediakan dalam tiga modus, String seluruh pertandingan, pertandingan dari mulai dan Substring setiap pertandingan. Modus default adalah pertandingan dari dimulai. Berikut ini adalah rincian tentang setiap mode.
+
+Pertandingan seluruh String: String sasaran harus sesuai kata kunci seluruh untuk memenuhi syarat pertandingan. Sebagai contoh, "apel" cocok dengan kata kunci "apel", tetapi tidak "app".
+
+Pencocokan dari awal: Bagian awal dari string sasaran harus sesuai kata kunci untuk lolos pertandingan. Sebagai contoh, "apel" cocok dengan kata kunci "app", tetapi tidak "apel".
+
+Cocok setiap Substring: String sasaran harus berisi kata kunci yang mulai posisi apapun. Sebagai contoh, "apel" pertandingan kedua kata kunci "app", dan "apel".
+
+Anda juga dapat menggunakan karakter khusus, termasuk?, * dan ", untuk menentukan kata kunci.? sama pada setiap karakter tunggal, * cocok dengan string apapun, dan "mendefinisikan awal atau akhir dari string. Misalnya, untuk pencarian yang berjalan dalam modus "Seluruh pertandingan String", "Apple" sesuai kata kunci: "" app *","????? ","? pp * "dan" * p * ""</value>
+  </data>
+	<data name="N_LoadSavedMixerSetting" xml:space="preserve">
+    <value>Beban disimpan Mixer pengaturan</value>
+  </data>
+	<data name="N_Readme" xml:space="preserve">
+    <value>Readme</value>
+  </data>
+	<data name="N_ChangeLocaleVista" xml:space="preserve">
+    <value>Menjalankan "wilayah dan bahasa" Pilih administratif tab pilih perubahan sistem lokal, coba lokal untuk surat-surat non-Inggris pada berkas nama Terapkan perubahan, Anda akan perlu untuk reboot mesin.</value>
+  </data>
+	<data name="N_ChangeLocaleXP" xml:space="preserve">
+    <value>Panel kontrol terbuka menjalankan regional dan pilihan Pilih Advanced tag bahasa dalam daftar dropdown, pilih mencoba lokal untuk surat-surat non-Inggris di dalam nama berkas Terapkan perubahan, Anda akan perlu untuk reboot mesin.</value>
+  </data>
+	<data name="N_LocaleWarning" xml:space="preserve">
+    <value>Pengaturan lokal sistem mungkin tidak mendukung nama file yang Anda ingin bermain dalam commandline mode. Silakan coba mengikuti langkah-langkah untuk mengkonfigurasi sistem lokal:</value>
+  </data>
+	<data name="N_EnableHttpServer" xml:space="preserve">
+    <value>Mengaktifkan Remote kontrol melalui halaman web</value>
+  </data>
+	<data name="N_Port" xml:space="preserve">
+    <value>Port</value>
+  </data>
+	<data name="N_WebAddress" xml:space="preserve">
+    <value>Alamat web</value>
+  </data>
+	<data name="N_Apply" xml:space="preserve">
+    <value>Menerapkan</value>
+  </data>
+	<data name="N_PlayList" xml:space="preserve">
+    <value>Daftar putar</value>
+  </data>
+	<data name="N_PlaySelected" xml:space="preserve">
+    <value>Bermain dipilih</value>
+  </data>
+	<data name="N_Song" xml:space="preserve">
+    <value>Lagu</value>
+  </data>
+	<data name="N_PausePlay" xml:space="preserve">
+    <value>Menghentikan/bermain</value>
+  </data>
+	<data name="N_SelectOneItemOnly" xml:space="preserve">
+    <value>Silakan pilih ony satu item.</value>
+  </data>
+	<data name="N_AdjustVolume" xml:space="preserve">
+    <value>Atur Volume</value>
+  </data>
+	<data name="N_MinusSign" xml:space="preserve">
+    <value>-</value>
+  </data>
+	<data name="N_PlusSign" xml:space="preserve">
+    <value>+</value>
+  </data>
+	<data name="N_Volume" xml:space="preserve">
+    <value>Volume</value>
+  </data>
+	<data name="N_SelectOneItemAtLeast" xml:space="preserve">
+    <value>Silakan pilih setidaknya satu barang!</value>
+  </data>
+	<data name="N_Export" xml:space="preserve">
+    <value>Ekspor</value>
+  </data>
+	<data name="N_MoveDownInWeb" xml:space="preserve">
+    <value>Turun</value>
+  </data>
+	<data name="N_MoveUpInWeb" xml:space="preserve">
+    <value>Up</value>
+  </data>
+	<data name="N_SwitchToListBox" xml:space="preserve">
+    <value>Swith Lihat grup</value>
+  </data>
+	<data name="N_SwitchToListView" xml:space="preserve">
+    <value>Swith tampilan daftar</value>
+  </data>
+	<data name="N_SampleFileName" xml:space="preserve">
+    <value>Contoh nama File</value>
+  </data>
+	<data name="N_DateCreated" xml:space="preserve">
+    <value>Tanggal dibuat</value>
+  </data>
+	<data name="N_DateLastHit" xml:space="preserve">
+    <value>Tanggal terakhir mengambil</value>
+  </data>
+	<data name="N_HitCount" xml:space="preserve">
+    <value>Count dijemput</value>
+  </data>
+	<data name="N_ShowHideColumns" xml:space="preserve">
+    <value>Tampilkan/Sembunyikan kolom</value>
+  </data>
+	<data name="N_AutoRandomPlay" xml:space="preserve">
+    <value>Bermain Karaoke secara acak pada startup</value>
+  </data>
+	<data name="N_SmartMatchDetail" xml:space="preserve">
+    <value>Ekstrak pintar penyanyi nama dan nama lagu</value>
+  </data>
+	<data name="N_DontAskMeAgain" xml:space="preserve">
+    <value>Jangan tanya lagi.</value>
+  </data>
+	<data name="N_No" xml:space="preserve">
+    <value>Tidak</value>
+  </data>
+	<data name="N_RandomPlayStoppedNoSongFound" xml:space="preserve">
+    <value>Tidak dapat menemukan setiap lagu, pemutaran acak berhenti.</value>
+  </data>
+	<data name="N_StopRandomPlayQ" xml:space="preserve">
+    <value>Apakah Anda ingin untuk menghentikan pemutaran acak?</value>
+  </data>
+	<data name="N_Yes" xml:space="preserve">
+    <value>Ya</value>
+  </data>
+	<data name="N_SearchingForFiles" xml:space="preserve">
+    <value>Mencari file...</value>
+  </data>
+	<data name="P_FoundFiles" xml:space="preserve">
+    <value>Menemukan {0} file</value>
+  </data>
+	<data name="N_SureToDelectMediaClips" xml:space="preserve">
+    <value>Apakah Anda yakin untuk menghapus dipilih media klip?</value>
+  </data>
+	<data name="N_ConvertDBToZhHant" xml:space="preserve">
+    <value>Mengkonversi ke Cina tradisional</value>
+  </data>
+	<data name="N_ConvertDBToZhHans" xml:space="preserve">
+    <value>Mengkonversi ke Cina sederhana</value>
+  </data>
+	<data name="N_SingerExistInDB" xml:space="preserve">
+    <value>Penyanyi sudah ada dalam database. Edit catatan yang sudah ada.</value>
+  </data>
+	<data name="N_SingerExistInMasterDB" xml:space="preserve">
+    <value>Penyanyi sudah ada dalam master database. Edit catatan yang sudah ada.</value>
+  </data>
+	<data name="N_ShareDBUpdate" xml:space="preserve">
+    <value>Berbagi update Database</value>
+  </data>
+	<data name="N_ShareDBUpdateDetails" xml:space="preserve">
+    <value>Mari kita berbagi!
+
+Versi baru ini memungkinkan Anda untuk berbagi bagian dari database penyanyi/KTV Anda dengan pengguna lain di seluruh dunia. Itu semangat berbagi membuat dunia yang lebih baik, sementara itu, privasi Anda adalah sangat dihormati: apa yang akan dibagi: KTV nama, akronim, ukuran, pengaturan audio, jenis dan nama penyanyi, alias, akronim, jenis kelamin, juga, nama pengguna akan ditampilkan dalam daftar kredit.
+Apa tidak akan dibagi: nama/path file, tag dan catatan KTV dan penyanyi, informasi apapun tentang Anda rekaman dan media klip Imaging yang Anda menemukan kesalahan ketik di seorang penyanyi akronim, benar dan menyimpannya. Hari berikutnya, semua pengguna di seluruh dunia yang memiliki KTV dari penyanyi ini akan menerima update, bukan yang keren? Karena lebih banyak pengguna berkontribusi, segera Anda akan dapat men-download KTV file dari internet, dan program akan secara otomatis mencari tahu Siapakah penyanyi dan saluran audio yang memiliki audio iringan jika file ini telah digunakan oleh pengguna lain.
+
+Bagaimanapun, jika Anda memutuskan untuk tidak berbagi, Anda dapat menonaktifkan fitur ini dalam pengaturan aplikasi dan program akan tetap bekerja sebagaimana mestinya. Namun, Anda tidak akan mampu menerima pembaruan dari pengguna lain.</value>
+  </data>
+	<data name="N_EnableShareDBUpdate" xml:space="preserve">
+    <value>Mengaktifkan berbagi update database</value>
+  </data>
+	<data name="N_PortIsTaken" xml:space="preserve">
+    <value>Pelabuhan tidak tersedia</value>
+  </data>
+	<data name="P_PortIsTakenDetail" xml:space="preserve">
+    <value>Pelabuhan {0} ini tidak tersedia. Silakan pergi ke pengaturan aplikasi untuk mengubah ke port lain untuk mengaktifkan fungsi remote kontrol Http.</value>
+  </data>
+	<data name="E_InvalidHttpPort" xml:space="preserve">
+    <value>Pelabuhan yang Anda masukkan tidak sah. Sebuah pelabuhan http harus angka antara 0 dan 65536.</value>
+  </data>
+	<data name="N_NoKTVFound" xml:space="preserve">
+    <value>KTV tidak ditemukan</value>
+  </data>
+	<data name="N_NoKTVFoundDetails" xml:space="preserve">
+    <value>Tidak ada file KTV ditemukan.</value>
+  </data>
+	<data name="N_NoMediaClipFound" xml:space="preserve">
+    <value>Klip Media tidak ditemukan</value>
+  </data>
+	<data name="N_NoMediaClipFoundDetails" xml:space="preserve">
+    <value>Klip media tidak ditemukan.</value>
+  </data>
+	<data name="N_AcceptAll" xml:space="preserve">
+    <value>Menerima semua</value>
+  </data>
+	<data name="N_AcceptSelectedUpdates" xml:space="preserve">
+    <value>Menerima update dipilih</value>
+  </data>
+	<data name="N_KTVAndSingerUpdates" xml:space="preserve">
+    <value>KTV dan penyanyi update</value>
+  </data>
+	<data name="N_KTVUpdates" xml:space="preserve">
+    <value>KTV update</value>
+  </data>
+	<data name="N_RejectAll" xml:space="preserve">
+    <value>Menolak semua</value>
+  </data>
+	<data name="N_RejectSelectedUpdates" xml:space="preserve">
+    <value>Menolak dipilih update</value>
+  </data>
+	<data name="N_SingerUpdates" xml:space="preserve">
+    <value>Penyanyi update</value>
+  </data>
+	<data name="N_Accept" xml:space="preserve">
+    <value>Menerima</value>
+  </data>
+	<data name="N_IgnoreDBUpdateInChinese" xml:space="preserve">
+    <value>Apakah Anda ingin mengabaikan database pembaruan berisi karakter Cina? Hal ini sangat berguna untuk mengurangi kinerja tidak perlu memukul jika Anda tidak memerlukan konten Cina.</value>
+  </data>
+	<data name="N_IgnoreDBUpdateInChineseTitle" xml:space="preserve">
+    <value>Mengabaikan Update Database di Cina</value>
+  </data>
+	<data name="N_OtherFileTypes" xml:space="preserve">
+    <value>Jenis File lainnya</value>
+  </data>
+	<data name="N_Applause" xml:space="preserve">
+    <value>Tepuk tangan</value>
+  </data>
+	<data name="N_Drum" xml:space="preserve">
+    <value>Drum</value>
+  </data>
+	<data name="N_Horn" xml:space="preserve">
+    <value>Tanduk</value>
+  </data>
+	<data name="N_Scream" xml:space="preserve">
+    <value>Scream</value>
+  </data>
+	<data name="N_Whisler" xml:space="preserve">
+    <value>Whisler</value>
+  </data>
+	<data name="N_MPlayerVolume" xml:space="preserve">
+    <value>Pemain Volume</value>
+  </data>
+	<data name="N_SoundEffectVolume" xml:space="preserve">
+    <value>Volume efek suara</value>
+  </data>
+	<data name="N_FrameRate" xml:space="preserve">
+    <value>Frame Rate</value>
+  </data>
+	<data name="N_ComputerID" xml:space="preserve">
+    <value>Komputer ID</value>
+  </data>
+	<data name="N_Version" xml:space="preserve">
+    <value>Versi</value>
+  </data>
+	<data name="N_QQGroup" xml:space="preserve">
+    <value>QQ Group</value>
+  </data>
+	<data name="N_RefreshingAddedKTV" xml:space="preserve">
+    <value>Menyegarkan daftar KTV ditambahkan...</value>
+  </data>
+	<data name="N_UpdatingDatabase" xml:space="preserve">
+    <value>Memperbarui database...</value>
+  </data>
+	<data name="N_InitializeImporterPlugin" xml:space="preserve">
+    <value>Inisialisasi importir plugin...</value>
+  </data>
+	<data name="N_WaitingForMasterDBFinishUpdating" xml:space="preserve">
+    <value>Menunggu Master database untuk menyelesaikan memperbarui...</value>
+  </data>
+	<data name="N_WaitingForMasterDBFinishUpdatingFailed" xml:space="preserve">
+    <value>Gagal untuk menunggu Master database untuk menyelesaikan memperbarui!</value>
+  </data>
+	<data name="N_Contributer" xml:space="preserve">
+    <value>Kontributor</value>
+  </data>
+	<data name="N_Header" xml:space="preserve">
+    <value>Karaoke @ okeoke.net</value>
+  </data>
+	<data name="N_Maximize" xml:space="preserve">
+    <value>Memaksimalkan</value>
+  </data>
+	<data name="N_Minimize" xml:space="preserve">
+    <value>Meminimalkan</value>
+  </data>
+	<data name="N_Restore" xml:space="preserve">
+    <value>Mengembalikan</value>
+  </data>
+	<data name="N_KTVQuickSearch" xml:space="preserve">
+    <value>Pencarian cepat KTV</value>
+  </data>
+	<data name="N_KTVSearchBySinger" xml:space="preserve">
+    <value>Lagu untuk penyanyi</value>
+  </data>
+	<data name="N_SearchMediaClip" xml:space="preserve">
+    <value>Cari Media klip</value>
+  </data>
+	<data name="N_SearchMyPerformance" xml:space="preserve">
+    <value>Cari MyPerformance</value>
+  </data>
+	<data name="N_BitRate" xml:space="preserve">
+    <value>Bitrate</value>
+  </data>
+	<data name="N_Kbps" xml:space="preserve">
+    <value>Kbps</value>
+  </data>
+	<data name="N_RecordSetting" xml:space="preserve">
+    <value>Rekor</value>
+  </data>
+	<data name="N_LoadAudioFilterSetting" xml:space="preserve">
+    <value>Pengaturan beban</value>
+  </data>
+	<data name="N_SaveAndApply" xml:space="preserve">
+    <value>Simpan &amp; berlaku</value>
+  </data>
+	<data name="N_EmptySettingName" xml:space="preserve">
+    <value>Kosong pengaturan nama</value>
+  </data>
+	<data name="N_OverwriteSettingWarning" xml:space="preserve">
+    <value>Pengaturan dengan nama ini sudah ada. Apakah Anda ingin menimpa pengaturan?</value>
+  </data>
+	<data name="N_SettingAlreadyExists" xml:space="preserve">
+    <value>Pengaturan sudah ada</value>
+  </data>
+	<data name="N_SettingNameIsEmpty" xml:space="preserve">
+    <value>Pengaturan nama tidak boleh kosong!</value>
+  </data>
+	<data name="N_MergeWithKTVVideoFile" xml:space="preserve">
+    <value>Menggabungkan dengan KTV Video File...</value>
+  </data>
+	<data name="N_Success" xml:space="preserve">
+    <value>Sukses</value>
+  </data>
+	<data name="P_FileNotFoundWarning" xml:space="preserve">
+    <value>Gagal untuk menemukan file: {0}</value>
+  </data>
+	<data name="P_MergeFileFailed" xml:space="preserve">
+    <value>Menggabungkan berkas gagal dengan kesalahan {0}</value>
+  </data>
+	<data name="P_MergeFiles4MyPerform" xml:space="preserve">
+    <value>Penggabungan file audio dan video untuk kinerja saya: {0}</value>
+  </data>
+	<data name="P_MergeFileSucceeded" xml:space="preserve">
+    <value>Menggabungkan file berhasil, file disimpan ke {0}</value>
+  </data>
+	<data name="P_ConfirmDeleteSetting" xml:space="preserve">
+    <value>Apakah Anda ingin menghapus pengaturan {0}?</value>
+  </data>
+	<data name="N_DefaultKTVSetting" xml:space="preserve">
+    <value>Pengaturan default KTV</value>
+  </data>
+	<data name="N_KTVDetails" xml:space="preserve">
+    <value>KTV rincian</value>
+  </data>
+	<data name="N_MediaClipDetails" xml:space="preserve">
+    <value>Media klip rincian</value>
+  </data>
+	<data name="N_MyPerformanceDetails" xml:space="preserve">
+    <value>Rincian kinerja saya</value>
+  </data>
+	<data name="N_SingerDetails" xml:space="preserve">
+    <value>Penyanyi rincian</value>
+  </data>
+	<data name="N_AddNewLanguage" xml:space="preserve">
+    <value>Menambahkan bahasa baru</value>
+  </data>
+	<data name="N_SelectLanguage" xml:space="preserve">
+    <value>Pilih bahasa:</value>
+  </data>
+	<data name="E_LanguageAlreadyExisted" xml:space="preserve">
+    <value>Bahasa sudah ada: {0}</value>
+  </data>
+	<data name="N_LanguageAlreadyExisted" xml:space="preserve">
+    <value>Bahasa sudah ada</value>
+  </data>
+	<data name="N_UpdateLanguageName" xml:space="preserve">
+    <value>Memperbarui bahasa nama</value>
+  </data>
+	<data name="N_UpdateLanguageNameInOtherUILanguage" xml:space="preserve">
+    <value>Perbarui nama baru ditambahkan bahasa dalam bahasa UI lainnya.</value>
+  </data>
+	<data name="N_DateRecordedFormat" xml:space="preserve">
+    <value>Tanggal direkam Format</value>
+  </data>
+	<data name="N_HomeVideoSetting" xml:space="preserve">
+    <value>Home Video pengaturan</value>
+  </data>
+	<data name="N_NameRecordingDevice" xml:space="preserve">
+    <value>Silakan nama perangkat rekaman pertama!</value>
+  </data>
+	<data name="N_FailedToParse" xml:space="preserve">
+    <value>&lt;Gagal untuk mengurai&gt;</value>
+  </data>
+	<data name="N_RemoveLanguage" xml:space="preserve">
+    <value>Menghapus bahasa</value>
+  </data>
+	<data name="N_MergeWithOtherVideoFile" xml:space="preserve">
+    <value>Bergabung dengan File Video lain...</value>
+  </data>
+	<data name="N_SaveMergedFileAs" xml:space="preserve">
+    <value>Simpan File gabungan sebagai</value>
+  </data>
+	<data name="N_SelectVideoFile" xml:space="preserve">
+    <value>Pilih Video File</value>
+  </data>
+	<data name="N_OriginalAudioVolume" xml:space="preserve">
+    <value>Volume Audio asli</value>
+  </data>
+	<data name="N_Tools" xml:space="preserve">
+    <value>Alat</value>
+  </data>
+	<data name="N_RemoveItemsWithMissingFile" xml:space="preserve">
+    <value>Menghapus item dengan File yang hilang</value>
+  </data>
+	<data name="N_RemoveItemsWithMissingFileToolTip" xml:space="preserve">
+    <value>Menghapus item berkas yang tidak lagi ada.</value>
+  </data>
+	<data name="N_Result" xml:space="preserve">
+    <value>Hasil</value>
+  </data>
+	<data name="P_RemoveKTVRecords" xml:space="preserve">
+    <value>{0} KTV catatan dihapus.</value>
+  </data>
+	<data name="P_RemoveMediaClipRecords" xml:space="preserve">
+    <value>{0} Media klip catatan dihapus.</value>
+  </data>
+	<data name="N_NextItem" xml:space="preserve">
+    <value>Berikutnya</value>
+  </data>
+	<data name="N_NextKTV" xml:space="preserve">
+    <value>Berikutnya</value>
+  </data>
+	<data name="N_Pixel" xml:space="preserve">
+    <value>Pixel</value>
+  </data>
+	<data name="N_WebPageHeight" xml:space="preserve">
+    <value>Tinggi dari halaman web</value>
+  </data>
+	<data name="N_WebPageWidth" xml:space="preserve">
+    <value>Lebar halaman web</value>
+  </data>
+	<data name="N_ItemsPerPage" xml:space="preserve">
+    <value>Item Per Halaman</value>
+  </data>
+	<data name="N_EnableMultiThread" xml:space="preserve">
+    <value>Mengaktifkan multi-thread untuk MPlayer ketika bermain H.264 dikodekan media</value>
+  </data>
+	<data name="N_NewOnlineAccountWelcome" xml:space="preserve">
+    <value>Terima kasih telah menciptakan online account. Silakan cek email Anda untuk email verifikasi. Setelah Anda memverifikasi alamat email Anda, Anda dapat mulai meng-upload dan berbagi rekaman sendiri melalui okeoke.net</value>
+  </data>
+	<data name="N_DisableHardwareAcceleration" xml:space="preserve">
+    <value>Menonaktifkan akselerasi hardware</value>
+  </data>
+	<data name="N_GeneralSetting" xml:space="preserve">
+    <value>Umum</value>
+  </data>
+	<data name="N_MessageBold" xml:space="preserve">
+    <value>Penggunaan font tebal</value>
+  </data>
+	<data name="N_MessageColor" xml:space="preserve">
+    <value>Warna pesan</value>
+  </data>
+	<data name="N_MessageFont" xml:space="preserve">
+    <value>Font pesan</value>
+  </data>
+	<data name="N_PlayerSetting" xml:space="preserve">
+    <value>Pemain</value>
+  </data>
+	<data name="N_RemoteAndShortcutSetting" xml:space="preserve">
+    <value>Remote &amp; Shortcut</value>
+  </data>
+	<data name="N_UseDirectX" xml:space="preserve">
+    <value>Menggunakan DirectX sebagai pengandar video untuk mplayer</value>
+  </data>
+	<data name="N_DefaultColors" xml:space="preserve">
+    <value>Warna default</value>
+  </data>
+	<data name="N_MessageLocation" xml:space="preserve">
+    <value>Memilih lokasi pesan</value>
+  </data>
+	<data name="N_MessageSize" xml:space="preserve">
+    <value>Ukuran pesan</value>
+  </data>
+	<data name="N_MoreColors" xml:space="preserve">
+    <value>Lebih warna</value>
+  </data>
+	<data name="N_LowerLeftCorner" xml:space="preserve">
+    <value>Sudut kiri yang lebih rendah</value>
+  </data>
+	<data name="N_UpperLeftCorner" xml:space="preserve">
+    <value>Sudut kiri atas</value>
+  </data>
+	<data name="N_LockPlayList" xml:space="preserve">
+    <value>Daftar putar kunci</value>
+  </data>
+	<data name="N_UnlockPlayList" xml:space="preserve">
+    <value>Membuka daftar putar</value>
+  </data>
+	<data name="N_MessageDuration" xml:space="preserve">
+    <value>Durasi pesan</value>
+  </data>
+	<data name="N_Second" xml:space="preserve">
+    <value>Second(s)</value>
+  </data>
+	<data name="N_MoreLanguage" xml:space="preserve">
+    <value>Bahasa lainnya?</value>
+  </data>
+	<data name="N_Space" xml:space="preserve">
+    <value>Ruang</value>
+  </data>
+	<data name="N_Erase" xml:space="preserve">
+    <value>Menghapus</value>
+  </data>
+	<data name="N_LanguageNotSupported4Recognization" xml:space="preserve">
+    <value>Recognizer dipilih gagal untuk memuat, silakan menggunakan yang berbeda.</value>
+  </data>
+	<data name="N_NoRecognizerAvailable" xml:space="preserve">
+    <value>Tidak ada tulisan tangan recognizer tersedia dalam mesin Anda, silakan klik di sini untuk belajar bagaimana untuk mengaktifkan pengenalan tulisan tangan.</value>
+  </data>
+	<data name="N_HowToEnableRecognizer" xml:space="preserve">
+    <value>Cara mengaktifkan Recognizer</value>
+  </data>
+	<data name="N_HowToEnableRecognizerDetail" xml:space="preserve">
+    <value>Cara mengaktifkan pengenalan tulisan tangan fungsi tulisan tangan pengakuan fungsi memerlukan dukungan dari sistem operasi. Untuk berbagai sistem operasi Windows, langkah-langkah berbeda.
+
+Untuk Windows XP, Windows Server 2003, setelah dua paket yang diperlukan, perhatikan bahwa Anda perlu instakk yang pertama sebelum mencoba menginstal kedua: Tablet PC Platform SDK http://www.microsoft.com/downloads/en/details.aspx?familyid=b46d4b83-a821-40bc-aa85-c9ee3d6e9699&amp;displaylang=en Microsoft Windows XP Tablet PC Edition 2005 Recognizer paket http://www.microsoft.com/downloads/details.aspx?displaylang=en&amp;FamilyID=080184dd-5e92-4464-b907-10762e9f918b untuk Windows VistaWindows 7, dan Windows Server 2008, proses bisa lebih mudah, tetapi masih memerlukan beberapa langkah-langkah manual Windows Server 2008 adalah salah satu yang paling mudah untuk mengkonfigurasi, Anda hanya perlu menginstal tinta dan tulisan tangan layanan. Untuk melakukannya, buka server manager dengan mengklik ikon manager server dari Quick Launch nampan. Dari fitur menu, klik menambahkan fitur. Pastikan bahwa Anda memilih kotak centang tinta dan layanan tulisan tangan. 
+
+Untuk Windows Vista dan Windows 7, jika Anda tidak perlu untuk mendukung bahasa lain selain bahasa sistem operasi, Anda tidak perlu mengkonfigurasi sesuatu. Jika Anda ingin mendukung bahasa lain, misalnya, mengenali Korea di Inggris OS, Anda perlu mengikuti langkah-langkah.
+
+Versi berbeda dari Windows 7 memerlukan langkah-langkah yang berbeda. Untuk Ultimate dan Enterprise, Anda harus mengaktifkan melalui Pembaruan Windows. 
+Buka Pembaruan Windows, klik Periksa pembaruan, Anda akan melihat link seperti "35 opsional update tersedia", klik yang link, pilih paket bahasa yang Anda ingin mendukung, dan menyelesaikan penginstalan pembaruan.
+
+Jika Anda tidak sedang menjalankan Windows 7 Ultimate atau perusahaan, Pembaruan Windows mungkin tidak memungkinkan Anda untuk men-download paket bahasa. Anda dapat mencoba untuk mengikuti langkah-langkah yang dijelaskan dalam blog berikut: http://c-sharp-snippets.blogspot.com/2009/09/getting-chinese-handwriting-recognition.html ada juga sebuah alat yang disebut Vistalizator, goole itu untuk menemukan referensi lainnya.</value>
+  </data>
+	<data name="N_ShortMessageDuration" xml:space="preserve">
+    <value>Durasi pesan pendek</value>
+  </data>
+	<data name="N_SoundEffect" xml:space="preserve">
+    <value>Efek suara</value>
+  </data>
+	<data name="N_CurrentPlaying" xml:space="preserve">
+    <value>Sekarang bermain</value>
+  </data>
+	<data name="N_RandomItem" xml:space="preserve">
+    <value>Acak Item</value>
+  </data>
+	<data name="N_PassShortFileNameToMPlayer" xml:space="preserve">
+    <value>Lulus nama file pendek (8.3) MPlayer (berguna untuk nama file dalam bahasa berbeda)</value>
+  </data>
+	<data name="N_DefaultUnlockPlayListInNoneKaraokeMode" xml:space="preserve">
+    <value>Secara default, tidak mengunci bermain daftar dalam modus non-Karaoke</value>
+  </data>
+	<data name="N_ApplyButtonInAudioEffectWarning" xml:space="preserve">
+    <value>Anda perlu klik Terapkan tombol untuk menerapkan perubahan pengaturan Eq dan Pitch.</value>
+  </data>
+	<data name="N_DoYouKnow" xml:space="preserve">
+    <value>Apa kamu tahu?</value>
+  </data>
+	<data name="N_FacebookGroup" xml:space="preserve">
+    <value>Grup Facebook</value>
+  </data>
+	<data name="N_Twitter" xml:space="preserve">
+    <value>Twitter</value>
+  </data>
+	<data name="N_SQLceError" xml:space="preserve">
+    <value>Kesalahan yang berhubungan dengan SQL kompak edisi terjadi, program harus keluar. Periksa program Anda diinstal untuk melihat apakah ada versi lainnya Microsoft SQL kompak edisi diinstal. Jika demikian, silakan coba untuk uninstall itu dan coba lagi. Jika Anda memiliki pertanyaan, silahkan email log.txt berkas dalam program folder untuk support@okeoke.net.</value>
+  </data>
+	<data name="P_CreateAccountFailedWithError" xml:space="preserve">
+    <value>Tindakan untuk membuat online account gagal dengan kesalahan: {0}</value>
+  </data>
+	<data name="N_InvalidEmail" xml:space="preserve">
+    <value>Alamat email ini tidak valid.</value>
+  </data>
+	<data name="N_InvalidUserName" xml:space="preserve">
+    <value>Nama pengguna tidak boleh kosong.</value>
+  </data>
+	<data name="N_HowToAddMoreLanguage" xml:space="preserve">
+    <value>Ingin Anda menawarkan bantuan Anda untuk melokalisasi program ini dalam bahasa lainnya, seperti Indonesia, Japaness, Vietnam, nama Anda. Silakan ikuti link ini untuk memulai berkontribusi. 
+http://www.okeoke.net/MoreLanguage.html Link akan mengarahkan Anda ke google spreadsheet. Spreadsheet berisi semua sumber daya string program yang digunakan untuk setiap bahasa. Jika Anda ingin untuk menambahkan bahasa baru, merasa bebas untuk menambahkan kolom baru, dengan nama bahasa di header, kemudian mulai menerjemahkan string di kolom "en-US" (Inggris). 
+
+Jika Anda menemukan kesalahan terjemahan, tolong jangan menghapus nilai asli, sebaliknya, menambahkan string benar dengan "[terjemahan Anda]". Dengan begitu aku tahu string yang diubah.
+
+Dengan pendekatan ini, saya berharap melokalisasi program untuk bahasa baru dapat lebih efisien, sebagai pekerjaan dapat dibagi pada banyak pengguna. Pada akhirnya, silakan email saya apa nama yang Anda ingin terdaftar dalam pengakuan, dan bahasa yang Anda membantu untuk menerjemahkan!
+
+Apakah Anda ingin melihat spreadsheet sekarang?</value>
+  </data>
+	<data name="E_StringTobeReplaceCantBeEmpty" xml:space="preserve">
+    <value>Teks untuk dapat menggantikan tidak boleh kosong!</value>
+  </data>
+	<data name="N_FindWhat" xml:space="preserve">
+    <value>Menemukan apa</value>
+  </data>
+	<data name="N_ReplaceAll" xml:space="preserve">
+    <value>Mengganti semua</value>
+  </data>
+	<data name="N_ReplaceStringInFilePath" xml:space="preserve">
+    <value>Ganti teks dalam File Path</value>
+  </data>
+	<data name="N_ReplaceStringInFilePathToolTip" xml:space="preserve">
+    <value>Fungsi ini membantu untuk mengubah nama file path ketika file pindah ke lokasi berbeda. Peringatan! Tindakan akan mempengaruhi semua file dengan teks yang cocok.</value>
+  </data>
+	<data name="N_ReplaceWith" xml:space="preserve">
+    <value>Ganti dengan</value>
+  </data>
+	<data name="N_DisableLoopFilter" xml:space="preserve">
+    <value>Menonaktifkan Loop Filter untuk HD video</value>
+  </data>
+	<data name="N_IntegratePlayerInMainUI" xml:space="preserve">
+    <value>Mengintegrasikan pemain di antarmuka pengguna utama</value>
+  </data>
+	<data name="N_UseCoreAVC4HDVideo" xml:space="preserve">
+    <value>Menggunakan CoreAVC untuk HD Video</value>
+  </data>
+	<data name="N_SavePlayListQuestion" xml:space="preserve">
+    <value>Apakah Anda ingin menyimpan daftar bermain sekarang?</value>
+  </data>
+	<data name="N_NSearchResults" xml:space="preserve">
+    <value>hasil pencarian</value>
+  </data>
+	<data name="N_ShowAllSearchResults" xml:space="preserve">
+    <value>Memuat semua hasil pencarian.</value>
+  </data>
+	<data name="N_ShowFirst" xml:space="preserve">
+    <value>Menampilkan pertama</value>
+  </data>
+	<data name="N_RecordingEnabled" xml:space="preserve">
+    <value>Mengaktifkan fungsi rekaman</value>
+  </data>
+	<data name="N_RecordingFuncDetail" xml:space="preserve">
+    <value>Fungsi perekaman diaktifkan. 
+Ketika lagu berikutnya mulai bermain, program akan mulai merekam secara otomatis. Ketika lagu selesai bermain, program akan menyimpan rekaman ke folder "{0}", dan menambahkan catatan dalam kinerja My tabel.</value>
+  </data>
+	<data name="N_UseIntegratedPlayerToPreview" xml:space="preserve">
+    <value>Menggunakan player terpadu untuk melihat pratinjau media diam-diam</value>
+  </data>
+	<data name="N_search_Results" xml:space="preserve">
+    <value>Hasil pencarian</value>
+  </data>
+	<data name="N_Show_first" xml:space="preserve">
+    <value>Menampilkan pertama</value>
+  </data>
+	<data name="N_WebPageBodyFontSize" xml:space="preserve">
+    <value>Ukuran font dari header halaman web</value>
+  </data>
+	<data name="N_WebPageInputFontSize" xml:space="preserve">
+    <value>Ukuran font dari isi halaman web</value>
+  </data>
+	<data name="N_DisableMultiSelectInWebPage" xml:space="preserve">
+    <value>Menonaktifkan beberapa seleksi (mungkin membantu iPhone)</value>
+  </data>
+	<data name="N_ResetWebServer" xml:space="preserve">
+    <value>Me-reset Web Server</value>
+  </data>
+	<data name="N_RemoveDuplicatedKTV" xml:space="preserve">
+    <value>Hapus digandakan KTV</value>
+  </data>
+	<data name="N_RemoveDuplicatedKTVToolTip" xml:space="preserve">
+    <value>Menghapus berkas digandakan yang untuk lagu yang sama.</value>
+  </data>
+	<data name="N_RemoveDuplicatedKTVWarning" xml:space="preserve">
+    <value>File yang dipilih akan dihapus dari disk Anda. File akan dihapus secara permanen!
+Apakah Anda ingin melanjutkan?</value>
+  </data>
+	<data name="N_FileSizeInMB" xml:space="preserve">
+    <value>Berkas Size(MB)</value>
+  </data>
+	<data name="N_ScanDB4DuplicatedKTVFiles" xml:space="preserve">
+    <value>Pemindaian database untuk digandakan file KTV</value>
+  </data>
+	<data name="P_DeleteDuplicatedKTVCancelled" xml:space="preserve">
+    <value>Menghapus file-file KTV digandakan dibatalkan.
+{0} KTV catatan dihapus dari file database {1} dihapus dari hard drive</value>
+  </data>
+	<data name="P_DeleteDuplicatedKTVFailed" xml:space="preserve">
+    <value>Menghapus file-file KTV digandakan gagal, pesan kesalahan: {0}</value>
+  </data>
+	<data name="P_DeleteDuplicatedKTVFinished" xml:space="preserve">
+    <value>Menghapus digandakan KTV file selesai.
+{0} KTV catatan dihapus dari file database {1} dihapus dari hard drive</value>
+  </data>
+	<data name="P_DeletingFile" xml:space="preserve">
+    <value>Menghapus berkas: {0}</value>
+  </data>
+	<data name="P_DeletingKTVRecord" xml:space="preserve">
+    <value>Menghapus catatan KTV: {0}</value>
+  </data>
+	<data name="N_CheckSelectedItems" xml:space="preserve">
+    <value>Memeriksa item yang dipilih</value>
+  </data>
+	<data name="N_UncheckSelectedItems" xml:space="preserve">
+    <value>Hapus centang item yang dipilih</value>
+  </data>
+	<data name="N_DoubleClickToPlay" xml:space="preserve">
+    <value>Klik dua kali untuk bermain KTV</value>
+  </data>
+	<data name="N_FileSizeInByte" xml:space="preserve">
+    <value>Ukuran file (Byte)</value>
+  </data>
+	<data name="N_KeepFileInFolder" xml:space="preserve">
+    <value>Hapus file dalam folder berikut:</value>
+  </data>
+	<data name="N_Setting" xml:space="preserve">
+    <value>Pengaturan</value>
+  </data>
+	<data name="N_SQLceNeedToBeInstalled" xml:space="preserve">
+    <value>Kesalahan yang berhubungan dengan SQL ce adalah terjadi. Anda mungkin perlu untuk menginstal Microsoft SQLce. Anda ingin untuk mengunjungi website Microsoft untuk men-download kit menginstal (sekitar 5 MB)?</value>
+  </data>
+	<data name="N_ErrorReport" xml:space="preserve">
+    <value>Informasi yang disertakan dalam laporan kesalahan:</value>
+  </data>
+	<data name="N_ErrorReportQuestion" xml:space="preserve">
+    <value>Program berlari ke dalam beberapa error yang tak terduga. Anda ingin melaporkan kesalahan ini? Anda dapat meninggalkan alamat email Anda untuk memungkinkan dukungan kami untuk menindaklanjuti dengan Anda tentang masalah ini.</value>
+  </data>
+	<data name="N_RunProgramInSystemDiskWarning" xml:space="preserve">
+    <value>Tampaknya bahwa Anda sedang menjalankan program dari sistem disk. Sistem operasi Anda memiliki perlindungan pada sistem disk dan mungkin berhenti okeoke.net berjalan dengan baik. Anda harus menjalankan okeoke.net sebagai Administrator (klik kanan pada okeoke.net, pilih "Jalankan sebagai administrator"), atau memindahkan program untuk disk yang berbeda.</value>
+  </data>
+	<data name="N_PreferPerformance" xml:space="preserve">
+    <value>Menghapus beberapa animasi untuk meningkatkan kinerja.</value>
+  </data>
+	<data name="EP_CannotFindFiles" xml:space="preserve">
+    <value>Tidak dapat menemukan setelah file: {0}</value>
+  </data>
+	<data name="P_CantBeLongerThan" xml:space="preserve">
+    <value> tidak boleh lebih panjang daripada {0} karakter.</value>
+  </data>
+	<data name="P_AirRemoteServiceFailedToInit" xml:space="preserve">
+    <value>Udara Remote layanan gagal untuk menginisialisasi dengan error berikut: {0}</value>
+  </data>
+	<data name="N_HowErrorOccurs" xml:space="preserve">
+    <value>Bagaimana kesalahan terjadi</value>
+  </data>
+	<data name="N_HowErrorOccursSample" xml:space="preserve">
+    <value>Harap menawarkan setiap detail tentang bagaimana kesalahan terjadi. Sebagai contoh, mengedit KTV nama dll.</value>
+  </data>
+	<data name="N_NewType" xml:space="preserve">
+    <value>Tipe baru</value>
+  </data>
+	<data name="N_SureToDelectKTVTypes" xml:space="preserve">
+    <value>Apakah Anda yakin untuk menghapus jenis dipilih?</value>
+  </data>
+	<data name="N_AddNewType" xml:space="preserve">
+    <value>Menambahkan jenis baru</value>
+  </data>
+	<data name="N_AirRemote" xml:space="preserve">
+    <value>Udara Remote</value>
+  </data>
+	<data name="N_AirRemotePort" xml:space="preserve">
+    <value>Udara Remote Port</value>
+  </data>
+	<data name="N_EnableAirRemoteServer" xml:space="preserve">
+    <value>Mengaktifkan Server jauh udara</value>
+  </data>
+	<data name="N_RemoteByHttpServer" xml:space="preserve">
+    <value>Remote menggunakan halaman web</value>
+  </data>
+	<data name="N_ServerName" xml:space="preserve">
+    <value>Nama server</value>
+  </data>
+	<data name="N_WhatIsAirRemote" xml:space="preserve">
+    <value>Apakah Air Remote?</value>
+  </data>
+	<data name="N_AirRemoteModeChangeRestartWarning" xml:space="preserve">
+    <value>Program perlu direstart sekarang untuk menerapkan perubahan Air modus Remote. Klik OK tombol untuk me-restart program.</value>
+  </data>
+	<data name="N_DeinterlaceSetting" xml:space="preserve">
+    <value>Deinterlace pengaturan</value>
+  </data>
+	<data name="N_MessageFontSetting" xml:space="preserve">
+    <value>Pengaturan Font pesan</value>
+  </data>
+	<data name="N_StartingAirRemoteServer" xml:space="preserve">
+    <value>Mulai server udara jauh...</value>
+  </data>
+	<data name="P_DownloadingDatabase" xml:space="preserve">
+    <value>Men-download Database dari server '{0}'...</value>
+  </data>
+	<data name="P_GettingPlayListLoadHistory" xml:space="preserve">
+    <value>Mendapatkan bermain daftar beban sejarah dari server '{0}'...</value>
+  </data>
+	<data name="P_GettingPlayMode" xml:space="preserve">
+    <value>Mendapatkan bermain Mode dari server '{0}'...</value>
+  </data>
+	<data name="P_GettingSavedPlayList" xml:space="preserve">
+    <value>Mendapatkan disimpan bermain daftar dari server '{0}'...</value>
+  </data>
+	<data name="P_StartingAirRemoteClient" xml:space="preserve">
+    <value>Mulai udara Remote client untuk tersambung ke server '{0}'...</value>
+  </data>
+	<data name="N_HttpServerDisabled4AirRemoteClient" xml:space="preserve">
+    <value>Remote melalui halaman web dimatikan sejak program berjalan sebagai udara Remote Client.</value>
+  </data>
+	<data name="N_EnableSmoothAudioSwitch" xml:space="preserve">
+    <value>Mengaktifkan lagu/saluran audio beralih tanpa jeda</value>
+  </data>
+	<data name="N_FileNotFound" xml:space="preserve">
+    <value>File tidak ditemukan</value>
+  </data>
+	<data name="N_NoDuplicateKTVFound" xml:space="preserve">
+    <value>Tidak ada KTV file dengan nama lagu yang sama ditemukan.</value>
+  </data>
+	<data name="N_NoDuplicateKTVFoundTitle" xml:space="preserve">
+    <value>Tidak ada duplikat KTV ditemukan</value>
+  </data>
+	<data name="N_SelectedPlayItem" xml:space="preserve">
+    <value>item yang dipilih bermain</value>
+  </data>
+	<data name="P_FailedToAuthorizeApplication" xml:space="preserve">
+    <value>Otorisasi okeoke aplikasi gagal dengan kesalahan: {0}</value>
+  </data>
+	<data name="P_FileNotFound" xml:space="preserve">
+    <value>Gagal menemukan setelah file {0}</value>
+  </data>
+	<data name="N_MPlayerUseEmbeddedFonts" xml:space="preserve">
+    <value>Memungkinkan ekstraksi mkv tertanam font untuk subjudul</value>
+  </data>
+	<data name="N_WebpageSetting" xml:space="preserve">
+    <value>Pengaturan halaman web</value>
+  </data>
+	<data name="N_TempFolderWarning" xml:space="preserve">
+    <value>Program ini tidak dianjurkan untuk menjalankan di folder sementara sistem operasi. Kesalahan tak terduga mungkin terjadi karena folder seperti pengaturan keamanan.
+Anda ingin keluar dari program dan memindahkannya ke lokasi lain?</value>
+  </data>
+	<data name="P_ActionFailedWithError" xml:space="preserve">
+    <value>Tindakan gagal dengan kesalahan: {0}</value>
+  </data>
+	<data name="P_InitStreamPlayClientFailed" xml:space="preserve">
+    <value>Gagal untuk menginisialisasi Stream bermain klien, pesan kesalahan: {0}</value>
+  </data>
+	<data name="P_FailedToMoveMixedFile" xml:space="preserve">
+    <value>Gagal untuk bergerak campuran file ke file disimpan, pesan kesalahan: {0}</value>
+  </data>
+	<data name="N_StreamPlay" xml:space="preserve">
+    <value>Streaming bermain</value>
+  </data>
+	<data name="N_StreamPlayHost" xml:space="preserve">
+    <value>Nama Server streaming bermain</value>
+  </data>
+	<data name="N_StreamPlayHostPort" xml:space="preserve">
+    <value>Stream bermain Server Port</value>
+  </data>
+	<data name="N_StreamPlayLocalHost" xml:space="preserve">
+    <value>Nama mesin lokal</value>
+  </data>
+	<data name="N_TestStreamPlayServer" xml:space="preserve">
+    <value>Tes Stream bermain Server Connection</value>
+  </data>
+	<data name="N_UseStreamPlayServer" xml:space="preserve">
+    <value>Menggunakan Stream bermain Server untuk melakukan pemutaran media</value>
+  </data>
+	<data name="N_StreamPlayLocalPort" xml:space="preserve">
+    <value>Port lokal</value>
+  </data>
+	<data name="N_StreamPlayTestSucceeded" xml:space="preserve">
+    <value>Upaya menghubungkan ke aliran bermain Server tes berhasil.</value>
+  </data>
+	<data name="P_StreamPlayTestFailedLocalNotAvailable" xml:space="preserve">
+    <value>Streaming bermain Server ini dapat dihubungkan. Namun, gagal untuk berbicara dengan komputer lokal, pesan kesalahan: {0} silakan coba untuk pastikan nama komputer lokal benar, coba alamat IP mesin jika nama mesin tidak bekerja. Juga, pastikan port lokal terbuka dalam pengaturan firewall komputer lokal.</value>
+  </data>
+	<data name="P_StreamPlayTestFailedServerNotAvailable" xml:space="preserve">
+    <value>Upaya menghubungkan ke aliran bermain Server tes gagal dengan error berikut: {0} silakan coba untuk memastikan Stream bermain Server berjalan, nama dan port yang benar. Mencoba alamat IP server jika nama mesin tidak bekerja. Juga, pastikan server port terbuka dalam pengaturan firewall.</value>
+  </data>
+	<data name="N_MPlayerEnableSubtitle" xml:space="preserve">
+    <value>Mengaktifkan mplayer untuk menampilkan built-in subjudul </value>
+  </data>
+	<data name="N_SaveCurrentPlayListBeforeExit" xml:space="preserve">
+    <value>Menyimpan daftar putar saat ini sebelum keluar program</value>
+  </data>
+	<data name="N_MPlayerDisableOSD" xml:space="preserve">
+    <value>Menonaktifkan MPlayer layar tampilan, misalnya, suara bar</value>
+  </data>
+	<data name="N_MPlayerEnableFrameDrop" xml:space="preserve">
+    <value>Skip menampilkan beberapa frame untuk mempertahankan A / V sinkronisasi pada sistem lambat</value>
+  </data>
+	<data name="P_Direct3dFailureWarning" xml:space="preserve">
+    <value>Apakah Anda memiliki masalah untuk memutar video file? Silakan coba untuk mengaktifkan setelah pilihan dalam pengaturan aplikasi-&gt; pemain pengaturan {0}</value>
+  </data>
+	<data name="N_DBUpdateResult" xml:space="preserve">
+    <value>Database Update selesai</value>
+  </data>
+	<data name="P_DBUpdateResultDetails" xml:space="preserve">
+    <value>Database Update selesai: {0} KTV catatan yang diperbarui {1} penyanyi catatan diupdate</value>
+  </data>
+	<data name="P_PlayerNotFound" xml:space="preserve">
+    <value>Tidak dapat menemukan pemain dengan lintasan berikut: {0}</value>
+  </data>
+	<data name="N_Seek" xml:space="preserve">
+    <value>Mencari</value>
+  </data>
+	<data name="N_HandwritingNotSupported" xml:space="preserve">
+    <value>Tulisan tangan fungsi gagal untuk dimuat, silakan merujuk ke membantu file (readme.html) untuk belajar bagaimana untuk mengaktifkan fungsi tulisan tangan.</value>
+  </data>
+	<data name="N_SelectAll" xml:space="preserve">
+    <value>Pilih semua</value>
+  </data>
+	<data name="N_CannotDeleteUnknownSinger" xml:space="preserve">
+    <value>Silakan hapus penyanyi tidak diketahui, yang dicadangkan.</value>
+  </data>
+	<data name="N_RemoveSearchOptions" xml:space="preserve">
+    <value>Menghapus pilihan</value>
+  </data>
+	<data name="N_Letter1" xml:space="preserve">
+    <value>Satu kata</value>
+  </data>
+	<data name="N_Letter2" xml:space="preserve">
+    <value>Dua kata</value>
+  </data>
+	<data name="N_Letter3" xml:space="preserve">
+    <value>Tiga kata</value>
+  </data>
+	<data name="N_Letter4" xml:space="preserve">
+    <value>Empat kata</value>
+  </data>
+	<data name="N_Letter5" xml:space="preserve">
+    <value>Kata-kata lima</value>
+  </data>
+	<data name="N_Letter6" xml:space="preserve">
+    <value>Kata-kata enam</value>
+  </data>
+	<data name="N_Letter7" xml:space="preserve">
+    <value>Tujuh kata</value>
+  </data>
+	<data name="N_Letter8" xml:space="preserve">
+    <value>Kata-kata delapan</value>
+  </data>
+	<data name="N_LetterCount" xml:space="preserve">
+    <value>Jumlah kata</value>
+  </data>
+	<data name="N_MainUIFontSize" xml:space="preserve">
+    <value>Utama antarmuka pengguna Ukuran Font</value>
+  </data>
+	<data name="N_MainUITheme" xml:space="preserve">
+    <value>Tema antarmuka pengguna utama</value>
+  </data>
+	<data name="N_BackgroundImageOpacity" xml:space="preserve">
+    <value>Latar belakang gambar keburaman</value>
+  </data>
+	<data name="N_BackgroundImage" xml:space="preserve">
+    <value>Gambar latar belakang</value>
+  </data>
+	<data name="N_AddFiles" xml:space="preserve">
+    <value>Menambahkan file ke Database</value>
+  </data>
+	<data name="N_AddNewLocalUser" xml:space="preserve">
+    <value>Tambah pengguna lokal baru</value>
+  </data>
+	<data name="N_ClickHereToAddKTV" xml:space="preserve">
+    <value>Klik disini untuk menambahkan file KTV</value>
+  </data>
+	<data name="N_ClickHereToAddMediaClip" xml:space="preserve">
+    <value>Klik disini untuk menambahkan file Media klip</value>
+  </data>
+	<data name="N_ConfigureUserInterface" xml:space="preserve">
+    <value>Mengkonfigurasi antarmuka pengguna</value>
+  </data>
+	<data name="N_ConfigureUserInterfaceDetail" xml:space="preserve">
+    <value>Perubahan setelah pengaturan untuk mengkonfigurasi User Interface. Anda dapat selalu pergi ke Applicatino pengaturan untuk mengubah pengaturan ini kemudian.</value>
+  </data>
+	<data name="N_CreateOnlineAccount" xml:space="preserve">
+    <value>Membuat Online Account</value>
+  </data>
+	<data name="N_LoginOnlineAccount" xml:space="preserve">
+    <value>Login Online Account</value>
+  </data>
+	<data name="N_NextStep" xml:space="preserve">
+    <value>Berikutnya mengatakan</value>
+  </data>
+	<data name="N_PreviousStep" xml:space="preserve">
+    <value>&lt; Sebelumnya</value>
+  </data>
+	<data name="N_RunSetupTool" xml:space="preserve">
+    <value>Menjalankan Setup alat</value>
+  </data>
+	<data name="N_RunSetupToolDetail" xml:space="preserve">
+    <value>Untuk mengaktifkan auto update dan fungsi terpencil, program kebutuhan untuk membuka beberapa jaringan port untuk memungkinkan koneksi jaringan. Untuk melakukan itu, alat konfigurasi dibutuhkan untuk dijalankan sebelum program dapat berfungsi. Silakan klik tombol berikutnya untuk melanjutkan dengan menjalankan alat konfigurasi. Jika Anda sedang menjalankan Vista atau Windows 7, Anda mungkin melihat UAC peringatan, silakan memungkinkan setuptool.exe untuk menjalankan.</value>
+  </data>
+	<data name="N_UserInterface" xml:space="preserve">
+    <value>Antarmuka pengguna</value>
+  </data>
+	<data name="N_StreamPlayHostNotSet" xml:space="preserve">
+    <value>Streaming bermain host tidak dikonfigurasi.</value>
+  </data>
+	<data name="N_StreamPlayClientNotReady" xml:space="preserve">
+    <value>Sambungan ke server streaming bermain ini tidak siap. Silakan periksa sambungan dalam pengaturan aplikasi.</value>
+  </data>
+	<data name="N_SelectUserType" xml:space="preserve">
+    <value>Pilih jenis pengguna</value>
+  </data>
+	<data name="N_UserNameCantBeEmpty" xml:space="preserve">
+    <value>Nama pengguna tidak dapat kosong.</value>
+  </data>
+	<data name="N_AddFileDetail" xml:space="preserve">
+    <value>Selamat! Anda selesai mengkonfigurasi aplikasi. Ingat bahwa Anda selalu dapat mengubah pengaturan ini dalam konfigurasi aplikasi.
+Sekarang Anda dapat mulai menambahkan karaoke file atau file media ke database, silahkan klik salah satu dari berikut dua tombol untuk memulai. Anda akan diminta untuk memilih folder yang menyimpan file.</value>
+  </data>
+	<data name="N_ThemeBlueDefault" xml:space="preserve">
+    <value>Biru Default</value>
+  </data>
+	<data name="N_ThemeBubbleCreme" xml:space="preserve">
+    <value>Gelembung Creme</value>
+  </data>
+	<data name="N_ThemeBureauBlack" xml:space="preserve">
+    <value>Biro hitam</value>
+  </data>
+	<data name="N_ThemeBureauBlue" xml:space="preserve">
+    <value>Biro biru</value>
+  </data>
+	<data name="N_ThemeExpressionDark" xml:space="preserve">
+    <value>Ekspresi gelap</value>
+  </data>
+	<data name="N_ThemeRainierOrange" xml:space="preserve">
+    <value>Rainier Orange</value>
+  </data>
+	<data name="N_ThemeRainierPurple" xml:space="preserve">
+    <value>Rainier ungu</value>
+  </data>
+	<data name="N_ThemeRainierRadialBlue" xml:space="preserve">
+    <value>Rainier Radial biru</value>
+  </data>
+	<data name="N_ThemeShinyBlue" xml:space="preserve">
+    <value>Blue mengkilap</value>
+  </data>
+	<data name="N_ThemeShinyDarkGreen" xml:space="preserve">
+    <value>Hijau gelap mengkilap</value>
+  </data>
+	<data name="N_ThemeShinyDarkPurple" xml:space="preserve">
+    <value>Ungu gelap mengkilap</value>
+  </data>
+	<data name="N_ThemeShinyDarkTeal" xml:space="preserve">
+    <value>Mengkilap Teal gelap </value>
+  </data>
+	<data name="N_ThemeShinyRed" xml:space="preserve">
+    <value>ShinyRed</value>
+  </data>
+	<data name="N_ThemeTwilightBlue" xml:space="preserve">
+    <value>Senja biru</value>
+  </data>
+	<data name="N_ThemeUXMusingsBubblyBlue" xml:space="preserve">
+    <value>UXMusings Bubbly Blue</value>
+  </data>
+	<data name="N_ThemeUXMusingsRoughGreen" xml:space="preserve">
+    <value>UXMusings kasar hijau</value>
+  </data>
+	<data name="N_ThemeUXMusingsRoughRed" xml:space="preserve">
+    <value>UXMusings kasar merah</value>
+  </data>
+	<data name="N_ThemeWhistlerBlue" xml:space="preserve">
+    <value>Whistler biru</value>
+  </data>
+	<data name="N_HowToChangePhoto" xml:space="preserve">
+    <value>Bagaimana cara mengubah foto?</value>
+  </data>
+	<data name="N_HowToChangePhotoDetail" xml:space="preserve">
+    <value>Perubahan penyanyi foto mudah.
+Salin foto yang Anda inginkan ke folder "foto", pastikan nama file sesuai nama penyanyi, dan Anda selesai! 
+Program hanya mendukung jpg, png, dan bmp file gambar.</value>
+  </data>
+	<data name="N_InitializingApplication" xml:space="preserve">
+    <value>Inisialisasi aplikasi... Harap tunggu.</value>
+  </data>
+	<data name="N_AutoStartOnMachineBoot" xml:space="preserve">
+    <value>Secara otomatis menjalankan program ketika mesin mulai.</value>
+  </data>
+	<data name="N_MainUIMonitor" xml:space="preserve">
+    <value>Monitor utama UI</value>
+  </data>
+	<data name="N_Feedback" xml:space="preserve">
+    <value>Umpan balik</value>
+  </data>
+	<data name="N_Send" xml:space="preserve">
+    <value>Kirim</value>
+  </data>
+	<data name="N_NotMaximizeMainUI" xml:space="preserve">
+    <value>Tidak memaksimalkan utama UI secara otomatis</value>
+  </data>
+	<data name="N_PrimaryDisplay4MainUI" xml:space="preserve">
+    <value>Memaksimalkan utama UI pada layar utama</value>
+  </data>
+	<data name="N_SecondaryDisplay4MainUI" xml:space="preserve">
+    <value>Memaksimalkan utama UI pada layar sekunder</value>
+  </data>
+	<data name="N_AdjustVolumeEllipses" xml:space="preserve">
+    <value>Atur Volume...</value>
+  </data>
+	<data name="N_NumberOfKTVSelected" xml:space="preserve">
+    <value>Jumlah KTV dipilih: </value>
+  </data>
+	<data name="N_HidePlayList" xml:space="preserve">
+    <value>Sembunyikan Daftar putar</value>
+  </data>
+	<data name="N_ShowPlayList" xml:space="preserve">
+    <value>Tampilkan daftar putar</value>
+  </data>
+	<data name="N_MoveInvalidKTVFile" xml:space="preserve">
+    <value>Memindahkan File KTV tidak sah</value>
+  </data>
+	<data name="N_MoveInvalidKTVFileToFolder" xml:space="preserve">
+    <value>Memindahkan tidak sah KTV File ke Folder: </value>
+  </data>
+	<data name="N_MoveInvalidKTVFileToolTip" xml:space="preserve">
+    <value>Memindahkan tidak sah KTV file ke folder lain, misalnya, memindahkan file media dienkripsi orang-orang yang tidak dapat diputar</value>
+  </data>
+	<data name="E_FolderCannotBeEmpty" xml:space="preserve">
+    <value>Folder tidak boleh kosong. Silakan tentukan folder target yang file akan pindah ke.</value>
+  </data>
+	<data name="P_MoveInvalidKTVCancelled" xml:space="preserve">
+    <value>Tindakan untuk memindahkan tidak sah KTV file dibatalkan.
+{0} KTV catatan dihapus dari database {1} KTV file dipindahkan ke target folder</value>
+  </data>
+	<data name="P_MoveInvalidKTVFailed" xml:space="preserve">
+    <value>Tindakan untuk memindahkan berkas tidak sah KTV gagal, pesan kesalahan: {0}</value>
+  </data>
+	<data name="P_MoveInvalidKTVFinished" xml:space="preserve">
+    <value>Tindakan untuk memindahkan tidak sah KTV file selesai.
+{0} KTV catatan dihapus dari database {1} KTV file dipindahkan ke target folder</value>
+  </data>
+	<data name="N_KeepPathWhenMoveFile" xml:space="preserve">
+    <value>Menjaga struktur file jalan ketika bergerak file</value>
+  </data>
+	<data name="N_Copy" xml:space="preserve">
+    <value>Salinan</value>
+  </data>
+	<data name="N_MoveInvalidMediaFileToFolder" xml:space="preserve">
+    <value>Memindahkan tidak sah KTV File ke Folder: </value>
+  </data>
+	<data name="P_FoundInvalidKTV" xml:space="preserve">
+    <value>Menemukan KTV tidak sah: {0}</value>
+  </data>
+	<data name="P_MoveInvalidKTV" xml:space="preserve">
+    <value>Bergerak KTV tidak sah: {0}</value>
+  </data>
+	<data name="N_KeyboardLayoutABCD" xml:space="preserve">
+    <value>ABCD</value>
+  </data>
+	<data name="N_KeyboardLayoutQWER" xml:space="preserve">
+    <value>QWER</value>
+  </data>
+	<data name="N_FileNotExistItemFound" xml:space="preserve">
+    <value>Ada KTV item bahwa berkas yang tidak dapat ditemukan. 
+Silakan coba untuk menjalankan "alat-&gt; Hapus item dengan File hilang" pertama, dan kemudian mencoba untuk menghapus item digandakan.</value>
+  </data>
+	<data name="N_SearchForRecordWithMissingFile" xml:space="preserve">
+    <value>Cari catatan dengan file hilang...</value>
+  </data>
+	<data name="P_SearchFileInFolder" xml:space="preserve">
+    <value>Cari file dalam folder: {0}</value>
+  </data>
+	<data name="N_SwitchOrgAccAudioSetting" xml:space="preserve">
+    <value>Beralih asli &amp; menemani Audio pengaturan</value>
+  </data>
+	<data name="N_AudioCompressor" xml:space="preserve">
+    <value>Audio kompresor</value>
+  </data>
+	<data name="N_AudioDevice" xml:space="preserve">
+    <value>Perangkat Input audio</value>
+  </data>
+	<data name="N_ForceToSaveVideoIn320X240" xml:space="preserve">
+    <value>Kekuatan untuk menyimpan video dengan ukuran 320 x 240</value>
+  </data>
+	<data name="N_RecordingSetting" xml:space="preserve">
+    <value>Rekaman</value>
+  </data>
+	<data name="N_VideoCompressor" xml:space="preserve">
+    <value>Video kompresor</value>
+  </data>
+	<data name="N_VideoDevice" xml:space="preserve">
+    <value>Perangkat Input video</value>
+  </data>
+	<data name="N_VideoPath" xml:space="preserve">
+    <value>Video File</value>
+  </data>
+	<data name="N_CaptureFailed" xml:space="preserve">
+    <value>Gagal untuk mulai merekam. Silakan pilih perangkat video dan/atau audio dalam pengaturan aplikasi.</value>
+  </data>
+	<data name="N_VideoMixNotSupported" xml:space="preserve">
+    <value>Fungsi untuk campuran rekaman video dengan iringan audio tidak didukung belum, silahkan menunggu untuk versi berikutnya. Maaf...</value>
+  </data>
+	<data name="P_AudioCompressorNotSupported" xml:space="preserve">
+    <value>Audio kompresor tidak didukung. Harap ubah pengaturan rekaman.
+
+Pesan galat: {0}</value>
+  </data>
+	<data name="P_AudioDeviceNotSupported" xml:space="preserve">
+    <value>Perangkat audio yang tidak didukung. Harap ubah pengaturan rekaman.
+
+Pesan galat: {0}</value>
+  </data>
+	<data name="P_VideoCompressorNotSupported" xml:space="preserve">
+    <value>Video kompresor tidak didukung. Harap ubah pengaturan rekaman.
+
+Pesan galat: {0}</value>
+  </data>
+	<data name="P_VideoDeviceNotSupported" xml:space="preserve">
+    <value>Perangkat video tidak didukung. Harap ubah pengaturan rekaman.
+
+Pesan galat: {0}</value>
+  </data>
+	<data name="N_RecordingDeviceInUse" xml:space="preserve">
+    <value>Gagal untuk mulai merekam, rekaman perangkat ini digunakan oleh aplikasi lain.</value>
+  </data>
+	<data name="P_VideoAudioFailedToStart" xml:space="preserve">
+    <value>Alat perekam gagal harus dimulai. Harap ubah pengaturan rekaman.
+
+Pesan galat: {0}</value>
+  </data>
+	<data name="P_PathTooLongError" xml:space="preserve">
+    <value>Jalan database terlalu lama. Panjang maksimum adalah 260 karakter. Silakan memindahkan program ke lokasi lain dan coba lagi.
+
+Jalur database saat ini: {0}</value>
+  </data>
+	<data name="P_DownloadDatabaseFailed" xml:space="preserve">
+    <value>Gagal untuk men-download database dari server '{0}'. Silakan periksa pengaturan udara Remote dan me-restart program.</value>
+  </data>
+	<data name="N_AddSingerToSelectedKTVs" xml:space="preserve">
+    <value>Menambah penyanyi KTVs dipilih...</value>
+  </data>
+	<data name="N_SelectSinger" xml:space="preserve">
+    <value>Pilih penyanyi</value>
+  </data>
+	<data name="N_ConfirmToDeleteSelectedItemsWithFile" xml:space="preserve">
+    <value>Apakah Anda yakin untuk menghapus item yang dipilih dan file mereka?
+
+!!! File dihapus tidak bisa dipulihkan!!!</value>
+  </data>
+	<data name="N_DeleteSelectedItemsWithFile" xml:space="preserve">
+    <value>Hapus dipilih item dan file</value>
+  </data>
+	<data name="P_DuplicateKTVFoundResult" xml:space="preserve">
+    <value>{0} ktv telah duplikat, jumlah total file: {1}</value>
+  </data>
+	<data name="N_LRC" xml:space="preserve">
+    <value>Lirik</value>
+  </data>
+	<data name="N_NoMatchLRCFound" xml:space="preserve">
+    <value>Tidak ada catatan dapat ditemukan dengan mengingat lirik</value>
+  </data>
+	<data name="N_NoMoreMatchLRCFound" xml:space="preserve">
+    <value>Tidak ada catatan yang lebih dapat ditemukan dengan mengingat lirik</value>
+  </data>
+	<data name="N_SearchLRC" xml:space="preserve">
+    <value>Pencarian lirik</value>
+  </data>
+	<data name="P_FailedToCallLRCService" xml:space="preserve">
+    <value>Gagal untuk memanggil layanan lirik, pesan kesalahan: {0}</value>
+  </data>
+	<data name="P_FailedToInitLRCService" xml:space="preserve">
+    <value>Gagal untuk menginisialisasi lirik layanan, pesan kesalahan: {0}</value>
+  </data>
+	<data name="N_ShowAllSongOfTheSinger" xml:space="preserve">
+    <value>Tampilkan semua lagu penyanyi</value>
+  </data>
+	<data name="N_BuildingKTVIndex" xml:space="preserve">
+    <value>Bangunan KTV indeks pencarian...</value>
+  </data>
+	<data name="N_BuildingSingerIndex" xml:space="preserve">
+    <value>Indeks pencarian bangunan penyanyi...</value>
+  </data>
+	<data name="N_LRCFont" xml:space="preserve">
+    <value>Lirik Font</value>
+  </data>
+	<data name="N_LRCFontColor" xml:space="preserve">
+    <value>Warna Font lirik</value>
+  </data>
+	<data name="N_LRCFontSize" xml:space="preserve">
+    <value>Lirik Ukuran Font</value>
+  </data>
+	<data name="N_LRCViewSetting" xml:space="preserve">
+    <value>Lirik lihat pengaturan</value>
+  </data>
+	<data name="N_MPlayerSetting" xml:space="preserve">
+    <value>MPlayer pengaturan</value>
+  </data>
+	<data name="N_PlayerView" xml:space="preserve">
+    <value>Pemain View</value>
+  </data>
+	<data name="N_IndexMismatchWarning" xml:space="preserve">
+    <value>Indeks pencarian tidak konsisten dengan database, indeks yang perlu dibangun kembali.</value>
+  </data>
+	<data name="N_ReplaceStringInKTVName" xml:space="preserve">
+    <value>Menggantikan String dalam nama KTV</value>
+  </data>
+	<data name="P_EntriesUpdatedWithNewStringInPath" xml:space="preserve">
+    <value>{0} entri diperbarui dengan string baru di jalan:</value>
+  </data>
+	<data name="P_KTVNameUpdatedWithNewString" xml:space="preserve">
+    <value>{0} KTV nama diperbarui dengan string baru.</value>
+  </data>
+	<data name="P_SmartRemoteServiceFailedToInit" xml:space="preserve">
+    <value>Smart layanan jarak jauh yang gagal untuk menginisialisasi dengan berikut error: {0}</value>
+  </data>
+	<data name="N_CompressDatabase" xml:space="preserve">
+    <value>Kompres Database</value>
+  </data>
+	<data name="N_ReplaceStringInSingerName" xml:space="preserve">
+    <value>Menggantikan string dalam nama penyanyi</value>
+  </data>
+	<data name="P_FailedToCompactDatabase" xml:space="preserve">
+    <value>Gagal untuk kompres database, error: {0}</value>
+  </data>
+	<data name="N_KTVTypeAlreadyExist" xml:space="preserve">
+    <value>Ada sudah ada jenis KTV dengan nama yang sama.</value>
+  </data>
+	<data name="N_KTVTypeIsEmpty" xml:space="preserve">
+    <value>KTV jenis nama tidak boleh kosong.</value>
+  </data>
+	<data name="N_KTVTypeTooLong" xml:space="preserve">
+    <value>Mengingat KTV jenis nama terlalu lama. Tidak boleh lebih dari 32 surat.</value>
+  </data>
+	<data name="N_ShowSearchOptionText" xml:space="preserve">
+    <value>Tampilkan teks rinci dari setiap pilihan pencarian</value>
+  </data>
+	<data name="N_SetSingerToSelectedKTVs" xml:space="preserve">
+    <value>Mengatur penyanyi untuk dipilih KTVs...</value>
+  </data>
+	<data name="N_SetLanguageToSelectedKTVs" xml:space="preserve">
+    <value>Menetapkan bahasa untuk dipilih KTVs</value>
+  </data>
+	<data name="N_SetTypeToSelectedKTVs" xml:space="preserve">
+    <value>Set tipe dipilih KTVs</value>
+  </data>
+	<data name="N_MPlayerAutoNormVolume" xml:space="preserve">
+    <value>Volume normalisasi secara default</value>
+  </data>
+	<data name="N_MPlayerUseSelectedAudioDevice" xml:space="preserve">
+    <value>Menggunakan perangkat output audio ditentukan</value>
+  </data>
+	<data name="N_MPlayerUseSoftVolume" xml:space="preserve">
+    <value>Gunakan perangkat lunak kontrol volume</value>
+  </data>
+	<data name="N_MPlayerUseSoftVolumeToolTip" xml:space="preserve">
+    <value>Mengatur tingkat maksimum amplifikasi dalam persen. Nilai 200 akan memungkinkan Anda untuk menyesuaikan volume maksimal dua kali lipat tingkat saat ini. </value>
+  </data>
+	<data name="N_ScanAudioDevices" xml:space="preserve">
+    <value>Memindai perangkat Audio</value>
+  </data>
+	<data name="N_ShowSearchHistory" xml:space="preserve">
+    <value>Tampilkan Riwayat penelusuran di bawah kotak Cari teks.</value>
+  </data>
+	<data name="N_RunProgramAsAdmin4AutoStart" xml:space="preserve">
+    <value>Gagal untuk mengatur program untuk auto mulai. Anda perlu untuk menjalankan program sebagai administrator untuk memungkinkan program untuk membuat perubahan tersebut. Mencoba untuk klik kanan pada okeoke.net.exe, lalu pilih Jalankan sebagai Administrator.</value>
+  </data>
+	<data name="N_FailedToFindAudioDevices" xml:space="preserve">
+    <value>Gagal menemukan perangkat audio output.</value>
+  </data>
+	<data name="P_FoundAudioDevices" xml:space="preserve">
+    <value>Berhasil menemukan {0} perangkat audio output.</value>
+  </data>
+	<data name="N_ClearAll" xml:space="preserve">
+    <value>Hapus semua</value>
+  </data>
+	<data name="N_AdminPassword" xml:space="preserve">
+    <value>Sandi administrator</value>
+  </data>
+	<data name="N_ChangeAdminPassword" xml:space="preserve">
+    <value>Ubah sandi</value>
+  </data>
+	<data name="N_EnableAdminPassword" xml:space="preserve">
+    <value>Memungkinkan sandi Administrator</value>
+  </data>
+	<data name="N_EnableAdminPasswordDetail" xml:space="preserve">
+    <value>Memungkinkan Sandi Administrator memungkinkan Anda untuk melindungi pengaturan aplikasi dan database dari perubahan yang tak terduga dari pengguna</value>
+  </data>
+	<data name="N_NewPasswordAgain" xml:space="preserve">
+    <value>Konfirmasikan sandi baru</value>
+  </data>
+	<data name="N_OldPassword" xml:space="preserve">
+    <value>Sandi lama</value>
+  </data>
+	<data name="N_PasswordNotCorrect" xml:space="preserve">
+    <value> Password yang Anda masukkan tidak benar!</value>
+  </data>
+	<data name="N_PasswordsDoNotMatch" xml:space="preserve">
+    <value>Dua password yang Anda masukkan tidak cocok.</value>
+  </data>
+	<data name="N_VerifyAdminPassword" xml:space="preserve">
+    <value> Verifikasi Administrator Password</value>
+  </data>
+	<data name="N_MediaPlayerVersionWarning" xml:space="preserve">
+    <value>Versi Windows Media Player yang berjalan di mesin Anda lebih lama dari versi 10. Ini versi lama tidak mendukung memutar file midi dan file digunakan untuk efek suara, seperti tepuk tangan. Anda dapat meng-upgrade Windows Media Player secara gratis di website Microsoft.</value>
+  </data>
+	<data name="N_AutoUpgrade" xml:space="preserve">
+    <value>Tingkatkan Otomatis</value>
+  </data>
+	<data name="N_LoginFacebookAccount" xml:space="preserve">
+    <value>Login dengan Account Facebook</value>
+  </data>
+	<data name="N_NotEnoughDiskSpace" xml:space="preserve">
+    <value>Tidak ada cukup ruang disk. Silakan meningkatkan ruang disk yang tersedia dan coba lagi.</value>
+  </data>
+	<data name="N_MPlayerVideoSetting" xml:space="preserve">
+    <value>Video</value>
+  </data>
+	<data name="N_UseMPlayer2" xml:space="preserve">
+    <value>Menggunakan MPlayer2 sebagai pemain</value>
+  </data>
+	<data name="N_MPlayerPerformanceSetting" xml:space="preserve">
+    <value>Kinerja</value>
+  </data>
+	<data name="N_DuplicatedKTVListSaved" xml:space="preserve">
+    <value>Daftar sekarang digandakan KTV berhasil disimpan.</value>
+  </data>
+	<data name="N_RemoveDuplicatedKTVByLoadFromSaved" xml:space="preserve">
+    <value>Beban disimpan sebelumnya daftar...</value>
+  </data>
+	<data name="N_RemoveDuplicatedKTVByLoadFromSavedToolTip" xml:space="preserve">
+    <value>Beban sebelumnya disimpan daftar, dan melanjutkan mengkonfigurasi apa digandakan KTV file akan dihapus.</value>
+  </data>
+	<data name="N_RemoveDuplicatedKTVByRescanDB" xml:space="preserve">
+    <value>Pindai kembali Database...</value>
+  </data>
+	<data name="P_FailedToLoadSaveDuplicates" xml:space="preserve">
+    <value>Gagal untuk memuat disimpan digandakan KTV item. Kesalahan pesan pengecualian: {0}</value>
+  </data>
+	<data name="P_FailedToSaveDuplicates" xml:space="preserve">
+    <value>Gagal untuk menyimpan barang-barang KTV digandakan. Kesalahan pesan pengecualian: {0}</value>
+  </data>
+	<data name="N_FailedToGetMediaFormat" xml:space="preserve">
+    <value>Gagal untuk mendapatkan media format, file mungkin tidak dimainkan dengan benar:</value>
+  </data>
+	<data name="N_ScanningFontPleaseWait" xml:space="preserve">
+    <value>MPlayer adalah pemindaian sistem font, harap tunggu...</value>
+  </data>
+	<data name="N_RebuildSearchIndex" xml:space="preserve">
+    <value>Membangun kembali indeks pencarian</value>
+  </data>
+	<data name="N_FailedToLoginFacebook" xml:space="preserve">
+    <value>Gagal login account Facebook Anda.</value>
+  </data>
+	<data name="N_PostSongMessageInFacebookSucceeded" xml:space="preserve">
+    <value>Lagu-lagu rekaman Anda sekarang dibagi dengan teman-teman Anda di Facebook.</value>
+  </data>
+	<data name="N_ShareUploadedSongInFacebook" xml:space="preserve">
+    <value>Berbagi upload lagu di Facebook</value>
+  </data>
+	<data name="P_FacebookSongMessage" xml:space="preserve">
+    <value>Check out lagu saya baru dicatat dalam OkeOke.net: {0} ({1})</value>
+  </data>
+	<data name="P_FailedToPostMessageInFacebook" xml:space="preserve">
+    <value>Gagal untuk memposting pesan di Facebook, kesalahan pesan pengecualian: {0}</value>
+  </data>
+	<data name="N_AutoPostFacebookAfterSongUploaded" xml:space="preserve">
+    <value>Secara otomatis memposting pesan di Facebook setelah lagu rekaman di-upload.</value>
+  </data>
+	<data name="N_FacebookMessagePosted" xml:space="preserve">
+    <value>Facebook pesan dikirim</value>
+  </data>
+	<data name="P_UploadedSongRemoved" xml:space="preserve">
+    <value>{0} upload lagu dihapus.</value>
+  </data>
+	<data name="N_SearchOption" xml:space="preserve">
+    <value>Pilihan pencarian</value>
+  </data>
+	<data name="N_RunAsAirRemoteClient" xml:space="preserve">
+    <value>Dijalankan sebagai klien udara Remote</value>
+  </data>
+	<data name="N_NewPassword" xml:space="preserve">
+    <value>Kata sandi baru</value>
+  </data>
+	<data name="P_AutoPostFacebookAfterSongUploadedWarning" xml:space="preserve">
+    <value>{0}, terima kasih untuk menggunakan OkeOke.net Karaoke!
+
+Harap diperhatikan bahwa, setelah lagu rekaman di-upload, program akan memposting pesan dengan link upload lagu di Facebook secara otomatis. Jika Anda tidak ingin fitur ini, Anda dapat mematikan itu dalam pengaturan aplikasi.</value>
+  </data>
+	<data name="N_FacebookAccountNotEditable" xml:space="preserve">
+    <value>Account yang dipilih adalah rekening Facebook, Anda tidak dapat mengedit account ini dalam program ini.</value>
+  </data>
+	<data name="P_NewFacebookAccountWelcome" xml:space="preserve">
+    <value>{0}, terima kasih untuk menggunakan OkeOke.net Karaoke. Sekarang Anda dapat merekam, meng-upload lagu Anda sendiri melalui okeoke.net dan berbagi dengan teman-teman Facebook Anda.</value>
+  </data>
+	<data name="N_DBCorrupted" xml:space="preserve">
+		<value>File database yang mungkin rusak. Anda mungkin menemukan cadangan dari database (MyOkeDB.sdf) di folder cadangan. Silakan coba untuk memulihkan database file dan me-restart program.
+
+Program keluar.</value>
+	</data>
+	<data name="N_Welcome" xml:space="preserve">
+		<value>Selamat datang</value>
+	</data>
+	<data name="P_FailedToLoginFacebook" xml:space="preserve">
+		<value>Gagal untuk login Facebook, silakan coba lagi nanti.
+Kesalahan pesan pengecualian: {0}</value>
+	</data>
+	<data name="N_ClickOpenPopupMenu" xml:space="preserve">
+		<value>Klik untuk membuka menu pop-up.</value>
+	</data>
+	<data name="N_RestartWarning" xml:space="preserve">
+		<value>Program perlu direstart sekarang untuk menerapkan perubahan. Klik OK tombol untuk me-restart program.</value>
+	</data>
+	<data name="N_TurnMuteOff" xml:space="preserve">
+		<value>Bunyikan</value>
+	</data>
+	<data name="N_TurnMuteOn" xml:space="preserve">
+		<value>Bisu</value>
+	</data>
+	<data name="N_ChildWindowScale" xml:space="preserve">
+		<value>Anak jendela pembesar rasio</value>
+	</data>
+	<data name="N_ControlButtonSize" xml:space="preserve">
+		<value>Kontrol tombol ukuran</value>
+	</data>
+	<data name="N_PlayListButtonSize" xml:space="preserve">
+		<value>Bermain daftar tombol ukuran</value>
+	</data>
+	<data name="N_RestartQuestion" xml:space="preserve">
+		<value>Program perlu direstart sekarang untuk menerapkan perubahan. Apakah Anda ingin me-restart program sekarang?</value>
+	</data>
+	<data name="N_ShowDetailAudioTracks" xml:space="preserve">
+		<value>Menampilkan detail track audio menu di atas dari tombol Switch Audio</value>
+	</data>
+	<data name="N_GroupKTVBySingerInWebPage" xml:space="preserve">
+		<value>Group menemukan KTV penyanyi</value>
+	</data>
+	<data name="N_EnablePostingPlayerMessage" xml:space="preserve">
+		<value>Mengaktifkan pesan pengguna masuk posting dalam pemain</value>
+	</data>
+	<data name="N_EnableSingleClickToAddItem" xml:space="preserve">
+		<value>Aktifkan tambahkan item daftar putar dengan satu klik.</value>
+	</data>
+	<data name="N_MaxCols" xml:space="preserve">
+		<value>Max kolom</value>
+	</data>
+	<data name="N_MaxRows" xml:space="preserve">
+		<value>Max baris</value>
+	</data>
+	<data name="N_MinHeight" xml:space="preserve">
+		<value>Min tinggi</value>
+	</data>
+	<data name="N_MinWidth" xml:space="preserve">
+		<value>Lebar min</value>
+	</data>
+	<data name="N_SingerImage" xml:space="preserve">
+		<value>Penyanyi gambar</value>
+	</data>
+	<data name="N_SingerList" xml:space="preserve">
+		<value>Daftar penyanyi</value>
+	</data>
+	<data name="N_EnableTouchscreenKeyboard" xml:space="preserve">
+		<value>Mengaktifkan layar sentuh-gaya keyboard</value>
+	</data>
+	<data name="N_PostMessageInPlayer" xml:space="preserve">
+		<value>Posting pesan pada pemain:</value>
+	</data>
+	<data name="N_TouchscreenHandwritingWidth" xml:space="preserve">
+		<value>Tulisan tangan Panel lebar</value>
+	</data>
+	<data name="N_TouchscreenKeyboardHeight" xml:space="preserve">
+		<value>Keyboard tinggi</value>
+	</data>
+	<data name="N_ClearKTVHitCount" xml:space="preserve">
+		<value>Jelas KTV Hit Count</value>
+	</data>
+	<data name="N_Help" xml:space="preserve">
+		<value>Tolong</value>
+	</data>
+	<data name="N_EnableDebug" xml:space="preserve">
+		<value>Mengaktifkan modus debug untuk program untuk log informasi lebih lanjut.</value>
+	</data>
+	<data name="N_ShowControlButtonText" xml:space="preserve">
+		<value>Menampilkan nama tombol kontrol di bawah toolbar.</value>
+	</data>
+	<data name="N_ShowHelpButton" xml:space="preserve">
+		<value>Tampilkan Bantuan tombol di atas toolbar.</value>
+	</data>
+	<data name="N_DeleteDatabaseRecord" xml:space="preserve">
+		<value>Menghapus Database catatan</value>
+	</data>
+	<data name="N_DeleteDatabaseRecordAndFile" xml:space="preserve">
+		<value>Menghapus Database Record dan File</value>
+	</data>
+	<data name="N_EnableDeleteMediaFile" xml:space="preserve">
+		<value>Memungkinkan menghapus media file.</value>
+	</data>
+	<data name="N_DeleteMediaFileWarning" xml:space="preserve">
+		<value>File yang dipilih akan dihapus secara permanen! Apakah Anda yakin Anda ingin menghapus file ini?</value>
+	</data>
+	<data name="P_DeleteDatabaseRecordAndFileFailed" xml:space="preserve">
+		<value>Berusaha untuk menghapus database catatan dan file gagal dengan error: {0}</value>
+	</data>
+	<data name="P_DeleteDatabaseRecordAndFileFinished" xml:space="preserve">
+		<value>{0} database record dihapus.
+{1} media file dihapus.</value>
+	</data>
+	<data name="P_DeleteDatabaseRecordFailed" xml:space="preserve">
+		<value>Mencoba untuk menghapus database catatan gagal dengan error: {0}</value>
+	</data>
+	<data name="P_DeleteDatabaseRecordFinished" xml:space="preserve">
+		<value>{0} database record dihapus.</value>
+	</data>
+	<data name="P_FailedToDeleteFileCount" xml:space="preserve">
+		<value>{0} media file gagal untuk dihapus.</value>
+	</data>
+	<data name="N_ButtonTitleAccompaniment" xml:space="preserve">
+		<value>Iringan</value>
+	</data>
+	<data name="N_ButtonTitleMessage" xml:space="preserve">
+		<value>Pesan</value>
+	</data>
+	<data name="N_ButtonTitleOriginal" xml:space="preserve">
+		<value>Asli</value>
+	</data>
+	<data name="N_ButtonTitlePause" xml:space="preserve">
+		<value>Jeda</value>
+	</data>
+	<data name="N_ButtonTitlePlay" xml:space="preserve">
+		<value>Bermain</value>
+	</data>
+	<data name="N_ButtonTitlePlayList" xml:space="preserve">
+		<value>Daftar</value>
+	</data>
+	<data name="N_ButtonTitleRecord" xml:space="preserve">
+		<value>Catatan</value>
+	</data>
+	<data name="N_ButtonTitleReplay" xml:space="preserve">
+		<value>Replay</value>
+	</data>
+	<data name="N_ButtonTitleSinger" xml:space="preserve">
+		<value>Penyanyi</value>
+	</data>
+	<data name="N_ButtonTitleSkip" xml:space="preserve">
+		<value>Skip</value>
+	</data>
+	<data name="N_ButtonTitleSong" xml:space="preserve">
+		<value>Lagu</value>
+	</data>
+	<data name="N_ButtonTitleSoundEffect" xml:space="preserve">
+		<value>Efek</value>
+	</data>
+	<data name="N_ButtonTitleSoundVolume" xml:space="preserve">
+		<value>Suara</value>
+	</data>
+	<data name="N_FontSize" xml:space="preserve">
+		<value>Ukuran fon:</value>
+	</data>
+	<data name="N_First" xml:space="preserve">
+		<value>Pertama</value>
+	</data>
+	<data name="N_AutoAdjustListColumnWidth" xml:space="preserve">
+		<value>Memungkinkan program secara otomatis menyesuaikan lebar kolom daftar.</value>
+	</data>
+	<data name="N_BottomSliderHeight" xml:space="preserve">
+		<value>Bawah Slider tinggi</value>
+	</data>
+	<data name="N_Video" xml:space="preserve">
+		<value>Video</value>
+	</data>
+	<data name="N_ReplaceSingerEllipsis" xml:space="preserve">
+		<value>Mengganti dengan penyanyi...</value>
+	</data>
+	<data name="P_TooManyDuplicatesWarning" xml:space="preserve">
+		<value>Total {0} lagu yang ditemukan dengan digandakan nama. Untuk alasan kinerja, file pertama 1000 terdaftar. Anda dapat memindai kembali database untuk menghapus lagu-lagu lain digandakan setelah lagu-lagu 1000 ini.</value>
+	</data>
+	<data name="N_MPlayerAutoHideMouse" xml:space="preserve">
+		<value>Secara otomatis menyembunyikan kursor mouse di player.</value>
+	</data>
+	<data name="N_MPlayerAutoAdjustVideoAdapter" xml:space="preserve">
+		<value>Biarkan MPlayer adapter video otomatis (berguna jika pemain pergi hitam di kedua monitor).</value>
+	</data>
+	<data name="N_GoBack" xml:space="preserve">
+		<value>Pencarian terakhir</value>
+	</data>
+	<data name="N_GoNext" xml:space="preserve">
+		<value>Pencarian berikutnya</value>
+	</data>
+	<data name="N_AutoSaveCurrentPlayList" xml:space="preserve">
+		<value>Secara otomatis menyimpan daftar putar sekarang setelah daftar berubah.</value>
+	</data>
+	<data name="N_FailedToAccessDBFile" xml:space="preserve">
+		<value>Program gagal untuk mengakses database file: {0} silakan pastikan ada tidak ada proses menggunakan file ini, atau mencoba untuk menjalankan program sebagai Administrator.</value>
+	</data>
+	<data name="N_HideSingerKTVButtons" xml:space="preserve">
+		<value>Menyembunyikan penyanyi dan KTV tombol pencarian di bawah panel kontrol.</value>
+	</data>
+	<data name="N_BuildDatabaseCache" xml:space="preserve">
+		<value>Membangun database cache...</value>
+	</data>
+	<data name="N_EnableSmartRemoteServer" xml:space="preserve">
+		<value>Mengaktifkan Server Remote pintar</value>
+	</data>
+	<data name="N_SmartRemote" xml:space="preserve">
+		<value>Smart Remote</value>
+	</data>
+	<data name="N_SmartRemotePort" xml:space="preserve">
+		<value>Smart Remote Port</value>
+	</data>
+	<data name="N_WhatIsSmartRemote" xml:space="preserve">
+		<value>Apakah Smart Remote?</value>
+	</data>
+	<data name="N_FailedToLoadMicrosoftInkWarning" xml:space="preserve">
+		<value>Gagal untuk memuat Microsoft.Ink perpustakaan, tulisan tangan pengakuan fungsi dinonaktifkan.</value>
+	</data>
+	<data name="E_EnterNumberInRange" xml:space="preserve">
+		<value>Silakan masukkan nomor di kisaran </value>
+	</data>
+	<data name="E_IllegalCharOrError" xml:space="preserve">
+		<value>Karakter ilegal atau </value>
+	</data>
+	<data name="EN_EnableRandomAddSong" xml:space="preserve">
+		<value>Aktifkan secara acak menambahkan lagu ke daftar putar</value>
+	</data>
+	<data name="EN_PlayOrgAudio4RandomAddedSong" xml:space="preserve">
+		<value>Memutar audio asli untuk lagu secara acak ditambahkan</value>
+	</data>
+	<data name="N_Letter8More" xml:space="preserve">
+		<value>Kata-kata lebih dari delapan</value>
+	</data>
+	<data name="N_MPlayerDisableVolumeFadeIn" xml:space="preserve">
+		<value>Menonaktifkan pemain volume fade-in efek</value>
+	</data>
+	<data name="N_AddRemoveSinger" xml:space="preserve">
+		<value>Menambah atau menghapus penyanyi</value>
+	</data>
+</root>

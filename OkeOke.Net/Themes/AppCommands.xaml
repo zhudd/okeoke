@@ -1,0 +1,259 @@
+﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:r="clr-namespace:Microsoft.Windows.Controls.Ribbon;assembly=RibbonControlsLibrary">
+
+    <r:RibbonCommand x:Key="AboutCommand"
+        LabelTitle="$About OkeOke.Net"
+        ToolTipTitle="$About OkeOke.Net"
+        ToolTipDescription=""
+        SmallImageSource="images/About_s.png"
+        LargeImageSource="images/About.png"
+        />
+
+    <r:RibbonCommand x:Key="FeedbackCommand"
+        LabelTitle="$Send Feedback"
+        ToolTipTitle="$Send Feedback"
+        ToolTipDescription=""
+        SmallImageSource="images/feedback.png"
+        LargeImageSource="images/feedback.png"
+        />
+
+    <r:RibbonCommand x:Key="CloseCommand"
+        LabelTitle="$Close"
+        ToolTipTitle="$Close Application"
+        ToolTipDescription=""
+        SmallImageSource="images/TurnOff.png"
+        LargeImageSource="images/TurnOff.png"
+        />
+    
+    <r:RibbonCommand x:Key="AppCloseCommand"
+        LabelTitle="$Close"
+        ToolTipTitle="$OkeOke.Net"
+        ToolTipDescription="$Click here to see more options"
+        SmallImageSource="images/Microphone.png"
+        LargeImageSource="images/Microphone.png"
+        />
+    
+    <r:RibbonCommand x:Key="ConfigureAppCommand"
+        LabelTitle="$Configure Application Setting"
+        ToolTipTitle="$Configure Application Setting"
+        ToolTipDescription=""
+        SmallImageSource="images/settings_s.png"
+        LargeImageSource="images/settings.png"
+        />
+    
+    <r:RibbonCommand x:Key="EnableVirtualKeyboardCommand"
+        LabelTitle="$Enable Virtual Keyboard"
+        ToolTipTitle="$Enable Virtual Keyboard"
+        ToolTipDescription=""
+        SmallImageSource="images/keyboard_key.png"
+        LargeImageSource="images/keyboard_key.png"
+        />
+    
+    
+    <r:RibbonCommand x:Key="ManageDatabaseCommand"
+        LabelTitle="$Manage Database"
+        ToolTipTitle="$Manage Database"
+        ToolTipDescription="$View and edit database"
+        SmallImageSource="images/MediaFiles_s.png"
+        LargeImageSource="images/MediaFiles.png"
+        />
+    
+    <r:RibbonCommand x:Key="ManageUserCommand"
+        LabelTitle="$Manage User"
+        ToolTipTitle="$Manage User"
+        ToolTipDescription="$View and edit user information"
+        SmallImageSource="images/user.png"
+        LargeImageSource="images/users.png"
+        />
+    
+    <!--
+        User control 
+    -->
+    <r:RibbonCommand x:Key="EditUserCommand"
+        LabelTitle=""
+        ToolTipTitle="Edit User"
+        ToolTipDescription="Edit user information"
+        SmallImageSource="images/EditUser.png"
+        LargeImageSource="images/EditUser.png"
+        />
+    
+    <r:RibbonCommand x:Key="AddUserCommand"
+        LabelTitle=""
+        ToolTipTitle="Add User"
+        ToolTipDescription="Create a new user"
+        SmallImageSource="images/AddUser.png"
+        LargeImageSource="images/AddUser.png"                     
+        />
+    
+    <!--
+        Playlist toolbar
+    -->
+    <r:RibbonCommand x:Key="SkipCommand"
+        LabelTitle=""
+        ToolTipTitle="$Skip"
+        ToolTipDescription="$Skip current playing media"
+        SmallImageSource="images/skip.png"
+        LargeImageSource="images/skip.png"                     
+        />
+    
+    <r:RibbonCommand x:Key="PlayCommand"
+        LabelTitle=""
+        ToolTipTitle="$Play"
+        ToolTipDescription="$Play current playing media"
+        SmallImageSource="images/Play.png"
+        LargeImageSource="images/Play.png"
+        />
+    
+    <r:RibbonCommand x:Key="PauseCommand"
+        LabelTitle=""
+        ToolTipTitle="$Pause"
+        ToolTipDescription="$Pause current playing media"
+        SmallImageSource="images/Pause.png"
+        LargeImageSource="images/Pause.png"                     
+        />
+    
+    <r:RibbonCommand x:Key="SwitchAudioCommand"
+        LabelTitle=""
+        ToolTipTitle="$Swith Audio"
+        ToolTipDescription="$Swith audio channel/track"
+        SmallImageSource="images/Audio.png" 
+        LargeImageSource="images/Audio.png"
+        />
+    
+    <r:RibbonCommand x:Key="MoveToTopCommand"
+        LabelTitle=""
+        ToolTipTitle="$Move To Top"
+        ToolTipDescription="$Move the selected to top of the play list"
+        SmallImageSource="images/UpToTop.png"
+        LargeImageSource="images/UpToTop.png"                     
+        />
+    
+    <r:RibbonCommand x:Key="MoveUpCommand"
+        LabelTitle=""
+        ToolTipTitle="$Move Up"
+        ToolTipDescription="$Move the selected up in the play list"
+        SmallImageSource="images/up.png"
+        LargeImageSource="images/up.png"                     
+        />
+    
+    <r:RibbonCommand x:Key="MoveDownCommand"
+        LabelTitle=""
+        ToolTipTitle="$Move Down"
+        ToolTipDescription="$Move the selected down in the play list"
+        SmallImageSource="images/Down.png"
+        LargeImageSource="images/Down.png"                     
+        />
+    
+    <r:RibbonCommand x:Key="DeletePlayItemCommand"
+        LabelTitle=""
+        ToolTipTitle="$Delete"
+        ToolTipDescription="$Delete the selected in the play list"
+        SmallImageSource="images/Delete.png"
+        LargeImageSource="images/Delete.png"                     
+        />
+    
+    <r:RibbonCommand x:Key="EnableRecordCommand"
+        LabelTitle=""
+        ToolTipTitle="$Enable Record"
+        ToolTipDescription="$Turn recording function on"
+        SmallImageSource="images/record.png"
+        LargeImageSource="images/record.png"                     
+        />
+    
+    <r:RibbonCommand x:Key="DisableRecordCommand"
+        LabelTitle=""
+        ToolTipTitle="$Disable Record"
+        ToolTipDescription="$Turn recording function off"
+        SmallImageSource="images/norecord.png"
+        LargeImageSource="images/norecord.png"
+        />
+    
+    <r:RibbonCommand x:Key="AddKTVCommand"
+        LabelTitle="$Add KTV"
+        ToolTipTitle="$Add KTV"
+        ToolTipDescription="$Add more KTV to database"
+        SmallImageSource="images/AddKTV.png"
+        LargeImageSource="images/AddKTV.png"
+        />
+    
+    <r:RibbonCommand x:Key="AddMediaClipCommand"
+        LabelTitle="$Add Media Clip"
+        ToolTipTitle="$Add Media Clip"
+        ToolTipDescription="$Add more Media Clips to database"
+        SmallImageSource="images/AddMediaClip.png"
+        LargeImageSource="images/AddMediaClip.png"
+        />    
+    
+    <r:RibbonCommand x:Key="AddMediaToListCommand"
+        LabelTitle=""
+        ToolTipTitle="$$Add Selected Media to Play List"
+        ToolTipDescription="$$Add Selected Media to Play List"
+        SmallImageSource="images/AddToList.png"
+        LargeImageSource="images/AddToList.png"
+        />
+    
+    <r:RibbonCommand x:Key="CheckUpgradeCommand"
+        LabelTitle=""
+        ToolTipTitle="$Check Upgrade"
+        ToolTipDescription="$Check if upgrade is available"
+        SmallImageSource="images/Install.png"
+        LargeImageSource="images/Install.png"
+        />
+    
+    <r:RibbonCommand x:Key="ReplayCommand"
+        LabelTitle=""
+        ToolTipTitle="$Replay"
+        ToolTipDescription="$Replay current item"
+        SmallImageSource="images/Replay.png"
+        LargeImageSource="images/Replay.png"
+        />
+    
+    <r:RibbonCommand x:Key="AdjustEqualizerCommand"
+        LabelTitle=""
+        ToolTipTitle="$Adjust Equalizer"
+        ToolTipDescription="$Adjust Equalizer"
+        SmallImageSource="images/Eq.png"
+        LargeImageSource="images/Eq.png"
+        />
+    
+    <r:RibbonCommand x:Key="AdjustVolumeCommand"
+        LabelTitle=""
+        ToolTipTitle="$Adjust Volume"
+        ToolTipDescription="$Adjust Volume"
+        SmallImageSource="images/sound.png"
+        LargeImageSource="images/sound.png"
+        />
+    
+    <r:RibbonCommand x:Key="PlayListCommand"
+        LabelTitle=""
+        ToolTipTitle="$Load PlayList"
+        ToolTipDescription="$Load PlayList"
+        SmallImageSource="images/PlayList.png"
+        LargeImageSource="images/PlayList.png"
+        />
+
+    <r:RibbonCommand x:Key="LockPlayListCommand"
+        LabelTitle=""
+        ToolTipTitle="$Lock"
+        ToolTipDescription="$Lock play list"
+        SmallImageSource="images/Lock.png"
+        LargeImageSource="images/Lock.png"
+        />
+
+    <r:RibbonCommand x:Key="UnlockPlayListCommand"
+        LabelTitle=""
+        ToolTipTitle="$Unlock"
+        ToolTipDescription="$Unlock play list"
+        SmallImageSource="images/Unlock.png"
+        LargeImageSource="images/Unlock.png"
+        />
+
+    <r:RibbonCommand x:Key="SearchSettingChangedCommand"
+        LabelTitle=""
+        ToolTipTitle="$SearchSettingChanged"
+        ToolTipDescription="$SearchSettingChanged"
+        SmallImageSource="images/Unlock.png"
+        LargeImageSource="images/Unlock.png"                     
+        />
+</ResourceDictionary>

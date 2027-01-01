@@ -1,0 +1,1507 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+	<xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+		<xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+		<xsd:element name="root" msdata:IsDataSet="true">
+			<xsd:complexType>
+				<xsd:choice maxOccurs="unbounded">
+					<xsd:element name="metadata">
+						<xsd:complexType>
+							<xsd:sequence>
+								<xsd:element name="value" type="xsd:string" minOccurs="0" />
+							</xsd:sequence>
+							<xsd:attribute name="name" use="required" type="xsd:string" />
+							<xsd:attribute name="type" type="xsd:string" />
+							<xsd:attribute name="mimetype" type="xsd:string" />
+							<xsd:attribute ref="xml:space" />
+						</xsd:complexType>
+					</xsd:element>
+					<xsd:element name="assembly">
+						<xsd:complexType>
+							<xsd:attribute name="alias" type="xsd:string" />
+							<xsd:attribute name="name" type="xsd:string" />
+						</xsd:complexType>
+					</xsd:element>
+					<xsd:element name="data">
+						<xsd:complexType>
+							<xsd:sequence>
+								<xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+								<xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+							</xsd:sequence>
+							<xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+							<xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+							<xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+							<xsd:attribute ref="xml:space" />
+						</xsd:complexType>
+					</xsd:element>
+					<xsd:element name="resheader">
+						<xsd:complexType>
+							<xsd:sequence>
+								<xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+							</xsd:sequence>
+							<xsd:attribute name="name" type="xsd:string" use="required" />
+						</xsd:complexType>
+					</xsd:element>
+				</xsd:choice>
+			</xsd:complexType>
+		</xsd:element>
+	</xsd:schema>
+	<resheader name="resmimetype">
+		<value>text/microsoft-resx</value>
+	</resheader>
+	<resheader name="version">
+		<value>2.0</value>
+	</resheader>
+	<resheader name="reader">
+		<value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+	</resheader>
+	<resheader name="writer">
+		<value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+	</resheader>
+	<data name="N_KTVTypeAlreadyExist" xml:space="preserve">
+		<value>Det finns redan en KTV typ med samma namn.</value>
+	</data>
+	<data name="N_KTVTypeIsEmpty" xml:space="preserve">
+		<value>KTV Typnamn kan inte vara tomt.</value>
+	</data>
+	<data name="N_KTVTypeTooLong" xml:space="preserve">
+		<value>Med tanke på KTV typ är namn för långt. Det kan inte vara längre än 32 bokstäver.</value>
+	</data>
+	<data name="N_ShowSearchOptionText" xml:space="preserve">
+		<value>Visa detalj texten i varje sökalternativ</value>
+	</data>
+	<data name="N_SetSingerToSelectedKTVs" xml:space="preserve">
+		<value>Ange sångare till valda KTVs...</value>
+	</data>
+	<data name="N_SetLanguageToSelectedKTVs" xml:space="preserve">
+		<value>Ange språk för valda KTVs</value>
+	</data>
+	<data name="N_SetTypeToSelectedKTVs" xml:space="preserve">
+		<value>Ange typ till valda KTVs</value>
+	</data>
+	<data name="N_MPlayerAutoNormVolume" xml:space="preserve">
+		<value>Volym normalisering som standard</value>
+	</data>
+	<data name="N_MPlayerUseSelectedAudioDevice" xml:space="preserve">
+		<value>Använd angiven enhet för ljuduppspelning</value>
+	</data>
+	<data name="N_MPlayerUseSoftVolume" xml:space="preserve">
+		<value>Använda programvaran volymkontrollen</value>
+	</data>
+	<data name="N_MPlayerUseSoftVolumeToolTip" xml:space="preserve">
+		<value>Ange maximal förstärkning i procent. Ett värde av 200 kan du justera volymen till högst för dubbla den aktuella nivån. </value>
+	</data>
+	<data name="N_ScanAudioDevices" xml:space="preserve">
+		<value>Scan-ljudenhet</value>
+	</data>
+	<data name="N_ShowSearchHistory" xml:space="preserve">
+		<value>Visa sökhistoriken under söktextrutan.</value>
+	</data>
+	<data name="N_RunProgramAsAdmin4AutoStart" xml:space="preserve">
+		<value>Det gick inte att konfigurera programmet för automatisk start. Du måste köra programmet som administratör för att programmet ska göra sådana förändringar. Prova att högerklicka på okeoke.net.exe och välj Kör som administratör.</value>
+	</data>
+	<data name="N_FailedToFindAudioDevices" xml:space="preserve">
+		<value>Det gick inte att hitta någon enhet för ljuduppspelning.</value>
+	</data>
+	<data name="P_FoundAudioDevices" xml:space="preserve">
+		<value>Framgångsrikt hitta {0} ljud utdataenheter.</value>
+	</data>
+	<data name="N_ClearAll" xml:space="preserve">
+		<value>Avmarkera alla</value>
+	</data>
+	<data name="N_AdminPassword" xml:space="preserve">
+		<value>Administratörslösenord</value>
+	</data>
+	<data name="N_ChangeAdminPassword" xml:space="preserve">
+		<value>Ändra lösenord</value>
+	</data>
+	<data name="N_EnableAdminPassword" xml:space="preserve">
+		<value>Aktivera administratörslösenord</value>
+	</data>
+	<data name="N_EnableAdminPasswordDetail" xml:space="preserve">
+		<value>Aktivera Lösenord kan du skydda din tillämpningsinställning och databas från oväntade förändringar från användare</value>
+	</data>
+	<data name="N_NewPassword" xml:space="preserve">
+		<value>Nytt lösenord</value>
+	</data>
+	<data name="N_NewPasswordAgain" xml:space="preserve">
+		<value>Bekräfta nytt lösenord</value>
+	</data>
+	<data name="N_OldPassword" xml:space="preserve">
+		<value>Gammalt lösenord</value>
+	</data>
+	<data name="N_PasswordNotCorrect" xml:space="preserve">
+		<value> Det lösenord du angav stämmer inte!</value>
+	</data>
+	<data name="N_PasswordsDoNotMatch" xml:space="preserve">
+		<value>De två lösenord du angav matchar inte.</value>
+	</data>
+	<data name="N_VerifyAdminPassword" xml:space="preserve">
+		<value> Kontrollera administratörslösenord</value>
+	</data>
+	<data name="N_MediaPlayerVersionWarning" xml:space="preserve">
+		<value>Versionen av Windows Media Player körs i datorn är äldre än version 10. Denna äldre versionen stöder inte spela tillbaka av MIDI-fil och filer som används för ljudeffekter, liksom applåder. Du kan uppgradera Windows Media Player gratis på Microsofts webbplats.</value>
+	</data>
+	<data name="N_LoginFacebookAccount" xml:space="preserve">
+		<value>Inloggning med Facebook-konto</value>
+	</data>
+	<data name="N_NotEnoughDiskSpace" xml:space="preserve">
+		<value>Det finns inte tillräckligt med diskutrymme. Öka tillgängligt diskutrymme och försök igen.</value>
+	</data>
+	<data name="N_MPlayerVideoSetting" xml:space="preserve">
+		<value>Video</value>
+	</data>
+	<data name="N_UseMPlayer2" xml:space="preserve">
+		<value>Använda MPlayer2 som spelaren</value>
+	</data>
+	<data name="N_MPlayerPerformanceSetting" xml:space="preserve">
+		<value>Prestanda</value>
+	</data>
+	<data name="N_DuplicatedKTVListSaved" xml:space="preserve">
+		<value>Aktuell lista över duplicerade KTV har sparats.</value>
+	</data>
+	<data name="N_RemoveDuplicatedKTVByLoadFromSaved" xml:space="preserve">
+		<value>Läsa in sparade listan...</value>
+	</data>
+	<data name="N_RemoveDuplicatedKTVByLoadFromSavedToolTip" xml:space="preserve">
+		<value>Belastning tidigare sparade listan och fortsätta konfigurera vad dubblettfiler KTV ska tas bort.</value>
+	</data>
+	<data name="N_RemoveDuplicatedKTVByRescanDB" xml:space="preserve">
+		<value>Skanna databas...</value>
+	</data>
+	<data name="P_FailedToLoadSaveDuplicates" xml:space="preserve">
+		<value>Det gick inte att läsa in sparade duplicerade KTV objekt. Fel Undantagsmeddelande: {0}</value>
+	</data>
+	<data name="P_FailedToSaveDuplicates" xml:space="preserve">
+		<value>Det gick inte att spara de duplicerade KTV-objekt. Fel Undantagsmeddelande: {0}</value>
+	</data>
+	<data name="N_FailedToGetMediaFormat" xml:space="preserve">
+		<value>Misslyckades att få medieformat, kan filen inte spelas pÃ ¥ rÃ¤tt sÃ¤tt:</value>
+	</data>
+	<data name="N_ScanningFontPleaseWait" xml:space="preserve">
+		<value>MPlayer scanning systemtypsnitt, vänta...</value>
+	</data>
+	<data name="N_RebuildSearchIndex" xml:space="preserve">
+		<value>Återskapa sökindex</value>
+	</data>
+	<data name="N_FailedToLoginFacebook" xml:space="preserve">
+		<value>Det gick inte att logga in ditt Facebook-konto.</value>
+	</data>
+	<data name="N_PostSongMessageInFacebookSucceeded" xml:space="preserve">
+		<value>Din inspelade låtar delas nu med dina vänner på Facebook.</value>
+	</data>
+	<data name="N_ShareUploadedSongInFacebook" xml:space="preserve">
+		<value>Andel uppladdade sång på Facebook</value>
+	</data>
+	<data name="P_FacebookSongMessage" xml:space="preserve">
+		<value>Kolla in min nya låt inspelad i OkeOke.net: {0} ({1})</value>
+	</data>
+	<data name="P_FailedToPostMessageInFacebook" xml:space="preserve">
+		<value>Det gick inte att skicka meddelande till Facebook, fel Undantagsmeddelande: {0}</value>
+	</data>
+	<data name="N_AutoPostFacebookAfterSongUploaded" xml:space="preserve">
+		<value>Automatiskt skicka meddelande på Facebook efter en inspelad sång är upplagda.</value>
+	</data>
+	<data name="P_AutoPostFacebookAfterSongUploadedWarning" xml:space="preserve">
+		<value>{0}, tack för att du använder OkeOke.net Karaoke!
+
+Vänligen konstateras att, efter en inspelad sång är upplagda, kommer programmet att bokföra ett meddelande med länken uppladdade låten på Facebook automatiskt. Om du inte vill att den här funktionen, kan du inaktivera det i programinställningen.</value>
+	</data>
+	<data name="N_FacebookMessagePosted" xml:space="preserve">
+		<value>Facebook meddelande publicerad</value>
+	</data>
+	<data name="P_UploadedSongRemoved" xml:space="preserve">
+		<value>{0} uppladdade låten bort.</value>
+	</data>
+	<data name="N_FacebookAccountNotEditable" xml:space="preserve">
+		<value>Det valda kontot är ett Facebook-konto, du kan inte redigera det här kontot i det här programmet.</value>
+	</data>
+	<data name="P_NewFacebookAccountWelcome" xml:space="preserve">
+		<value>{0}, tack för att du använder OkeOke.net Karaoke. Nu kan du registrera, och ladda upp dina egna låtar genom okeoke.net och dela dem med dina Facebook-vänner.</value>
+	</data>
+	<data name="N_DBCorrupted" xml:space="preserve">
+		<value>Databasfilen skadas. Du kan hitta en säkerhetskopiering av databasen (MyOkeDB.sdf) i mappen Säkerhetskopia. Försök att återställa databasfilen och starta om programmet.
+
+Programmet avslutas.</value>
+	</data>
+	<data name="N_Welcome" xml:space="preserve">
+		<value>Välkommen</value>
+	</data>
+	<data name="P_FailedToLoginFacebook" xml:space="preserve">
+		<value>Det gick inte att logga in Facebook, försök igen senare.
+Fel Undantagsmeddelande: {0}</value>
+	</data>
+	<data name="N_ClickOpenPopupMenu" xml:space="preserve">
+		<value>Klicka för att öppna popup-menyn.</value>
+	</data>
+	<data name="N_RestartWarning" xml:space="preserve">
+		<value>Det måste programmet startas nu för att tillämpa ändringen. Klicka på OK om du vill starta om programmet.</value>
+	</data>
+	<data name="N_TurnMuteOff" xml:space="preserve">
+		<value>Unmute</value>
+	</data>
+	<data name="N_TurnMuteOn" xml:space="preserve">
+		<value>Mute</value>
+	</data>
+	<data name="N_ChildWindowScale" xml:space="preserve">
+		<value>Underordnade fönster förstora förhållandet</value>
+	</data>
+	<data name="N_ControlButtonSize" xml:space="preserve">
+		<value>Kontroll Knappstorlek</value>
+	</data>
+	<data name="N_PlayListButtonSize" xml:space="preserve">
+		<value>Spela listan Knappstorlek</value>
+	</data>
+	<data name="N_RestartQuestion" xml:space="preserve">
+		<value>Det måste programmet startas nu för att tillämpa ändringen. Vill du starta om programmet nu?</value>
+	</data>
+	<data name="N_ShowDetailAudioTracks" xml:space="preserve">
+		<value>Visa detalj ljudspår-menyn på Växla ljud knappen</value>
+	</data>
+	<data name="N_GroupKTVBySingerInWebPage" xml:space="preserve">
+		<value>Gruppen fann KTV av sångerskan</value>
+	</data>
+	<data name="N_EnablePostingPlayerMessage" xml:space="preserve">
+		<value>Aktivera bokföring användaren angett meddelande i player</value>
+	</data>
+	<data name="N_EnableSingleClickToAddItem" xml:space="preserve">
+		<value>Aktivera lägga till objekt att spela listan som enda klick.</value>
+	</data>
+	<data name="N_MaxCols" xml:space="preserve">
+		<value>Max kolumner</value>
+	</data>
+	<data name="N_MaxRows" xml:space="preserve">
+		<value>Max rader</value>
+	</data>
+	<data name="N_MinHeight" xml:space="preserve">
+		<value>Min höjd</value>
+	</data>
+	<data name="N_MinWidth" xml:space="preserve">
+		<value>Min bredd</value>
+	</data>
+	<data name="N_SingerImage" xml:space="preserve">
+		<value>Sångare bild</value>
+	</data>
+	<data name="N_SingerList" xml:space="preserve">
+		<value>Sångare lista</value>
+	</data>
+	<data name="N_EnableTouchscreenKeyboard" xml:space="preserve">
+		<value>Aktivera pekskärm-stil tangentbord</value>
+	</data>
+	<data name="N_PostMessageInPlayer" xml:space="preserve">
+		<value>Postmeddelande i spelaren:</value>
+	</data>
+	<data name="N_TouchscreenHandwritingWidth" xml:space="preserve">
+		<value>Handskrift panelen bredd</value>
+	</data>
+	<data name="N_TouchscreenKeyboardHeight" xml:space="preserve">
+		<value>Tangentbord höjd</value>
+	</data>
+	<data name="N_ClearKTVHitCount" xml:space="preserve">
+		<value>Avmarkera KTV Hit räknas</value>
+	</data>
+	<data name="N_Help" xml:space="preserve">
+		<value>Hjälp</value>
+	</data>
+	<data name="N_EnableDebug" xml:space="preserve">
+		<value>Aktivera felsökningsläge för programmet att logga in mer information.</value>
+	</data>
+	<data name="N_ShowControlButtonText" xml:space="preserve">
+		<value>Visa namnet på kontrollknappar i nedre verktygsfält.</value>
+	</data>
+	<data name="N_ShowHelpButton" xml:space="preserve">
+		<value>Visa hjälp-knappen överst i verktygsfältet.</value>
+	</data>
+	<data name="N_DeleteDatabaseRecord" xml:space="preserve">
+		<value>Ta bort databaspost</value>
+	</data>
+	<data name="N_DeleteDatabaseRecordAndFile" xml:space="preserve">
+		<value>Ta bort databasposten och fil</value>
+	</data>
+	<data name="N_EnableDeleteMediaFile" xml:space="preserve">
+		<value>Att ta bort media-fil.</value>
+	</data>
+	<data name="N_DeleteMediaFileWarning" xml:space="preserve">
+		<value>De markerade filerna kommer att tas bort permanent! Är du säker på att du vill ta bort dessa filer?</value>
+	</data>
+	<data name="P_DeleteDatabaseRecordAndFileFailed" xml:space="preserve">
+		<value>Försök att ta bort databasposten och filen misslyckades med fel: {0}</value>
+	</data>
+	<data name="P_DeleteDatabaseRecordAndFileFinished" xml:space="preserve">
+		<value>{0} databas post(er) tas bort.
+{1} media filer tas bort.</value>
+	</data>
+	<data name="P_DeleteDatabaseRecordFailed" xml:space="preserve">
+		<value>Försök att ta bort databaspost är misslyckades med fel: {0}</value>
+	</data>
+	<data name="P_DeleteDatabaseRecordFinished" xml:space="preserve">
+		<value>{0} databas post(er) tas bort.</value>
+	</data>
+	<data name="P_FailedToDeleteFileCount" xml:space="preserve">
+		<value>media fil(er) {0} är inte tas bort.</value>
+	</data>
+	<data name="N_ButtonTitleAccompaniment" xml:space="preserve">
+		<value>Ackompanjemang</value>
+	</data>
+	<data name="N_ButtonTitleMessage" xml:space="preserve">
+		<value>Meddelande</value>
+	</data>
+	<data name="N_ButtonTitleOriginal" xml:space="preserve">
+		<value>Ursprungliga</value>
+	</data>
+	<data name="N_ButtonTitlePause" xml:space="preserve">
+		<value>Paus</value>
+	</data>
+	<data name="N_ButtonTitlePlay" xml:space="preserve">
+		<value>Spela</value>
+	</data>
+	<data name="N_ButtonTitlePlayList" xml:space="preserve">
+		<value>Lista</value>
+	</data>
+	<data name="N_ButtonTitleRecord" xml:space="preserve">
+		<value>Posten</value>
+	</data>
+	<data name="N_ButtonTitleReplay" xml:space="preserve">
+		<value>Replay</value>
+	</data>
+	<data name="N_ButtonTitleSinger" xml:space="preserve">
+		<value>Sångerska</value>
+	</data>
+	<data name="N_ButtonTitleSkip" xml:space="preserve">
+		<value>Hoppa över</value>
+	</data>
+	<data name="N_ButtonTitleSong" xml:space="preserve">
+		<value>Song</value>
+	</data>
+	<data name="N_ButtonTitleSoundEffect" xml:space="preserve">
+		<value>Effekt</value>
+	</data>
+	<data name="N_ButtonTitleSoundVolume" xml:space="preserve">
+		<value>Ljud</value>
+	</data>
+	<data name="N_FontSize" xml:space="preserve">
+		<value>Teckenstorlek:</value>
+	</data>
+	<data name="N_First" xml:space="preserve">
+		<value>Första</value>
+	</data>
+	<data name="N_AutoAdjustListColumnWidth" xml:space="preserve">
+		<value>Tillåt programmet automatiskt justera listan kolumnbredd.</value>
+	</data>
+	<data name="N_BottomSliderHeight" xml:space="preserve">
+		<value>Undre reglaget höjd</value>
+	</data>
+	<data name="N_Video" xml:space="preserve">
+		<value>Video</value>
+	</data>
+	<data name="N_ReplaceSingerEllipsis" xml:space="preserve">
+		<value>Ersätt med sångerskan...</value>
+	</data>
+	<data name="P_TooManyDuplicatesWarning" xml:space="preserve">
+		<value>Totalt {0} låtar finns med duplicerade namn. Prestanda anledning finns första 1000 filer. Du kan skanna databasen för att ta bort andra duplicerade låtar efter bearbetning dessa 1000 låtar.</value>
+	</data>
+	<data name="N_MPlayerAutoHideMouse" xml:space="preserve">
+		<value>Automatiskt dölja muspekaren i player.</value>
+	</data>
+	<data name="N_MPlayerAutoAdjustVideoAdapter" xml:space="preserve">
+		<value>Låt MPlayer Autoval grafikkortet (användbart om spelare går svart i andra bildskärm).</value>
+	</data>
+	<data name="N_GoBack" xml:space="preserve">
+		<value>Senaste sökningen</value>
+	</data>
+	<data name="N_GoNext" xml:space="preserve">
+		<value>Nästa Sök</value>
+	</data>
+	<data name="N_AutoSaveCurrentPlayList" xml:space="preserve">
+		<value>Automatiskt ändras spara aktuella spellistan efter listan.</value>
+	</data>
+	<data name="N_FailedToAccessDBFile" xml:space="preserve">
+		<value>Programmet kunde inte få åtkomst till databasfil: {0} kontrollera finns det ingen annan process använder den här filen, eller försöker köra programmet som administratör.</value>
+	</data>
+	<data name="N_HideSingerKTVButtons" xml:space="preserve">
+		<value>Dölja sångare och KTV Sök-knappen i nedre kontrollfältet.</value>
+	</data>
+	<data name="N_BuildDatabaseCache" xml:space="preserve">
+		<value>Bygga databas cache...</value>
+	</data>
+	<data name="N_EnableSmartRemoteServer" xml:space="preserve">
+		<value>Aktivera smarta fjärrserver</value>
+	</data>
+	<data name="N_SmartRemote" xml:space="preserve">
+		<value>Smarta Remote</value>
+	</data>
+	<data name="N_SmartRemotePort" xml:space="preserve">
+		<value>Smart Fjärrport</value>
+	</data>
+	<data name="N_WhatIsSmartRemote" xml:space="preserve">
+		<value>Vad är smarta Remote?</value>
+	</data>
+	<data name="N_FailedToLoadMicrosoftInkWarning" xml:space="preserve">
+		<value>Det gick inte att läsa in Microsoft.Ink bibliotek, inaktiveras handskrift erkännande funktionen.</value>
+	</data>
+	<data name="E_EnterNumberInRange" xml:space="preserve">
+		<value>Ange ett tal i intervallet </value>
+	</data>
+	<data name="E_IllegalCharOrError" xml:space="preserve">
+		<value>Otillåtna tecken eller </value>
+	</data>
+	<data name="EN_EnableRandomAddSong" xml:space="preserve">
+		<value>Aktivera slumpmässigt lägga till låt att spela lista</value>
+	</data>
+	<data name="EN_PlayOrgAudio4RandomAddedSong" xml:space="preserve">
+		<value>Spela ursprungliga ljud för slumpmässigt extra sång</value>
+	</data>
+	<data name="N_Letter8More" xml:space="preserve">
+		<value>Mer än åtta ord</value>
+	</data>
+	<data name="N_MPlayerDisableVolumeFadeIn" xml:space="preserve">
+		<value>Inaktivera spelare Toningseffekt volymeffekten</value>
+	</data>
+	<data name="N_AddRemoveSinger" xml:space="preserve">
+		<value>Lägga till eller ta bort sångare</value>
+	</data>
+	<data name="N_WindowTitle" xml:space="preserve">
+		<value>OkeOke.Net</value>
+	</data>
+	<data name="N_User" xml:space="preserve">
+		<value>Användaren</value>
+	</data>
+	<data name="EP_AccessDBFailed" xml:space="preserve">
+		<value>Det gick inte att komma åt databasen {0}. En tom databas skapas. Använd guiden för att lägga till mer mediefiler i databasen.</value>
+	</data>
+	<data name="E_DBNotFound" xml:space="preserve">
+		<value>Databasen kunde inte hittas</value>
+	</data>
+	<data name="E_GetConfigFailed" xml:space="preserve">
+		<value>Det gick inte att läsa programinställningar, kommer standardinställningarna att användas!</value>
+	</data>
+	<data name="N_Clear" xml:space="preserve">
+		<value>Klart</value>
+	</data>
+	<data name="N_Keyword" xml:space="preserve">
+		<value>Nyckelord</value>
+	</data>
+	<data name="N_SearchOption" xml:space="preserve">
+		<value>Sökalternativ</value>
+	</data>
+	<data name="N_SingerName" xml:space="preserve">
+		<value>Sångare namn</value>
+	</data>
+	<data name="N_SingerType" xml:space="preserve">
+		<value>Sångare typ</value>
+	</data>
+	<data name="N_SongType" xml:space="preserve">
+		<value>Låten typ</value>
+	</data>
+	<data name="N_Tag" xml:space="preserve">
+		<value>Etikett</value>
+	</data>
+	<data name="N_Type" xml:space="preserve">
+		<value>Typ</value>
+	</data>
+	<data name="N_MediaClip" xml:space="preserve">
+		<value>Medieklipp</value>
+	</data>
+	<data name="N_MyFavorite" xml:space="preserve">
+		<value>Min favorit</value>
+	</data>
+	<data name="N_MyPerformance" xml:space="preserve">
+		<value>Min prestanda</value>
+	</data>
+	<data name="N_QuickSearch" xml:space="preserve">
+		<value>Snabbsök</value>
+	</data>
+	<data name="N_SearchBySinger" xml:space="preserve">
+		<value>Sökning av sångerskan</value>
+	</data>
+	<data name="N_FoundColumn" xml:space="preserve">
+		<value>Hittade:</value>
+	</data>
+	<data name="N_SearchEllipsis" xml:space="preserve">
+		<value>Sök...</value>
+	</data>
+	<data name="N_All" xml:space="preserve">
+		<value>&lt;alla&gt;</value>
+	</data>
+	<data name="N_Female" xml:space="preserve">
+		<value>Hona</value>
+	</data>
+	<data name="N_Group" xml:space="preserve">
+		<value>Gruppen</value>
+	</data>
+	<data name="N_Male" xml:space="preserve">
+		<value>Hane</value>
+	</data>
+	<data name="N_Other" xml:space="preserve">
+		<value>Andra</value>
+	</data>
+	<data name="N_Unknown" xml:space="preserve">
+		<value>Okänd</value>
+	</data>
+	<data name="EN_Karaoke" xml:space="preserve">
+		<value>Karaoke</value>
+	</data>
+	<data name="EN_OrderedReplay" xml:space="preserve">
+		<value>Beställda Replay</value>
+	</data>
+	<data name="EN_RandomReplay" xml:space="preserve">
+		<value>Slumpmässiga Replay</value>
+	</data>
+	<data name="N_KTVType" xml:space="preserve">
+		<value>KTV typ</value>
+	</data>
+	<data name="N_Active" xml:space="preserve">
+		<value>Aktiva</value>
+	</data>
+	<data name="N_AddUser" xml:space="preserve">
+		<value>Lägg till användare</value>
+	</data>
+	<data name="N_AutoDisableMIC" xml:space="preserve">
+		<value>Inaktivera automatiskt MIC när du inte spelar in</value>
+	</data>
+	<data name="N_AutoVKeyBD" xml:space="preserve">
+		<value>Automatiskt Visa virtuellt tangentbord</value>
+	</data>
+	<data name="N_Cancel" xml:space="preserve">
+		<value>Avbryt</value>
+	</data>
+	<data name="N_Close" xml:space="preserve">
+		<value>Stäng</value>
+	</data>
+	<data name="N_DefaultUser" xml:space="preserve">
+		<value>Standardanvändaren</value>
+	</data>
+	<data name="N_Disabled" xml:space="preserve">
+		<value>Funktionshindrade</value>
+	</data>
+	<data name="N_Duration" xml:space="preserve">
+		<value>Varaktighet</value>
+	</data>
+	<data name="N_Email" xml:space="preserve">
+		<value>E-post</value>
+	</data>
+	<data name="N_Found" xml:space="preserve">
+		<value>Hittades</value>
+	</data>
+	<data name="N_Index" xml:space="preserve">
+		<value>Index</value>
+	</data>
+	<data name="N_IsOnline" xml:space="preserve">
+		<value>Är Online</value>
+	</data>
+	<data name="N_KTVName" xml:space="preserve">
+		<value>KTV namn</value>
+	</data>
+	<data name="N_KTVOption" xml:space="preserve">
+		<value>KTV alternativet</value>
+	</data>
+	<data name="N_MasterDatabase" xml:space="preserve">
+		<value>Master databas</value>
+	</data>
+	<data name="N_MPlayerLocation" xml:space="preserve">
+		<value>MPlayer plats</value>
+	</data>
+	<data name="N_MyDatabase" xml:space="preserve">
+		<value>Min databas</value>
+	</data>
+	<data name="N_Name" xml:space="preserve">
+		<value>Namn</value>
+	</data>
+	<data name="N_PlayerMonitor" xml:space="preserve">
+		<value>Player Monitor</value>
+	</data>
+	<data name="N_PlayMode" xml:space="preserve">
+		<value>Spelläge</value>
+	</data>
+	<data name="N_RecordFolder" xml:space="preserve">
+		<value>Registrera mapp</value>
+	</data>
+	<data name="N_Save" xml:space="preserve">
+		<value>Spara</value>
+	</data>
+	<data name="N_Search" xml:space="preserve">
+		<value>Sök</value>
+	</data>
+	<data name="N_Singer" xml:space="preserve">
+		<value>Sångerska</value>
+	</data>
+	<data name="N_SingerOption" xml:space="preserve">
+		<value>Sångare alternativet</value>
+	</data>
+	<data name="N_ShowUncopedKTV" xml:space="preserve">
+		<value>Visa uncopied KTV</value>
+	</data>
+	<data name="N_AboutOkeOkeNet" xml:space="preserve">
+		<value>Om OkeOke.Net</value>
+	</data>
+	<data name="N_AddKTV" xml:space="preserve">
+		<value>Lägga till KTV</value>
+	</data>
+	<data name="N_AddKTVDetail" xml:space="preserve">
+		<value>Lägga till mer KTV-databasen</value>
+	</data>
+	<data name="N_AddMediaToPlayList" xml:space="preserve">
+		<value>Lägga till markerade Media att spela lista</value>
+	</data>
+	<data name="N_CloseApplication" xml:space="preserve">
+		<value>Stäng programmet
+</value>
+	</data>
+	<data name="N_ConfigAppSetting" xml:space="preserve">
+		<value>Konfigurera tillämpningsinställning</value>
+	</data>
+	<data name="N_Delete" xml:space="preserve">
+		<value>Ta bort</value>
+	</data>
+	<data name="N_DeletePlayItem" xml:space="preserve">
+		<value>Ta bort den valda i spellistan</value>
+	</data>
+	<data name="N_DisableRecord" xml:space="preserve">
+		<value>Inaktivera post</value>
+	</data>
+	<data name="N_DisableRecordDetail" xml:space="preserve">
+		<value>Stäng inspelning funktionen</value>
+	</data>
+	<data name="N_EditUserInfo" xml:space="preserve">
+		<value>Redigera användarinformation</value>
+	</data>
+	<data name="N_EnableRecord" xml:space="preserve">
+		<value>Aktivera post</value>
+	</data>
+	<data name="N_EnableRecordDetail" xml:space="preserve">
+		<value>Aktivera inspelning funktion</value>
+	</data>
+	<data name="N_EnableVKbd" xml:space="preserve">
+		<value>Aktivera virtuellt tangentbord</value>
+	</data>
+	<data name="N_ManageDatabase" xml:space="preserve">
+		<value>Hantera databas</value>
+	</data>
+	<data name="N_ManageUser" xml:space="preserve">
+		<value>Hantera användare</value>
+	</data>
+	<data name="N_MoreOptions" xml:space="preserve">
+		<value>Klicka här för att se fler alternativ</value>
+	</data>
+	<data name="N_MoveDown" xml:space="preserve">
+		<value>Flytta ned</value>
+	</data>
+	<data name="N_MoveDownDetail" xml:space="preserve">
+		<value>Flytta den markerade nedåt i spellistan</value>
+	</data>
+	<data name="N_MoveToTop" xml:space="preserve">
+		<value>Flytta till nästa post</value>
+	</data>
+	<data name="N_MoveToTopDetail" xml:space="preserve">
+		<value>Flytta den markerade vara nästa spela objekt</value>
+	</data>
+	<data name="N_MoveUp" xml:space="preserve">
+		<value>Flytta upp</value>
+	</data>
+	<data name="N_MoveUpDetail" xml:space="preserve">
+		<value>Flytta den markerade uppåt i spellistan</value>
+	</data>
+	<data name="N_OkeOkeNet" xml:space="preserve">
+		<value>OkeOke.Net</value>
+	</data>
+	<data name="N_Pause" xml:space="preserve">
+		<value>Paus</value>
+	</data>
+	<data name="N_Play" xml:space="preserve">
+		<value>Spela</value>
+	</data>
+	<data name="N_Skip" xml:space="preserve">
+		<value>Hoppa över</value>
+	</data>
+	<data name="N_SwitchAudio" xml:space="preserve">
+		<value>Växla ljud</value>
+	</data>
+	<data name="N_SwitchAudioDetail" xml:space="preserve">
+		<value>Reglage kanal/ljudspår</value>
+	</data>
+	<data name="N_AddUserDetail" xml:space="preserve">
+		<value>Skapa en ny användare</value>
+	</data>
+	<data name="N_ManageDatabaseDetail" xml:space="preserve">
+		<value>Visa och redigera databasen</value>
+	</data>
+	<data name="N_ManageUserDetail" xml:space="preserve">
+		<value>Visa och redigera användarinformation</value>
+	</data>
+	<data name="N_PlayDetail" xml:space="preserve">
+		<value>Spela aktuella markerade objektet</value>
+	</data>
+	<data name="N_SkipDetail" xml:space="preserve">
+		<value>Hoppa över aktuella spela objektet</value>
+	</data>
+	<data name="N_PauseDetail" xml:space="preserve">
+		<value>Paus spelar objekt</value>
+	</data>
+	<data name="N_Add" xml:space="preserve">
+		<value>Lägga till</value>
+	</data>
+	<data name="N_CultureNameMapping" xml:space="preserve">
+		<value>Kultur mappning av användarnamn</value>
+	</data>
+	<data name="N_KTV" xml:space="preserve">
+		<value>KTV</value>
+	</data>
+	<data name="N_KTVPickHistory" xml:space="preserve">
+		<value>KTV plockning historia</value>
+	</data>
+	<data name="N_KTVTag" xml:space="preserve">
+		<value>KTV etikett</value>
+	</data>
+	<data name="N_MediaClipTag" xml:space="preserve">
+		<value>Mediaklipp etikett</value>
+	</data>
+	<data name="N_MyPerformanceTag" xml:space="preserve">
+		<value>Min prestanda etikett</value>
+	</data>
+	<data name="N_Remove" xml:space="preserve">
+		<value>Ta bort</value>
+	</data>
+	<data name="N_AccompanimentAudio" xml:space="preserve">
+		<value>Ackompanjemang ljud</value>
+	</data>
+	<data name="N_Acronym" xml:space="preserve">
+		<value>Akronym</value>
+	</data>
+	<data name="N_AudioTrackNum" xml:space="preserve">
+		<value>Antal ljudspår</value>
+	</data>
+	<data name="N_Codec" xml:space="preserve">
+		<value>Codec-enheten</value>
+	</data>
+	<data name="N_Height" xml:space="preserve">
+		<value>Höjd</value>
+	</data>
+	<data name="N_Language" xml:space="preserve">
+		<value>Språk</value>
+	</data>
+	<data name="N_Length" xml:space="preserve">
+		<value>Längd</value>
+	</data>
+	<data name="N_Note" xml:space="preserve">
+		<value>Anmärkning</value>
+	</data>
+	<data name="N_OriginalAudio" xml:space="preserve">
+		<value>Ursprungliga ljud</value>
+	</data>
+	<data name="N_Path" xml:space="preserve">
+		<value>Sökväg</value>
+	</data>
+	<data name="N_Width" xml:space="preserve">
+		<value>Bredd</value>
+	</data>
+	<data name="N_Alias" xml:space="preserve">
+		<value>Alias</value>
+	</data>
+	<data name="N_AudioDelay" xml:space="preserve">
+		<value>Audio Delay</value>
+	</data>
+	<data name="N_DateRecorded" xml:space="preserve">
+		<value>Datum registreras</value>
+	</data>
+	<data name="N_Rating" xml:space="preserve">
+		<value>Röstning</value>
+	</data>
+	<data name="N_VolumeAdjust" xml:space="preserve">
+		<value>Justera volym</value>
+	</data>
+	<data name="N_Culture" xml:space="preserve">
+		<value>Kultur</value>
+	</data>
+	<data name="N_LastPickedDateTime" xml:space="preserve">
+		<value>Förra gången plockas</value>
+	</data>
+	<data name="N_OriginalWord" xml:space="preserve">
+		<value>Ursprungliga Word</value>
+	</data>
+	<data name="N_PickCount" xml:space="preserve">
+		<value>PickCount</value>
+	</data>
+	<data name="N_SingerTag" xml:space="preserve">
+		<value>Sångare etikett</value>
+	</data>
+	<data name="N_SourceLanguageName" xml:space="preserve">
+		<value>Språkets namn</value>
+	</data>
+	<data name="N_TargetLanguageName" xml:space="preserve">
+		<value>Användargränssnittets språk</value>
+	</data>
+	<data name="N_TranslatedName" xml:space="preserve">
+		<value>Översatta namn</value>
+	</data>
+	<data name="N_TranslatedWord" xml:space="preserve">
+		<value>Översatta Word</value>
+	</data>
+	<data name="N_AudioTrack" xml:space="preserve">
+		<value>Ljudspår</value>
+	</data>
+	<data name="N_LeftAudioChannel" xml:space="preserve">
+		<value>Vänster ljud kanal</value>
+	</data>
+	<data name="N_RightAudioChannel" xml:space="preserve">
+		<value>Rätt ljud kanal</value>
+	</data>
+	<data name="N_MultipleSingers" xml:space="preserve">
+		<value>Flera sångare</value>
+	</data>
+	<data name="N_Solo" xml:space="preserve">
+		<value>Solo</value>
+	</data>
+	<data name="N_Threesome" xml:space="preserve">
+		<value>Trekant</value>
+	</data>
+	<data name="N_Twosome" xml:space="preserve">
+		<value>Par</value>
+	</data>
+	<data name="N_RemoveAllTag" xml:space="preserve">
+		<value>Ta bort alla</value>
+	</data>
+	<data name="N_RemoveSelectedTag" xml:space="preserve">
+		<value>Ta bort markerade</value>
+	</data>
+	<data name="N_ShowMediaClipSelection" xml:space="preserve">
+		<value>Visa medieklipp urvalsjury</value>
+	</data>
+	<data name="N_ShowMyPerformanceSelection" xml:space="preserve">
+		<value>Visa mina prestanda urvalsjury</value>
+	</data>
+	<data name="N_NotMaximizePlayer" xml:space="preserve">
+		<value>Inte maximera Player automatiskt</value>
+	</data>
+	<data name="N_PrimaryDisplay" xml:space="preserve">
+		<value>Maximera spelare i primär bildskärm</value>
+	</data>
+	<data name="N_SecondaryDisplay" xml:space="preserve">
+		<value>Maximera spelare i sekundär bildskärm</value>
+	</data>
+	<data name="N_ShowAll" xml:space="preserve">
+		<value>Visa alla</value>
+	</data>
+	<data name="N_Guest" xml:space="preserve">
+		<value>Gäst</value>
+	</data>
+	<data name="N_ItemModified" xml:space="preserve">
+		<value>Artikeln uppdaterad</value>
+	</data>
+	<data name="N_SaveChangeQuestion" xml:space="preserve">
+		<value>Artikeln ändrades, vill du spara ändringarna?</value>
+	</data>
+	<data name="N_DetailsEllipsis" xml:space="preserve">
+		<value>Detaljer...</value>
+	</data>
+	<data name="P_PlayItemFailedMsg" xml:space="preserve">
+		<value>Spelar objekt misslyckades, kan inte hitta {0} i databasen!</value>
+	</data>
+	<data name="N_PlayItemFailed" xml:space="preserve">
+		<value>Spela objektet misslyckades</value>
+	</data>
+	<data name="N_AddNewTag" xml:space="preserve">
+		<value>Lägg till nya Tag</value>
+	</data>
+	<data name="EP_InitMPlayerFailed" xml:space="preserve">
+		<value>Det gick inte att initiera mPlayer, fel Undantagsmeddelande: {0}</value>
+	</data>
+	<data name="N_InitMPlayerFailed" xml:space="preserve">
+		<value>Initierar mPlayer misslyckades</value>
+	</data>
+	<data name="N_AddMoreKTV" xml:space="preserve">
+		<value>Lägga till mer KTV</value>
+	</data>
+	<data name="N_FileLocationsScanOptions" xml:space="preserve">
+		<value>Sökvägar och skanna alternativ</value>
+	</data>
+	<data name="N_FileTypes" xml:space="preserve">
+		<value>Filtyper</value>
+	</data>
+	<data name="N_Folder" xml:space="preserve">
+		<value>Mappen</value>
+	</data>
+	<data name="N_HideDiskLabelEtc" xml:space="preserve">
+		<value>Dölja disketikett för filer i samma disk för OkeOke.Net</value>
+	</data>
+	<data name="N_IgnoreFilesInDB" xml:space="preserve">
+		<value>Ignorera filer fanns redan i databasen</value>
+	</data>
+	<data name="N_IncludeSubfolders" xml:space="preserve">
+		<value>Inkludera undermappar</value>
+	</data>
+	<data name="N_Start" xml:space="preserve">
+		<value>Starta</value>
+	</data>
+	<data name="N_Stop" xml:space="preserve">
+		<value>Stanna</value>
+	</data>
+	<data name="N_TagAlreadyExist" xml:space="preserve">
+		<value>Etikett finns redan</value>
+	</data>
+	<data name="P_TagAlreadyExist" xml:space="preserve">
+		<value>Taggen {0} finns redan. Ingen etikett med samma namn skapas. Vill du använda fanns etikett?</value>
+	</data>
+	<data name="N_AddMoreMediaClip" xml:space="preserve">
+		<value>Lägg till fler medieklipp</value>
+	</data>
+	<data name="N_AddFileNotInMasterDB" xml:space="preserve">
+		<value>Lägga till filer som inte är indexerade i huvuddatabasen</value>
+	</data>
+	<data name="N_AddMediaClips" xml:space="preserve">
+		<value>Lägga till medieklipp</value>
+	</data>
+	<data name="N_AddMediaClipsDetail" xml:space="preserve">
+		<value>Lägg till fler medieklipp till databas</value>
+	</data>
+	<data name="E_CantFindFolder" xml:space="preserve">
+		<value>Kan inte hitta den angivna mappen!</value>
+	</data>
+	<data name="E_CantFindPlayerInFolder" xml:space="preserve">
+		<value>Hittar inte spelaren på angiven plats!</value>
+	</data>
+	<data name="E_PlayerNotExecutable" xml:space="preserve">
+		<value>Spelaren måste vara en körbar fil!</value>
+	</data>
+	<data name="N_IncludeSubfoldersQ" xml:space="preserve">
+		<value>Vill du inkludera undermappar?</value>
+	</data>
+	<data name="N_MasterDatabaseToolTip" xml:space="preserve">
+		<value>Databasen innehåller alla rå medieinformation</value>
+	</data>
+	<data name="N_MyDatabaseToolTip" xml:space="preserve">
+		<value>Databasen innehåller all information om lokala medier</value>
+	</data>
+	<data name="N_NeedOneFolderOrFile" xml:space="preserve">
+		<value>Lägg till minst en mapp eller fil som ska skannas.</value>
+	</data>
+	<data name="N_NewUser" xml:space="preserve">
+		<value>Ny användare</value>
+	</data>
+	<data name="N_NoFolderOrFileSpecified" xml:space="preserve">
+		<value>Inga målmapp eller fil som anges</value>
+	</data>
+	<data name="N_RecordFolderToolTip" xml:space="preserve">
+		<value>Mappen används för att spara din inspelade låtar</value>
+	</data>
+	<data name="N_SelectPlayer" xml:space="preserve">
+		<value>Välj Player</value>
+	</data>
+	<data name="N_SelectMasterOkeDB" xml:space="preserve">
+		<value>Välj Master OkeOke databas</value>
+	</data>
+	<data name="N_SelectMyOkeDB" xml:space="preserve">
+		<value>Välj min OkeOke databas</value>
+	</data>
+	<data name="N_OriginalSinger" xml:space="preserve">
+		<value>Ursprungliga sångare</value>
+	</data>
+	<data name="N_SongName" xml:space="preserve">
+		<value>Låten namn</value>
+	</data>
+	<data name="N_Enter" xml:space="preserve">
+		<value>Ange</value>
+	</data>
+	<data name="N_WordSpace" xml:space="preserve">
+		<value>Utrymme</value>
+	</data>
+	<data name="N_UserName" xml:space="preserve">
+		<value>Användarnamn</value>
+	</data>
+	<data name="N_RecordFailed" xml:space="preserve">
+		<value>Registrering misslyckades</value>
+	</data>
+	<data name="N_ConfigurationError" xml:space="preserve">
+		<value>Konfigurationsfel</value>
+	</data>
+	<data name="N_NoRecordedKTVFolderConfigured" xml:space="preserve">
+		<value>Du har inte ställt in mappen för att lagra inspelningar ännu, kan du göra det innan du försöker enbale inspelning.</value>
+	</data>
+	<data name="EP_ImporterInitFailed" xml:space="preserve">
+		<value>Initierar importören plugin failed, fel Undantagsmeddelande: {0}</value>
+	</data>
+	<data name="N_KTVImporterPlugin" xml:space="preserve">
+		<value>KTV importören Plugin</value>
+	</data>
+	<data name="N_None" xml:space="preserve">
+		<value>Ingen</value>
+	</data>
+	<data name="EP_PluginInitFailed" xml:space="preserve">
+		<value>Det gick inte att initialize, fel Undantagsmeddelande: {0} plugin</value>
+	</data>
+	<data name="EP_PluginInitFailedTitle" xml:space="preserve">
+		<value>Initieringen misslyckades</value>
+	</data>
+	<data name="N_SelectKTVFolder" xml:space="preserve">
+		<value>Markera mappen som innehåller filerna för KTV</value>
+	</data>
+	<data name="N_SelectMediaClipFolder" xml:space="preserve">
+		<value>Markera mappen som innehåller medieklipp</value>
+	</data>
+	<data name="N_SelectedFiles" xml:space="preserve">
+		<value>Valda filer</value>
+	</data>
+	<data name="N_SelectedFolders" xml:space="preserve">
+		<value>Valda mappar</value>
+	</data>
+	<data name="N_File" xml:space="preserve">
+		<value>Filen</value>
+	</data>
+	<data name="N_AddedKTV" xml:space="preserve">
+		<value>Extra KTVs</value>
+	</data>
+	<data name="N_AddedMediaClip" xml:space="preserve">
+		<value>Tillagda medieklipp</value>
+	</data>
+	<data name="N_ViewDetail" xml:space="preserve">
+		<value>Visa detalj</value>
+	</data>
+	<data name="N_AutoUpgrade" xml:space="preserve">
+		<value>Automatisk uppgradering</value>
+	</data>
+	<data name="N_RunAutoUpgrade" xml:space="preserve">
+		<value>Det finns nyare version, vill du köra automatisk uppgradering?</value>
+	</data>
+	<data name="N_FileName" xml:space="preserve">
+		<value>Filnamn</value>
+	</data>
+	<data name="N_Error" xml:space="preserve">
+		<value>Fel</value>
+	</data>
+	<data name="N_MoreThan1MatchSingerFound" xml:space="preserve">
+		<value>Finns mer än en sångerska med matchande nyckelord i namn eller förkortning.</value>
+	</data>
+	<data name="N_NoMatchSingerFound" xml:space="preserve">
+		<value>Kunde inte hitta någon sångare med matchande nyckelord i namn eller förkortning.</value>
+	</data>
+	<data name="N_Warning" xml:space="preserve">
+		<value>Varning</value>
+	</data>
+	<data name="N_DeleteSelectedItems" xml:space="preserve">
+		<value>Ta bort markerade objekt</value>
+	</data>
+	<data name="N_SureToDelectKTVs" xml:space="preserve">
+		<value>Är du säker på att du vill ta bort markerade KTVs?</value>
+	</data>
+	<data name="N_SureToDelectSingers" xml:space="preserve">
+		<value>Är du säker på att du vill ta bort markerade sångare?</value>
+	</data>
+	<data name="N_AdjustEqualizerAndPitch" xml:space="preserve">
+		<value>Justera Equalizer och Pitch</value>
+	</data>
+	<data name="N_CheckUpgrade" xml:space="preserve">
+		<value>Kontrollera uppgradering</value>
+	</data>
+	<data name="N_CheckUpgradeAvailability" xml:space="preserve">
+		<value>Kontrollera om det finns uppgradering</value>
+	</data>
+	<data name="N_Replay" xml:space="preserve">
+		<value>Replay</value>
+	</data>
+	<data name="N_ReplayCurrentItem" xml:space="preserve">
+		<value>Replay aktuella objektet</value>
+	</data>
+	<data name="N_Reset" xml:space="preserve">
+		<value>Återställ</value>
+	</data>
+	<data name="N_UpgradeNotAvailable" xml:space="preserve">
+		<value>Du anvÃ¤nder den senaste versionen, ingen uppgradering som behövs.</value>
+	</data>
+	<data name="P_CheckUpgradeFailed" xml:space="preserve">
+		<value>Kryssrutan uppgraderingen misslyckades med fel: {0}</value>
+	</data>
+	<data name="N_Equalizer" xml:space="preserve">
+		<value>Equalizer</value>
+	</data>
+	<data name="N_Pitch" xml:space="preserve">
+		<value>Beck</value>
+	</data>
+	<data name="E_DotNetNotInstalled" xml:space="preserve">
+		<value>Programmet kräver.NET Framework 3.5 SP1 eller ovan, som inte finns i ditt system. Programmet avslutas.</value>
+	</data>
+	<data name="E_SQLceNotInstalled" xml:space="preserve">
+		<value>Programmet kräver SQL Server Compact Edition 3.5 SP1 eller ovan, som inte finns i ditt system. Programmet avslutas.</value>
+	</data>
+	<data name="N_AudioFilterSetting" xml:space="preserve">
+		<value>Ljud filterinställningar</value>
+	</data>
+	<data name="N_Enable51Audio" xml:space="preserve">
+		<value>Aktivera ljud utdata till 5.1 ljudsystem</value>
+	</data>
+	<data name="N_AccOrgNotConfigured" xml:space="preserve">
+		<value>Den aktuella artikeln inte måste åtfölja och ursprungliga ljud konfigureras. Det gick inte att automatiskt växla ljud. Försök att välja ljud spår/kanal manuellt.</value>
+	</data>
+	<data name="N_VoiceRemoval" xml:space="preserve">
+		<value>Röst borttagning</value>
+	</data>
+	<data name="E_LoadPlayListFailed" xml:space="preserve">
+		<value>Det gick inte att läsa in spela list, fel: {0}</value>
+	</data>
+	<data name="E_SavePlayListFailed" xml:space="preserve">
+		<value>Det gick inte att spara spel list, fel: {0}</value>
+	</data>
+	<data name="N_ConfirmSaveAs" xml:space="preserve">
+		<value>Bekräfta Spara som.</value>
+	</data>
+	<data name="N_LoadPlayList" xml:space="preserve">
+		<value>Belastning spellistan</value>
+	</data>
+	<data name="N_SavePlayList" xml:space="preserve">
+		<value>Spara spellistan</value>
+	</data>
+	<data name="P_FileExistWarning" xml:space="preserve">
+		<value>{0} finns redan. Vill du ersätta den?</value>
+	</data>
+	<data name="N_LoadRecentPlayList" xml:space="preserve">
+		<value>Belastning de senaste spellistan</value>
+	</data>
+	<data name="N_UserNotFound" xml:space="preserve">
+		<value>Användaren kunde inte hittas</value>
+	</data>
+	<data name="E_FailedtoInitDB" xml:space="preserve">
+		<value>Det gick inte att initiera databasåtkomst. Kontrollera att du har installerat SQLce 3.5 SP2.</value>
+	</data>
+	<data name="N_CreateNewLocalUser" xml:space="preserve">
+		<value>Skapa nya lokala användarkonto</value>
+	</data>
+	<data name="N_CreateNewOnlineUser" xml:space="preserve">
+		<value>Skapa online-konto</value>
+	</data>
+	<data name="N_LoadOnlineUser" xml:space="preserve">
+		<value>Logga in med befintliga online användarkonto</value>
+	</data>
+	<data name="N_Next" xml:space="preserve">
+		<value>Nästa</value>
+	</data>
+	<data name="N_SelectAccountType" xml:space="preserve">
+		<value>Välj kontotyp</value>
+	</data>
+	<data name="N_AckUserAgreement" xml:space="preserve">
+		<value>Håller efter användaravtal</value>
+	</data>
+	<data name="N_Agree" xml:space="preserve">
+		<value>Håller</value>
+	</data>
+	<data name="N_EnterNewLocalAccInfo" xml:space="preserve">
+		<value>Ange kontoinformationen.</value>
+	</data>
+	<data name="N_EnterNewOnlineAccInfo" xml:space="preserve">
+		<value>Ange information för nya online konto:</value>
+	</data>
+	<data name="N_EnterOnlineAccInfo" xml:space="preserve">
+		<value>Ange uppgifter för att logga in befintliga online konto:</value>
+	</data>
+	<data name="N_EnterVerificationCode" xml:space="preserve">
+		<value>Kontrollera din e-postadress att hämta verifikationskoden.</value>
+	</data>
+	<data name="N_NickName" xml:space="preserve">
+		<value>Smeknamn</value>
+	</data>
+	<data name="N_Password" xml:space="preserve">
+		<value>Lösenord</value>
+	</data>
+	<data name="N_PasswordAgain" xml:space="preserve">
+		<value>Bekräfta lösenord</value>
+	</data>
+	<data name="N_RemainLogin" xml:space="preserve">
+		<value>Förbli inloggningen i datorn</value>
+	</data>
+	<data name="N_UserAgreement" xml:space="preserve">
+		<value>Användaravtal</value>
+	</data>
+	<data name="N_VerificationCode" xml:space="preserve">
+		<value>Verifikationskod</value>
+	</data>
+	<data name="N_UserNameAlreadyEixisted" xml:space="preserve">
+		<value>Namnet används redan av en annan användare. Använd ett annat namn.</value>
+	</data>
+	<data name="E_TokenNotValid" xml:space="preserve">
+		<value>Verifikationskoden du angett är inte giltigt.</value>
+	</data>
+	<data name="N_AccountNotFound" xml:space="preserve">
+		<value>Webbservern kan inte hitta användarens konto.</value>
+	</data>
+	<data name="N_ComputerBlocked" xml:space="preserve">
+		<value>Den här datorn blockeras från någon tjänst, vänligen kontakta support om du tror att detta är ett misstag.</value>
+	</data>
+	<data name="N_CreateAccountFailed" xml:space="preserve">
+		<value>Det gick inte att skapa ett konto. Kontakta support att åtgärda felet.</value>
+	</data>
+	<data name="N_EmailAlreadyExist" xml:space="preserve">
+		<value>Email används redan av en annan användare. Använd en annan e-post.</value>
+	</data>
+	<data name="N_ServerNotRead" xml:space="preserve">
+		<value>Webbservern är inte redo för tjänsten.</value>
+	</data>
+	<data name="N_TokenNotMatch" xml:space="preserve">
+		<value>Verifikationskoden matchar inte.</value>
+	</data>
+	<data name="E_EmailUserChangeBoth" xml:space="preserve">
+		<value>Du kan inte ändra namnet på e-post och användaren vid samma namn, försök igen.</value>
+	</data>
+	<data name="E_PasswordNotMatch" xml:space="preserve">
+		<value>De två lösenord du angett stämmer inte överens, vänligen försök igen.</value>
+	</data>
+	<data name="N_of" xml:space="preserve">
+		<value>av</value>
+	</data>
+	<data name="N_processed" xml:space="preserve">
+		<value>bearbetade</value>
+	</data>
+	<data name="N_Progress" xml:space="preserve">
+		<value>Framsteg</value>
+	</data>
+	<data name="N_Status" xml:space="preserve">
+		<value>Status</value>
+	</data>
+	<data name="N_DiskLabelTool" xml:space="preserve">
+		<value>Disk Label verktyg</value>
+	</data>
+	<data name="N_NewDiskLabel" xml:space="preserve">
+		<value>Ny disketikett</value>
+	</data>
+	<data name="N_OldDiskLabel" xml:space="preserve">
+		<value>Gamla disketikett</value>
+	</data>
+	<data name="E_InvalidDiskLabel" xml:space="preserve">
+		<value>Ogiltig Disk Label!</value>
+	</data>
+	<data name="N_ActionFinished" xml:space="preserve">
+		<value>Åtgärder färdiga</value>
+	</data>
+	<data name="N_Convert" xml:space="preserve">
+		<value>Konvertera</value>
+	</data>
+	<data name="P_EntriesUpdatedWithNewDiskLabel" xml:space="preserve">
+		<value>{0}-poster uppdateras med nya disketiketten.</value>
+	</data>
+	<data name="P_KTVUpdatedWithNewDiskLabel" xml:space="preserve">
+		<value>KTV: {0}</value>
+	</data>
+	<data name="P_MediaClipUpdatedWithNewDiskLabel" xml:space="preserve">
+		<value>MediaClips: {0}</value>
+	</data>
+	<data name="P_MyPerfUpdatedWithNewDiskLabel" xml:space="preserve">
+		<value>Min Performance: {0}</value>
+	</data>
+	<data name="P_FailedtoRecord" xml:space="preserve">
+		<value>Det gick inte att starta recording, fel Undantagsmeddelande: {0}</value>
+	</data>
+	<data name="E_NoRecordingDeviceFound" xml:space="preserve">
+		<value>Ingen inspelningsenhet hittas</value>
+	</data>
+	<data name="N_ConfirmToExit" xml:space="preserve">
+		<value>Bekräfta att avsluta</value>
+	</data>
+	<data name="N_StillUploading" xml:space="preserve">
+		<value>Överför inte har slutförts, är du säker på att du vill avsluta?</value>
+	</data>
+	<data name="N_UploadEllipsis" xml:space="preserve">
+		<value>Ladda upp...</value>
+	</data>
+	<data name="N_Failed" xml:space="preserve">
+		<value>Misslyckades</value>
+	</data>
+	<data name="N_Finished" xml:space="preserve">
+		<value>Färdig</value>
+	</data>
+	<data name="N_Pending" xml:space="preserve">
+		<value>Väntande</value>
+	</data>
+	<data name="N_Actions" xml:space="preserve">
+		<value>Åtgärder</value>
+	</data>
+	<data name="N_AreYouSure" xml:space="preserve">
+		<value>Är du säker?</value>
+	</data>
+	<data name="N_ConfirmToDeleteSelectedItems" xml:space="preserve">
+		<value>Bekräfta ta bort markerade objekt</value>
+	</data>
+	<data name="N_CopyPath" xml:space="preserve">
+		<value>Kopiera sökväg</value>
+	</data>
+	<data name="N_CopyUrl" xml:space="preserve">
+		<value>Kopiera Url</value>
+	</data>
+	<data name="N_CreateEmbeddedHtml" xml:space="preserve">
+		<value>Skapa inbäddade Html</value>
+	</data>
+	<data name="N_DeleteUploaded" xml:space="preserve">
+		<value>Ta bort uppladdade filer</value>
+	</data>
+	<data name="P_FailedToDelete" xml:space="preserve">
+		<value>Det gick inte att ta bort filen {0}</value>
+	</data>
+	<data name="N_LoginFist" xml:space="preserve">
+		<value>Vänligen logga in ditt online konto innan du försöker göra online drift.</value>
+	</data>
+	<data name="N_NotLoginYet" xml:space="preserve">
+		<value>Konto inte logga in</value>
+	</data>
+	<data name="N_ConfirmToRemoveOnlineItems" xml:space="preserve">
+		<value>Är du säker på att du vill ta bort uppladdad låten från OkeOke.net?</value>
+	</data>
+	<data name="N_Url" xml:space="preserve">
+		<value>Webbadress</value>
+	</data>
+	<data name="N_Uploading" xml:space="preserve">
+		<value>Överför</value>
+	</data>
+	<data name="N_AddSelectedItemToPlayList" xml:space="preserve">
+		<value>Lägg till markerat objekt i spelningslista</value>
+	</data>
+	<data name="N_AdvancedSearchKTV_Singer" xml:space="preserve">
+		<value>Avancerad sökning, hitta sångare</value>
+	</data>
+	<data name="N_AdvancedSearchKTV_Song" xml:space="preserve">
+		<value>Avancerad sökning, hitta Låt</value>
+	</data>
+	<data name="N_Backword10Seconds" xml:space="preserve">
+		<value>HackBar 10 sekunder</value>
+	</data>
+	<data name="N_Forward10Seconds" xml:space="preserve">
+		<value>Framåt 10 sekunder</value>
+	</data>
+	<data name="N_MaximizePlayer" xml:space="preserve">
+		<value>Maximera spelare</value>
+	</data>
+	<data name="N_PausePlayCurrent" xml:space="preserve">
+		<value>PAUSE/Play aktuella objektet</value>
+	</data>
+	<data name="N_PlayItem_MoveDown" xml:space="preserve">
+		<value>Flytta PlayItem ned</value>
+	</data>
+	<data name="N_PlayItem_MoveToTop" xml:space="preserve">
+		<value>Flytta PlayItem till topp</value>
+	</data>
+	<data name="N_PlayItem_MoveUp" xml:space="preserve">
+		<value>Flytta PlayItem upp</value>
+	</data>
+	<data name="N_QuickSearchKTV" xml:space="preserve">
+		<value>Snabbsökning för KTV</value>
+	</data>
+	<data name="N_QuickSearchMediaClip" xml:space="preserve">
+		<value>Sök medieklipp</value>
+	</data>
+	<data name="N_QuickSearchMyPerformance" xml:space="preserve">
+		<value>Sök mitt prestanda</value>
+	</data>
+	<data name="N_ReplayCurrent" xml:space="preserve">
+		<value>Replay aktuella objektet</value>
+	</data>
+	<data name="N_ShowHideMainWindow" xml:space="preserve">
+		<value>Visa/Dölj – huvudfönster</value>
+	</data>
+	<data name="N_ShowShortCutConfig" xml:space="preserve">
+		<value>Visa snabbmenyn konfiguration</value>
+	</data>
+	<data name="N_SkipCurrent" xml:space="preserve">
+		<value>Hoppa över aktuella objekt</value>
+	</data>
+	<data name="N_VolumeDown" xml:space="preserve">
+		<value>Aktivera volym</value>
+	</data>
+	<data name="N_VolumeUp" xml:space="preserve">
+		<value>Höj volymen</value>
+	</data>
+	<data name="N_GoToPlayList" xml:space="preserve">
+		<value>Gå till spellista</value>
+	</data>
+	<data name="N_ArrowDown" xml:space="preserve">
+		<value>Pil nedåt</value>
+	</data>
+	<data name="N_ArrowLeft" xml:space="preserve">
+		<value>Pil vänster</value>
+	</data>
+	<data name="N_ArrowRight" xml:space="preserve">
+		<value>VÄNSTERPIL</value>
+	</data>
+	<data name="N_ArrowUp" xml:space="preserve">
+		<value>NEDPIL</value>
+	</data>
+	<data name="N_ConfigureShortcut" xml:space="preserve">
+		<value>Konfigurera genvägen</value>
+	</data>
+	<data name="N_PageDown" xml:space="preserve">
+		<value>PGDN</value>
+	</data>
+	<data name="N_PageUp" xml:space="preserve">
+		<value>PGUP</value>
+	</data>
+	<data name="N_PitchDown" xml:space="preserve">
+		<value>Avvisa Pitch</value>
+	</data>
+	<data name="N_PitchUp" xml:space="preserve">
+		<value>Höj Pitch</value>
+	</data>
+	<data name="N_ShortcutKeyUsed" xml:space="preserve">
+		<value>Nyckeln används redan</value>
+	</data>
+	<data name="N_Tab" xml:space="preserve">
+		<value>Fliken</value>
+	</data>
+	<data name="P_ShortcutKeyUsedWarning" xml:space="preserve">
+		<value>Den nyckel som du angav används redan för en annan genväg {0}. Vill du tilldela en annan slumpmässig nyckel till genväg {1}?</value>
+	</data>
+	<data name="N_AreYouSureToLoadDefaultShortcuts" xml:space="preserve">
+		<value>Är du säker på att du vill läsa in genväg standardinställningar?</value>
+	</data>
+</root>

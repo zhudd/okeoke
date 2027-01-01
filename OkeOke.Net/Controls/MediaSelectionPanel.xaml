@@ -1,0 +1,33 @@
+﻿<UserControl x:Class="OkeOke.Net.Controls.MediaSelectionPanel"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:controls="clr-namespace:OkeOke.SDK.Controls;assembly=OkeOke.SDK"
+    xmlns:localControls="clr-namespace:OkeOke.Net.Controls"                
+    VerticalContentAlignment="Stretch" HorizontalContentAlignment="Stretch" Background="Transparent">
+    <Grid Background="Transparent">
+        <TabControl Name="tbcSearchSelect" IsSynchronizedWithCurrentItem="True" Margin="0,4,0,0"
+                        controls:ClosableTabItem.TabOpen="TabOpened"
+				        controls:ClosableTabItem.TabClose="TabClosed"
+                        Background="LightSteelBlue"
+                    >
+            <TabItem Name="tiKTVQuickSearch" Header="{Binding Path=N_QuickSearch, Source={StaticResource Resources}}"  >
+                <localControls:KTVQuickSearchPanel x:Name="pnlSearchKTV" />                
+            </TabItem>
+            <TabItem Name="tiKTVAdvSearch" Header="{Binding Path=N_SearchBySinger, Source={StaticResource Resources}}">
+                <localControls:KTVSearchSearchBySingerPanel x:Name="pnlAdvSearchKTV"></localControls:KTVSearchSearchBySingerPanel>
+            </TabItem>
+            <controls:ClosableTabItem Name="tiMyPerformance" Header="{Binding Path=N_MyPerformance, Source={StaticResource Resources}}">
+                <controls:ClosableTabItem.Content>
+                    <localControls:MyPerformanceSearchPanel x:Name="pnlSearchMyPerform"></localControls:MyPerformanceSearchPanel>
+                </controls:ClosableTabItem.Content>
+            </controls:ClosableTabItem>
+            <controls:ClosableTabItem Name="tiMediaClip" Header="{Binding Path=N_MediaClip, Source={StaticResource Resources}}">
+                <controls:ClosableTabItem.Content>
+                    <localControls:MediaClipSearchPanel x:Name="pnlSearchMediaClip"></localControls:MediaClipSearchPanel>
+                </controls:ClosableTabItem.Content>
+            </controls:ClosableTabItem>
+                
+        </TabControl>
+
+    </Grid>
+</UserControl>

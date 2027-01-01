@@ -1,0 +1,17 @@
+﻿<UserControl x:Class="OkeOke.Net.ChorusOptionUserControl"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    Height="Auto" Width="Auto">
+    <StackPanel Orientation="Horizontal" HorizontalAlignment="Left">
+        <Label Content="{Binding Path=N_Delay, Source={StaticResource Resources}}" VerticalContentAlignment="Center"/>
+        <TextBox Text="{Binding Delay}" Margin="2" Width="40" IsEnabled="{Binding}"  VerticalContentAlignment="Center"/>
+        <Label Content="{Binding Path=N_Decay, Source={StaticResource Resources}}" VerticalContentAlignment="Center"/>
+        <Slider Value="{Binding Decay}" Margin="2" Width="80" Minimum="0" Maximum="1" TickPlacement="BottomRight" TickFrequency="0.2" AutoToolTipPlacement="BottomRight" AutoToolTipPrecision="2"  VerticalContentAlignment="Center"/>
+        <Label Content="{Binding Path=N_Speed, Source={StaticResource Resources}}" VerticalContentAlignment="Center"/>
+        <TextBox Text="{Binding Speed}" Margin="2" Width="40" IsEnabled="{Binding}"  VerticalContentAlignment="Center"/>
+        <Label Content="{Binding Path=N_Depth, Source={StaticResource Resources}}" VerticalContentAlignment="Center"/>
+        <TextBox Text="{Binding Depth}" Margin="2" Width="40" IsEnabled="{Binding}"  VerticalContentAlignment="Center"/>
+        <Label Content="{Binding Path=N_Modulation, Source={StaticResource Resources}}" VerticalContentAlignment="Center"/>
+        <ComboBox Name="cboModulation"  Margin="2" MinWidth="80"  VerticalContentAlignment="Center"/>
+    </StackPanel>
+</UserControl>

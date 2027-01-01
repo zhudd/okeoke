@@ -1,0 +1,1256 @@
+﻿<Window x:Class="OkeOke.Net.KTVRoom"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"        
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" mc:Ignorable="d" 
+        xmlns:l="clr-namespace:OkeOke.Net"
+        xmlns:lc="clr-namespace:OkeOke.Net.Controls"
+        xmlns:c="clr-namespace:OkeOke.Net.Converters"
+        xmlns:properties="clr-namespace:OkeOke.Net.Properties"
+        xmlns:themes="clr-namespace:WPF.Themes;assembly=WPF.Themes"
+        themes:ThemeManager.Theme="{Binding UITheme, Source={x:Static l:StaticAccessor.Configuration}}"
+        FontSize="{Binding FontSize, Source={x:Static l:StaticAccessor.Configuration}}"
+        Title="OkeOke.Net" 
+        MinWidth="240"
+        MinHeight="320"
+        AllowsTransparency="True" 
+        WindowStartupLocation="CenterScreen"
+        WindowStyle="None"
+        StateChanged="Window_StateChanged"
+        SizeChanged="Window_SizeChanged"
+        Foreground="{DynamicResource TextBrush}"
+        >
+    <Window.CommandBindings>
+        <CommandBinding Command="{StaticResource AboutCommand}" Executed="OnAbout" />
+        <CommandBinding Command="{StaticResource CloseCommand}" Executed="OnClose" />
+        <CommandBinding Command="{StaticResource FeedbackCommand}" Executed="OnFeedback" />
+        <CommandBinding Command="{StaticResource AppCloseCommand}" Executed="OnClose" />
+        <CommandBinding Command="{StaticResource ConfigureAppCommand}" Executed="OnConfigureApp" />
+        <CommandBinding Command="{StaticResource ManageDatabaseCommand}" Executed="OnManageDatabase" />
+        <CommandBinding Command="{StaticResource AddKTVCommand}" Executed="OnAddKTV" />
+        <CommandBinding Command="{StaticResource AddMediaClipCommand}" Executed="OnAddMediaClip" />
+        <CommandBinding Command="{StaticResource CheckUpgradeCommand}" Executed="OnCheckUpgrade" />
+        <CommandBinding Command="{StaticResource SearchSettingChangedCommand}" Executed="OnSearchSettingChanged" />
+    </Window.CommandBindings>
+
+    <Window.Resources>
+        <!--<ResourceDictionary>
+            <ResourceDictionary.MergedDictionaries>
+                <ResourceDictionary Source="Resources\ToolBarButton.xaml" />
+            </ResourceDictionary.MergedDictionaries>
+
+            <Storyboard x:Key="sbLoadPopup">
+                <DoubleAnimation Storyboard.TargetProperty="Opacity" To="100" AutoReverse="False" Duration="00:00:10">
+
+                </DoubleAnimation>
+            </Storyboard>
+
+
+        </ResourceDictionary>-->
+        <!--<SolidColorBrush x:Key="BorderColorBrush" Color="#FFC8C8C8"/>-->
+        <SolidColorBrush x:Key="BackgroundBrush" Color="#B2000000"/>
+        <!--#B2000000-->
+        <SolidColorBrush x:Key="MenuTextBrush" Color="Wheat"/>
+        <SolidColorBrush x:Key="SearchTabBackgroundBrush" Color="BlanchedAlmond"/>
+        <SolidColorBrush x:Key="PlayListBackgroundBrush" Color="BlanchedAlmond"/>
+        <ObjectDataProvider x:Key="ResourcesDS" d:IsDataSource="True" ObjectType="{x:Type properties:Resources}"/>
+
+        <LinearGradientBrush x:Key="HuluBack" Opacity="0.85" EndPoint="0.5,1" StartPoint="0.5,0">
+            <GradientStop Color="#99636363" Offset="0.5"/>
+            <GradientStop Color="#7FA1A1A1" Offset="0.499"/>
+        </LinearGradientBrush>
+
+        <DataTemplate x:Key="ApplicationMenuItemTemplate">
+            <StackPanel Orientation="Horizontal" Margin="4" ToolTip="{Binding ToolTipDescription}">
+                <Image Source="{Binding LargeImageSource}" Width="32" Height="32" Margin="4"/>
+                <TextBlock Margin="4" VerticalAlignment="Center" HorizontalAlignment="Center" MinWidth="120"
+                              Text="{Binding LabelTitle}" />
+            </StackPanel>
+        </DataTemplate>
+
+        <Storyboard x:Key="ShowSearchControl" Storyboard.TargetName="ktvSearchControl">
+            <DoubleAnimationUsingKeyFrames BeginTime="00:00:00" Storyboard.TargetProperty="(UIElement.Opacity)">
+                <SplineDoubleKeyFrame KeyTime="00:00:00.000000" Value="0"/>
+                <SplineDoubleKeyFrame KeyTime="00:00:00.5000000" Value="1"/>
+            </DoubleAnimationUsingKeyFrames>
+
+            <ObjectAnimationUsingKeyFrames Storyboard.TargetProperty   = "Visibility">
+                <DiscreteObjectKeyFrame KeyTime="0:0:0"   Value="{x:Static Visibility.Visible}" />
+            </ObjectAnimationUsingKeyFrames>
+        </Storyboard>
+        <Storyboard x:Key="HideSearchControl" Storyboard.TargetName="ktvSearchControl">
+            <DoubleAnimationUsingKeyFrames BeginTime="00:00:00" Storyboard.TargetProperty="(UIElement.Opacity)">
+                <SplineDoubleKeyFrame KeyTime="00:00:00.0000000" Value="1"/>
+                <SplineDoubleKeyFrame KeyTime="00:00:00.5000000" Value="0"/>
+            </DoubleAnimationUsingKeyFrames>
+
+            <ObjectAnimationUsingKeyFrames Storyboard.TargetProperty   = "Visibility">
+                <!--<DiscreteObjectKeyFrame KeyTime="0:0:0"   Value="{x:Static Visibility.Visible}" />-->
+                <DiscreteObjectKeyFrame KeyTime="0:0:0.50"   Value="{x:Static Visibility.Collapsed}" />
+            </ObjectAnimationUsingKeyFrames>
+        </Storyboard>
+
+        <Storyboard x:Key="Show" Storyboard.TargetName="gridPlayList">
+            <DoubleAnimationUsingKeyFrames BeginTime="00:00:00" Storyboard.TargetProperty="(UIElement.Opacity)">
+                <SplineDoubleKeyFrame KeyTime="00:00:00.000000" Value="0"/>
+                <SplineDoubleKeyFrame KeyTime="00:00:01.0000000" Value="1"/>
+            </DoubleAnimationUsingKeyFrames>
+
+            <ObjectAnimationUsingKeyFrames Storyboard.TargetProperty   = "Visibility">
+                <DiscreteObjectKeyFrame KeyTime="0:0:0"   Value="{x:Static Visibility.Visible}" />
+            </ObjectAnimationUsingKeyFrames>
+
+
+            <!--<DoubleAnimationUsingKeyFrames BeginTime="00:00:00" Storyboard.TargetProperty="(StackPanel.Width)">
+                <SplineDoubleKeyFrame KeyTime="00:00:00.0000000" Value="0"/>
+                <SplineDoubleKeyFrame KeyTime="00:00:00.5000000" Value="150"/>
+            </DoubleAnimationUsingKeyFrames>-->
+
+            <DoubleAnimationUsingKeyFrames BeginTime="00:00:00" Storyboard.TargetProperty="(ScaleTransform.ScaleX)">
+                <SplineDoubleKeyFrame KeyTime="00:00:00.0000000" Value="0"/>
+                <SplineDoubleKeyFrame KeyTime="00:00:00.3000000" Value="1"/>
+            </DoubleAnimationUsingKeyFrames>
+
+        </Storyboard>
+        <Storyboard x:Key="Hide" Storyboard.TargetName="gridPlayList">
+            <DoubleAnimationUsingKeyFrames BeginTime="00:00:00" Storyboard.TargetProperty="(UIElement.Opacity)">
+                <SplineDoubleKeyFrame KeyTime="00:00:00.3000000" Value="0"/>
+            </DoubleAnimationUsingKeyFrames>
+
+            <ObjectAnimationUsingKeyFrames Storyboard.TargetProperty   = "Visibility">
+                <DiscreteObjectKeyFrame KeyTime="0:0:0.30"   Value="{x:Static Visibility.Collapsed}" />
+            </ObjectAnimationUsingKeyFrames>
+
+            <!--<DoubleAnimationUsingKeyFrames BeginTime="00:00:00" Storyboard.TargetProperty="(StackPanel.Width)">
+                <SplineDoubleKeyFrame KeyTime="00:00:01.3000000" Value="0"/>
+            </DoubleAnimationUsingKeyFrames>-->
+
+            <DoubleAnimationUsingKeyFrames BeginTime="00:00:00" Storyboard.TargetProperty="(ScaleTransform.ScaleX)">
+                <SplineDoubleKeyFrame KeyTime="00:00:00.0000000" Value="1"/>
+                <SplineDoubleKeyFrame KeyTime="00:00:00.3000000" Value="0"/>
+            </DoubleAnimationUsingKeyFrames>
+        </Storyboard>
+
+        <Storyboard x:Key="ShowHide" Storyboard.TargetName="gridPlayList">
+            <DoubleAnimationUsingKeyFrames BeginTime="00:00:00" Storyboard.TargetProperty="(UIElement.Opacity)">
+                <SplineDoubleKeyFrame KeyTime="00:00:00.000000" Value="0"/>
+                <SplineDoubleKeyFrame KeyTime="00:00:01.1000000" Value="1"/>
+                <SplineDoubleKeyFrame KeyTime="00:00:05.0000000" Value="1"/>
+                <SplineDoubleKeyFrame KeyTime="00:00:06.0000000" Value="0"/>
+            </DoubleAnimationUsingKeyFrames>
+
+            <!--<DoubleAnimationUsingKeyFrames BeginTime="00:00:00" Storyboard.TargetProperty="(StackPanel.Width)">
+                <SplineDoubleKeyFrame KeyTime="00:00:00.0000000" Value="0"/>
+                <SplineDoubleKeyFrame KeyTime="00:00:00.5000000" Value="150"/>
+                <SplineDoubleKeyFrame KeyTime="00:00:05.0000000" Value="150"/>
+                <SplineDoubleKeyFrame KeyTime="00:00:06.0000000" Value="0"/>               
+            </DoubleAnimationUsingKeyFrames>-->
+
+            <DoubleAnimationUsingKeyFrames BeginTime="00:00:00" Storyboard.TargetProperty="(ScaleTransform.ScaleX)">
+                <SplineDoubleKeyFrame KeyTime="00:00:00.0000000" Value="0"/>
+                <SplineDoubleKeyFrame KeyTime="00:00:00.5000000" Value="1"/>
+                <SplineDoubleKeyFrame KeyTime="00:00:05.5000000" Value="1"/>
+                <SplineDoubleKeyFrame KeyTime="00:00:06.0000000" Value="0"/>
+            </DoubleAnimationUsingKeyFrames>
+
+            <ObjectAnimationUsingKeyFrames Storyboard.TargetProperty="Visibility">
+                <DiscreteObjectKeyFrame KeyTime="0:0:0.0"   Value="{x:Static Visibility.Visible}" />
+                <DiscreteObjectKeyFrame KeyTime="0:0:6.0"   Value="{x:Static Visibility.Collapsed}" />
+            </ObjectAnimationUsingKeyFrames>
+
+        </Storyboard>
+    </Window.Resources>
+
+    <Grid Background="Transparent">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="26*"/>
+            <ColumnDefinition Width="31*"/>
+        </Grid.ColumnDefinitions>
+        <Border BorderBrush="Black" BorderThickness="1" CornerRadius="5"  Background="{DynamicResource WindowBackgroundBrush}" Grid.ColumnSpan="2">
+            <Border BorderThickness="1" CornerRadius="5" >
+                <!--<Border.Background>
+                    <LinearGradientBrush EndPoint="0.5,1" StartPoint="0.5,0">
+                        <GradientStop Color="#FF10034A" Offset="0" />
+                        <GradientStop Color="#FFFFFFFF" Offset="0.819"/>
+                    </LinearGradientBrush>
+                </Border.Background>-->
+                <Grid Name="mainGrid">
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto" />
+                        <RowDefinition Height="*" />
+                    </Grid.RowDefinitions>
+
+                    <Image Grid.RowSpan="2" Name="backgroundImage" Opacity="{Binding BackgroundImageOpacity, Source={x:Static l:StaticAccessor.Configuration}}"
+                           Source="{Binding BackgroundImage, Source={x:Static l:StaticAccessor.Configuration}, Converter={x:Static c:ImageSourceFromFileConverter.Instance}}"
+                           HorizontalAlignment="Stretch" VerticalAlignment="Stretch" Stretch="Fill">
+                    </Image>
+
+                    <Grid Grid.Row="0" Name="pnlHeader" Background="Transparent" MouseMove="pnlHeader_MouseMove">
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="Auto" />
+                            <RowDefinition/>
+                        </Grid.RowDefinitions>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="*"/>
+                            <ColumnDefinition Width="140"/>
+                        </Grid.ColumnDefinitions>
+
+                        <Grid Grid.Row="0" Grid.Column="0" MinHeight="30" Margin="150, 0,0,0" Background="Transparent">
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="*"/>
+                                <ColumnDefinition Width="Auto"/>
+                            </Grid.ColumnDefinitions>
+                            <TextBlock Name="headerText"  Grid.Column="0"  Text="{Binding Path=N_Header, Source={StaticResource Resources}}" HorizontalAlignment="Center" >
+                                <TextBlock.BitmapEffect>
+                                    <OuterGlowBitmapEffect GlowColor="{DynamicResource TextGlowColor}" GlowSize="3"/>
+                                </TextBlock.BitmapEffect>
+                            </TextBlock>
+
+                            <TextBlock Name="clockText"  Grid.Column="1" Text="00:00" HorizontalAlignment="Center" 
+                                       Visibility="{Binding IsClockHidden, Source={x:Static l:StaticAccessor.Configuration}, Converter={x:Static c:False2VisibilityConverter.Instance}}">
+                                <TextBlock.BitmapEffect>
+                                    <OuterGlowBitmapEffect GlowColor="{DynamicResource TextGlowColor}" GlowSize="3"/>
+                                </TextBlock.BitmapEffect>
+                            </TextBlock>
+                        </Grid>
+
+                        <UserControl Name="headerBar" Background="Transparent" Grid.Row="0" Grid.ColumnSpan="2" MouseDoubleClick="headerBar_MouseDoubleClick"
+                                      MouseMove="pnlHeader_MouseMove"/>
+
+                        <Border Name="windowControlPanel" Grid.Row="0" Grid.Column="1" HorizontalAlignment="Right" Margin="0,-1,10,0" VerticalAlignment="Top" >
+                            <StackPanel Orientation="Horizontal"  >
+                                <lc:WindowButton x:Name="ControlButtonMinimize" 
+                                                 CornerRadius="0, 0, 0, 3"
+                                                 ToolTip="{Binding Path=N_Minimize, Source={StaticResource Resources}}"
+                                                 Width="26"
+                                                 Height="16"
+                                                 Click="ControlButtonMinimize_Click">
+                                    <Border  
+                                        Width="12" 
+                                        Height="5" 
+                                        Margin="0,5,0,0" 
+                                        BorderBrush="#535666" 
+                                        BorderThickness="1" 
+                                        Background="#FFFFFF" 
+                                         />
+                                </lc:WindowButton>
+                                <lc:WindowButton x:Name="ControlButtonMaximize" 
+                                                 Width="26"
+                                                 Height="16"
+                                                 Margin="-1, 0, 0, 0"
+                                                 ToolTip="{Binding Path=N_Maximize, Source={StaticResource Resources}}"
+                                                 Click="ControlButtonMaximize_Click">
+                                    <Border 
+                                        BorderBrush="#535666" 
+                                        BorderThickness="1" 
+                                        Width="12" 
+                                        Height="10">
+                                        <Border BorderBrush="#FCFCFC" BorderThickness="2">
+                                            <Border BorderBrush="#535666" BorderThickness="1" />
+                                        </Border>
+                                    </Border>
+                                </lc:WindowButton>
+                                <lc:WindowButton x:Name="ControlButtonRestore" 
+                                                 Width="26"
+                                                 Height="16"
+                                                 Visibility="Collapsed" 
+                                                 Margin="-1, 0, 0, 0"
+                                                 ToolTip="{Binding Path=N_Restore, Source={StaticResource Resources}}"
+                                                 Click="ControlButtonRestore_Click">
+                                    <Canvas>
+                                        <Rectangle Stroke="#535666" Fill="White" Width="10" Height="10" Canvas.Top="1" Canvas.Left="7" />
+                                        <Rectangle Stroke="#535666" Fill="White" Width="4" Height="4" Canvas.Top="4" Canvas.Left="10" />
+                                        <Rectangle Stroke="#535666" Fill="White" Width="10" Height="10" Canvas.Top="3" Canvas.Left="5" />
+                                        <Rectangle Stroke="#535666" Fill="White" Width="4" Height="4" Canvas.Top="6" Canvas.Left="8" />
+                                    </Canvas>
+                                </lc:WindowButton>
+                                <lc:WindowButton x:Name="ControlButtonClose" 
+                                                 Margin="-1, 0, 0, 0" 
+                                                 ToolTip="{Binding Path=N_Close, Source={StaticResource Resources}}"
+                                                 Width="43" 
+                                                 Height="16"
+                                                 CornerRadius="0, 0, 3, 0"
+                                                 Click="ControlButtonClose_Click">
+                                    <lc:WindowButton.Background>
+                                        <LinearGradientBrush StartPoint="0,0" EndPoint="0,1">
+                                            <GradientStop Offset="0" Color="#F89C8C" />
+                                            <GradientStop Offset="0.45" Color="#D47F75" />
+                                            <GradientStop Offset="0.45" Color="#C04C3C" />
+                                            <GradientStop Offset="1" Color="#C98172" />
+                                        </LinearGradientBrush>
+                                    </lc:WindowButton.Background>
+                                    <lc:WindowButton.Foreground>
+                                        <LinearGradientBrush StartPoint="0,0" EndPoint="0,1">
+                                            <GradientStop Offset="0" Color="#F89C8C" />
+                                            <GradientStop Offset="0.45" Color="#E36A53" />
+                                            <GradientStop Offset="0.45" Color="#C72B0E" />
+                                            <GradientStop Offset="0.75" Color="#D44310" />
+                                            <GradientStop Offset="1" Color="#F5E478" />
+                                        </LinearGradientBrush>
+                                    </lc:WindowButton.Foreground>
+                                    <Border Height="9" Width="11">
+                                        <Polyline 
+			                                        Stretch="Fill" 
+			                                        Fill="#FFFFFF"
+ 			                                        Stroke="#535666" 
+                                                Points ="0,0, 0,10 30,50 0,90 0,100 30,100 50,75 70,100 100,100 100,90 70,50 100,10 100,0 70,0 50,25 30,0 0,0 "/>
+                                    </Border>
+                                </lc:WindowButton>
+                            </StackPanel>
+                        </Border>
+
+                        <lc:SearchOptionPanel x:Name="searchOptionPanel"  Grid.Row="1" Grid.ColumnSpan="2" MinHeight="35" Margin="57,2,2,2"/>
+
+                    </Grid>
+
+                    <Grid Grid.Row="1">
+                        <Grid>
+                            <Grid HorizontalAlignment="Stretch" Name="backgroundPanel" >
+                                <Grid.RowDefinitions>
+                                    <RowDefinition Height="*"/>
+                                    <RowDefinition Height="Auto"/>
+                                </Grid.RowDefinitions>
+
+                                <Grid Grid.Row="0" Background="Transparent" Name="grid1">
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition  Name="mediaSelectionColumn" MinWidth="40" />
+                                        <ColumnDefinition Width="Auto"/>
+                                        <ColumnDefinition Width="Auto" Name="colPlayList" />
+                                        <ColumnDefinition Width="Auto" Name="colCollapsedPlayList"/>
+                                    </Grid.ColumnDefinitions>
+                                    <GridSplitter Name="playListSplitter" Grid.Column="1" VerticalAlignment="Stretch" HorizontalAlignment="Center" Width="8"
+                                            ResizeDirection="Columns" ResizeBehavior="PreviousAndNext"  DragCompleted="playListSplitter_DragCompleted"
+                                            IsEnabled="{Binding IsPlayListVisible, Source={x:Static l:StaticAccessor.Configuration}}"
+                                            Visibility="{Binding IsPlayListVisible, Source={x:Static l:StaticAccessor.Configuration}, Converter={x:Static c:True2VisibilityConverter.Instance}}">
+                                        <GridSplitter.Background>
+                                            <LinearGradientBrush EndPoint="1, 0.5" StartPoint="0, 0.5">
+                                                <GradientStop Color="#FF000000" Offset="0.577"/>
+                                                <GradientStop Color="#FFFFFFFF" Offset="1"/>
+                                                <GradientStop Color="#FFC2A4A4" Offset="0"/>
+                                            </LinearGradientBrush>
+                                        </GridSplitter.Background>
+                                    </GridSplitter>
+
+                                    <Border Name="borderMediaSelectionPanel" Grid.Column="0" BorderBrush="DarkGray" BorderThickness="2" CornerRadius="0,0,0,0"  HorizontalAlignment="Stretch"
+                                            Background="Transparent">
+                                        <Grid>
+                                            <lc:KTVSearchControl x:Name="ktvSearchControl" Visibility="Visible"/>
+                                            <lc:KTVNameSearchControl x:Name="ktvNameSearchControl" Visibility="Collapsed"/>
+                                            <!--Visibility="{Binding SelectedSearchType, Source={x:Static l:Search.Instance}, Converter={x:Static c:SearchControlVisibilityConverter.Instance}, ConverterParameter=KTVQuickSearch}"/>-->
+                                            <lc:SingerSearchControl x:Name="singerSearchControl" Visibility="Collapsed"/>
+                                            <!--Visibility="{Binding SelectedSearchType, Source={x:Static l:Search.Instance}, Converter={x:Static c:SearchControlVisibilityConverter.Instance}, ConverterParameter=Singer}"/>-->
+                                            <lc:MediaClipSearchControl x:Name="mediaClipSearchControl" Visibility="Collapsed"/>
+                                            <!--Visibility="{Binding SelectedSearchType, Source={x:Static l:Search.Instance}, Converter={x:Static c:SearchControlVisibilityConverter.Instance}, ConverterParameter=MediaClip}"/>-->
+                                            <lc:MyPerformanceSearchControl x:Name="myperfSearchControl" Visibility="Collapsed"/>
+                                            <!--Visibility="{Binding SelectedSearchType, Source={x:Static l:Search.Instance}, Converter={x:Static c:SearchControlVisibilityConverter.Instance}, ConverterParameter=MyPerformance}"/>-->
+                                        </Grid>
+                                    </Border>
+
+                                    <Border Grid.Column="2" Name="gridPlayList" 
+                                            MouseMove="gridPlayList_MouseMove"
+                                            MouseLeave="gridPlayList_MouseLeave"
+                                            Background="#0fffffff"
+                                            HorizontalAlignment="Stretch" Width="Auto"                                            
+                                            Visibility="{Binding IsPlayListVisible, Source={x:Static l:StaticAccessor.Configuration}, Converter={x:Static c:True2VisibilityConverter.Instance}, ConverterParameter=test}"
+                                            IsVisibleChanged="gridPlayList_IsVisibleChanged">
+                                        <Border.RenderTransform>
+                                            <ScaleTransform ScaleX="1" ScaleY="1">
+                                            </ScaleTransform>
+                                        </Border.RenderTransform>
+                                        <Grid>
+                                            <Grid.RowDefinitions>
+                                                <RowDefinition Name="playerRow" Height="0"/>
+                                                <RowDefinition Height="Auto" />
+                                                <RowDefinition Name="playListRow" MinHeight="80"/>
+                                            </Grid.RowDefinitions>
+
+                                            <Border Name="borderPlayList" Grid.Row="2" BorderBrush="DarkGray" BorderThickness="2" CornerRadius="4"  
+                        VerticalAlignment="Stretch">
+                                                <lc:PlayListPanel x:Name="playListPanel">
+                                                </lc:PlayListPanel>
+                                            </Border>
+
+                                            <GridSplitter Name="playerSplitter" Grid.Row="1" HorizontalAlignment="Stretch" VerticalAlignment="Center" Height="6" 
+                          ResizeDirection="Rows" ResizeBehavior="BasedOnAlignment"  DragCompleted="playerSplitter_DragCompleted">
+                                                <GridSplitter.Background>
+                                                    <LinearGradientBrush EndPoint="0.5,1" StartPoint="0.5,0">
+                                                        <GradientStop Color="#FF000000" Offset="0.577"/>
+                                                        <GradientStop Color="#FFFFFFFF" Offset="1"/>
+                                                        <GradientStop Color="#FFC2A4A4" Offset="0"/>
+                                                    </LinearGradientBrush>
+                                                </GridSplitter.Background>
+                                            </GridSplitter>
+
+                                            <Border Grid.Row="0" Name="_mplayerPlacementTarget" BorderBrush="DarkGray" BorderThickness="2" CornerRadius="4" 
+                                                VerticalAlignment="Stretch" Margin="1,1,1,1" Padding="1" Visibility="Collapsed">
+                                            </Border>
+                                        </Grid>
+                                    </Border>
+
+                                    <Border Name="labelPlayList" CornerRadius="4" Width="Auto" VerticalAlignment="Stretch" Grid.Column="3"
+                                                    Visibility="{Binding IsPlayListHidden, Source={x:Static l:StaticAccessor.Configuration}, Converter={x:Static c:True2VisibilityConverter.Instance}}" 
+                                                    BorderThickness="1" MouseEnter="labelPlayList_MouseEnter"  Background="#01ffffff" BorderBrush="{DynamicResource NormalBorderBrush}"
+                                                    MouseLeave="labelPlayList_MouseLeave"
+                                            MouseDown="labelPlayList_MouseDown"
+                                                    IsVisibleChanged="labelPlayList_IsVisibleChanged"
+                                            >
+                                        <StackPanel>
+                                            <Button Name="btnShowPlayList" HorizontalAlignment="Right" VerticalAlignment="Center" Style="{StaticResource ToolBarButton}"
+                                                    Click="btnShowPlayList_Click"
+                                                    ToolTip="{Binding Path=N_ShowPlayList, Source={StaticResource Resources}}">
+                                                <Image Source="themes\images\arrow_left.png" Width="32" Height="32"/>
+                                            </Button>
+                                            <TextBlock Text="{Binding Path=N_PlayList, Source={StaticResource Resources}}" Margin="4,20,4,0" VerticalAlignment="Center" HorizontalAlignment="Center">
+                                                <TextBlock.BitmapEffect>
+                                                    <OuterGlowBitmapEffect GlowColor="{DynamicResource TextGlowColor}" GlowSize="3"/>
+                                                </TextBlock.BitmapEffect>
+                                                <TextBlock.LayoutTransform>
+                                                    <RotateTransform CenterX="0" CenterY="1" Angle="-90"/>
+                                                </TextBlock.LayoutTransform>
+                                            </TextBlock>
+                                        </StackPanel>
+                                    </Border>
+                                </Grid>
+
+                                <Grid Name="gridControlBarPlaceHolder" Grid.Row="1" Background="Transparent" Height="75"/>
+
+                            </Grid>
+
+                            <Grid Name="gridControlBar" HorizontalAlignment="Stretch" VerticalAlignment="Bottom" Height="Auto" MinHeight="75"  Margin="0,0,0,0">
+
+                                <Grid Background="Transparent" Height="Auto" VerticalAlignment="Bottom">
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="Auto"/>
+                                        <ColumnDefinition Width="Auto"/>
+                                        <ColumnDefinition Width="0.3*"/>
+                                        <ColumnDefinition Width="0.7*"/>
+                                        <ColumnDefinition Width="Auto" />
+                                    </Grid.ColumnDefinitions>
+
+                                    <Border Grid.Column="0" Name="borderLanguage" BorderBrush="DarkGray" Background="{StaticResource HuluBack}" BorderThickness="1" Width="Auto" CornerRadius="15" Margin="3"
+                                            Visibility="{Binding IsCommercialMode, Source={x:Static l:AdminSetting.Instance}, Converter={x:Static c:True2VisibilityConverter.Instance}}"
+                                            Height="Auto" VerticalAlignment="Bottom">
+
+                                        <Border.Effect>
+                                            <DropShadowEffect BlurRadius="3" Direction="-45"  ShadowDepth="3"/>
+                                        </Border.Effect>
+                                        <lc:MacLabel x:Name="languageSelection" MinWidth="80" LabelBackground="{StaticResource HuluBack}"  Margin="2" PopupPlacement="Top"                                        
+                        HorizontalContentAlignment="Stretch" VerticalContentAlignment="Center" VerticalAlignment="Bottom" >
+                                            <lc:MacLabel.LabelContent>
+                                                <TextBlock Text="{Binding Path=CultureInfo, Source={x:Static l:StaticAccessor.Configuration},
+                                                    Converter={x:Static c:CultureNativeNameConverter.Instance}}" Foreground="WhiteSmoke" Margin="6,2,6,2"/>
+                                            </lc:MacLabel.LabelContent>
+                                            <lc:MacLabel.PopupContent>
+                                                <StackPanel Orientation="Vertical" Background="{DynamicResource WindowBackgroundBrush}">
+                                                </StackPanel>
+                                            </lc:MacLabel.PopupContent>
+                                        </lc:MacLabel>
+                                    </Border>
+
+                                    <Border Grid.Column="1" Name="borderPlayMode" BorderBrush="DarkGray" Background="{StaticResource HuluBack}" BorderThickness="1" Width="Auto" CornerRadius="15" Margin="3"
+                                            Visibility="{Binding IsCommercialMode, Source={x:Static l:AdminSetting.Instance}, Converter={x:Static c:False2VisibilityConverter.Instance}}"
+                                            Height="Auto" VerticalAlignment="Bottom">
+
+                                        <Border.Effect>
+                                            <DropShadowEffect BlurRadius="3" Direction="-45"  ShadowDepth="3"/>
+                                        </Border.Effect>
+                                        <lc:MacLabel x:Name="modeSelection" MinWidth="80" LabelBackground="{StaticResource HuluBack}"  Margin="2" PopupPlacement="Top"                                        
+                        HorizontalContentAlignment="Stretch" VerticalContentAlignment="Center" VerticalAlignment="Bottom" >
+                                            <lc:MacLabel.LabelContent>
+                                                <TextBlock Text="{Binding Path=PlayMode, Source={x:Static l:StaticAccessor.Configuration},
+                    Converter={x:Static c:PlayModeConverter.Instance}}" Foreground="WhiteSmoke" Margin="6,2,6,2"/>
+                                            </lc:MacLabel.LabelContent>
+                                            <lc:MacLabel.PopupContent>
+                                                <StackPanel Orientation="Vertical" Background="{DynamicResource WindowBackgroundBrush}">
+                                                    <MenuItem Header="{Binding Path=EN_Karaoke, Source={StaticResource Resources}}"  Click="PlayModeMenuItem_Click">
+                                                        <MenuItem.IsChecked>
+                                                            <MultiBinding Converter="{x:Static c:PlayModeSelectionConverter.Instance}">
+                                                                <Binding Source="{x:Static l:StaticAccessor.Configuration}" Path="PlayMode" Mode="OneWay" />
+                                                                <Binding Source="{StaticResource Resources}" Path="EN_Karaoke" Mode="OneWay"/>
+                                                            </MultiBinding>
+                                                        </MenuItem.IsChecked>
+                                                    </MenuItem>
+                                                    <MenuItem Header="{Binding Path=EN_OrderedReplay, Source={StaticResource Resources}}"  Click="PlayModeMenuItem_Click">
+                                                        <MenuItem.IsChecked>
+                                                            <MultiBinding Converter="{x:Static c:PlayModeSelectionConverter.Instance}">
+                                                                <Binding Source="{x:Static l:StaticAccessor.Configuration}" Path="PlayMode" Mode="OneWay" />
+                                                                <Binding Source="{StaticResource Resources}" Path="EN_OrderedReplay" Mode="OneWay"/>
+                                                            </MultiBinding>
+                                                        </MenuItem.IsChecked>
+                                                    </MenuItem>
+                                                    <MenuItem Header="{Binding Path=EN_RandomReplay, Source={StaticResource Resources}}" Click="PlayModeMenuItem_Click">
+                                                        <MenuItem.IsChecked>
+                                                            <MultiBinding Converter="{x:Static c:PlayModeSelectionConverter.Instance}">
+                                                                <Binding Source="{x:Static l:StaticAccessor.Configuration}" Path="PlayMode" Mode="OneWay" />
+                                                                <Binding Source="{StaticResource Resources}" Path="EN_RandomReplay" Mode="OneWay"/>
+                                                            </MultiBinding>
+                                                        </MenuItem.IsChecked>
+                                                    </MenuItem>
+                                                    <Separator />
+                                                    <MenuItem Header="{Binding Path=EN_EnableRandomAddSong, Source={StaticResource Resources}}" IsCheckable="true" 
+                                                              IsChecked="{Binding RandomPlayEnabled, Source={x:Static l:StaticAccessor.Configuration}}"
+                                                              Click="EnableRandomAddSongeMenuItem_Click"/>
+                                                    <MenuItem Header="{Binding Path=EN_PlayOrgAudio4RandomAddedSong, Source={StaticResource Resources}}"
+                                                              IsChecked="{Binding PlayAccAudio4RandomAddedSong, Source={x:Static l:StaticAccessor.Configuration}, Converter={x:Static c:BoolFlipConverter.Instance}}"
+                                                              IsCheckable="true"  Click="PlayAccAudio4RandomAddedSongMenuItem_Click"/>
+                                                </StackPanel>
+                                            </lc:MacLabel.PopupContent>
+                                        </lc:MacLabel>
+                                    </Border>
+
+                                    <Border Grid.Column="2" BorderBrush="Transparent" Background="Transparent" BorderThickness="1" Margin="1" CornerRadius="2"
+                    Height="Auto"  VerticalAlignment="Bottom">
+                                        <DockPanel >
+                                            <Button  x:Name="btnVolumeOnOff" 
+                                                 IsEnabled="True"                                                  
+                                                 ToolTipService.ToolTip="{Binding Path=N_Volume, Source={StaticResource Resources}}"
+                                                 Background="Transparent" 
+                                                 Click="btnMute_Click"
+                                                 Style="{StaticResource ToolBarButton}"
+                                                 DockPanel.Dock="Left"
+                                                 HorizontalAlignment="Center" VerticalAlignment="Center">
+                                                <Image Source="themes\images\audio_volume_high.png" 
+                                                   Height="{Binding BottomSliderHeight, Source={x:Static l:StaticAccessor.Configuration}}" 
+                                                   Width="{Binding BottomSliderHeight, Source={x:Static l:StaticAccessor.Configuration}}"
+                                                  />
+                                            </Button>
+
+                                            <Button  x:Name="btnVolumeDown" 
+                                                 IsEnabled="True"                                                  
+                                                 ToolTipService.ToolTip="{Binding Path=N_VolumeDown, Source={StaticResource Resources}}"
+                                                 Background="Transparent" 
+                                                 Click="btnVolumeDown_Click"
+                                                 Style="{StaticResource ToolBarButton}"
+                                                 DockPanel.Dock="Left"
+                                                 HorizontalAlignment="Center" VerticalAlignment="Center">
+                                                <Image Source="themes\images\minus.png" 
+                                                   Height="{Binding BottomSliderHeight, Source={x:Static l:StaticAccessor.Configuration}}" 
+                                                   Width="{Binding BottomSliderHeight, Source={x:Static l:StaticAccessor.Configuration}}"
+                                                  />
+                                            </Button>
+
+                                            <Button  x:Name="btnVolumeUp" 
+                                                 IsEnabled="True"                                                  
+                                                 ToolTipService.ToolTip="{Binding Path=N_VolumeUp, Source={StaticResource Resources}}"
+                                                 Background="Transparent" 
+                                                 Click="btnVolumeUp_Click"
+                                                 Style="{StaticResource ToolBarButton}"
+                                                 DockPanel.Dock="Right"
+                                                 HorizontalAlignment="Center" VerticalAlignment="Center">
+                                                <Image Source="themes\images\plus.png" 
+                                                   Height="{Binding BottomSliderHeight, Source={x:Static l:StaticAccessor.Configuration}}" 
+                                                   Width="{Binding BottomSliderHeight, Source={x:Static l:StaticAccessor.Configuration}}"
+                                                  />
+                                            </Button>
+
+                                            <Grid Height="{Binding BottomSliderHeight, Source={x:Static l:StaticAccessor.Configuration}}" RenderTransformOrigin="0.5,0.5" Margin="4" >
+                                                <Viewbox Stretch="Uniform">
+                                                    <Slider Name="playerVolumeSlider"  Orientation="Horizontal" Minimum="0" Maximum="100" MinWidth="50" 
+                                                            HorizontalAlignment="Stretch" VerticalAlignment="Center"
+                                                        Tag="volumeControl" Loaded="volumeControlSlider_Loaded"
+                                                        TickPlacement="None" TickFrequency="10" AutoToolTipPlacement="BottomRight" AutoToolTipPrecision="0" 
+                                                        Thumb.DragCompleted="volumeControlSlider_DragCompleted" Thumb.DragStarted="volumeControlSlider_DragStarted"
+                                                        PreviewMouseLeftButtonUp="playerVolumeSlider_MouseLeftButtonUp"
+                                                            PreviewMouseLeftButtonDown="playerVolumeSlider_MouseLeftButtonDown"/>
+                                                </Viewbox>
+                                            </Grid>
+
+                                        </DockPanel>
+                                    </Border>
+
+                                    <Border Grid.Column="3" BorderBrush="Transparent" Background="Transparent" BorderThickness="1" Margin="1" Width="Auto" CornerRadius="2"
+                    Height="Auto" VerticalAlignment="Bottom">
+                                        <Border.Resources>
+                                            <DataTemplate x:Key="PreviewDataTemplate">
+                                                <TextBlock Text="{Binding Converter={x:Static c:ConvertersHolder.DurationConverter}}"/>
+                                            </DataTemplate>
+
+                                            <Style x:Key="PreviewStyle" TargetType="{x:Type ContentControl}">
+                                                <Setter Property="ContentTemplate" Value="{StaticResource PreviewDataTemplate}"/>
+                                                <Setter Property="IsHitTestVisible" Value="False"/>
+                                                <Setter Property="Margin" Value="-20,-35,0,0" />
+                                                <Setter Property="Template">
+                                                    <Setter.Value>
+                                                        <ControlTemplate TargetType="{x:Type ContentControl}">
+                                                            <Grid Margin="-5" Width="50" Height="70">
+                                                                <Grid.RowDefinitions>
+                                                                    <RowDefinition Height="0.5*"/>
+                                                                    <RowDefinition Height="0.5*"/>
+                                                                </Grid.RowDefinitions>
+                                                                <Grid.Effect>
+                                                                    <DropShadowEffect BlurRadius="5"  ShadowDepth="2"/>
+                                                                </Grid.Effect>
+                                                                <Rectangle Stroke="White" StrokeThickness="0.5" Fill="{StaticResource HuluBack}"/>
+                                                                <Path Stretch="Fill" Stroke="White" HorizontalAlignment="Center" 
+                                                  Margin="20,-1,19.5,-1" VerticalAlignment="Stretch" Width="0.5" Data="M18.875,30.200352 L19.125,40" Grid.Row="1" />
+
+                                                                <Viewbox HorizontalAlignment="Stretch" VerticalAlignment="Stretch" Stretch="Uniform" Margin="5">
+                                                                    <ContentPresenter />
+                                                                </Viewbox>
+                                                            </Grid>
+                                                        </ControlTemplate>
+                                                    </Setter.Value>
+                                                </Setter>
+                                                <Setter Property="Foreground" Value="White"/>
+                                            </Style>
+                                        </Border.Resources>
+                                        <DockPanel >
+                                            <Image Source="themes\images\movies.png" 
+                                                   Height="{Binding BottomSliderHeight, Source={x:Static l:StaticAccessor.Configuration}}" 
+                                                   Width="{Binding BottomSliderHeight, Source={x:Static l:StaticAccessor.Configuration}}" 
+                                                   HorizontalAlignment="Center" VerticalAlignment="Center" DockPanel.Dock="Left"
+                                                   ToolTip="{Binding Path=N_Seek, Source={StaticResource Resources}}"/>
+                                            <Grid Height="{Binding BottomSliderHeight, Source={x:Static l:StaticAccessor.Configuration}}" RenderTransformOrigin="0.5,0.5" Margin="4" >
+                                                <Viewbox Stretch="Uniform">
+                                                    <Slider Name="playerProgressSlider" Value="0" Orientation="Horizontal" Minimum="0"  Maximum="100" IsEnabled="False" MinWidth="100"
+                                                            HorizontalAlignment="Stretch" VerticalAlignment="Center"
+                                                            Thumb.DragCompleted="playerProgressSlider_DragCompleted" Thumb.DragStarted="playerProgressSlider_DragStarted"
+                                                            PreviewMouseLeftButtonDown="playerProgressSlider_MouseLeftButtonDown" 
+                                                            PreviewMouseLeftButtonUp="playerProgressSlider_MouseLeftButtonUp" 
+                                                            lc:SliderPreviewHelper.PreviewEnabled="True"  
+        			                                        lc:SliderPreviewHelper.ContentStyle="{StaticResource PreviewStyle}"  />
+                                                </Viewbox>
+                                            </Grid>
+                                        </DockPanel>
+                                    </Border>
+
+                                    <Border Grid.Column="4" BorderBrush="DarkGray" Background="{StaticResource HuluBack}" BorderThickness="1" Margin="3" Width="Auto" CornerRadius="5" 
+                                        Height="Auto" VerticalAlignment="Bottom" TextBlock.Foreground="WhiteSmoke"
+                                            Name="borderProgressDuration">
+                                        <Border.Effect>
+                                            <DropShadowEffect BlurRadius="3" Direction="-45"  ShadowDepth="3"/>
+                                        </Border.Effect>
+                                        <StackPanel Orientation="Horizontal">
+                                            <TextBlock Name="txtElapsed" MinWidth="35" VerticalAlignment="Center" Margin="10,0,0,0"
+                                   Text="{Binding Path=Value, ElementName=playerProgressSlider, Converter={x:Static c:ConvertersHolder.DurationConverter}}"/>
+                                            <TextBlock Text="/"  VerticalAlignment="Center" Margin="0,0,0,0"/>
+                                            <TextBlock Name="txtDuration" MinWidth="35"  VerticalAlignment="Center" Margin="0,0,10,0"
+                                   Text="{Binding Path=Maximum, ElementName=playerProgressSlider, Converter={x:Static c:ConvertersHolder.DurationConverter}}"/>
+                                        </StackPanel>
+                                    </Border>
+
+                                </Grid>
+                                <ResizeGrip Name="resizeGrip" RenderTransformOrigin="1.526,1.368" d:LayoutOverrides="Width, Height" 
+                    HorizontalAlignment="Right" VerticalAlignment="Bottom" Width="19" Height="19" Margin="0,0,0,0" />
+
+
+                                <StackPanel Name="pnlButtons" Orientation="Horizontal" HorizontalAlignment="Center" VerticalAlignment="Center" Height="Auto">
+                                    <StackPanel.Resources>
+                                        <Style x:Key="MacButtonStyle"  TargetType="{x:Type lc:MacButton}">
+                                            <Setter Property="ButtonBackground" Value="#aD1023BA"/>
+                                            <Setter Property="Height" Value="{Binding Source={x:Static l:StaticAccessor.Configuration}, Path=ControlButtonSize, Mode=OneTime}"/>
+                                            <Setter Property="Width" Value="{Binding Source={x:Static l:StaticAccessor.Configuration}, Path=ControlButtonSize, Mode=OneTime}"/>
+                                            <Setter Property="Margin" Value="5,5,5,5"/>
+                                            <Style.Triggers>
+                                                <Trigger Property="IsEnabled" Value="False">
+                                                    <Setter Property="ButtonBackground" 
+                             Value="#010101"/>
+                                                    <Setter Property="Opacity" 
+                             Value="0.25"/>
+                                                </Trigger>
+                                            </Style.Triggers>
+                                        </Style>
+                                    </StackPanel.Resources>
+
+                                    <StackPanel Visibility="{Binding HideSingerKTVButtons, Source={x:Static l:StaticAccessor.Configuration}, Converter={x:Static c:False2VisibilityConverter.Instance}}">
+                                        <lc:MacButton x:Name="btnSearchKTV" Style="{StaticResource MacButtonStyle}" Click="btnSearchKTV_Click"
+                                                      ButtonTitle="{Binding Path=N_ButtonTitleSong, Source={StaticResource Resources}}">
+                                            <lc:MacButton.ButtonContent>
+                                                <Image Source="themes\images\ktv.png" Margin="2"/>
+                                            </lc:MacButton.ButtonContent>
+
+                                        </lc:MacButton>
+                                        <TextBlock Text="{Binding Path=ButtonTitle, ElementName=btnSearchKTV}"
+                                                   HorizontalAlignment="Center" VerticalAlignment="Center"
+                                                   FontSize="{Binding ControlButtonTextSize, Source={x:Static l:StaticAccessor.Configuration}}"
+                                                   Visibility="{Binding ShowControlButtonText, Source={x:Static l:StaticAccessor.Configuration}, Converter={x:Static c:True2VisibilityConverter.Instance}}" />
+                                    </StackPanel>
+
+                                    <StackPanel Visibility="{Binding HideSingerKTVButtons, Source={x:Static l:StaticAccessor.Configuration}, Converter={x:Static c:False2VisibilityConverter.Instance}}">
+                                        <lc:MacButton x:Name="btnSearchSinger" Style="{StaticResource MacButtonStyle}" Click="btnSearchSinger_Click"
+                                                  ButtonTitle="{Binding Path=N_ButtonTitleSinger, Source={StaticResource Resources}}">
+                                            <lc:MacButton.ButtonContent>
+                                                <Image Source="themes\images\searchsinger.png" Margin="2"/>
+                                            </lc:MacButton.ButtonContent>
+
+                                        </lc:MacButton>
+                                        <TextBlock Text="{Binding Path=ButtonTitle, ElementName=btnSearchSinger}" 
+                                                   HorizontalAlignment="Center" VerticalAlignment="Center"
+                                                   FontSize="{Binding ControlButtonTextSize, Source={x:Static l:StaticAccessor.Configuration}}"
+                                                   Visibility="{Binding ShowControlButtonText, Source={x:Static l:StaticAccessor.Configuration}, Converter={x:Static c:True2VisibilityConverter.Instance}}" />
+                                    </StackPanel>
+
+                                    <StackPanel>
+                                        <lc:MacButton x:Name="btnReplay" Style="{StaticResource MacButtonStyle}" Click="btnReplay_Click" IsEnabled="False" 
+                                                  ButtonTitle="{Binding Path=N_ButtonTitleReplay, Source={StaticResource Resources}}">
+                                            <lc:MacButton.ButtonContent>
+                                                <Image Source="themes\images\Replay2.png" Margin="2"/>
+                                            </lc:MacButton.ButtonContent>
+
+                                        </lc:MacButton>
+                                        <TextBlock Text="{Binding Path=ButtonTitle, ElementName=btnReplay}" 
+                                                   HorizontalAlignment="Center" VerticalAlignment="Center"
+                                                   FontSize="{Binding ControlButtonTextSize, Source={x:Static l:StaticAccessor.Configuration}}"
+                                                   Visibility="{Binding ShowControlButtonText, Source={x:Static l:StaticAccessor.Configuration}, Converter={x:Static c:True2VisibilityConverter.Instance}}" />
+                                    </StackPanel>
+
+                                    <StackPanel>
+                                        <lc:MacButton x:Name="btnSkip" Style="{StaticResource MacButtonStyle}"  Click="btnSkip_Click" IsEnabled="False"  
+                                                          ButtonTitle="{Binding Path=N_ButtonTitleSkip, Source={StaticResource Resources}}">
+                                            <lc:MacButton.ButtonContent>
+                                                <Image  Source="themes\images\skip.png"  Margin="2"/>
+                                            </lc:MacButton.ButtonContent>
+
+                                        </lc:MacButton>
+                                        <TextBlock Text="{Binding Path=ButtonTitle, ElementName=btnSkip}" 
+                                                   HorizontalAlignment="Center" VerticalAlignment="Center"
+                                                   FontSize="{Binding ControlButtonTextSize, Source={x:Static l:StaticAccessor.Configuration}}"
+                                                   Visibility="{Binding ShowControlButtonText, Source={x:Static l:StaticAccessor.Configuration}, Converter={x:Static c:True2VisibilityConverter.Instance}}" />
+                                    </StackPanel>
+
+                                    <StackPanel>
+                                        <lc:MacButton x:Name="btnPausePlay" Style="{StaticResource MacButtonStyle}" Click="btnPausePlay_Click" IsEnabled="False"
+                                                          ButtonTitle="{Binding Path=N_ButtonTitlePlay, Source={StaticResource Resources}}">
+                                            <lc:MacButton.ButtonContent>
+                                                <Image Source="themes\images\pause2.png" Margin="2"/>
+                                            </lc:MacButton.ButtonContent>
+
+                                        </lc:MacButton>
+                                        <TextBlock Text="{Binding Path=ButtonTitle, ElementName=btnPausePlay}"
+                                                   HorizontalAlignment="Center" VerticalAlignment="Center"
+                                                   FontSize="{Binding ControlButtonTextSize, Source={x:Static l:StaticAccessor.Configuration}}"
+                                                   Visibility="{Binding ShowControlButtonText, Source={x:Static l:StaticAccessor.Configuration}, Converter={x:Static c:True2VisibilityConverter.Instance}}" />
+                                    </StackPanel>
+
+                                    <StackPanel>
+                                        <lc:MacButton x:Name="btnSwitchAudio"  Style="{StaticResource MacButtonStyle}" IsEnabled="False" Click="btnSwitchAudio_Click" 
+                                                          ButtonTitle="{Binding Path=N_ButtonTitleOriginal, Source={StaticResource Resources}}">
+                                            <lc:MacButton.ButtonContent>
+                                                <Image  Source="themes\images\AudioOrg.png"  Margin="2"/>
+                                            </lc:MacButton.ButtonContent>
+
+                                            <lc:MacButton.PopupContent>
+                                                <StackPanel Orientation="Vertical"  Background="{DynamicResource WindowBackgroundBrush}"
+                                                                Visibility="{Binding ShowDetailAudioTracks, Source={x:Static l:StaticAccessor.Configuration}, Converter={x:Static c:True2VisibilityConverter.Instance}}">
+
+                                                </StackPanel>
+                                            </lc:MacButton.PopupContent>
+
+                                        </lc:MacButton>
+                                        <TextBlock Text="{Binding Path=ButtonTitle, ElementName=btnSwitchAudio}"
+                                                   HorizontalAlignment="Center" VerticalAlignment="Center"
+                                                   FontSize="{Binding ControlButtonTextSize, Source={x:Static l:StaticAccessor.Configuration}}"
+                                                   Visibility="{Binding ShowControlButtonText, Source={x:Static l:StaticAccessor.Configuration}, Converter={x:Static c:True2VisibilityConverter.Instance}}" />
+                                    </StackPanel>
+
+                                    <StackPanel Name="panelRecord" Visibility="{Binding HideRecordButton, Source={x:Static l:StaticAccessor.Configuration}, Converter={x:Static c:False2VisibilityConverter.Instance}}">
+                                        <lc:MacButton x:Name="btnRecord"  Style="{StaticResource MacButtonStyle}" Click="btnRecord_Click"
+                                                          ButtonTitle="{Binding Path=N_ButtonTitleRecord, Source={StaticResource Resources}}">
+                                            <lc:MacButton.ButtonContent>
+                                                <Image  Source="themes\images\record.png" Margin="2"/>
+                                            </lc:MacButton.ButtonContent>
+
+                                        </lc:MacButton>
+                                        <TextBlock Text="{Binding Path=ButtonTitle, ElementName=btnRecord}" 
+                                                   HorizontalAlignment="Center" VerticalAlignment="Center"
+                                                   FontSize="{Binding ControlButtonTextSize, Source={x:Static l:StaticAccessor.Configuration}}"
+                                                   Visibility="{Binding ShowControlButtonText, Source={x:Static l:StaticAccessor.Configuration}, Converter={x:Static c:True2VisibilityConverter.Instance}}" />
+                                    </StackPanel>
+
+                                    <StackPanel Visibility="{Binding HideEqButton, Source={x:Static l:StaticAccessor.Configuration}, Converter={x:Static c:False2VisibilityConverter.Instance}}">
+                                        <lc:MacButton x:Name="btnEq"  Style="{StaticResource MacButtonStyle}" Click="btnEq_Click" 
+                                                          ButtonTitle="{Binding Path=N_ButtonTitleSoundEffect, Source={StaticResource Resources}}">
+                                            <lc:MacButton.ButtonContent>
+                                                <Image  Source="themes\images\eq.png"  Margin="2"/>
+                                            </lc:MacButton.ButtonContent>
+
+                                            <!--<lc:MacButton.PopupContent>
+                                                    <lc:AdjustAudioFilterControl Background="{DynamicResource WindowBackgroundBrush}" AudioSettingChanged="AdjustAudioFilterControl_AudioSettingChanged" />
+                                                </lc:MacButton.PopupContent>-->
+                                        </lc:MacButton>
+                                        <TextBlock Text="{Binding Path=ButtonTitle, ElementName=btnEq}"
+                                                   HorizontalAlignment="Center" VerticalAlignment="Center"
+                                                   FontSize="{Binding ControlButtonTextSize, Source={x:Static l:StaticAccessor.Configuration}}"
+                                                   Visibility="{Binding ShowControlButtonText, Source={x:Static l:StaticAccessor.Configuration}, Converter={x:Static c:True2VisibilityConverter.Instance}}" />
+                                    </StackPanel>
+
+                                    <StackPanel Visibility="{Binding HideVolumeButton, Source={x:Static l:StaticAccessor.Configuration}, Converter={x:Static c:False2VisibilityConverter.Instance}}">
+                                        <lc:MacButton x:Name="btnVolume"  Style="{StaticResource MacButtonStyle}" Click="btnVolume_Click" 
+                                                          ButtonTitle="{Binding Path=N_ButtonTitleSoundVolume, Source={StaticResource Resources}}">
+                                            <lc:MacButton.ButtonContent>
+                                                <Image  Source="themes\images\sound.png" Margin="2" />
+                                            </lc:MacButton.ButtonContent>
+
+
+                                        </lc:MacButton>
+
+                                        <TextBlock Text="{Binding Path=ButtonTitle, ElementName=btnVolume}"
+                                                   HorizontalAlignment="Center" VerticalAlignment="Center"
+                                                   FontSize="{Binding ControlButtonTextSize, Source={x:Static l:StaticAccessor.Configuration}}"
+                                                   Visibility="{Binding ShowControlButtonText, Source={x:Static l:StaticAccessor.Configuration}, Converter={x:Static c:True2VisibilityConverter.Instance}}" />
+                                    </StackPanel>
+
+                                    <StackPanel Name="panelPlayerMessage"
+                                                Visibility="{Binding EnablePostingPlayerMessage, Source={x:Static l:StaticAccessor.Configuration}, Converter={x:Static c:True2VisibilityConverter.Instance}}">
+                                        <lc:MacButton x:Name="btnPlayerMessage"  Style="{StaticResource MacButtonStyle}" Click="btnPlayerMessage_Click"                                                          
+                                                          ButtonTitle="{Binding Path=N_ButtonTitleMessage, Source={StaticResource Resources}}">
+                                            <lc:MacButton.ButtonContent>
+                                                <Image  Source="themes\images\message.png" Margin="2" />
+                                            </lc:MacButton.ButtonContent>
+                                        </lc:MacButton>
+                                        <TextBlock Text="{Binding Path=ButtonTitle, ElementName=btnPlayerMessage}"
+                                                   HorizontalAlignment="Center" VerticalAlignment="Center"
+                                                   FontSize="{Binding ControlButtonTextSize, Source={x:Static l:StaticAccessor.Configuration}}"
+                                                   Visibility="{Binding ShowControlButtonText, Source={x:Static l:StaticAccessor.Configuration}, Converter={x:Static c:True2VisibilityConverter.Instance}}" />
+                                    </StackPanel>
+
+                                    <StackPanel Name="panelPlayList" Visibility="{Binding HidePlayListButton, Source={x:Static l:StaticAccessor.Configuration}, Converter={x:Static c:False2VisibilityConverter.Instance}}">
+                                        <lc:MacButton x:Name="btnPlayList" Style="{StaticResource MacButtonStyle}" Click="btnPlayList_Click" 
+                                                  ButtonTitle="{Binding Path=N_ButtonTitlePlayList, Source={StaticResource Resources}}">
+                                            <lc:MacButton.ButtonContent>
+                                                <Image  Source="themes\images\playlist.png" Margin="2"/>
+                                            </lc:MacButton.ButtonContent>
+
+                                            <lc:MacButton.PopupContent>
+                                                <StackPanel Orientation="Vertical"  Background="{DynamicResource WindowBackgroundBrush}">
+                                                    <StackPanel Orientation="Vertical">
+
+                                                    </StackPanel>
+
+                                                    <Separator />
+                                                    <MenuItem Header="{Binding Path=N_SavePlayList, Source={StaticResource Resources}}" Click="mniPlayListSaveAs_Click"/>
+                                                    <!--Name="mniPlayListSaveAs"-->
+                                                </StackPanel>
+                                            </lc:MacButton.PopupContent>
+                                        </lc:MacButton>
+                                        <TextBlock Text="{Binding Path=ButtonTitle, ElementName=btnPlayList}"
+                                                   HorizontalAlignment="Center" VerticalAlignment="Center"
+                                                   FontSize="{Binding ControlButtonTextSize, Source={x:Static l:StaticAccessor.Configuration}}"
+                                                   Visibility="{Binding ShowControlButtonText, Source={x:Static l:StaticAccessor.Configuration}, Converter={x:Static c:True2VisibilityConverter.Instance}}" />
+                                    </StackPanel>
+                                </StackPanel>
+
+                                <Canvas Name="pnlNotification" HorizontalAlignment="Right" Width="100" Visibility="Collapsed"
+                        Height="28"  ClipToBounds="True">
+
+                                    <!--<Rectangle x:Name="Marquee" Width="{Binding Path=Width, ElementName=pnlNotification}" Height="32" Fill="Black" />-->
+
+                                    <TextBlock x:Name="txtNotification" FontSize="20" Foreground="WhiteSmoke" Text="" Canvas.Bottom="0" Canvas.Left="0"
+                      HorizontalAlignment="Left"
+                       Width="800" >
+                                        <TextBlock.RenderTransform>
+                                            <TranslateTransform x:Name="AnimatedTranslateTransform" X="0" Y="0" />
+                                        </TextBlock.RenderTransform>
+                                    </TextBlock>
+
+                                    <Rectangle  Width="{Binding Path=Width, ElementName=pnlNotification}" Height="{Binding Path=Height, ElementName=pnlNotification}" 
+                        Canvas.Left="0" Canvas.Right="0"  RadiusX="10" RadiusY="10">
+                                        <Rectangle.Fill>
+                                            <LinearGradientBrush EndPoint="0,0.5" StartPoint="1,0.5">
+                                                <GradientStop Color="#B0000000" Offset="0"  />
+                                                <GradientStop Color="#00000000" Offset="0.1"/>
+                                                <GradientStop Color="#00000000" Offset="0.9"/>
+                                                <GradientStop Color="#B0000000" Offset="1"/>
+                                            </LinearGradientBrush>
+                                        </Rectangle.Fill>
+                                    </Rectangle>
+
+                                    <!--<Rectangle    Width="30" Height="{Binding Path=Height, ElementName=pnlNotification}" Canvas.Right="0"  RadiusX="10" RadiusY="10">
+                <Rectangle.Fill>
+                    <LinearGradientBrush EndPoint="0,0.5" StartPoint="1,0.5">
+                        <GradientStop Color="#00000000" Offset="1"/>
+                        <GradientStop Color="#B0000000" Offset="0"/>
+                    </LinearGradientBrush>
+                </Rectangle.Fill>
+            </Rectangle>-->
+                                </Canvas>
+                            </Grid>
+
+                            <!--busy indicator-->
+                            <!--<Grid Name="busyIndicatorPanel" Opacity="0.85" Margin="0" Background="WhiteSmoke" Visibility="Collapsed">
+        <Border CornerRadius="10" BorderThickness="5" Background="Silver" Width="250" Height="100" BorderBrush="DarkGray">
+            <DockPanel>
+                <ProgressBar Margin="10,4,10,10" Height="20" IsIndeterminate="True" DockPanel.Dock="Bottom"/>
+                <TextBlock Name="txtBusyMessage" Text="busy..." Margin="12,10,12,0" TextWrapping="Wrap" Height="Auto" Width="Auto" Foreground="Black" />
+            </DockPanel>
+        </Border>
+    </Grid>-->
+
+                            <!--<lc:BusyIndicator x:Name="busyIndicator" IsBusy="{Binding Path=IsBusy}" 
+                                  CancelButtonVisibility="{Binding Path=CancelButtonVisibility}"
+                                 BusyContent="{Binding Path=BusyMessage}"
+                                 ButtonContent="{Binding Path=ButtonContent}"
+                                 CancelCommand="{Binding Path=CancelCommand}">
+                            </lc:BusyIndicator>-->
+                        </Grid>
+
+                    </Grid>
+
+                    <Canvas Name="applicationButtonPanel">
+                        <lc:ApplicationButton x:Name="applicationButton" Height="50" Width="50" Margin="0" ButtonBackground="#aD1023BA"
+                                             MouseDoubleClick="ApplicationButton_MouseDoubleClick">
+                            <lc:ApplicationButton.ButtonContent>
+                                <Image  Source="themes\images\microphone.png"/>
+                            </lc:ApplicationButton.ButtonContent>
+
+                            <lc:ApplicationButton.PopupContent>
+                                <Menu ItemTemplate="{StaticResource ApplicationMenuItemTemplate}"
+                                       ItemsSource="{Binding Commands, Source={x:Static l:ApplicationMenuItems.Instance}}" >
+                                    <Menu.Template>
+                                        <ControlTemplate>
+                                            <Border CornerRadius="5" BorderThickness="3" BorderBrush="{DynamicResource NormalBorderBrush}"
+                                                    Background="{DynamicResource WindowBackgroundBrush}">
+                                                <StackPanel IsItemsHost="True"/>
+                                            </Border>
+                                        </ControlTemplate>
+                                    </Menu.Template>
+                                </Menu>
+                            </lc:ApplicationButton.PopupContent>
+                        </lc:ApplicationButton>
+
+                        <!--<Ellipse Width="50" Height="50" Stroke="#6B7B93"  >
+                            <Ellipse.Fill>
+                                <LinearGradientBrush StartPoint="0,0" EndPoint="0,1">
+                                    <GradientStop Color="#EDF0F4" Offset="0.2" />
+                                    <GradientStop Color="#93A4C1" Offset="1" />
+                                </LinearGradientBrush>
+                            </Ellipse.Fill>
+                        </Ellipse>
+                        
+                        <Image x:Name="ImageApplication" Canvas.Left="4" Canvas.Top="4" Height="32" Source="Images/audio.png" />-->
+                        <Path Stroke="DarkGray" Fill="Transparent">
+                            <Path.Data>
+                                <CombinedGeometry>
+                                    <CombinedGeometry.Geometry1>
+                                        <CombinedGeometry GeometryCombineMode="Exclude">
+                                            <CombinedGeometry.Geometry1>
+                                                <RectangleGeometry Rect="25,1,110,26" />
+                                            </CombinedGeometry.Geometry1>
+                                            <CombinedGeometry.Geometry2>
+                                                <EllipseGeometry Center ="25,27" RadiusX="32" RadiusY="32" />
+                                            </CombinedGeometry.Geometry2>
+                                        </CombinedGeometry>
+                                    </CombinedGeometry.Geometry1>
+                                    <CombinedGeometry.Geometry2>
+                                        <EllipseGeometry Center ="135,14" RadiusX="13" RadiusY="13" />
+                                    </CombinedGeometry.Geometry2>
+                                </CombinedGeometry>
+                            </Path.Data>
+
+                            <!--<Path.Effect>
+                                <DropShadowEffect BlurRadius="2" Direction="315"  ShadowDepth="1"/>
+                            </Path.Effect>-->
+                        </Path>
+
+                        <Path Stroke="LightGray">
+                            <Path.Fill>
+                                <LinearGradientBrush StartPoint="0,0" EndPoint="0,1">
+                                    <GradientStop Color="#EDF0F4" Offset="0.2" />
+                                    <GradientStop Color="#93A4C1" Offset="1" />
+                                </LinearGradientBrush>
+                            </Path.Fill>
+                            <Path.Data>
+                                <CombinedGeometry>
+                                    <CombinedGeometry.Geometry1>
+                                        <CombinedGeometry GeometryCombineMode="Exclude">
+                                            <CombinedGeometry.Geometry1>
+                                                <RectangleGeometry Rect="25,2,110,24" />
+                                            </CombinedGeometry.Geometry1>
+                                            <CombinedGeometry.Geometry2>
+                                                <EllipseGeometry Center ="25,27" RadiusX="33" RadiusY="33" />
+                                            </CombinedGeometry.Geometry2>
+                                        </CombinedGeometry>
+                                    </CombinedGeometry.Geometry1>
+                                    <CombinedGeometry.Geometry2>
+                                        <EllipseGeometry Center ="135,14" RadiusX="12" RadiusY="12" />
+                                    </CombinedGeometry.Geometry2>
+                                </CombinedGeometry>
+                            </Path.Data>
+
+                            <!--<Path.Effect>
+                                <DropShadowEffect BlurRadius="2" Direction="315"  ShadowDepth="1"/>
+                            </Path.Effect>-->
+                        </Path>
+
+                    </Canvas>
+                    <StackPanel Name="shortcutButtonPanel" Orientation="Horizontal" Margin="60,0,0,0" VerticalAlignment="Top">
+                        <Button  x:Name="btnSettings" 
+                     IsEnabled="True"  
+                     Height="24" 
+                     Width="24" 
+                     ToolTipService.ToolTip="{Binding Path=N_Setting, Source={StaticResource Resources}}"
+                     Background="Transparent" 
+                     Click="btnSettings_Click"
+                     Style="{StaticResource ToolBarButton}">
+                            <Image HorizontalAlignment="Center" VerticalAlignment="Center"  Height="16" Width="16" Source="themes\images\settings_s.png" />
+                        </Button>
+                        <Button  x:Name="btnManageDatabase" 
+                     Height="24" 
+                     Width="24" 
+                    IsEnabled="True"
+                     ToolTipService.ToolTip="{Binding Path=N_ManageDatabase, Source={StaticResource Resources}}"
+                     Background="Transparent"  
+                            Click="btnManageDatabase_Click"         
+                     Style="{StaticResource ToolBarButton}">
+                            <Image HorizontalAlignment="Center" VerticalAlignment="Center"  Height="16" Width="16" Source="themes\images\MediaFiles_s.png" />
+                        </Button>
+                        <Button  x:Name="btnAbout" 
+                         Background="Transparent"
+                         Height="24" 
+                         Width="24"
+                         IsEnabled="True"
+                        ToolTipService.ToolTip="{Binding Path=N_AboutOkeOkeNet, Source={StaticResource Resources}}"
+                        Click="btnAbout_Click"
+                        Style="{StaticResource ToolBarButton}">
+                            <Image HorizontalAlignment="Center" VerticalAlignment="Center" Height="16" Width="16" Source="themes\images\about_s.png" />
+                        </Button>
+                    </StackPanel>
+
+                    <!--<Thumb Grid.Row="2" Grid.RowSpan="3" DragDelta="Thumb_DragDelta" HorizontalAlignment="Right" VerticalAlignment="Bottom" Cursor="SizeNWSE" />-->
+                    <Grid VerticalAlignment="Stretch" Grid.Row="0" Grid.RowSpan="3"
+								Margin="0,0,0,0"
+								Height="Auto"
+								x:Name="ResizerGrid">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition/>
+                        </Grid.ColumnDefinitions>
+                        <Grid.RowDefinitions>
+                            <RowDefinition/>
+                        </Grid.RowDefinitions>
+                        <Path StrokeThickness="2"
+									Stroke="Transparent"
+									HorizontalAlignment="Left"
+									VerticalAlignment="Stretch"
+									x:Name="PART_WResizer"
+									Cursor="SizeWE"
+									Stretch="Fill"
+									Data="M20,87 L20,327.05208" />
+                        <Path StrokeThickness="2"
+									Stroke="Transparent"
+									HorizontalAlignment="Right"
+									VerticalAlignment="Stretch"
+									x:Name="PART_EResizer"
+									Cursor="SizeWE"
+									Stretch="Fill"
+									Data="M20,87 L20,327.05208" />
+                        <Path StrokeThickness="2"
+									Stroke="Transparent"
+									HorizontalAlignment="Stretch"
+									VerticalAlignment="Bottom"
+									x:Name="PART_SResizer"
+									Cursor="SizeNS"
+									Stretch="Fill"
+									Data="M86,180 L343.01751,180" />
+                        <Path StrokeThickness="2"
+									Stroke="Transparent"
+									HorizontalAlignment="Stretch"
+									VerticalAlignment="Top"
+									x:Name="PART_NResizer"
+									Cursor="SizeNS"
+									Stretch="Fill"
+									Data="M86,180 L343.01751,180" />
+                        <Rectangle Fill="Transparent"
+											 HorizontalAlignment="Left"
+											 VerticalAlignment="Top"
+											 Width="5"
+											 Height="5"
+											 x:Name="PART_NWResizer"
+											 Cursor="SizeNWSE"/>
+                        <Rectangle Fill="Transparent"
+											 HorizontalAlignment="Right"
+											 VerticalAlignment="Top"
+											 Width="5"
+											 Height="5"
+											 x:Name="PART_NEResizer"
+											 Cursor="SizeNESW"/>
+                        <Rectangle Fill="Transparent"
+											 HorizontalAlignment="Right"
+											 VerticalAlignment="Bottom"
+											 Width="5"
+											 Height="5"
+											 x:Name="PART_SEResizer"
+											 Cursor="SizeNWSE"/>
+                        <Rectangle Fill="Transparent"
+											 HorizontalAlignment="Left"
+											 VerticalAlignment="Bottom"
+											 Width="5"
+											 Height="5"
+											 x:Name="PART_SWResizer"
+											 Cursor="SizeNESW"/>
+                    </Grid>
+
+                    <lc:BusyIndicator x:Name="busyIndicator" IsBusy="{Binding Path=IsBusy}" Grid.RowSpan="2"
+                                  CancelButtonVisibility="{Binding Path=CancelButtonVisibility}"
+                                 BusyContent="{Binding Path=BusyMessage}"
+                                 ButtonContent="{Binding Path=ButtonContent}"
+                                 CancelCommand="{Binding Path=CancelCommand}"
+                                 CanEnterCode="{Binding Path=CanEnterCode}"
+                                 LockContent="{Binding Path=LockMessage}">
+                    </lc:BusyIndicator>
+
+                    <lc:ChildWindow x:Name="cwAdjustAudioFilter" Grid.RowSpan="2" >
+                        <lc:AdjustAudioFilterControl x:Name="adjustAudioFilterControl"
+                            Background="{DynamicResource WindowBackgroundBrush}" AudioSettingChanged="AdjustAudioFilterControl_AudioSettingChanged" />
+                    </lc:ChildWindow>
+
+                    <lc:ChildWindow x:Name="cwVolumeControl" Grid.RowSpan="2" Background="{DynamicResource WindowBackgroundBrush}">
+                        <StackPanel Width="Auto" Orientation="Vertical">
+                            <GroupBox Header="{Binding Path=N_SoundEffect, Source={StaticResource Resources}}" >
+                                <Grid Margin="2"  Background="{DynamicResource WindowBackgroundBrush}">
+                                    <Grid.RowDefinitions>
+                                        <RowDefinition/>
+                                        <RowDefinition/>
+                                    </Grid.RowDefinitions>
+
+                                    <StackPanel Grid.Row="0" Orientation="Horizontal">
+
+                                        <Button Margin="2" ToolTip="{Binding Path=N_Applause, Source={StaticResource Resources}}" Tag="Applause" Click="SoundEffectButton_Click" >
+                                            <Image Height="48" Width="48" Margin="4" Source="themes\images\hands.png"/>
+                                        </Button>
+
+                                        <Button Margin="2" ToolTip="{Binding Path=N_Drum, Source={StaticResource Resources}}" Tag="Drum" Click="SoundEffectButton_Click" >
+                                            <Image Height="48" Width="48" Margin="4" Source="themes\images\Drum.png"/>
+                                        </Button>
+
+                                        <Button Margin="2" ToolTip="{Binding Path=N_Horn, Source={StaticResource Resources}}" Tag="Horn" Click="SoundEffectButton_Click" >
+                                            <Image Height="48" Width="48" Margin="4" Source="themes\images\Horn.png"/>
+                                        </Button>
+
+                                        <Button Margin="2" ToolTip="{Binding Path=N_Scream, Source={StaticResource Resources}}" Tag="Scream" Click="SoundEffectButton_Click" >
+                                            <Image Height="48" Width="48" Margin="4" Source="themes\images\Scream.png"/>
+                                        </Button>
+
+                                        <Button Margin="2" ToolTip="{Binding Path=N_Whisler, Source={StaticResource Resources}}" Tag="Whisler" Click="SoundEffectButton_Click" >
+                                            <Image Height="48" Width="48" Margin="4" Source="themes\images\Whisler.png"/>
+                                        </Button>
+                                    </StackPanel>
+
+                                    <DockPanel Grid.Row="1" LastChildFill="True">
+                                        <Label Content="{Binding Path=N_SoundEffectVolume, Source={StaticResource Resources}}" DockPanel.Dock="Left"/>
+                                        <Slider Margin="10,2,10,2"  Orientation="Horizontal" Minimum="0" Maximum="100"  Tag="volumeControlSoundEffect"                                            
+                                            Loaded="volumeControlSoundEffectSlider_Loaded" MinWidth="150"
+                                            TickPlacement="BottomRight" TickFrequency="10" AutoToolTipPlacement="BottomRight" AutoToolTipPrecision="0"
+                                            Thumb.DragCompleted="volumeControlSoundEffects_DragCompleted" Thumb.DragStarted="volumeControlSoundEffects_DragStarted"
+                                            PreviewMouseLeftButtonUp="volumeControlSoundEffects_MouseLeftButtonUp"
+                                            />
+                                        <!--ValueChanged="volumeControlSoundEffects_ValueChanged"-->
+                                    </DockPanel>
+
+                                </Grid>
+                            </GroupBox>
+
+                            <Grid>
+                                <Grid.RowDefinitions>
+                                    <RowDefinition Height="Auto" />
+                                    <RowDefinition Height="Auto"/>
+                                </Grid.RowDefinitions>
+                                <!--<Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="Auto"/>
+                                <ColumnDefinition Width="*"/>
+                            </Grid.ColumnDefinitions>-->
+                                <DockPanel Grid.Row="0" HorizontalAlignment="Stretch" Margin="4,8,4,8">
+                                    <Label Grid.Row="0" Grid.Column="0" Content="{Binding Path=N_MPlayerVolume, Source={StaticResource Resources}}" VerticalAlignment="Center"  MinWidth="120" DockPanel.Dock="Left"/>
+                                    <Button Name="btnMute" Content="{Binding Path=N_TurnMuteOn, Source={StaticResource Resources}}" DockPanel.Dock="Right" Click="btnMute_Click"/>
+                                    <Slider Grid.Row="0" Grid.Column="1" Margin="2,2,10,2"  Orientation="Horizontal" Minimum="0" Maximum="100"
+                                                            Tag="volumeControl" Loaded="volumeControlSlider_Loaded"
+                                                            TickPlacement="BottomRight" TickFrequency="10" AutoToolTipPlacement="BottomRight" AutoToolTipPrecision="0" VerticalAlignment="Center"
+                                                            Thumb.DragCompleted="volumeControlSlider_DragCompleted" Thumb.DragStarted="volumeControlSlider_DragStarted"
+                                                            PreviewMouseLeftButtonUp="volumeControlSlider_MouseLeftButtonUp"
+                                                            PreviewMouseLeftButtonDown="volumeControlSlider_MouseLeftButtonDown"
+                                                            HorizontalAlignment="Stretch"/>
+                                    <!--ValueChanged="volumeControl_ValueChanged"-->
+                                </DockPanel>
+
+                                <DockPanel Grid.Row="1" HorizontalAlignment="Stretch" Margin="4,8,4,8">
+                                    <DockPanel.Visibility>
+                                        <MultiBinding Converter="{x:Static c:OrgVolumeControlVisibilityConverter.Instance}">
+                                            <Binding Source="{x:Static l:StaticAccessor.Configuration}" Path="DisableSmoothAudioSwitch" Mode="OneWay" />
+                                            <Binding Source="{x:Static l:StaticAccessor.Configuration}" Path="UseStreamPlayServer" Mode="OneWay"/>
+                                            <Binding Source="{x:Static l:StaticAccessor.Configuration}" Path="PlayMode" Mode="OneWay"/>
+                                            <Binding Source="{x:Static l:StaticAccessor.AudioSelection}" Path="IsPlayingOriginal" Mode="OneWay"/>
+                                        </MultiBinding>
+                                    </DockPanel.Visibility>
+                                    <Label  Content="{Binding Path=N_OriginalAudioVolume, Source={StaticResource Resources}}" MinWidth="120"  DockPanel.Dock="Left">
+
+                                    </Label>
+                                    <!--Visibility="{Binding Source={x:Static l:StaticAccessor.Configuration}, Converter={x:Static c:OrgVolumeControlVisibilityConverter.Instance}}"/>-->
+                                    <Slider Name="orgVolumeControl" x:Uid="orgVolumeControl" Grid.Row="1" Grid.Column="1" Margin="2,2,10,2"  Orientation="Horizontal" Minimum="0" Maximum="100" 
+                                                            Tag="orgVolumeControl" Loaded="orgVolumeControlSlider_Loaded"
+                                                            TickPlacement="BottomRight" TickFrequency="10" AutoToolTipPlacement="BottomRight" AutoToolTipPrecision="0" VerticalAlignment="Center"
+                                                            Thumb.DragCompleted="orgVolumeControlSlider_DragCompleted" Thumb.DragStarted="orgVolumeControlSlider_DragStarted"
+                                                            PreviewMouseLeftButtonUp="orgVolumeControlSlider_MouseLeftButtonUp"
+                                                            HorizontalAlignment="Stretch">
+                                        <!--<Slider.Visibility>
+                                        <MultiBinding Converter="{x:Static c:OrgVolumeControlVisibilityConverter.Instance}">
+                                            <Binding Source="{x:Static l:StaticAccessor.Configuration}" Path="DisableSmoothAudioSwitch" Mode="OneWay" />
+                                            <Binding Source="{x:Static l:StaticAccessor.Configuration}" Path="UseStreamPlayServer" Mode="OneWay"/>
+                                            <Binding Source="{x:Static l:StaticAccessor.Configuration}" Path="PlayMode" Mode="OneWay"/>
+                                            <Binding Source="{x:Static l:StaticAccessor.AudioSelection}" Path="IsPlayingOriginal" Mode="OneWay"/>
+                                        </MultiBinding>
+                                    </Slider.Visibility>-->
+                                    </Slider>
+                                    <!--ValueChanged="orgVolumeControl_ValueChanged"-->
+                                </DockPanel>
+                            </Grid>
+                        </StackPanel>
+                    </lc:ChildWindow>
+
+                    <lc:ChildWindow x:Name="cwPlayerMessage" Grid.RowSpan="2" Background="{DynamicResource WindowBackgroundBrush}">
+                        <Grid>
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="Auto"/>
+                                <RowDefinition Height="*"/>
+                                <RowDefinition Height="Auto"/>
+                            </Grid.RowDefinitions>
+
+                            <Label Content="{Binding Path=N_PostMessageInPlayer, Source={StaticResource Resources}}" VerticalContentAlignment="Center" HorizontalAlignment="Left" Margin="4"/>
+
+                            <Grid Grid.Row="1" Margin="4">
+                                <TextBox Name="txtPlayerMessage" Height="160" Width="400" TextWrapping="Wrap" HorizontalScrollBarVisibility="Disabled" VerticalScrollBarVisibility="Auto"/>
+                            </Grid>
+
+                            <Grid Grid.Row="2">
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition/>
+                                    <ColumnDefinition/>
+                                </Grid.ColumnDefinitions>
+
+                                <StackPanel Name="pnlPlayerMessageButton" Grid.Column="0" Orientation="Horizontal" HorizontalAlignment="Left">
+                                    <!--virtual keyboard-->
+                                    <!--TODO <lc:MacLabel Margin="2" MinWidth="50" Width="Auto" LabelBackground="#0fffffff" Height="Auto" x:Name="vkeyboard">
+                                        <lc:MacLabel.LabelContent>
+                                            <StackPanel Orientation="Horizontal">
+                                                <Image Source="themes\images\keyboard.png" Width="48" Height="48" Margin="4,0,4,0"/>
+                                            </StackPanel>
+                                        </lc:MacLabel.LabelContent>
+
+                                        <lc:MacLabel.PopupContent>
+                                            <lc:VirtualKeyboardControl/>
+                                        </lc:MacLabel.PopupContent>
+                                    </lc:MacLabel>-->
+                                </StackPanel>
+
+                                <StackPanel Grid.Column="1" Orientation="Horizontal" HorizontalAlignment="Right">
+                                    <Button Name="btnPostPlayerMessage" Click="btnPostPlayerMessage_Click" Margin="4" Padding="4" MinWidth="120"
+                                            Content="{Binding Path=N_OK, Source={StaticResource Resources}}"/>
+                                    <Button Name="btnCancelPlayerMessage" Click="btnCancelPlayerMessage_Click" Margin="4" Padding="4" MinWidth="120"
+                                            Content="{Binding Path=N_Cancel, Source={StaticResource Resources}}"/>
+
+                                </StackPanel>
+                            </Grid>
+                        </Grid>
+                    </lc:ChildWindow>
+
+                    <Grid Grid.Row="1" VerticalAlignment="Bottom" Background="{DynamicResource WindowBackgroundBrush}"
+                          Height="{Binding TouchscreenKeyboardHeight, Source={x:Static l:StaticAccessor.Configuration}}"
+                          Visibility="{Binding Path=Visibility, ElementName=virtualKeyBoardPanel}">
+                        <!--<Viewbox VerticalAlignment="Bottom">-->
+                        <lc:VirtualKeyboardPanel x:Name="virtualKeyBoardPanel" Visibility="Collapsed" />
+                        <!--</Viewbox>-->
+                    </Grid>
+
+                </Grid>
+            </Border>
+        </Border>
+    </Grid>
+</Window>

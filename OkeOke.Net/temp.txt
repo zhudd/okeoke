@@ -1,0 +1,10 @@
+﻿{Binding Path=N_WindowTitle, Source={StaticResource Resources}}
+N_Maximize
+N_Minimize
+N_Restore
+N_Header
+
+N_KTVQuickSearch
+N_KTVSearchBySinger
+N_SearchMyPerformance
+N_SearchMediaClip

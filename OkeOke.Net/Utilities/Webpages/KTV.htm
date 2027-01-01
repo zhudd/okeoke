@@ -1,0 +1,163 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN">
+
+<style type="text/css">
+    #txtSearchSinger
+    {
+        width: 60px;
+    }
+    #txtSearchKTV
+    {
+        width: 138px;
+    }
+    #lbxResults
+    {
+        height: 200px;
+        width: 240px;
+    }
+    body 
+    {      
+        font-size: N_BodyFontSizept; 
+    } 
+    input 
+    { 
+        font-size: N_InputFontSizept; 
+    }
+    select 
+    { 
+        font-size: N_InputFontSizept; 
+    }
+</style>
+
+<span id="Span1">
+<script type="text/javascript" language="javascript">
+    var http_request = false;
+    function makePOSTRequest(url, parameters, reload) {
+        http_request = false;
+        if (window.XMLHttpRequest) { // Mozilla, Safari,...
+            http_request = new XMLHttpRequest();
+            if (http_request.overrideMimeType) {
+                // set type accordingly to anticipated content type
+                //http_request.overrideMimeType('text/xml');
+                http_request.overrideMimeType('text/html');
+            }
+        } else if (window.ActiveXObject) { // IE
+            try {
+                http_request = new ActiveXObject("Msxml2.XMLHTTP");
+            } catch (e) {
+                try {
+                    http_request = new ActiveXObject("Microsoft.XMLHTTP");
+                } catch (e) { }
+            }
+        }
+        if (!http_request) {
+            alert('Cannot create XMLHTTP instance');
+            return false;
+        }
+
+        if (reload)
+            http_request.onreadystatechange = alertContents;
+        else
+            http_request.onreadystatechange = notAlertContents;
+        http_request.open('POST', url, true);
+        http_request.setRequestHeader("Content-type", "application/x-www-form-urlencoded");
+        http_request.setRequestHeader("Content-length", parameters.length);
+        http_request.setRequestHeader("Connection", "close");
+        http_request.send(parameters);
+    }
+
+    function alertContents() {
+        if (http_request.readyState == 4) {
+            if (http_request.status == 200) {
+                if (http_request.responseText.indexOf("Alert") == 0) {
+                    alert(http_request.responseText.subString(5));
+                }
+                else {
+                    //alert(http_request.responseText);
+                    result = http_request.responseText;
+                    document.getElementById('Span1').innerHTML = result;
+                } 
+            } else {
+                alert('There was a problem with the request.');
+            }
+        }
+    }
+
+    function notAlertContents() {
+        if (http_request.readyState == 4) {
+            if (http_request.status == 200) {
+                if (http_request.responseText.indexOf("Alert") == 0) {
+                    alert(http_request.responseText.subString(5));
+                }
+                else {
+                    //alert(http_request.responseText);
+//                    result = http_request.responseText;
+//                    document.getElementById('Span1').innerHTML = result;
+                }
+            } else {
+                alert('There was a problem with the request.');
+            }
+        }
+    }
+
+    function getSearchFormData(obj) {
+        var poststr = "singerfilters=" + encodeURI(document.getElementById("txtSearchKTV").value) + ";" +
+            "ktvfilters=" + encodeURI(document.getElementById("txtSearchKTV").value);
+    
+        //encodeURI(document.getElementById("txtSearchSinger").value)
+        makePOSTRequest('SearchKTV', poststr, true);
+    }
+
+    function getResultFormData(obj) {     
+
+	 if(    document.pressed == '>' || document.pressed == '<')
+	 {
+		 var poststr = "singerfilters=" + encodeURI(document.getElementById("txtSearchKTV").value) + ";" +
+	            "ktvfilters=" + encodeURI(document.getElementById("txtSearchKTV").value);
+	
+		  makePOSTRequest('SearchKTV',document.pressed +  document.getElementById("lblRange").innerHTML + ";" + poststr, true);
+	 }
+	 else
+	 {        
+        selectedItems = "";
+        for (var i = 0; i < document.resultform.lbxResults.length; i++) {
+            if (document.resultform.lbxResults[i].selected) {
+                selectedItems = selectedItems + document.resultform.lbxResults[i].value + "|";
+            }
+        }
+        makePOSTRequest('AddSelectedKTVs', selectedItems, false);
+    	}
+    }
+</script>
+
+<html>
+<head>
+    <title>OkeOke.Net</title>
+    <meta http-equiv="CACHE-CONTROL" content="NO-CACHE" />
+
+</head>
+<body bgcolor="#CCCCEC"> 
+<a href="KTV"><b>N_KTV</b></a> :: <a href="MediaClip">N_MediaClip</a> :: <a href="MyPerformance">N_MyPerformance</a> :: <a href="PlayList">N_PlayList</a>
+
+</body>
+</html>
+
+<!--N_SingerName<input id="txtSearchSinger" type="text" value="*" />N_SongName-->
+<form action="javascript:getSearchFormData(document.getElementById('searchform'));" id="searchform">
+<input id="txtSearchKTV" type="text" value="*"  style="width: N_BoxWidthpx;"/>
+<input id="btnSearch" type="submit" value="N_Search" /><!-- onclick="javascript:getSearchFormData(this.parentNode);"-->
+</form>
+<form action="javascript:getResultFormData(document.getElementById('resultform'));" name="resultform">
+	<!--onclick="javascript:getResultFormData(this.parentNode);" -->
+<select id="lbxResults" multiple="multiple"  style="height: N_ListHeightpx; width: N_ListWidthpx;">
+
+<!--[result]-->
+
+</select>
+<br/>
+<input id="btnPreviousPage" type="submit" onClick="document.pressed=this.value" value="<" style="width: 28px"  />
+<label id="lblRange"  style="font: N_InputFontSizept;"> N_Range</label> 
+<input id="btnNextPage" type="submit" onClick="document.pressed=this.value" value=">" style="width: 28px" />
+
+<span id="Span1">
+<input id="btnAddSelected" type="submit" onClick="document.pressed=this.value" value="N_PlaySelected" /></span></form>
+</span>

@@ -1,0 +1,291 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN">
+
+<style type="text/css">
+    #txtSearchSinger
+    {
+        width: 60px;
+    }
+    #txtSearchKTV
+    {
+        width: 146px;
+    }
+    #lbxResults
+    {
+        height: 200px;
+        width: 240px;
+    }
+    body 
+    {      
+        font-size: N_BodyFontSizept; 
+    } 
+    input 
+    { 
+        font-size: N_InputFontSizept; 
+    }
+    select 
+    { 
+        font-size: N_InputFontSizept; 
+    }
+</style>
+
+<span id="Span1">
+<script 
+language="JavaScript"> 
+ var refreshinterval=15 
+// Shall the coundown be displayed inside your status bar? Say "yes" or "no" below:
+ var displaycountdown="yes" // Do not edit the code below 
+ var starttime 
+ var nowtime 
+ var reloadseconds=0 
+ var secondssinceloaded=0
+ function starttime() {
+     starttime = new Date()
+     starttime = starttime.getTime()
+     countdown()
+ }
+ 
+function countdown() {
+    nowtime = new Date()
+    nowtime = nowtime.getTime()
+    secondssinceloaded = (nowtime - starttime) / 1000
+    reloadseconds = Math.round(refreshinterval - secondssinceloaded)
+    if (refreshinterval >= secondssinceloaded) {
+        var timer = setTimeout("countdown()", 1000)
+        if (displaycountdown == "yes") {
+            window.status = "Page refreshing in " + reloadseconds + " seconds"
+        }
+    }
+    else {
+        clearTimeout(timer)
+        window.location.reload(true)
+    }
+}
+window.onload=starttime 
+</script>
+
+<script type="text/javascript" language="javascript">
+    var http_request = false;
+    function makePOSTRequest(url, parameters, reload) {
+        http_request = false;
+        if (window.XMLHttpRequest) { // Mozilla, Safari,...
+            http_request = new XMLHttpRequest();
+            if (http_request.overrideMimeType) {
+                // set type accordingly to anticipated content type
+                //http_request.overrideMimeType('text/xml');
+                http_request.overrideMimeType('text/html');
+            }
+            //http_request.mozBackgroundRequest = true;
+        } else if (window.ActiveXObject) { // IE
+            try {
+                http_request = new ActiveXObject("Msxml2.XMLHTTP");
+            } catch (e) {
+                try {
+                    http_request = new ActiveXObject("Microsoft.XMLHTTP");
+                } catch (e) { }
+            }
+        }
+        if (!http_request) {
+            alert('Cannot create XMLHTTP instance');
+            return false;
+        }
+
+        if (reload)
+            http_request.onreadystatechange = alertContents;
+        else
+            http_request.onreadystatechange = notAlertContents;
+        http_request.open('POST', url, true);
+        http_request.setRequestHeader("Content-type", "application/x-www-form-urlencoded");
+        http_request.setRequestHeader("Content-length", parameters.length);
+        http_request.setRequestHeader("Connection", "close");
+        http_request.send(parameters);
+    }
+
+    function alertContents() {
+        if (http_request.readyState == 4) {
+            if (http_request.status == 200) {
+                if (http_request.responseText.indexOf("Alert") == 0) {
+                    alert(http_request.responseText.subString(5));
+                }
+                else {
+                    //alert(http_request.responseText);
+                    result = http_request.responseText;
+                    document.getElementById('Span1').innerHTML = result;
+                } 
+            } else {
+            alert('There was a problem with the request.' + http_request.status + http_request.responseText);  
+            }
+        }
+    }
+
+    function notAlertContents() {
+        if (http_request.readyState == 4) {
+            if (http_request.status == 200) {
+                if (http_request.responseText.indexOf("Alert") == 0) {
+                    alert(http_request.responseText.subString(5));
+                }
+                else {
+                    //alert(http_request.responseText);
+//                    result = http_request.responseText;
+//                    document.getElementById('Span1').innerHTML = result;
+                }
+            } else {
+                alert('There was a problem with the request.');
+            }
+        }
+    }
+
+    function replay() {
+        makePOSTRequest('replay', "", false);
+    }
+
+    function skip() {
+        makePOSTRequest('skip', "", true);
+    }
+
+    function pausePlay() {
+        makePOSTRequest('pausePlay', "", false);
+    }
+
+    function switchAudio() {
+        makePOSTRequest('switchAudio', "", false);
+    }
+
+    function moveToTop() {
+        selectedItems = "";
+        count = 0;
+        for (var i = 0; i < document.resultform.lbxResults.length; i++) {
+            if (document.resultform.lbxResults[i].selected) {
+                count++;
+                selectedItems = selectedItems + document.resultform.lbxResults[i].value;
+            }
+        }
+        if (count != 1) {
+            alert("N_SelectOneItemOnly");
+            return;
+        }
+        makePOSTRequest('moveToTop', selectedItems, true);
+    }
+
+    function moveUp() {
+        selectedItems = "";
+        index = "";
+        count = 0;
+        for (var i = 0; i < document.resultform.lbxResults.length; i++) {
+            if (document.resultform.lbxResults[i].selected) {
+                count++;
+                selectedItems = selectedItems + document.resultform.lbxResults[i].value;
+                index = index + i + ",";
+            }
+        }
+        if (count != 1) {
+            alert("N_SelectOneItemOnly");
+            return;
+        }
+        makePOSTRequest('moveUp', selectedItems + "|" + index, true);
+    }
+
+    function increaseVolume() {
+        makePOSTRequest('IncreaseVolume', '', false);
+    }
+
+    function decreaseVolume() {
+        makePOSTRequest('DecreaseVolume', '', false);
+    }
+
+    function moveDown() {
+        selectedItems = "";
+        index = "";
+        count = 0;
+        for (var i = 0; i < document.resultform.lbxResults.length; i++) {
+            if (document.resultform.lbxResults[i].selected) {
+                count++;
+                selectedItems = selectedItems + document.resultform.lbxResults[i].value;
+                index = index + i + ",";
+            }
+        }
+        if (count != 1) {
+            alert("N_SelectOneItemOnly");
+            return;
+        }
+        makePOSTRequest('moveDown', selectedItems + "|" + index, true);
+    }
+
+    function deleteSelected() {
+        selectedItems = "";
+        index = "";
+        for (var i = 0; i < document.resultform.lbxResults.length; i++) {
+            if (document.resultform.lbxResults[i].selected) {
+                selectedItems = selectedItems + document.resultform.lbxResults[i].value + "|";
+                index = index + i + ",";
+            }
+        }
+        makePOSTRequest('deleteSelected', selectedItems + "|" + index, true);
+    }
+
+    function OnSubmitForm() {
+        if (document.pressed == 'N_Replay') {
+            replay();
+        }
+        else
+            if (document.pressed == 'N_Skip') {
+            skip();
+        }
+        else
+            if (document.pressed == 'N_PausePlay') {
+            pausePlay();
+        }
+        else
+            if (document.pressed == 'N_SwitchAudio') {
+            switchAudio();
+        }
+        else
+            if (document.pressed == 'N_MoveToTop') {
+            moveToTop();
+        }
+        else
+            if (document.pressed == 'N_MoveUp') {
+            moveUp();
+        }
+        else
+            if (document.pressed == 'N_MoveDown') {
+            moveDown();
+        }
+        else
+            if (document.pressed == 'N_Delete') {
+            deleteSelected();
+        }
+        return true;
+    }
+</script>
+
+<html>
+<head>
+    <title>OkeOke.Net</title>
+    <meta http-equiv="CACHE-CONTROL" content="NO-CACHE" />
+</head>
+<body  bgcolor="#CCDCEC">
+<a href="KTV">N_KTV</a> :: <a href="MediaClip">N_MediaClip</a> :: <a href="MyPerformance">N_MyPerformance</a> :: <a href="PlayList"><b>N_PlayList</b></a>
+</body>
+</html>
+
+<form name="resultform" onsubmit="return false;" action="">
+<input id="btnReplay" type="submit" value="N_Replay" onclick="javascript:replay();"/>
+<input id="btnSkip" type="submit" value="N_Skip"  onclick="javascript:skip();"/>
+<input id="btnPausePlay" type="submit" value="N_PausePlay"  onclick="javascript:pausePlay();"/>
+<input id="btnSwitchAudio" type="submit" value="N_SwitchAudio"  onclick="javascript:switchAudio();"/>
+<br />
+<input id="btnMoveToTop" type="submit" value="N_MoveToTop"  onclick="javascript:moveToTop();"/>
+<input id="btnMoveUp" type="submit" value="N_MoveUpInWeb"  onclick="javascript:moveUp();"/>
+<input id="btnMoveDown" type="submit" value="N_MoveDownInWeb"  onclick="javascript:moveDown();"/>
+<input id="btnDelete" type="submit" value="N_Delete"  onclick="javascript:deleteSelected();"/>
+<label  style="font: N_InputFontSizept;">N_Volume</label>
+<input id="btnIncreaseVolume" type="submit" value="N_PlusSign"  onclick="javascript:increaseVolume();"/>
+<input id="btnDecreaseVolume" type="submit" value="N_MinusSign"  onclick="javascript:decreaseVolume();"/>
+<br />
+<select id="lbxResults" size="4" multiple="multiple" style="height: N_ListHeightpx; width: N_ListWidthpx;">
+<!---->
+<!--[result]-->
+
+</select>
+</form>
+</span>

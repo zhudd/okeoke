@@ -1,0 +1,202 @@
+﻿<ButtonBase x:Class="OkeOke.Net.Controls.MacLabel"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:c="clr-namespace:OkeOke.Net.Converters"
+             xmlns:l="clr-namespace:OkeOke.Net.Controls"
+             Background="Transparent"
+             mc:Ignorable="d" 
+             d:DesignHeight="50" d:DesignWidth="50"
+             MouseEnter="UserControl_MouseEnter"
+             MouseLeave="UserControl_MouseLeave" 
+             Loaded="MacLabel_Loaded" 
+             >
+
+    <!--<UserControl.Style>
+        <Style TargetType="{x:Type l:MacLabel}">
+            <Style.Triggers>
+                <Trigger Property="IsMouseOver" Value="True">
+                    <Setter Property="Background">
+                        <Setter.Value>
+                            <RadialGradientBrush GradientOrigin="0.496,1.052">
+                                <RadialGradientBrush.RelativeTransform>
+                                    <TransformGroup>
+                                        <ScaleTransform CenterX="0.5" CenterY="0.5" ScaleX="1.5" ScaleY="1.5"/>
+                                        <TranslateTransform X="0.02" Y="0.3"/>
+                                    </TransformGroup>
+                                </RadialGradientBrush.RelativeTransform>
+                                <GradientStop Offset="1" Color="#00000000"/>
+                                <GradientStop Offset="0.4" Color="#FFFFFFFF"/>
+                            </RadialGradientBrush>
+                        </Setter.Value>
+                    </Setter>
+                </Trigger>
+            </Style.Triggers>
+        </Style>
+    </UserControl.Style>-->
+    
+    <Grid Name="Panel" Background="Transparent">
+
+
+        <!-- Background Layer -->
+        <!--<Border CornerRadius="5" BorderBrush="LightGray" BorderThickness="0,0,2,2">-->
+        <Border CornerRadius="{Binding BorderCornerRadius, RelativeSource={RelativeSource FindAncestor, AncestorType={x:Type l:MacLabel}}}" 
+                BorderBrush="Transparent" BorderThickness="0" 
+                Background="{Binding LabelBackground, RelativeSource={RelativeSource FindAncestor, AncestorType={x:Type l:MacLabel}}}"
+                      Name="BackgroundLayer">
+                <!--<Grid Background="{Binding LabelBackground, RelativeSource={RelativeSource FindAncestor, AncestorType={x:Type l:MacLabel}}}"
+                      Name="BackgroundLayer">
+                </Grid>-->
+
+            </Border>
+
+        <Border CornerRadius="15" BorderBrush="Transparent" BorderThickness="0" 
+                Visibility="{Binding IsMouseOver, RelativeSource={RelativeSource Mode= FindAncestor, AncestorType=Grid}, Converter={x:Static c:True2VisibilityConverter.Instance}}"
+                      Name="Part_HighlightLayer">
+            <Border.Background>
+                <RadialGradientBrush GradientOrigin="0.496,1.052">
+                    <RadialGradientBrush.RelativeTransform>
+                        <TransformGroup>
+                            <ScaleTransform CenterX="0.5" CenterY="0.5" ScaleX="1.5" ScaleY="1.5"/>
+                            <TranslateTransform X="0.02" Y="0.3"/>
+                        </TransformGroup>
+                    </RadialGradientBrush.RelativeTransform>
+                    <GradientStop Offset="1" Color="#00000000"/>
+                    <GradientStop Offset="0.4" Color="#FFFFFFFF"/>
+                </RadialGradientBrush>
+            </Border.Background>
+
+        </Border>
+
+        <!--<Border.Effect>
+                <DropShadowEffect BlurRadius="3" Direction="315"  ShadowDepth="5"/>
+                <DropShadowEffect BlurRadius="3" Color="#FF000000" Direction="-446" ShadowDepth="-2"/>
+                <DropShadowEffect BlurRadius="3" Color="LightBlue" Direction="-446" ShadowDepth="-2"/>
+            </Border.Effect>-->
+
+        <!--</Border>-->
+
+        <!-- ContentPresenter -->
+        <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center" 
+                                        Name="PART_ButtonContentPresenter" 
+                                        Content="{Binding LabelContent, RelativeSource={RelativeSource FindAncestor, AncestorType={x:Type l:MacLabel}}}"  
+                                        DataContext="{Binding DataContext, RelativeSource={RelativeSource FindAncestor, AncestorType={x:Type l:MacLabel}}}" 
+                                        />
+
+        <!--example:
+        <StackPanel Orientation="Vertical">
+            <MenuItem Header="aasdfasd asdfasdf" IsCheckable="True" IsChecked="True"/>
+            <MenuItem Header="aasdfasd asdfasdfa"/>
+        </StackPanel>-->
+
+        <Popup Margin="4"
+                    Name="popup1"
+                    PlacementTarget="{Binding  RelativeSource={RelativeSource FindAncestor, AncestorType={x:Type l:MacLabel}}}"
+                    Placement="{Binding Path=PopupPlacement,  RelativeSource={RelativeSource FindAncestor, AncestorType={x:Type l:MacLabel}}}"
+                    VerticalOffset="{Binding Path=PopupPlacement, RelativeSource={RelativeSource FindAncestor, AncestorType={x:Type l:MacLabel}}, 
+                        Converter={x:Static c:PopupVerticalOffsetConverter.Instance}}"
+                    HorizontalOffset="0"
+                    Width="Auto"
+                    Height="Auto"
+                    StaysOpen="True"
+                    Opacity="0"
+                    PopupAnimation="Fade"
+                    AllowsTransparency="True" MouseLeave="popup1_MouseLeave"
+               >
+
+            <Popup.Effect>
+                <DropShadowEffect BlurRadius="3" Direction="315"  ShadowDepth="5"/>
+            </Popup.Effect>
+
+            <Popup.IsOpen>
+                <MultiBinding Converter="{x:Static c:ConvertersHolder.PopupVisibilityConverter}" Mode="OneWay">
+                    <Binding Path="IsMouseOverMe" RelativeSource="{RelativeSource FindAncestor, AncestorType={x:Type l:MacLabel}}" Mode="OneWay"/>
+                    <Binding ElementName="popup1" Mode="OneWay"/>
+                    <Binding ElementName="PART_PopupContentPresenter" Mode="OneWay"/>
+                </MultiBinding>
+            </Popup.IsOpen>
+
+            <Grid>
+                <Grid  Background="WhiteSmoke" Opacity="0.008"/>
+            <Path Fill="Black" Opacity="0.5" >
+                <Path.Data>
+                    <CombinedGeometry GeometryCombineMode="Exclude">
+                        <CombinedGeometry.Geometry1>
+                            <RectangleGeometry RadiusX="5" RadiusY="5" >
+                                <RectangleGeometry.Rect >
+                                    <MultiBinding Converter="{x:Static c:RectConverter.Instance}" ConverterParameter="5">
+                                        <Binding ElementName="Part_InnerBorder" Path="ActualWidth"/>
+                                        <Binding ElementName="Part_InnerBorder" Path="ActualHeight"/>
+                                    </MultiBinding>
+                                </RectangleGeometry.Rect>
+                            </RectangleGeometry>
+                        </CombinedGeometry.Geometry1>
+                        <CombinedGeometry.Geometry2>
+                            <RectangleGeometry RadiusX="5" RadiusY="5">
+                                <RectangleGeometry.Rect>
+                                    <MultiBinding Converter="{x:Static c:RectConverter.Instance}" ConverterParameter="0">
+                                        <Binding ElementName="Part_InnerBorder" Path="ActualWidth"/>
+                                        <Binding ElementName="Part_InnerBorder" Path="ActualHeight"/>
+                                    </MultiBinding>
+                                </RectangleGeometry.Rect>
+                            </RectangleGeometry>
+                        </CombinedGeometry.Geometry2>
+                    </CombinedGeometry>
+                </Path.Data>
+            </Path>
+
+            <Border Name="Part_InnerBorder" Margin="5"  CornerRadius="5" Background="WhiteSmoke"> 
+                <ContentPresenter Name="PART_PopupContentPresenter" 
+                                        Content="{Binding PopupContent, RelativeSource={RelativeSource FindAncestor, AncestorType={x:Type l:MacLabel}}}"  
+                                        DataContext="{Binding DataContext, RelativeSource={RelativeSource FindAncestor, AncestorType={x:Type l:MacLabel}}}" 
+                                        />
+            </Border>
+            </Grid>
+        </Popup>
+    </Grid>
+
+    <!--<UserControl.Triggers>-->
+        <!--<Trigger Property="Grid.IsMouseOver" Value="True">
+            <Setter Property="Border.Background" TargetName="Part_HighlightLayer">
+                <Setter.Value>
+                    <RadialGradientBrush GradientOrigin="0.496,1.052">
+                        <RadialGradientBrush.RelativeTransform>
+                            <TransformGroup>
+                                <ScaleTransform CenterX="0.5" CenterY="0.5" ScaleX="1.5" ScaleY="1.5"/>
+                                <TranslateTransform X="0.02" Y="0.3"/>
+                            </TransformGroup>
+                        </RadialGradientBrush.RelativeTransform>
+                        <GradientStop Offset="1" Color="#00000000"/>
+                        <GradientStop Offset="0.4" Color="#FFFFFFFF"/>
+                    </RadialGradientBrush>
+                </Setter.Value>
+            </Setter>
+        </Trigger>-->
+
+        <!--<EventTrigger RoutedEvent="l:MacLabel.MouseEnterMe" >
+            <BeginStoryboard x:Name="MouseEnterBeginStoryboard">
+                <Storyboard>
+
+                    <ColorAnimation Storyboard.TargetName="BackgroundLayer" Storyboard.TargetProperty="(Border.Background).(SolidColorBrush.Color)"
+                                    AutoReverse="False"  Duration="00:00:.1" To="LightBlue" />
+
+                </Storyboard>
+
+            </BeginStoryboard>
+        </EventTrigger>
+        <EventTrigger RoutedEvent="l:MacLabel.MouseLeaveMe">
+            <BeginStoryboard x:Name="MouseLeaveBeginStoryboard">
+                <Storyboard>
+
+                    <ColorAnimation Storyboard.TargetName="BackgroundLayer" Storyboard.TargetProperty="(Border.Background).(SolidColorBrush.Color)"
+                                    AutoReverse="False"  Duration="00:00:.1"
+                                    To="{Binding LabelBackground, RelativeSource={RelativeSource FindAncestor, AncestorType={x:Type l:MacLabel}}}" />
+                </Storyboard>
+
+            </BeginStoryboard>
+
+        </EventTrigger>-->
+
+    <!--</UserControl.Triggers>-->
+</ButtonBase>

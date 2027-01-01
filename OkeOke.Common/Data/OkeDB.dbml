@@ -1,0 +1,273 @@
+﻿<?xml version="1.0" encoding="utf-8"?><Database Name="OkeDB" xmlns="http://schemas.microsoft.com/linqtosql/dbml/2007">
+  <Table Name="KTV">
+    <Type Name="KTV">
+      <Column Name="sID" Member="SID" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="ID" Type="System.Guid" DbType="UniqueIdentifier" CanBeNull="true" />
+      <Column Name="GUID" Type="System.Guid" DbType="UniqueIdentifier" CanBeNull="true" />
+      <Column Name="SongName" Type="System.String" DbType="NVarChar(128) NOT NULL" CanBeNull="false" />
+      <Column Name="SongAcronym" Type="System.String" DbType="NVarChar(128)" CanBeNull="true" />
+      <Column Name="SingerID" Type="System.Guid" DbType="UniqueIdentifier" CanBeNull="true" />
+      <Column Name="Type" Type="System.Guid" DbType="UniqueIdentifier" CanBeNull="true" />
+      <Column Name="Language" Type="System.String" DbType="NVarChar(32)" CanBeNull="true" />
+      <Column Name="Codec" Type="System.String" DbType="NVarChar(10)" CanBeNull="true" />
+      <Column Name="Length" Type="System.Single" DbType="Real" CanBeNull="true" />
+      <Column Name="Width" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="Height" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="AudioTrackNum" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="AidOrg" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="AidAcc" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="VolumeAdjust" Type="System.Single" DbType="Real" CanBeNull="true" />
+      <Column Name="AudioDelay" Type="System.Single" DbType="Real" CanBeNull="true" />
+      <Column Name="Path" Type="System.String" DbType="NVarChar(200)" CanBeNull="true" />
+      <Column Name="Note" Type="System.String" DbType="NVarChar(500)" CanBeNull="true" />
+      <Column Name="Modified" Type="System.Boolean" DbType="Bit" CanBeNull="true" />
+      <Column Name="Rating" Type="System.Byte" DbType="TinyInt" CanBeNull="true" />
+      <Column Name="Version" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="HitCount" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="DateCreated" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="DateLastHit" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="FPS" Type="System.Single" DbType="Real" CanBeNull="true" />
+      <Column Name="AudioTracks" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Association Name="KTVType_KTV" Member="KTVType" ThisKey="Type" OtherKey="ID" Type="KTVType" IsForeignKey="true" />
+      <Association Name="Singer_KTV" Member="Singer" ThisKey="SingerID" OtherKey="ID" Type="Singer" IsForeignKey="true" />
+    </Type>
+  </Table>
+  <Table Name="KTVPick">
+    <Type Name="KTVPick">
+      <Column Name="ID" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="OkerID" Type="System.Guid" DbType="UniqueIdentifier" CanBeNull="true" />
+      <Column Name="KTVID" Type="System.Guid" DbType="UniqueIdentifier NOT NULL" CanBeNull="false" />
+      <Column Name="PickedCount" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="LastPickedDateTime" Type="System.DateTime" DbType="DateTime NOT NULL" CanBeNull="false" />
+      <Association Name="Oker_KTVPick" Member="Oker" ThisKey="OkerID" OtherKey="ID" Type="Oker" IsForeignKey="true" />
+    </Type>
+  </Table>
+  <Table Name="KTVRating">
+    <Type Name="KTVRating">
+      <Column Name="ID" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="OkerID" Type="System.Guid" DbType="UniqueIdentifier" CanBeNull="true" />
+      <Column Name="KTVID" Type="System.Guid" DbType="UniqueIdentifier NOT NULL" CanBeNull="false" />
+      <Column Name="Rating" Type="System.Byte" DbType="TinyInt NOT NULL" CanBeNull="false" />
+      <Association Name="Oker_KTVRating" Member="Oker" ThisKey="OkerID" OtherKey="ID" Type="Oker" IsForeignKey="true" />
+    </Type>
+  </Table>
+  <Table Name="KTVTag">
+    <Type Name="KTVTag">
+      <Column Name="ID" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="OkerID" Type="System.Guid" DbType="UniqueIdentifier" CanBeNull="true" />
+      <Column Name="KTVID" Type="System.Guid" DbType="UniqueIdentifier NOT NULL" CanBeNull="false" />
+      <Column Name="TagID" Type="System.Guid" DbType="UniqueIdentifier NOT NULL" CanBeNull="false" />
+      <Association Name="Oker_KTVTag" Member="Oker" ThisKey="OkerID" OtherKey="ID" Type="Oker" IsForeignKey="true" />
+      <Association Name="Tag_KTVTag" Member="Tag" ThisKey="TagID" OtherKey="ID" Type="Tag" IsForeignKey="true" />
+    </Type>
+  </Table>
+  <Table Name="KTVType">
+    <Type Name="KTVType">
+      <Column Name="ID" Type="System.Guid" DbType="UniqueIdentifier NOT NULL" IsPrimaryKey="true" CanBeNull="false" />
+      <Column Name="Name" Type="System.String" DbType="NVarChar(32) NOT NULL" CanBeNull="false" />
+      <Association Name="KTVType_KTV" Member="KTV" ThisKey="ID" OtherKey="Type" Type="KTV" />
+    </Type>
+  </Table>
+  <Table Name="LanguageNameMapping">
+    <Type Name="LanguageNameMapping">
+      <Column Name="ID" Type="System.Guid" DbType="UniqueIdentifier NOT NULL" IsPrimaryKey="true" CanBeNull="false" />
+      <Column Name="Target" Type="System.String" DbType="NVarChar(40) NOT NULL" CanBeNull="false" />
+      <Column Name="Source" Type="System.String" DbType="NVarChar(40) NOT NULL" CanBeNull="false" />
+      <Column Name="TranslatedName" Type="System.String" DbType="NVarChar(40) NOT NULL" CanBeNull="false" />
+    </Type>
+  </Table>
+  <Table Name="MediaClip">
+    <Type Name="MediaClip">
+      <Column Name="sID" Member="SID" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="ID" Type="System.Guid" DbType="UniqueIdentifier" CanBeNull="true" />
+      <Column Name="GUID" Type="System.Guid" DbType="UniqueIdentifier" CanBeNull="true" />
+      <Column Name="Name" Type="System.String" DbType="NVarChar(100) NOT NULL" CanBeNull="false" />
+      <Column Name="Alias" Type="System.String" DbType="NVarChar(100)" CanBeNull="true" />
+      <Column Name="DateRecorded" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="Acronym" Type="System.String" DbType="NVarChar(100)" CanBeNull="true" />
+      <Column Name="Type" Type="System.Guid" DbType="UniqueIdentifier" CanBeNull="true" />
+      <Column Name="Language" Type="System.String" DbType="NVarChar(20)" CanBeNull="true" />
+      <Column Name="Codec" Type="System.String" DbType="NVarChar(10)" CanBeNull="true" />
+      <Column Name="Length" Type="System.Single" DbType="Real" CanBeNull="true" />
+      <Column Name="Width" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="Height" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="VolumeAdjust" Type="System.Single" DbType="Real" CanBeNull="true" />
+      <Column Name="AudioDelay" Type="System.Single" DbType="Real" CanBeNull="true" />
+      <Column Name="Path" Type="System.String" DbType="NVarChar(200)" CanBeNull="true" />
+      <Column Name="Note" Type="System.String" DbType="NVarChar(500)" CanBeNull="true" />
+      <Column Name="Modified" Type="System.Boolean" DbType="Bit" CanBeNull="true" />
+      <Column Name="Rating" Type="System.Byte" DbType="TinyInt" CanBeNull="true" />
+      <Column Name="Version" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="HitCount" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="DateLastHit" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="AudioTracks" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="MediaClipRating">
+    <Type Name="MediaClipRating">
+      <Column Name="ID" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="OkerID" Type="System.Guid" DbType="UniqueIdentifier" CanBeNull="true" />
+      <Column Name="MediaClipID" Type="System.Guid" DbType="UniqueIdentifier NOT NULL" CanBeNull="false" />
+      <Column Name="Rating" Type="System.Byte" DbType="TinyInt NOT NULL" CanBeNull="false" />
+      <Association Name="Oker_MediaClipRating" Member="Oker" ThisKey="OkerID" OtherKey="ID" Type="Oker" IsForeignKey="true" />
+    </Type>
+  </Table>
+  <Table Name="MediaClipTag">
+    <Type Name="MediaClipTag">
+      <Column Name="ID" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="OkerID" Type="System.Guid" DbType="UniqueIdentifier" CanBeNull="true" />
+      <Column Name="MediaClipID" Type="System.Guid" DbType="UniqueIdentifier NOT NULL" CanBeNull="false" />
+      <Column Name="TagID" Type="System.Guid" DbType="UniqueIdentifier NOT NULL" CanBeNull="false" />
+      <Association Name="Oker_MediaClipTag" Member="Oker" ThisKey="OkerID" OtherKey="ID" Type="Oker" IsForeignKey="true" />
+      <Association Name="Tag_MediaClipTag" Member="Tag" ThisKey="TagID" OtherKey="ID" Type="Tag" IsForeignKey="true" />
+    </Type>
+  </Table>
+  <Table Name="MyPerformance">
+    <Type Name="MyPerformance">
+      <Column Name="ID" Type="System.Guid" DbType="UniqueIdentifier NOT NULL" IsPrimaryKey="true" CanBeNull="false" />
+      <Column Name="OkerID" Type="System.Guid" DbType="UniqueIdentifier" CanBeNull="true" />
+      <Column Name="KTVID" Type="System.Guid" DbType="UniqueIdentifier NOT NULL" CanBeNull="false" />
+      <Column Name="Length" Type="System.Single" DbType="Real" CanBeNull="true" />
+      <Column Name="Path" Type="System.String" DbType="NVarChar(200) NOT NULL" CanBeNull="false" />
+      <Column Name="DateRecorded" Type="System.DateTime" DbType="DateTime NOT NULL" CanBeNull="false" />
+      <Column Name="Uploaded" Type="System.Boolean" DbType="Bit NOT NULL" CanBeNull="false" />
+      <Column Name="Url" Type="System.String" DbType="NVarChar(100)" CanBeNull="true" />
+      <Column Name="Rating" Type="System.Byte" DbType="TinyInt" CanBeNull="true" />
+      <Column Name="Note" Type="System.String" DbType="NVarChar(500)" CanBeNull="true" />
+      <Column Name="HitCount" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="DateLastHit" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="VideoPath" Type="System.String" DbType="NVarChar(200)" CanBeNull="true" />
+      <Association Name="MyPerformance_MyPerformanceTag" Member="MyPerformanceTag" ThisKey="ID" OtherKey="MyPerformanceID" Type="MyPerformanceTag" />
+      <Association Name="Oker_MyPerformance" Member="Oker" ThisKey="OkerID" OtherKey="ID" Type="Oker" IsForeignKey="true" />
+    </Type>
+  </Table>
+  <Table Name="MyPerformanceRating">
+    <Type Name="MyPerformanceRating">
+      <Column Name="ID" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="OkerID" Type="System.Guid" DbType="UniqueIdentifier" CanBeNull="true" />
+      <Column Name="MyPerformanceID" Type="System.Guid" DbType="UniqueIdentifier NOT NULL" CanBeNull="false" />
+      <Column Name="Rating" Type="System.Byte" DbType="TinyInt NOT NULL" CanBeNull="false" />
+      <Association Name="Oker_MyPerformanceRating" Member="Oker" ThisKey="OkerID" OtherKey="ID" Type="Oker" IsForeignKey="true" />
+    </Type>
+  </Table>
+  <Table Name="MyPerformanceTag">
+    <Type Name="MyPerformanceTag">
+      <Column Name="ID" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="OkerID" Type="System.Guid" DbType="UniqueIdentifier" CanBeNull="true" />
+      <Column Name="MyPerformanceID" Type="System.Guid" DbType="UniqueIdentifier NOT NULL" CanBeNull="false" />
+      <Column Name="TagID" Type="System.Guid" DbType="UniqueIdentifier NOT NULL" CanBeNull="false" />
+      <Association Name="MyPerformance_MyPerformanceTag" Member="MyPerformance" ThisKey="MyPerformanceID" OtherKey="ID" Type="MyPerformance" IsForeignKey="true" />
+      <Association Name="Oker_MyPerformanceTag" Member="Oker" ThisKey="OkerID" OtherKey="ID" Type="Oker" IsForeignKey="true" />
+      <Association Name="Tag_MyPerformanceTag" Member="Tag" ThisKey="TagID" OtherKey="ID" Type="Tag" IsForeignKey="true" />
+    </Type>
+  </Table>
+  <Table Name="Oker">
+    <Type Name="Oker">
+      <Column Name="ID" Type="System.Guid" DbType="UniqueIdentifier NOT NULL" IsPrimaryKey="true" CanBeNull="false" />
+      <Column Name="Name" Type="System.String" DbType="NVarChar(100) NOT NULL" CanBeNull="false" UpdateCheck="Never" />
+      <Column Name="Email" Type="System.String" DbType="NVarChar(100)" CanBeNull="true" UpdateCheck="Never" />
+      <Column Name="Image" Type="System.String" DbType="NVarChar(1696)" CanBeNull="true" UpdateCheck="Never" />
+      <Column Name="Active" Type="System.Boolean" DbType="Bit NOT NULL" CanBeNull="false" UpdateCheck="Never" />
+      <Column Name="Deleted" Type="System.Boolean" DbType="Bit NOT NULL" CanBeNull="false" UpdateCheck="Never" />
+      <Column Name="Disabled" Type="System.Boolean" DbType="Bit NOT NULL" CanBeNull="false" UpdateCheck="Never" />
+      <Column Name="Note" Type="System.String" DbType="NVarChar(500)" CanBeNull="true" UpdateCheck="Never" />
+      <Column Name="IsOnline" Type="System.Boolean" DbType="Bit NOT NULL" CanBeNull="false" UpdateCheck="Never" />
+      <Column Name="DateCreated" Type="System.DateTime" DbType="DateTime NOT NULL" CanBeNull="false" UpdateCheck="Never" />
+      <Column Name="Token" Type="System.Guid" DbType="UniqueIdentifier" CanBeNull="true" UpdateCheck="Never" />
+      <Column Name="Salt" Type="System.String" DbType="NVarChar(4)" CanBeNull="true" UpdateCheck="Never" />
+      <Column Name="PasswordHash" Type="System.String" DbType="NVarChar(34)" CanBeNull="true" UpdateCheck="Never" />
+      <Association Name="Oker_KTVPick" Member="KTVPick" ThisKey="ID" OtherKey="OkerID" Type="KTVPick" />
+      <Association Name="Oker_KTVRating" Member="KTVRating" ThisKey="ID" OtherKey="OkerID" Type="KTVRating" />
+      <Association Name="Oker_KTVTag" Member="KTVTag" ThisKey="ID" OtherKey="OkerID" Type="KTVTag" />
+      <Association Name="Oker_MediaClipRating" Member="MediaClipRating" ThisKey="ID" OtherKey="OkerID" Type="MediaClipRating" />
+      <Association Name="Oker_MediaClipTag" Member="MediaClipTag" ThisKey="ID" OtherKey="OkerID" Type="MediaClipTag" />
+      <Association Name="Oker_MyPerformance" Member="MyPerformance" ThisKey="ID" OtherKey="OkerID" Type="MyPerformance" />
+      <Association Name="Oker_MyPerformanceRating" Member="MyPerformanceRating" ThisKey="ID" OtherKey="OkerID" Type="MyPerformanceRating" />
+      <Association Name="Oker_MyPerformanceTag" Member="MyPerformanceTag" ThisKey="ID" OtherKey="OkerID" Type="MyPerformanceTag" />
+      <Association Name="Oker_OkerCookie" Member="OkerCookie" ThisKey="ID" OtherKey="OkerID" Type="OkerCookie" />
+      <Association Name="Oker_SearchHistory" Member="SearchHistory" ThisKey="ID" OtherKey="OkerID" Type="SearchHistory" />
+      <Association Name="Oker_SingerRating" Member="SingerRating" ThisKey="ID" OtherKey="OkerID" Type="SingerRating" />
+      <Association Name="Oker_SingerTag" Member="SingerTag" ThisKey="ID" OtherKey="OkerID" Type="SingerTag" />
+      <Association Name="Oker_Tag" Member="Tag" ThisKey="ID" OtherKey="OkerID" Type="Tag" />
+    </Type>
+  </Table>
+  <Table Name="OkerCookie">
+    <Type Name="OkerCookie">
+      <Column Name="ID" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="OkerID" Type="System.Guid" DbType="UniqueIdentifier" CanBeNull="true" />
+      <Column Name="Cookie" Type="System.String" DbType="NVarChar(512) NOT NULL" CanBeNull="false" />
+      <Column Name="LastLogin" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Association Name="Oker_OkerCookie" Member="Oker" ThisKey="OkerID" OtherKey="ID" Type="Oker" IsForeignKey="true" />
+    </Type>
+  </Table>
+  <Table Name="SearchHistory">
+    <Type Name="SearchHistory">
+      <Column Name="ID" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="OkerID" Type="System.Guid" DbType="UniqueIdentifier" CanBeNull="true" />
+      <Column Name="Filter" Type="System.String" DbType="NVarChar(500) NOT NULL" CanBeNull="false" />
+      <Column Name="Type" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="Count" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="DateLastSearch" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Association Name="Oker_SearchHistory" Member="Oker" ThisKey="OkerID" OtherKey="ID" Type="Oker" IsForeignKey="true" />
+    </Type>
+  </Table>
+  <Table Name="Singer">
+    <Type Name="Singer">
+      <Column Name="ID" Type="System.Guid" DbType="UniqueIdentifier NOT NULL" IsPrimaryKey="true" CanBeNull="false" />
+      <Column Name="Name" Type="System.String" DbType="NVarChar(50) NOT NULL" CanBeNull="false" UpdateCheck="Never" />
+      <Column Name="Alias" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" UpdateCheck="Never" />
+      <Column Name="Type" Type="System.Byte" DbType="TinyInt" CanBeNull="true" UpdateCheck="Never" />
+      <Column Name="Acronym" Type="System.String" DbType="NVarChar(50) NOT NULL" CanBeNull="false" UpdateCheck="Never" />
+      <Column Name="Note" Type="System.String" DbType="NVarChar(500)" CanBeNull="true" UpdateCheck="Never" />
+      <Column Name="Modified" Type="System.Boolean" DbType="Bit" CanBeNull="true" UpdateCheck="Never" />
+      <Column Name="Version" Type="System.Int32" DbType="Int" CanBeNull="true" UpdateCheck="Never" />
+      <Association Name="Singer_KTV" Member="KTV" ThisKey="ID" OtherKey="SingerID" Type="KTV" />
+      <Association Name="Singer_SingerRating" Member="SingerRating" ThisKey="ID" OtherKey="SingerID" Type="SingerRating" />
+      <Association Name="Singer_SingerTag" Member="SingerTag" ThisKey="ID" OtherKey="SingerID" Type="SingerTag" />
+    </Type>
+  </Table>
+  <Table Name="SingerRating">
+    <Type Name="SingerRating">
+      <Column Name="ID" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="OkerID" Type="System.Guid" DbType="UniqueIdentifier" CanBeNull="true" />
+      <Column Name="SingerID" Type="System.Guid" DbType="UniqueIdentifier" CanBeNull="true" />
+      <Column Name="Rating" Type="System.Byte" DbType="TinyInt NOT NULL" CanBeNull="false" />
+      <Association Name="Oker_SingerRating" Member="Oker" ThisKey="OkerID" OtherKey="ID" Type="Oker" IsForeignKey="true" />
+      <Association Name="Singer_SingerRating" Member="Singer" ThisKey="SingerID" OtherKey="ID" Type="Singer" IsForeignKey="true" />
+    </Type>
+  </Table>
+  <Table Name="SingerTag">
+    <Type Name="SingerTag">
+      <Column Name="ID" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="OkerID" Type="System.Guid" DbType="UniqueIdentifier" CanBeNull="true" />
+      <Column Name="SingerID" Type="System.Guid" DbType="UniqueIdentifier NOT NULL" CanBeNull="false" />
+      <Column Name="TagID" Type="System.Guid" DbType="UniqueIdentifier NOT NULL" CanBeNull="false" />
+      <Association Name="Oker_SingerTag" Member="Oker" ThisKey="OkerID" OtherKey="ID" Type="Oker" IsForeignKey="true" />
+      <Association Name="Singer_SingerTag" Member="Singer" ThisKey="SingerID" OtherKey="ID" Type="Singer" IsForeignKey="true" />
+      <Association Name="Tag_SingerTag" Member="Tag" ThisKey="TagID" OtherKey="ID" Type="Tag" IsForeignKey="true" />
+    </Type>
+  </Table>
+  <Table Name="Tag">
+    <Type Name="Tag">
+      <Column Name="ID" Type="System.Guid" DbType="UniqueIdentifier NOT NULL" IsPrimaryKey="true" CanBeNull="false" />
+      <Column Name="OkerID" Type="System.Guid" DbType="UniqueIdentifier" CanBeNull="true" />
+      <Column Name="Name" Type="System.String" DbType="NVarChar(512) NOT NULL" CanBeNull="false" />
+      <Column Name="Type" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="Culture" Type="System.String" DbType="NVarChar(40) NOT NULL" CanBeNull="false" />
+      <Association Name="Tag_KTVTag" Member="KTVTag" ThisKey="ID" OtherKey="TagID" Type="KTVTag" />
+      <Association Name="Tag_MediaClipTag" Member="MediaClipTag" ThisKey="ID" OtherKey="TagID" Type="MediaClipTag" />
+      <Association Name="Tag_MyPerformanceTag" Member="MyPerformanceTag" ThisKey="ID" OtherKey="TagID" Type="MyPerformanceTag" />
+      <Association Name="Tag_SingerTag" Member="SingerTag" ThisKey="ID" OtherKey="TagID" Type="SingerTag" />
+      <Association Name="Oker_Tag" Member="Oker" ThisKey="OkerID" OtherKey="ID" Type="Oker" IsForeignKey="true" />
+    </Type>
+  </Table>
+  <Table Name="WordDictionary">
+    <Type Name="WordDictionary">
+      <Column Name="ID" Type="System.Guid" DbType="UniqueIdentifier NOT NULL" IsPrimaryKey="true" CanBeNull="false" />
+      <Column Name="Target" Type="System.String" DbType="NVarChar(40) NOT NULL" CanBeNull="false" />
+      <Column Name="Source" Type="System.String" DbType="NVarChar(40) NOT NULL" CanBeNull="false" />
+      <Column Name="OriginalWord" Type="System.String" DbType="NVarChar(40) NOT NULL" CanBeNull="false" />
+      <Column Name="TranslatedWord" Type="System.String" DbType="NVarChar(40) NOT NULL" CanBeNull="false" />
+    </Type>
+  </Table>
+</Database>

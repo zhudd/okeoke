@@ -1,0 +1,280 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ordesignerObjectsDiagram dslVersion="1.0.0.0" absoluteBounds="0, 0, 12, 34" name="OkeDB">
+  <DataContextMoniker Name="/OkeDB" />
+  <nestedChildShapes>
+    <classShape Id="af5fb4d5-9f87-4a5e-ae4b-6320b223ead5" absoluteBounds="6.5, 1.625, 2, 6.0015283203125">
+      <DataClassMoniker Name="/OkeDB/KTV" />
+      <nestedChildShapes>
+        <elementListCompartment Id="75cdb0cc-5f70-4e14-848b-a67266278bee" absoluteBounds="6.515, 2.085, 1.9700000000000002, 5.4415283203125" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="88585f0f-8bf8-48e5-9dbd-db317ca3ef43" absoluteBounds="3.5, 25.5, 2, 1.7708968098958309">
+      <DataClassMoniker Name="/OkeDB/KTVPick" />
+      <nestedChildShapes>
+        <elementListCompartment Id="97cc896a-f096-4154-94ce-be9e416cb650" absoluteBounds="3.515, 25.96, 1.9700000000000002, 1.2108968098958333" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="65bf0f7e-3816-4fc8-b165-41b107efa012" absoluteBounds="3.5, 6.875, 2, 1.5785953776041666">
+      <DataClassMoniker Name="/OkeDB/KTVRating" />
+      <nestedChildShapes>
+        <elementListCompartment Id="0e19f1b1-4b01-4689-882a-e5c7bbfc4623" absoluteBounds="3.515, 7.335, 1.9700000000000002, 1.0185953776041665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="da11495d-1948-4ca1-8ff9-893c118d6152" absoluteBounds="6.25, 21, 2, 1.5785953776041666">
+      <DataClassMoniker Name="/OkeDB/KTVTag" />
+      <nestedChildShapes>
+        <elementListCompartment Id="3d60bd72-65ab-461d-975f-b013d775c7ed" absoluteBounds="6.265, 21.46, 1.9700000000000002, 1.0185953776041665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="f46253ec-661d-4579-9511-35e4ed1a2d6d" absoluteBounds="3.75, 1, 2, 1.1939925130208335">
+      <DataClassMoniker Name="/OkeDB/KTVType" />
+      <nestedChildShapes>
+        <elementListCompartment Id="8d6877f5-5170-42fa-bdac-8cf4c5fd4e93" absoluteBounds="3.765, 1.46, 1.9700000000000002, 0.63399251302083326" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="4ed0a80d-177f-4050-b042-834a8dd072e0" absoluteBounds="6.75, 8.75, 2, 1.5785953776041666">
+      <DataClassMoniker Name="/OkeDB/LanguageNameMapping" />
+      <nestedChildShapes>
+        <elementListCompartment Id="b0b49fa3-ba7d-4808-809a-11feb0111650" absoluteBounds="6.765, 9.21, 1.9700000000000002, 1.0185953776041665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="3c7ca0f1-fe85-4e22-8d49-a11c2558fcb4" absoluteBounds="9.75, 0.75, 2, 5.2323225911458326">
+      <DataClassMoniker Name="/OkeDB/MediaClip" />
+      <nestedChildShapes>
+        <elementListCompartment Id="2998245b-379e-4e11-a0d6-05a1dcdac17b" absoluteBounds="9.765, 1.21, 1.9700000000000002, 4.672322591145833" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="5eda7278-54b4-434c-91ba-1e5a4e52fad2" absoluteBounds="3.5, 11.5, 2, 1.5785953776041666">
+      <DataClassMoniker Name="/OkeDB/MediaClipRating" />
+      <nestedChildShapes>
+        <elementListCompartment Id="af476ba7-48ef-4aa8-a800-74eea57a0a01" absoluteBounds="3.515, 11.96, 1.9700000000000002, 1.0185953776041665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="1ca4e58d-ef66-4804-9e7c-6dc01bc410ae" absoluteBounds="6.25, 24, 2, 1.5785953776041666">
+      <DataClassMoniker Name="/OkeDB/MediaClipTag" />
+      <nestedChildShapes>
+        <elementListCompartment Id="74eb27e4-6ac9-46fe-8eaa-e287a265f756" absoluteBounds="6.265, 24.46, 1.9700000000000002, 1.0185953776041665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="544acc3d-af60-49b8-8310-08c71422f896" absoluteBounds="3.5, 30.5, 2, 3.3093082682291666">
+      <DataClassMoniker Name="/OkeDB/MyPerformance" />
+      <nestedChildShapes>
+        <elementListCompartment Id="5a4d5c9e-a39d-4298-9b98-eacafef0607b" absoluteBounds="3.515, 30.96, 1.9700000000000002, 2.7493082682291665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="204821db-fe8e-4a11-81c5-7acbca2af964" absoluteBounds="3.5, 16.125, 2, 1.5785953776041666">
+      <DataClassMoniker Name="/OkeDB/MyPerformanceRating" />
+      <nestedChildShapes>
+        <elementListCompartment Id="34e0ef05-4271-49b9-94a1-20575eec614c" absoluteBounds="3.515, 16.585, 1.9700000000000002, 1.0185953776041665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="77ac1d26-fe78-44fb-ab53-0656cd73e102" absoluteBounds="9.25, 24, 2, 1.5785953776041666">
+      <DataClassMoniker Name="/OkeDB/MyPerformanceTag" />
+      <nestedChildShapes>
+        <elementListCompartment Id="512bc638-a186-41ab-a0c3-3b9325bbc5d4" absoluteBounds="9.265, 24.46, 1.9700000000000002, 1.0185953776041665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="71dc2da2-ea1c-4b6a-a673-866ed0e35d6f" absoluteBounds="0.75, 13.875, 2, 3.3093082682291666">
+      <DataClassMoniker Name="/OkeDB/Oker" />
+      <nestedChildShapes>
+        <elementListCompartment Id="e058fefa-ee72-4137-98b2-6f6b56033e9b" absoluteBounds="0.765, 14.335, 1.9700000000000002, 2.7493082682291665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="1052effd-d8a2-47e7-bb1b-57b59c6a29df" absoluteBounds="3.5, 18.5, 2, 1.5785953776041666">
+      <DataClassMoniker Name="/OkeDB/OkerCookie" />
+      <nestedChildShapes>
+        <elementListCompartment Id="b06b75fd-a13a-4d9b-9701-82b302d46db0" absoluteBounds="3.515, 18.96, 1.9700000000000002, 1.0185953776041665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="c2b50c88-5358-4311-b38e-b0ce3ec42b08" absoluteBounds="3.75, 3.375, 2, 2.347801106770834">
+      <DataClassMoniker Name="/OkeDB/Singer" />
+      <nestedChildShapes>
+        <elementListCompartment Id="dcc2d08e-0567-4d99-ad50-91066a046598" absoluteBounds="3.765, 3.835, 1.9700000000000002, 1.7878011067708335" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="32f2ccd4-dba3-4647-8fa4-3a76e26adddb" absoluteBounds="6.5, 14.75, 2, 1.5785953776041666">
+      <DataClassMoniker Name="/OkeDB/SingerRating" />
+      <nestedChildShapes>
+        <elementListCompartment Id="febe0ff3-3bdf-448b-b1f2-c9a33fcec160" absoluteBounds="6.515, 15.21, 1.9700000000000002, 1.0185953776041665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="28473a6d-1d3a-4d50-ac3d-9b29a3a4fe8c" absoluteBounds="6.25, 18, 2, 1.5785953776041666">
+      <DataClassMoniker Name="/OkeDB/SingerTag" />
+      <nestedChildShapes>
+        <elementListCompartment Id="0dcfb522-452d-4204-b2a2-88447733749a" absoluteBounds="6.265, 18.46, 1.9700000000000002, 1.0185953776041665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="fd8b7426-476b-4c52-ae9e-4bd1987fa2c9" absoluteBounds="3.5, 28, 2, 1.7708968098958309">
+      <DataClassMoniker Name="/OkeDB/Tag" />
+      <nestedChildShapes>
+        <elementListCompartment Id="3a8242b7-37a4-4887-9f30-6bd377f7450a" absoluteBounds="3.515, 28.46, 1.9700000000000002, 1.2108968098958333" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="d185091b-951c-4d04-b86c-07a78e7398d0" absoluteBounds="9.75, 6.75, 2, 1.7708968098958327">
+      <DataClassMoniker Name="/OkeDB/WordDictionary" />
+      <nestedChildShapes>
+        <elementListCompartment Id="f590e253-9d90-4f6e-8c46-c071ea97d1ba" absoluteBounds="9.765, 7.21, 1.9700000000000002, 1.2108968098958333" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <associationConnector edgePoints="[(5.75 : 1.90949625651042); (6.5 : 1.90949625651042)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <AssociationMoniker Name="/OkeDB/KTVType/KTVType_KTV" />
+      <nodes>
+        <classShapeMoniker Id="f46253ec-661d-4579-9511-35e4ed1a2d6d" />
+        <classShapeMoniker Id="af5fb4d5-9f87-4a5e-ae4b-6320b223ead5" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(5.75 : 4.54890055338542); (6.5 : 4.54890055338542)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <AssociationMoniker Name="/OkeDB/Singer/Singer_KTV" />
+      <nodes>
+        <classShapeMoniker Id="c2b50c88-5358-4311-b38e-b0ce3ec42b08" />
+        <classShapeMoniker Id="af5fb4d5-9f87-4a5e-ae4b-6320b223ead5" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(1.75 : 17.1843082682292); (1.75 : 26.3854484049479); (3.5 : 26.3854484049479)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <AssociationMoniker Name="/OkeDB/Oker/Oker_KTVPick" />
+      <nodes>
+        <classShapeMoniker Id="71dc2da2-ea1c-4b6a-a673-866ed0e35d6f" />
+        <classShapeMoniker Id="88585f0f-8bf8-48e5-9dbd-db317ca3ef43" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(1.75 : 13.875); (1.75 : 7.66429768880208); (3.5 : 7.66429768880208)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <AssociationMoniker Name="/OkeDB/Oker/Oker_KTVRating" />
+      <nodes>
+        <classShapeMoniker Id="71dc2da2-ea1c-4b6a-a673-866ed0e35d6f" />
+        <classShapeMoniker Id="65bf0f7e-3816-4fc8-b165-41b107efa012" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(2.2812525 : 17.1843082682292); (2.2812525 : 21.7892976888021); (5.79166666666667 : 21.7892976888021 : JumpStart); (5.95833333333333 : 21.7892976888021 : JumpEnd); (6.25 : 21.7892976888021)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <AssociationMoniker Name="/OkeDB/Oker/Oker_KTVTag" />
+      <nodes>
+        <classShapeMoniker Id="71dc2da2-ea1c-4b6a-a673-866ed0e35d6f" />
+        <classShapeMoniker Id="da11495d-1948-4ca1-8ff9-893c118d6152" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(5.5 : 28.0612992741887); (6.03125 : 27.5300492741887); (6.03125 : 22.2151985332031); (6.25 : 22.2151985332031)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <AssociationMoniker Name="/OkeDB/Tag/Tag_KTVTag" />
+      <nodes>
+        <classShapeMoniker Id="fd8b7426-476b-4c52-ae9e-4bd1987fa2c9" />
+        <classShapeMoniker Id="da11495d-1948-4ca1-8ff9-893c118d6152" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(2.2812525 : 13.875); (2.2812525 : 12.2892976888021); (3.5 : 12.2892976888021)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <AssociationMoniker Name="/OkeDB/Oker/Oker_MediaClipRating" />
+      <nodes>
+        <classShapeMoniker Id="71dc2da2-ea1c-4b6a-a673-866ed0e35d6f" />
+        <classShapeMoniker Id="5eda7278-54b4-434c-91ba-1e5a4e52fad2" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(1.2187475 : 17.1843082682292); (1.2187475 : 24.71875); (1.66666666666667 : 24.71875 : JumpStart); (1.83333333333333 : 24.71875 : JumpEnd); (2.46354541666667 : 24.71875 : JumpStart); (2.63021208333333 : 24.71875 : JumpEnd); (5.79166666666667 : 24.71875 : JumpStart); (6.11458333333333 : 24.71875 : JumpEnd); (6.25 : 24.71875)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <AssociationMoniker Name="/OkeDB/Oker/Oker_MediaClipTag" />
+      <nodes>
+        <classShapeMoniker Id="71dc2da2-ea1c-4b6a-a673-866ed0e35d6f" />
+        <classShapeMoniker Id="1ca4e58d-ef66-4804-9e7c-6dc01bc410ae" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(5.5 : 28.9173815191056); (7.25 : 28.9173815191056); (7.25 : 25.5785953776042)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <AssociationMoniker Name="/OkeDB/Tag/Tag_MediaClipTag" />
+      <nodes>
+        <classShapeMoniker Id="fd8b7426-476b-4c52-ae9e-4bd1987fa2c9" />
+        <classShapeMoniker Id="1ca4e58d-ef66-4804-9e7c-6dc01bc410ae" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(2.54687875 : 17.1843082682292); (2.54687875 : 32.1546541341146); (3.5 : 32.1546541341146)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <AssociationMoniker Name="/OkeDB/Oker/Oker_MyPerformance" />
+      <nodes>
+        <classShapeMoniker Id="71dc2da2-ea1c-4b6a-a673-866ed0e35d6f" />
+        <classShapeMoniker Id="544acc3d-af60-49b8-8310-08c71422f896" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(2.75 : 16.6546541341146); (3.5 : 16.6546541341146)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <AssociationMoniker Name="/OkeDB/Oker/Oker_MyPerformanceRating" />
+      <nodes>
+        <classShapeMoniker Id="71dc2da2-ea1c-4b6a-a673-866ed0e35d6f" />
+        <classShapeMoniker Id="204821db-fe8e-4a11-81c5-7acbca2af964" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(5.5 : 32.1546541341146); (10.51562625 : 32.1546541341146); (10.51562625 : 25.5785953776042)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <AssociationMoniker Name="/OkeDB/MyPerformance/MyPerformance_MyPerformanceTag" />
+      <nodes>
+        <classShapeMoniker Id="544acc3d-af60-49b8-8310-08c71422f896" />
+        <classShapeMoniker Id="77ac1d26-fe78-44fb-ab53-0656cd73e102" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(2.75 : 14.28125); (10.25 : 14.28125); (10.25 : 24)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <AssociationMoniker Name="/OkeDB/Oker/Oker_MyPerformanceTag" />
+      <nodes>
+        <classShapeMoniker Id="71dc2da2-ea1c-4b6a-a673-866ed0e35d6f" />
+        <classShapeMoniker Id="77ac1d26-fe78-44fb-ab53-0656cd73e102" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(5.5 : 28.4593713737104); (9.7187475 : 28.4593713737104); (9.7187475 : 25.5785953776042)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <AssociationMoniker Name="/OkeDB/Tag/Tag_MyPerformanceTag" />
+      <nodes>
+        <classShapeMoniker Id="fd8b7426-476b-4c52-ae9e-4bd1987fa2c9" />
+        <classShapeMoniker Id="77ac1d26-fe78-44fb-ab53-0656cd73e102" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(2.01562625 : 17.1843082682292); (2.01562625 : 19.2892976888021); (2.19791916666667 : 19.2892976888021 : JumpStart); (2.36458583333333 : 19.2892976888021 : JumpEnd); (3.5 : 19.2892976888021)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <AssociationMoniker Name="/OkeDB/Oker/Oker_OkerCookie" />
+      <nodes>
+        <classShapeMoniker Id="71dc2da2-ea1c-4b6a-a673-866ed0e35d6f" />
+        <classShapeMoniker Id="1052effd-d8a2-47e7-bb1b-57b59c6a29df" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(2.75 : 15.40625); (6.5 : 15.40625)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <AssociationMoniker Name="/OkeDB/Oker/Oker_SingerRating" />
+      <nodes>
+        <classShapeMoniker Id="71dc2da2-ea1c-4b6a-a673-866ed0e35d6f" />
+        <classShapeMoniker Id="32f2ccd4-dba3-4647-8fa4-3a76e26adddb" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(5.65625 : 5.72280110677083); (5.65625 : 15.0468725); (6.5 : 15.0468725)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <AssociationMoniker Name="/OkeDB/Singer/Singer_SingerRating" />
+      <nodes>
+        <classShapeMoniker Id="c2b50c88-5358-4311-b38e-b0ce3ec42b08" />
+        <classShapeMoniker Id="32f2ccd4-dba3-4647-8fa4-3a76e26adddb" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(1.48437375 : 17.1843082682292); (1.48437375 : 18.21875); (1.66666666666667 : 18.21875 : JumpStart); (1.83333333333333 : 18.21875 : JumpEnd); (6.25 : 18.21875)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <AssociationMoniker Name="/OkeDB/Oker/Oker_SingerTag" />
+      <nodes>
+        <classShapeMoniker Id="71dc2da2-ea1c-4b6a-a673-866ed0e35d6f" />
+        <classShapeMoniker Id="28473a6d-1d3a-4d50-ac3d-9b29a3a4fe8c" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(5.6875025 : 5.72280110677083); (5.6875025 : 18.0781225); (6.25 : 18.0781225)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <AssociationMoniker Name="/OkeDB/Singer/Singer_SingerTag" />
+      <nodes>
+        <classShapeMoniker Id="c2b50c88-5358-4311-b38e-b0ce3ec42b08" />
+        <classShapeMoniker Id="28473a6d-1d3a-4d50-ac3d-9b29a3a4fe8c" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(5.47139320537861 : 28); (5.875 : 27.5963932053786); (5.875 : 18.9299246888021); (6.25 : 18.9299246888021)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <AssociationMoniker Name="/OkeDB/Tag/Tag_SingerTag" />
+      <nodes>
+        <classShapeMoniker Id="fd8b7426-476b-4c52-ae9e-4bd1987fa2c9" />
+        <classShapeMoniker Id="28473a6d-1d3a-4d50-ac3d-9b29a3a4fe8c" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(0.95312125 : 17.1843082682292); (0.95312125 : 28.8854484049479); (3.5 : 28.8854484049479)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <AssociationMoniker Name="/OkeDB/Oker/Oker_Tag" />
+      <nodes>
+        <classShapeMoniker Id="71dc2da2-ea1c-4b6a-a673-866ed0e35d6f" />
+        <classShapeMoniker Id="fd8b7426-476b-4c52-ae9e-4bd1987fa2c9" />
+      </nodes>
+    </associationConnector>
+    <classShape Id="8e63c061-f384-45a4-a940-298eedf75564" absoluteBounds="0.5, 0.5, 2, 1.9631982421875">
+      <DataClassMoniker Name="/OkeDB/SearchHistory" />
+      <nestedChildShapes>
+        <elementListCompartment Id="4a14b4d8-df4e-47c8-81e7-236ec9f8157b" absoluteBounds="0.515, 0.96, 1.9700000000000002, 1.4031982421875" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <associationConnector edgePoints="[(1.46875 : 13.875); (1.46875 : 2.4631982421875)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <AssociationMoniker Name="/OkeDB/Oker/Oker_SearchHistory" />
+      <nodes>
+        <classShapeMoniker Id="71dc2da2-ea1c-4b6a-a673-866ed0e35d6f" />
+        <classShapeMoniker Id="8e63c061-f384-45a4-a940-298eedf75564" />
+      </nodes>
+    </associationConnector>
+  </nestedChildShapes>
+</ordesignerObjectsDiagram>

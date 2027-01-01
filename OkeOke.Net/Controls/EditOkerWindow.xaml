@@ -1,0 +1,33 @@
+﻿<Window x:Class="OkeOke.Net.Controls.EditOkerWindow"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:localControls="clr-namespace:OkeOke.Net.Controls"        
+    xmlns:l="clr-namespace:OkeOke.Net"
+    xmlns:themes="clr-namespace:WPF.Themes;assembly=WPF.Themes"
+    themes:ThemeManager.Theme="{Binding UITheme, Source={x:Static l:StaticAccessor.Configuration}}"        
+    Background="{DynamicResource WindowBackgroundBrush}"
+    Foreground="{DynamicResource TextBrush}"
+    Title="{Binding Path=N_AddUser, Source={StaticResource Resources}}" Width="360" Height="380" MinHeight="250"  MinWidth="200" ShowInTaskbar="False" WindowStyle="ToolWindow"
+        WindowStartupLocation="CenterOwner">
+    <!--<Window.Background>
+        <LinearGradientBrush EndPoint="0.494,0.081" StartPoint="0.494,1.083">
+            <GradientStop Color="#FF6495C3" Offset="0"/>
+            <GradientStop Color="#FFFBFBFB" Offset="1"/>
+        </LinearGradientBrush>
+    </Window.Background>-->
+    <Grid Margin="10">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="*" />
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+        
+        <Grid Name="pnlContent"  Grid.Row="0" VerticalAlignment="Center">           
+            <localControls:UserDetails x:Name="userDetails" />
+        </Grid>
+
+        <StackPanel Grid.Row="1" Orientation="Horizontal" HorizontalAlignment="Right">
+            <Button Name="btnCancel" Content="{Binding Path=N_Cancel, Source={StaticResource Resources}}" Margin="4, 4, 18, 4" Height="32" MinWidth="80" Click="btnCancel_Click"/>
+            <Button Name="btnSave" Content="{Binding Path=N_Save, Source={StaticResource Resources}}" Margin="4" Height="32" MinWidth="80" Click="btnSave_Click"/>
+        </StackPanel>
+    </Grid>
+</Window>

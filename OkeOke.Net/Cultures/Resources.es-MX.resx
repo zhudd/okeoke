@@ -1,0 +1,3070 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+	<xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+		<xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+		<xsd:element name="root" msdata:IsDataSet="true">
+			<xsd:complexType>
+				<xsd:choice maxOccurs="unbounded">
+					<xsd:element name="metadata">
+						<xsd:complexType>
+							<xsd:sequence>
+								<xsd:element name="value" type="xsd:string" minOccurs="0" />
+							</xsd:sequence>
+							<xsd:attribute name="name" use="required" type="xsd:string" />
+							<xsd:attribute name="type" type="xsd:string" />
+							<xsd:attribute name="mimetype" type="xsd:string" />
+							<xsd:attribute ref="xml:space" />
+						</xsd:complexType>
+					</xsd:element>
+					<xsd:element name="assembly">
+						<xsd:complexType>
+							<xsd:attribute name="alias" type="xsd:string" />
+							<xsd:attribute name="name" type="xsd:string" />
+						</xsd:complexType>
+					</xsd:element>
+					<xsd:element name="data">
+						<xsd:complexType>
+							<xsd:sequence>
+								<xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+								<xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+							</xsd:sequence>
+							<xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+							<xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+							<xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+							<xsd:attribute ref="xml:space" />
+						</xsd:complexType>
+					</xsd:element>
+					<xsd:element name="resheader">
+						<xsd:complexType>
+							<xsd:sequence>
+								<xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+							</xsd:sequence>
+							<xsd:attribute name="name" type="xsd:string" use="required" />
+						</xsd:complexType>
+					</xsd:element>
+				</xsd:choice>
+			</xsd:complexType>
+		</xsd:element>
+	</xsd:schema>
+	<resheader name="resmimetype">
+		<value>text/microsoft-resx</value>
+	</resheader>
+	<resheader name="version">
+		<value>2.0</value>
+	</resheader>
+	<resheader name="reader">
+		<value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+	</resheader>
+	<resheader name="writer">
+		<value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+	</resheader>
+	<data name="N_TestString" xml:space="preserve">
+    <value>prueba</value>
+  </data>
+	<data name="N_WindowTitle" xml:space="preserve">
+    <value>OkeOke.Net</value>
+  </data>
+	<data name="N_User" xml:space="preserve">
+    <value>Usuario</value>
+  </data>
+	<data name="EP_AccessDBFailed" xml:space="preserve">
+    <value>No se ha podido acceder a base de datos {0}. Se creará una base de datos vacía. Utilice el Asistente para agregar más archivos multimedia a la base de datos.</value>
+  </data>
+	<data name="E_DBNotFound" xml:space="preserve">
+    <value>Base de datos no encontrada</value>
+  </data>
+	<data name="E_GetConfigFailed" xml:space="preserve">
+    <value>Error al leer la configuración de la aplicación, se utilizará por defecto.</value>
+  </data>
+	<data name="N_Clear" xml:space="preserve">
+    <value>Claro</value>
+  </data>
+	<data name="N_Keyword" xml:space="preserve">
+    <value>Palabra clave</value>
+  </data>
+	<data name="N_SingerName" xml:space="preserve">
+    <value>Nombre de la cantante.</value>
+  </data>
+	<data name="N_SingerType" xml:space="preserve">
+    <value>Tipo de cantante.</value>
+  </data>
+	<data name="N_SongType" xml:space="preserve">
+    <value>Tipo de canción</value>
+  </data>
+	<data name="N_Tag" xml:space="preserve">
+    <value>Etiqueta</value>
+  </data>
+	<data name="N_Type" xml:space="preserve">
+    <value>Tipo</value>
+  </data>
+	<data name="N_MediaClip" xml:space="preserve">
+    <value>Clip multimedia</value>
+  </data>
+	<data name="N_MyFavorite" xml:space="preserve">
+    <value>Mis Favoritos</value>
+  </data>
+	<data name="N_MyPerformance" xml:space="preserve">
+    <value>Mi rendimiento</value>
+  </data>
+	<data name="N_QuickSearch" xml:space="preserve">
+    <value>Búsqueda rápida</value>
+  </data>
+	<data name="N_SearchBySinger" xml:space="preserve">
+    <value>Búsqueda por el cantante.</value>
+  </data>
+	<data name="N_FoundColumn" xml:space="preserve">
+    <value>Encontrar:</value>
+  </data>
+	<data name="N_SearchEllipsis" xml:space="preserve">
+    <value>Búsqueda...</value>
+  </data>
+	<data name="N_All" xml:space="preserve">
+    <value>&lt;Todos&gt;</value>
+  </data>
+	<data name="N_Female" xml:space="preserve">
+    <value>Hembra</value>
+  </data>
+	<data name="N_Group" xml:space="preserve">
+    <value>Grupo</value>
+  </data>
+	<data name="N_Male" xml:space="preserve">
+    <value>Macho</value>
+  </data>
+	<data name="N_Other" xml:space="preserve">
+    <value>Otros</value>
+  </data>
+	<data name="N_Unknown" xml:space="preserve">
+    <value>Desconocido</value>
+  </data>
+	<data name="EN_Karaoke" xml:space="preserve">
+    <value>Karaoke</value>
+  </data>
+	<data name="EN_OrderedReplay" xml:space="preserve">
+    <value>Ordenó la repetición</value>
+  </data>
+	<data name="EN_RandomReplay" xml:space="preserve">
+    <value>Reproducción aleatoria</value>
+  </data>
+	<data name="N_KTVType" xml:space="preserve">
+    <value>KTV tipo</value>
+  </data>
+	<data name="N_Active" xml:space="preserve">
+    <value>Activo</value>
+  </data>
+	<data name="N_AddUser" xml:space="preserve">
+    <value>Agregar usuario</value>
+  </data>
+	<data name="N_AutoDisableMIC" xml:space="preserve">
+    <value>Desactivar automáticamente MIC al no registrar</value>
+  </data>
+	<data name="N_AutoVKeyBD" xml:space="preserve">
+    <value>Mostrar automáticamente teclado virtual</value>
+  </data>
+	<data name="N_Cancel" xml:space="preserve">
+    <value>Cancelar</value>
+  </data>
+	<data name="N_Close" xml:space="preserve">
+    <value>Cerrar</value>
+  </data>
+	<data name="N_DefaultUser" xml:space="preserve">
+    <value>Usuario predeterminado</value>
+  </data>
+	<data name="N_Disabled" xml:space="preserve">
+    <value>Discapacitados</value>
+  </data>
+	<data name="N_Duration" xml:space="preserve">
+    <value>Duración</value>
+  </data>
+	<data name="N_Email" xml:space="preserve">
+    <value>Correo electrónico</value>
+  </data>
+	<data name="N_Found" xml:space="preserve">
+    <value>Encontrado</value>
+  </data>
+	<data name="N_Index" xml:space="preserve">
+    <value>Índice</value>
+  </data>
+	<data name="N_IsOnline" xml:space="preserve">
+    <value>Está en línea</value>
+  </data>
+	<data name="N_KTVName" xml:space="preserve">
+    <value>KTV nombre</value>
+  </data>
+	<data name="N_KTVOption" xml:space="preserve">
+    <value>Opción KTV</value>
+  </data>
+	<data name="N_MasterDatabase" xml:space="preserve">
+    <value>Base de datos maestra</value>
+  </data>
+	<data name="N_MPlayerLocation" xml:space="preserve">
+    <value>Ubicación de MPlayer</value>
+  </data>
+	<data name="N_MyDatabase" xml:space="preserve">
+    <value>Mi base de datos</value>
+  </data>
+	<data name="N_Name" xml:space="preserve">
+    <value>Nombre</value>
+  </data>
+	<data name="N_PlayerMonitor" xml:space="preserve">
+    <value>Monitor de jugador</value>
+  </data>
+	<data name="N_PlayMode" xml:space="preserve">
+    <value>Modo de reproducción</value>
+  </data>
+	<data name="N_RecordFolder" xml:space="preserve">
+    <value>Carpeta de registro</value>
+  </data>
+	<data name="N_Save" xml:space="preserve">
+    <value>Guardar</value>
+  </data>
+	<data name="N_Search" xml:space="preserve">
+    <value>Búsqueda</value>
+  </data>
+	<data name="N_Singer" xml:space="preserve">
+    <value>Cantante</value>
+  </data>
+	<data name="N_SingerOption" xml:space="preserve">
+    <value>Opción de cantante.</value>
+  </data>
+	<data name="N_ShowUncopedKTV" xml:space="preserve">
+    <value>Mostrar KTV uncopied</value>
+  </data>
+	<data name="N_AboutOkeOkeNet" xml:space="preserve">
+    <value>Acerca de OkeOke.Net</value>
+  </data>
+	<data name="N_AddKTV" xml:space="preserve">
+    <value>Añadir KTV</value>
+  </data>
+	<data name="N_AddKTVDetail" xml:space="preserve">
+    <value>Añadir KTV más a base de datos</value>
+  </data>
+	<data name="N_AddMediaToPlayList" xml:space="preserve">
+    <value>Agregar multimedia seleccionados a la lista de reproducción</value>
+  </data>
+	<data name="N_CloseApplication" xml:space="preserve">
+    <value>Cerrar la aplicación
+</value>
+  </data>
+	<data name="N_ConfigAppSetting" xml:space="preserve">
+    <value>Configurar la configuración de la aplicación</value>
+  </data>
+	<data name="N_Delete" xml:space="preserve">
+    <value>Eliminar</value>
+  </data>
+	<data name="N_DeletePlayItem" xml:space="preserve">
+    <value>Suprimir los seleccionados en la lista de reproducción</value>
+  </data>
+	<data name="N_DisableRecord" xml:space="preserve">
+    <value>Deshabilitar el registro</value>
+  </data>
+	<data name="N_DisableRecordDetail" xml:space="preserve">
+    <value>Desactivar la función de grabación</value>
+  </data>
+	<data name="N_EditUserInfo" xml:space="preserve">
+    <value>Editar información de usuario</value>
+  </data>
+	<data name="N_EnableRecord" xml:space="preserve">
+    <value>Activar registro</value>
+  </data>
+	<data name="N_EnableRecordDetail" xml:space="preserve">
+    <value>Activar la función de grabación</value>
+  </data>
+	<data name="N_EnableVKbd" xml:space="preserve">
+    <value>Habilitar el teclado Virtual</value>
+  </data>
+	<data name="N_ManageDatabase" xml:space="preserve">
+    <value>Administrar base de datos</value>
+  </data>
+	<data name="N_ManageUser" xml:space="preserve">
+    <value>Gestionar usuarios</value>
+  </data>
+	<data name="N_MoreOptions" xml:space="preserve">
+    <value>Haga clic aquí para ver más opciones</value>
+  </data>
+	<data name="N_MoveDown" xml:space="preserve">
+    <value>Mover hacia abajo</value>
+  </data>
+	<data name="N_MoveDownDetail" xml:space="preserve">
+    <value>Mover el seleccionado hacia abajo en la lista de reproducción</value>
+  </data>
+	<data name="N_MoveToTop" xml:space="preserve">
+    <value>Moverse al siguiente elemento</value>
+  </data>
+	<data name="N_MoveToTopDetail" xml:space="preserve">
+    <value>Mover el seleccionado para ser el próximo reproducir elemento</value>
+  </data>
+	<data name="N_MoveUp" xml:space="preserve">
+    <value>Mover hacia arriba</value>
+  </data>
+	<data name="N_MoveUpDetail" xml:space="preserve">
+    <value>Mover el seleccionado hacia arriba en la lista de reproducción</value>
+  </data>
+	<data name="N_OkeOkeNet" xml:space="preserve">
+    <value>OkeOke.Net</value>
+  </data>
+	<data name="N_Pause" xml:space="preserve">
+    <value>Pausa</value>
+  </data>
+	<data name="N_Play" xml:space="preserve">
+    <value>Jugar</value>
+  </data>
+	<data name="N_Skip" xml:space="preserve">
+    <value>Skip</value>
+  </data>
+	<data name="N_SwitchAudio" xml:space="preserve">
+    <value>Conmutador Audio</value>
+  </data>
+	<data name="N_SwitchAudioDetail" xml:space="preserve">
+    <value>Canal de cambie/pista audio</value>
+  </data>
+	<data name="N_AddUserDetail" xml:space="preserve">
+    <value>Crear un nuevo usuario</value>
+  </data>
+	<data name="N_ManageDatabaseDetail" xml:space="preserve">
+    <value>Ver y editar la base de datos</value>
+  </data>
+	<data name="N_ManageUserDetail" xml:space="preserve">
+    <value>Ver y editar información de usuario</value>
+  </data>
+	<data name="N_PlayDetail" xml:space="preserve">
+    <value>Reproducir elemento seleccionado actual</value>
+  </data>
+	<data name="N_SkipDetail" xml:space="preserve">
+    <value>Elemento juego actual Skip</value>
+  </data>
+	<data name="N_PauseDetail" xml:space="preserve">
+    <value>Pausar jugando tema</value>
+  </data>
+	<data name="N_Add" xml:space="preserve">
+    <value>Añadir</value>
+  </data>
+	<data name="N_CultureNameMapping" xml:space="preserve">
+    <value>Asignación de nombre de cultura</value>
+  </data>
+	<data name="N_KTV" xml:space="preserve">
+    <value>KTV</value>
+  </data>
+	<data name="N_KTVPickHistory" xml:space="preserve">
+    <value>Historia de picking KTV</value>
+  </data>
+	<data name="N_KTVTag" xml:space="preserve">
+    <value>KTV etiqueta</value>
+  </data>
+	<data name="N_MediaClipTag" xml:space="preserve">
+    <value>Etiqueta de Clip multimedia</value>
+  </data>
+	<data name="N_MyPerformanceTag" xml:space="preserve">
+    <value>Mi etiqueta de rendimiento</value>
+  </data>
+	<data name="N_Remove" xml:space="preserve">
+    <value>Quitar</value>
+  </data>
+	<data name="N_AccompanimentAudio" xml:space="preserve">
+    <value>Audio de acompañamiento</value>
+  </data>
+	<data name="N_Acronym" xml:space="preserve">
+    <value>Acrónimo</value>
+  </data>
+	<data name="N_AudioTrackNum" xml:space="preserve">
+    <value>Número de pista de Audio</value>
+  </data>
+	<data name="N_Codec" xml:space="preserve">
+    <value>Codec</value>
+  </data>
+	<data name="N_Height" xml:space="preserve">
+    <value>Altura</value>
+  </data>
+	<data name="N_Language" xml:space="preserve">
+    <value>Idioma</value>
+  </data>
+	<data name="N_Length" xml:space="preserve">
+    <value>Longitud</value>
+  </data>
+	<data name="N_Note" xml:space="preserve">
+    <value>Nota</value>
+  </data>
+	<data name="N_OriginalAudio" xml:space="preserve">
+    <value>Audio original</value>
+  </data>
+	<data name="N_Path" xml:space="preserve">
+    <value>Ruta de acceso</value>
+  </data>
+	<data name="N_Width" xml:space="preserve">
+    <value>Ancho</value>
+  </data>
+	<data name="N_Alias" xml:space="preserve">
+    <value>Alias</value>
+  </data>
+	<data name="N_AudioDelay" xml:space="preserve">
+    <value>Retraso de audio</value>
+  </data>
+	<data name="N_DateRecorded" xml:space="preserve">
+    <value>Fecha registrada</value>
+  </data>
+	<data name="N_Rating" xml:space="preserve">
+    <value>Calificación</value>
+  </data>
+	<data name="N_VolumeAdjust" xml:space="preserve">
+    <value>Ajuste de volumen</value>
+  </data>
+	<data name="N_Culture" xml:space="preserve">
+    <value>Cultura</value>
+  </data>
+	<data name="N_LastPickedDateTime" xml:space="preserve">
+    <value>Última vez seleccionado</value>
+  </data>
+	<data name="N_OriginalWord" xml:space="preserve">
+    <value>Palabra original</value>
+  </data>
+	<data name="N_PickCount" xml:space="preserve">
+    <value>PickCount</value>
+  </data>
+	<data name="N_SingerTag" xml:space="preserve">
+    <value>Etiqueta de la cantante.</value>
+  </data>
+	<data name="N_SourceLanguageName" xml:space="preserve">
+    <value>Nombre del idioma</value>
+  </data>
+	<data name="N_TargetLanguageName" xml:space="preserve">
+    <value>Idioma de la interfaz de usuario</value>
+  </data>
+	<data name="N_TranslatedName" xml:space="preserve">
+    <value>Nombre traducido</value>
+  </data>
+	<data name="N_TranslatedWord" xml:space="preserve">
+    <value>Palabra traducida</value>
+  </data>
+	<data name="N_AudioTrack" xml:space="preserve">
+    <value>Pista de audio</value>
+  </data>
+	<data name="N_LeftAudioChannel" xml:space="preserve">
+    <value>Canal de Audio izquierdo</value>
+  </data>
+	<data name="N_RightAudioChannel" xml:space="preserve">
+    <value>Canal de Audio de derecho</value>
+  </data>
+	<data name="N_MultipleSingers" xml:space="preserve">
+    <value>Varios cantantes</value>
+  </data>
+	<data name="N_Solo" xml:space="preserve">
+    <value>Solo</value>
+  </data>
+	<data name="N_Threesome" xml:space="preserve">
+    <value>Trío</value>
+  </data>
+	<data name="N_Twosome" xml:space="preserve">
+    <value>Pareja</value>
+  </data>
+	<data name="N_RemoveAllTag" xml:space="preserve">
+    <value>Eliminar todos</value>
+  </data>
+	<data name="N_RemoveSelectedTag" xml:space="preserve">
+    <value>Eliminar seleccionados</value>
+  </data>
+	<data name="N_ShowMediaClipSelection" xml:space="preserve">
+    <value>Mostrar panel de selección de Clip multimedia</value>
+  </data>
+	<data name="N_ShowMyPerformanceSelection" xml:space="preserve">
+    <value>Mostrar panel de selección de mi rendimiento</value>
+  </data>
+	<data name="N_NotMaximizePlayer" xml:space="preserve">
+    <value>No maximizar jugador automáticamente</value>
+  </data>
+	<data name="N_PrimaryDisplay" xml:space="preserve">
+    <value>Maximizar el jugador en la pantalla principal</value>
+  </data>
+	<data name="N_SecondaryDisplay" xml:space="preserve">
+    <value>Maximizar el jugador en pantalla secundaria</value>
+  </data>
+	<data name="N_ShowAll" xml:space="preserve">
+    <value>Mostrar todos</value>
+  </data>
+	<data name="N_Guest" xml:space="preserve">
+    <value>Invitado</value>
+  </data>
+	<data name="N_ItemModified" xml:space="preserve">
+    <value>Artículo modificado</value>
+  </data>
+	<data name="N_SaveChangeQuestion" xml:space="preserve">
+    <value>Elemento fue por última vez, ¿desea guardar los cambios?</value>
+  </data>
+	<data name="N_DetailsEllipsis" xml:space="preserve">
+    <value>Detalles...</value>
+  </data>
+	<data name="P_PlayItemFailedMsg" xml:space="preserve">
+    <value>No se encuentra jugando elemento error, {0} en la base de datos!</value>
+  </data>
+	<data name="N_PlayItemFailed" xml:space="preserve">
+    <value>Jugar tema fallido</value>
+  </data>
+	<data name="N_AddNewTag" xml:space="preserve">
+    <value>Añadir etiqueta nueva</value>
+  </data>
+	<data name="EP_InitMPlayerFailed" xml:space="preserve">
+    <value>No se pudo inicializar mPlayer, mensaje de error: {0}</value>
+  </data>
+	<data name="N_InitMPlayerFailed" xml:space="preserve">
+    <value>Error de inicialización mPlayer</value>
+  </data>
+	<data name="N_AddMoreKTV" xml:space="preserve">
+    <value>Añadir más KTV</value>
+  </data>
+	<data name="N_FileLocationsScanOptions" xml:space="preserve">
+    <value>Ubicaciones de archivos y opciones de análisis</value>
+  </data>
+	<data name="N_FileTypes" xml:space="preserve">
+    <value>Tipos de archivo</value>
+  </data>
+	<data name="N_Folder" xml:space="preserve">
+    <value>Carpeta</value>
+  </data>
+	<data name="N_HideDiskLabelEtc" xml:space="preserve">
+    <value>Ocultar la etiqueta de disco para los archivos en el mismo disco de OkeOke.Net</value>
+  </data>
+	<data name="N_IgnoreFilesInDB" xml:space="preserve">
+    <value>Omitir archivos existentes en la base de datos</value>
+  </data>
+	<data name="N_IncludeSubfolders" xml:space="preserve">
+    <value>Incluir subcarpetas</value>
+  </data>
+	<data name="N_Start" xml:space="preserve">
+    <value>Inicio</value>
+  </data>
+	<data name="N_Stop" xml:space="preserve">
+    <value>Parada</value>
+  </data>
+	<data name="N_TagAlreadyExist" xml:space="preserve">
+    <value>Etiqueta ya existe</value>
+  </data>
+	<data name="P_TagAlreadyExist" xml:space="preserve">
+    <value>Etiqueta {0} ya existe. No se creará ninguna etiqueta con el mismo nombre. ¿Desea utilizar la etiqueta existente?</value>
+  </data>
+	<data name="N_AddMoreMediaClip" xml:space="preserve">
+    <value>Añadir más Clips multimedia</value>
+  </data>
+	<data name="N_AddFileNotInMasterDB" xml:space="preserve">
+    <value>Agregar archivos no indexados en la base de datos master</value>
+  </data>
+	<data name="N_AddMediaClips" xml:space="preserve">
+    <value>Agregar Clips multimedia</value>
+  </data>
+	<data name="N_AddMediaClipsDetail" xml:space="preserve">
+    <value>Añadir más clips multimedia a la base de datos</value>
+  </data>
+	<data name="E_CantFindFolder" xml:space="preserve">
+    <value>No se puede encontrar la carpeta especificada.</value>
+  </data>
+	<data name="E_CantFindPlayerInFolder" xml:space="preserve">
+    <value>No se puede encontrar el jugador en la ubicación especificada.</value>
+  </data>
+	<data name="E_PlayerNotExecutable" xml:space="preserve">
+    <value>Jugador debe ser un archivo ejecutable.</value>
+  </data>
+	<data name="N_IncludeSubfoldersQ" xml:space="preserve">
+    <value>¿Desea incluir las subcarpetas?</value>
+  </data>
+	<data name="N_MasterDatabaseToolTip" xml:space="preserve">
+    <value>Base de datos contiene toda la información medios</value>
+  </data>
+	<data name="N_MyDatabaseToolTip" xml:space="preserve">
+    <value>Base de datos contiene toda la información de medios de comunicación locales</value>
+  </data>
+	<data name="N_NeedOneFolderOrFile" xml:space="preserve">
+    <value>Agregue al menos una carpeta o archivo que desee explorar.</value>
+  </data>
+	<data name="N_NewUser" xml:space="preserve">
+    <value>Nuevo usuario</value>
+  </data>
+	<data name="N_NoFolderOrFileSpecified" xml:space="preserve">
+    <value>Ninguna carpeta de destino o el archivo especificado</value>
+  </data>
+	<data name="N_RecordFolderToolTip" xml:space="preserve">
+    <value>Carpeta utilizada para guardar tus canciones grabadas</value>
+  </data>
+	<data name="N_SelectPlayer" xml:space="preserve">
+    <value>Seleccione el reproductor</value>
+  </data>
+	<data name="N_SelectMasterOkeDB" xml:space="preserve">
+    <value>Seleccione Master OkeOke base de datos</value>
+  </data>
+	<data name="N_SelectMyOkeDB" xml:space="preserve">
+    <value>Seleccione la base de datos OkeOke</value>
+  </data>
+	<data name="N_OriginalSinger" xml:space="preserve">
+    <value>Cantante original</value>
+  </data>
+	<data name="N_SongName" xml:space="preserve">
+    <value>Nombre de la canción</value>
+  </data>
+	<data name="N_Enter" xml:space="preserve">
+    <value>Entrar</value>
+  </data>
+	<data name="N_WordSpace" xml:space="preserve">
+    <value>Espacio</value>
+  </data>
+	<data name="N_UserName" xml:space="preserve">
+    <value>Nombre de usuario</value>
+  </data>
+	<data name="N_RecordFailed" xml:space="preserve">
+    <value>Registro de errores</value>
+  </data>
+	<data name="N_ConfigurationError" xml:space="preserve">
+    <value>Error de configuración</value>
+  </data>
+	<data name="N_NoRecordedKTVFolderConfigured" xml:space="preserve">
+    <value>No ha configurado la carpeta para almacenar grabaciones pero, por favor hacerlo antes de intentar la grabación de enbale.</value>
+  </data>
+	<data name="EP_ImporterInitFailed" xml:space="preserve">
+    <value>Inicializando importador plugin error, mensaje de error: {0}</value>
+  </data>
+	<data name="N_KTVImporterPlugin" xml:space="preserve">
+    <value>KTV importador Plugin</value>
+  </data>
+	<data name="N_None" xml:space="preserve">
+    <value>Ninguno</value>
+  </data>
+	<data name="EP_PluginInitFailed" xml:space="preserve">
+    <value>Plugin no se pudo inicializar, mensaje de error: {0}</value>
+  </data>
+	<data name="EP_PluginInitFailedTitle" xml:space="preserve">
+    <value>Error de inicialización</value>
+  </data>
+	<data name="N_SelectKTVFolder" xml:space="preserve">
+    <value>Por favor, seleccione la carpeta que contiene archivos KTV</value>
+  </data>
+	<data name="N_SelectMediaClipFolder" xml:space="preserve">
+    <value>Por favor, seleccione la carpeta que contiene los clips multimedia</value>
+  </data>
+	<data name="N_SelectedFiles" xml:space="preserve">
+    <value>Archivos seleccionados</value>
+  </data>
+	<data name="N_SelectedFolders" xml:space="preserve">
+    <value>Carpetas seleccionadas</value>
+  </data>
+	<data name="N_File" xml:space="preserve">
+    <value>Archivo</value>
+  </data>
+	<data name="N_AddedKTV" xml:space="preserve">
+    <value>KTVs agregados</value>
+  </data>
+	<data name="N_AddedMediaClip" xml:space="preserve">
+    <value>Clips agregado multimedia</value>
+  </data>
+	<data name="N_ViewDetail" xml:space="preserve">
+    <value>Ver detalle</value>
+  </data>
+	<data name="N_RunAutoUpgrade" xml:space="preserve">
+    <value>¿Hay disponible una versión más reciente, que desea ejecutar la actualización automática?</value>
+  </data>
+	<data name="N_FileName" xml:space="preserve">
+    <value>Nombre de archivo</value>
+  </data>
+	<data name="N_Error" xml:space="preserve">
+    <value>Error</value>
+  </data>
+	<data name="N_MoreThan1MatchSingerFound" xml:space="preserve">
+    <value>Encuentra más de un cantante con la palabra clave coincidente en nombre o siglas.</value>
+  </data>
+	<data name="N_NoMatchSingerFound" xml:space="preserve">
+    <value>No se ha podido encontrar ningún cantante con la palabra clave coincidente en nombre o siglas.</value>
+  </data>
+	<data name="N_Warning" xml:space="preserve">
+    <value>Advertencia</value>
+  </data>
+	<data name="N_DeleteSelectedItems" xml:space="preserve">
+    <value>Eliminar elementos seleccionados</value>
+  </data>
+	<data name="N_SureToDelectKTVs" xml:space="preserve">
+    <value>¿Está seguro de eliminar KTVs seleccionados?</value>
+  </data>
+	<data name="N_SureToDelectSingers" xml:space="preserve">
+    <value>¿Está seguro de eliminar los cantantes seleccionados?</value>
+  </data>
+	<data name="N_AdjustEqualizerAndPitch" xml:space="preserve">
+    <value>Ajuste el ecualizador y tono</value>
+  </data>
+	<data name="N_CheckUpgrade" xml:space="preserve">
+    <value>Compruebe la actualización</value>
+  </data>
+	<data name="N_CheckUpgradeAvailability" xml:space="preserve">
+    <value>Compruebe si la actualización está disponible</value>
+  </data>
+	<data name="N_Replay" xml:space="preserve">
+    <value>Reproducción</value>
+  </data>
+	<data name="N_ReplayCurrentItem" xml:space="preserve">
+    <value>Elemento actual de la reproducción</value>
+  </data>
+	<data name="N_Reset" xml:space="preserve">
+    <value>Restablecer</value>
+  </data>
+	<data name="N_UpgradeNotAvailable" xml:space="preserve">
+    <value>Está ejecutando la última versión, ninguna actualización necesaria.</value>
+  </data>
+	<data name="P_CheckUpgradeFailed" xml:space="preserve">
+    <value>Error en la actualización de verificación con error: {0}</value>
+  </data>
+	<data name="N_Equalizer" xml:space="preserve">
+    <value>Ecualizador</value>
+  </data>
+	<data name="N_Pitch" xml:space="preserve">
+    <value>Tono</value>
+  </data>
+	<data name="E_DotNetNotInstalled" xml:space="preserve">
+    <value>El programa requiere.NET Framework 3.5 SP1 o superior, que no se encuentra en el sistema. Se cerrará el programa.</value>
+  </data>
+	<data name="E_SQLceNotInstalled" xml:space="preserve">
+    <value>El programa requiere SQL Server Compact Edition 3.5 SP1 o superior, que no se encuentra en el sistema. Se cerrará el programa.</value>
+  </data>
+	<data name="N_AudioFilterSetting" xml:space="preserve">
+    <value>Configuración de filtro de audio</value>
+  </data>
+	<data name="N_Enable51Audio" xml:space="preserve">
+    <value>Permitir la salida de Audio para el sistema de sonido 5.1</value>
+  </data>
+	<data name="N_AccOrgNotConfigured" xml:space="preserve">
+    <value>El elemento actual no han acompañar y configurado de audio original. Error de audio de interruptor automático. Intente seleccionar canales de pista de audio de forma manual.</value>
+  </data>
+	<data name="N_VoiceRemoval" xml:space="preserve">
+    <value>Eliminación de voz</value>
+  </data>
+	<data name="E_LoadPlayListFailed" xml:space="preserve">
+    <value>No se pudo cargar la lista de reproducción, error: {0}</value>
+  </data>
+	<data name="E_SavePlayListFailed" xml:space="preserve">
+    <value>Error al guardar la lista de reproducción, error: {0}</value>
+  </data>
+	<data name="N_ConfirmSaveAs" xml:space="preserve">
+    <value>Confirmar guardar como</value>
+  </data>
+	<data name="N_LoadPlayList" xml:space="preserve">
+    <value>Lista de reproducción de carga</value>
+  </data>
+	<data name="N_SavePlayList" xml:space="preserve">
+    <value>Guardar la lista de reproducción</value>
+  </data>
+	<data name="P_FileExistWarning" xml:space="preserve">
+    <value>{0} ya existe. ¿Desea reemplazarlo?</value>
+  </data>
+	<data name="N_LoadRecentPlayList" xml:space="preserve">
+    <value>Lista de reproducción recientes de carga</value>
+  </data>
+	<data name="N_UserNotFound" xml:space="preserve">
+    <value>No se encontró el usuario</value>
+  </data>
+	<data name="E_FailedtoInitDB" xml:space="preserve">
+    <value>Error al inicializar el acceso de la base de datos. Por favor, compruebe que ha instalado el SP2 de 3.5 SQLce.</value>
+  </data>
+	<data name="N_CreateNewLocalUser" xml:space="preserve">
+    <value>Crear nueva cuenta de usuario local</value>
+  </data>
+	<data name="N_CreateNewOnlineUser" xml:space="preserve">
+    <value>Crear cuenta de usuario en línea</value>
+  </data>
+	<data name="N_LoadOnlineUser" xml:space="preserve">
+    <value>Iniciar sesión con la cuenta de usuario en línea</value>
+  </data>
+	<data name="N_Next" xml:space="preserve">
+    <value>Siguiente</value>
+  </data>
+	<data name="N_SelectAccountType" xml:space="preserve">
+    <value>Seleccione el tipo de cuenta</value>
+  </data>
+	<data name="N_AckUserAgreement" xml:space="preserve">
+    <value>Acuerdo tras acuerdo de usuario</value>
+  </data>
+	<data name="N_Agree" xml:space="preserve">
+    <value>De acuerdo</value>
+  </data>
+	<data name="N_EnterNewLocalAccInfo" xml:space="preserve">
+    <value>Introduzca la información de cuenta.</value>
+  </data>
+	<data name="N_EnterNewOnlineAccInfo" xml:space="preserve">
+    <value>Introduzca información de nueva cuenta en línea:</value>
+  </data>
+	<data name="N_EnterOnlineAccInfo" xml:space="preserve">
+    <value>Introduzca la información de sesión de cuenta en línea:</value>
+  </data>
+	<data name="N_EnterVerificationCode" xml:space="preserve">
+    <value>Por favor, comprueba tu correo electrónico para recuperar el código de verificación.</value>
+  </data>
+	<data name="N_NickName" xml:space="preserve">
+    <value>Nombre de Nick</value>
+  </data>
+	<data name="N_Password" xml:space="preserve">
+    <value>Contraseña</value>
+  </data>
+	<data name="N_PasswordAgain" xml:space="preserve">
+    <value>Confirmar contraseña</value>
+  </data>
+	<data name="N_RemainLogin" xml:space="preserve">
+    <value>Siendo el inicio de sesión en el equipo</value>
+  </data>
+	<data name="N_UserAgreement" xml:space="preserve">
+    <value>Acuerdo de usuario</value>
+  </data>
+	<data name="N_VerificationCode" xml:space="preserve">
+    <value>Código de verificación</value>
+  </data>
+	<data name="N_UserNameAlreadyEixisted" xml:space="preserve">
+    <value>El nombre ya es utilizado por otro usuario. Utilice un nombre distinto.</value>
+  </data>
+	<data name="E_TokenNotValid" xml:space="preserve">
+    <value>El código de verificación introducido no es válido.</value>
+  </data>
+	<data name="N_AccountNotFound" xml:space="preserve">
+    <value>El servidor web no puede encontrar la cuenta de usuario.</value>
+  </data>
+	<data name="N_ComputerBlocked" xml:space="preserve">
+    <value>Este equipo se bloquea a cualquier servicio, por favor contacto apoyo si piensa que esto es un error.</value>
+  </data>
+	<data name="N_CreateAccountFailed" xml:space="preserve">
+    <value>Error al crear una cuenta. Póngase en contacto con el soporte para corregir este error.</value>
+  </data>
+	<data name="N_EmailAlreadyExist" xml:space="preserve">
+    <value>El correo electrónico ya es utilizado por otro usuario. Utilice un correo electrónico diferente.</value>
+  </data>
+	<data name="N_ServerNotRead" xml:space="preserve">
+    <value>El servidor web no está listo para el servicio.</value>
+  </data>
+	<data name="N_TokenNotMatch" xml:space="preserve">
+    <value>No coincide con el código de verificación.</value>
+  </data>
+	<data name="E_EmailUserChangeBoth" xml:space="preserve">
+    <value>No puede cambiar el nombre de usuario y correo electrónico en el mismo nombre, vuelva a intentarlo.</value>
+  </data>
+	<data name="E_PasswordNotMatch" xml:space="preserve">
+    <value>Las dos contraseñas introducidas no coinciden, por favor intente nuevamente.</value>
+  </data>
+	<data name="N_of" xml:space="preserve">
+    <value>de</value>
+  </data>
+	<data name="N_processed" xml:space="preserve">
+    <value>procesado</value>
+  </data>
+	<data name="N_Progress" xml:space="preserve">
+    <value>Progreso</value>
+  </data>
+	<data name="N_Status" xml:space="preserve">
+    <value>Estado</value>
+  </data>
+	<data name="N_DiskLabelTool" xml:space="preserve">
+    <value>Herramienta de la etiqueta de disco</value>
+  </data>
+	<data name="N_NewDiskLabel" xml:space="preserve">
+    <value>Nueva etiqueta de disco</value>
+  </data>
+	<data name="N_OldDiskLabel" xml:space="preserve">
+    <value>Etiqueta de disco anterior</value>
+  </data>
+	<data name="E_InvalidDiskLabel" xml:space="preserve">
+    <value>Etiqueta de disco no válido!</value>
+  </data>
+	<data name="N_ActionFinished" xml:space="preserve">
+    <value>Acción final</value>
+  </data>
+	<data name="N_Convert" xml:space="preserve">
+    <value>Convertir</value>
+  </data>
+	<data name="P_EntriesUpdatedWithNewDiskLabel" xml:space="preserve">
+    <value>{0} entradas se actualizan con la nueva etiqueta de disco.</value>
+  </data>
+	<data name="P_KTVUpdatedWithNewDiskLabel" xml:space="preserve">
+    <value>KTV: {0}</value>
+  </data>
+	<data name="P_MediaClipUpdatedWithNewDiskLabel" xml:space="preserve">
+    <value>MediaClips: {0}</value>
+  </data>
+	<data name="P_MyPerfUpdatedWithNewDiskLabel" xml:space="preserve">
+    <value>Mi rendimiento: {0}</value>
+  </data>
+	<data name="P_FailedtoRecord" xml:space="preserve">
+    <value>No se pudo iniciar la grabación, el mensaje de error: {0}</value>
+  </data>
+	<data name="E_NoRecordingDeviceFound" xml:space="preserve">
+    <value>No se encuentra ningún dispositivo de grabación</value>
+  </data>
+	<data name="N_ConfirmToExit" xml:space="preserve">
+    <value>Confirmar salida</value>
+  </data>
+	<data name="N_StillUploading" xml:space="preserve">
+    <value>Carga no ha terminado, ¿está seguro de que desea salir?</value>
+  </data>
+	<data name="N_UploadEllipsis" xml:space="preserve">
+    <value>Cargar...</value>
+  </data>
+	<data name="N_Failed" xml:space="preserve">
+    <value>No se pudo</value>
+  </data>
+	<data name="N_Finished" xml:space="preserve">
+    <value>Terminado</value>
+  </data>
+	<data name="N_Pending" xml:space="preserve">
+    <value>Pendiente</value>
+  </data>
+	<data name="N_Actions" xml:space="preserve">
+    <value>Acciones</value>
+  </data>
+	<data name="N_AreYouSure" xml:space="preserve">
+    <value>¿Estás seguro?</value>
+  </data>
+	<data name="N_ConfirmToDeleteSelectedItems" xml:space="preserve">
+    <value>Confirmar eliminar los elementos seleccionados</value>
+  </data>
+	<data name="N_CopyPath" xml:space="preserve">
+    <value>Ruta del archivo de copia</value>
+  </data>
+	<data name="N_CopyUrl" xml:space="preserve">
+    <value>Copiar Url</value>
+  </data>
+	<data name="N_CreateEmbeddedHtml" xml:space="preserve">
+    <value>Crear Html incrustado</value>
+  </data>
+	<data name="N_DeleteUploaded" xml:space="preserve">
+    <value>Eliminar archivos cargados</value>
+  </data>
+	<data name="P_FailedToDelete" xml:space="preserve">
+    <value>No se pudo eliminar el archivo {0}</value>
+  </data>
+	<data name="N_LoginFist" xml:space="preserve">
+    <value>Ingrese su cuenta en línea antes de intentar realizar la operación en línea.</value>
+  </data>
+	<data name="N_NotLoginYet" xml:space="preserve">
+    <value>Cuenta no iniciar sesión</value>
+  </data>
+	<data name="N_ConfirmToRemoveOnlineItems" xml:space="preserve">
+    <value>¿Está seguro de que desea eliminar la canción cargada de OkeOke.net?</value>
+  </data>
+	<data name="N_Url" xml:space="preserve">
+    <value>Dirección Web</value>
+  </data>
+	<data name="N_Uploading" xml:space="preserve">
+    <value>Subir</value>
+  </data>
+	<data name="N_AddSelectedItemToPlayList" xml:space="preserve">
+    <value>Añada elementos seleccionados a la lista de reproducción</value>
+  </data>
+	<data name="N_AdvancedSearchKTV_Singer" xml:space="preserve">
+    <value>Búsqueda avanzada, encontrar cantante</value>
+  </data>
+	<data name="N_AdvancedSearchKTV_Song" xml:space="preserve">
+    <value>Búsqueda avanzada, encontrar la canción</value>
+  </data>
+	<data name="N_Backword10Seconds" xml:space="preserve">
+    <value>Backword 10 segundos</value>
+  </data>
+	<data name="N_Forward10Seconds" xml:space="preserve">
+    <value>Reenviar 10 segundos</value>
+  </data>
+	<data name="N_MaximizePlayer" xml:space="preserve">
+    <value>Maximizar el jugador</value>
+  </data>
+	<data name="N_PausePlayCurrent" xml:space="preserve">
+    <value>Elemento actual pausa/Play</value>
+  </data>
+	<data name="N_PlayItem_MoveDown" xml:space="preserve">
+    <value>Mover hacia abajo PlayItem</value>
+  </data>
+	<data name="N_PlayItem_MoveToTop" xml:space="preserve">
+    <value>Mover PlayItem A parte superior</value>
+  </data>
+	<data name="N_PlayItem_MoveUp" xml:space="preserve">
+    <value>Mover arriba PlayItem</value>
+  </data>
+	<data name="N_QuickSearchKTV" xml:space="preserve">
+    <value>Búsqueda rápida de KTV</value>
+  </data>
+	<data name="N_QuickSearchMediaClip" xml:space="preserve">
+    <value>Clips multimedia de búsqueda</value>
+  </data>
+	<data name="N_QuickSearchMyPerformance" xml:space="preserve">
+    <value>Buscar mi rendimiento</value>
+  </data>
+	<data name="N_ReplayCurrent" xml:space="preserve">
+    <value>Elemento actual de la reproducción</value>
+  </data>
+	<data name="N_ShowHideMainWindow" xml:space="preserve">
+    <value>Mostrar u ocultar la ventana principal</value>
+  </data>
+	<data name="N_ShowShortCutConfig" xml:space="preserve">
+    <value>Muestra la configuración de acceso directo</value>
+  </data>
+	<data name="N_SkipCurrent" xml:space="preserve">
+    <value>Elemento de Skip actual</value>
+  </data>
+	<data name="N_VolumeDown" xml:space="preserve">
+    <value>Bajar volumen</value>
+  </data>
+	<data name="N_VolumeUp" xml:space="preserve">
+    <value>Subir el volumen</value>
+  </data>
+	<data name="N_GoToPlayList" xml:space="preserve">
+    <value>Ir a lista de reproducción</value>
+  </data>
+	<data name="N_ArrowDown" xml:space="preserve">
+    <value>Flecha abajo</value>
+  </data>
+	<data name="N_ArrowLeft" xml:space="preserve">
+    <value>Flecha izquierda</value>
+  </data>
+	<data name="N_ArrowRight" xml:space="preserve">
+    <value>Flecha derecha</value>
+  </data>
+	<data name="N_ArrowUp" xml:space="preserve">
+    <value>Flecha arriba</value>
+  </data>
+	<data name="N_ConfigureShortcut" xml:space="preserve">
+    <value>Configurar accesos directos</value>
+  </data>
+	<data name="N_PageDown" xml:space="preserve">
+    <value>Av pág</value>
+  </data>
+	<data name="N_PageUp" xml:space="preserve">
+    <value>Re pág</value>
+  </data>
+	<data name="N_PitchDown" xml:space="preserve">
+    <value>Baje el tono</value>
+  </data>
+	<data name="N_PitchUp" xml:space="preserve">
+    <value>Sube de tono</value>
+  </data>
+	<data name="N_ShortcutKeyUsed" xml:space="preserve">
+    <value>Clave utilizada ya</value>
+  </data>
+	<data name="N_Tab" xml:space="preserve">
+    <value>Ficha</value>
+  </data>
+	<data name="P_ShortcutKeyUsedWarning" xml:space="preserve">
+    <value>La clave que ha introducido ya se utiliza para otro acceso directo {0}. ¿Desea asignar otra clave aleatoria para acceso directo {1}?</value>
+  </data>
+	<data name="N_AreYouSureToLoadDefaultShortcuts" xml:space="preserve">
+    <value>¿Está seguro de que desea cargar la configuración predeterminada de acceso directo?</value>
+  </data>
+	<data name="N_MuteOnOff" xml:space="preserve">
+    <value>Activar/Desactivar silencio</value>
+  </data>
+	<data name="N_MustAgreeEULA" xml:space="preserve">
+    <value>Debe aceptar contrato de licencia de usuario final para poder crear una cuenta en línea.</value>
+  </data>
+	<data name="N_KeyDisabledDetail" xml:space="preserve">
+    <value>La clave introducida está reservada para otro acceso directo y no puede modificarse. Intente otras claves.</value>
+  </data>
+	<data name="N_SaveMPlayerOutput" xml:space="preserve">
+    <value>Guardar la salida de MPlayer</value>
+  </data>
+	<data name="N_StretchFullScreen" xml:space="preserve">
+    <value>Estirar la imagen en modo de pantalla completa</value>
+  </data>
+	<data name="N_DelayGetMediaDetail" xml:space="preserve">
+    <value>Posponer recuperar detalles de archivo de medios para mejorar el rendimiento</value>
+  </data>
+	<data name="N_DefaultAccAid" xml:space="preserve">
+    <value>Por defecto acompañar la pista de Audio</value>
+  </data>
+	<data name="N_DefaultLanguage" xml:space="preserve">
+    <value>Idioma predeterminado</value>
+  </data>
+	<data name="N_DefaultOrgAid" xml:space="preserve">
+    <value>Pista de Audio Original predeterminada</value>
+  </data>
+	<data name="N_FileNameOrPath" xml:space="preserve">
+    <value>Nombre de archivo o ruta de acceso</value>
+  </data>
+	<data name="N_FileNamePattern" xml:space="preserve">
+    <value>Patrón de nombre de archivo</value>
+  </data>
+	<data name="N_FileNamePatternMatch" xml:space="preserve">
+    <value>Coincidencia de patrones de nombre de archivo</value>
+  </data>
+	<data name="N_OK" xml:space="preserve">
+    <value>Vale</value>
+  </data>
+	<data name="N_SingerNameSeperator" xml:space="preserve">
+    <value>Separador de nombre de la cantante.</value>
+  </data>
+	<data name="N_Test" xml:space="preserve">
+    <value>prueba</value>
+  </data>
+	<data name="N_UseFolderAsSinger" xml:space="preserve">
+    <value>Nombre de la carpeta de usuario primario como cantante.</value>
+  </data>
+	<data name="N_OtherInfoPattern" xml:space="preserve">
+    <value>&lt;OtherInfo&gt;</value>
+  </data>
+	<data name="N_PatternSample" xml:space="preserve">
+    <value>&lt;singer&gt;_&lt;song&gt;_&lt;otherinfo&gt;&lt;/otherinfo&gt;&lt;/song&gt;&lt;/singer&gt;</value>
+  </data>
+	<data name="N_SingerPattern" xml:space="preserve">
+    <value>&lt;Singer&gt;</value>
+  </data>
+	<data name="N_SongPattern" xml:space="preserve">
+    <value>&lt;Song&gt;</value>
+  </data>
+	<data name="N_DefaultType" xml:space="preserve">
+    <value>Tipo predeterminado</value>
+  </data>
+	<data name="N_NamePatternConfig" xml:space="preserve">
+    <value>Configuración del nombre de patrón</value>
+  </data>
+	<data name="N_WhyOnlineUser" xml:space="preserve">
+    <value>Crear un usuario en línea es fácil, y le permite cargar su canción grabada en www.okeoke.net y compartir con su amigo gratis!</value>
+  </data>
+	<data name="N_MixWithAccAudio" xml:space="preserve">
+    <value>Grabación de mezcla con acompañar a Audio</value>
+  </data>
+	<data name="N_PleaseWait" xml:space="preserve">
+    <value>Espera...</value>
+  </data>
+	<data name="N_SaveAccompanyAudio" xml:space="preserve">
+    <value>Guardar acompañar Audio...</value>
+  </data>
+	<data name="N_SaveOriginalAudio" xml:space="preserve">
+    <value>Guardar el Audio Original...</value>
+  </data>
+	<data name="P_SaveAccAudioToFile" xml:space="preserve">
+    <value>Guardar el audio de acompañarlo de la canción "{0}" en el archivo "{1}"</value>
+  </data>
+	<data name="P_SaveOrgAudioToFile" xml:space="preserve">
+    <value>Guardar el audio original de la canción "{0}" en el archivo "{1}"</value>
+  </data>
+	<data name="P_MixAudioFile" xml:space="preserve">
+    <value>Mezcla de grabación "{2}" con audio de acompañamiento para la canción "{0}", en el archivo "{1}"</value>
+  </data>
+	<data name="N_AccVolume" xml:space="preserve">
+    <value>Acompañar el volumen</value>
+  </data>
+	<data name="N_AllpassFilter" xml:space="preserve">
+    <value>Filtro Allpass</value>
+  </data>
+	<data name="N_ApplyEffectsToRecording" xml:space="preserve">
+    <value>Aplicación de efectos a grabación...</value>
+  </data>
+	<data name="N_Bass" xml:space="preserve">
+    <value>Bass</value>
+  </data>
+	<data name="N_BassAndTreble" xml:space="preserve">
+    <value>Bass &amp; agudos</value>
+  </data>
+	<data name="N_CentralFrequency" xml:space="preserve">
+    <value>Frecuencia central</value>
+  </data>
+	<data name="N_Chorus" xml:space="preserve">
+    <value>Coro</value>
+  </data>
+	<data name="N_ChorusOptions" xml:space="preserve">
+    <value>Opciones de coro</value>
+  </data>
+	<data name="N_Contrast" xml:space="preserve">
+    <value>Contraste</value>
+  </data>
+	<data name="N_Decay" xml:space="preserve">
+    <value>Caries</value>
+  </data>
+	<data name="N_Delay" xml:space="preserve">
+    <value>Demora</value>
+  </data>
+	<data name="N_Depth" xml:space="preserve">
+    <value>Profundidad</value>
+  </data>
+	<data name="N_Echo" xml:space="preserve">
+    <value>Echo</value>
+  </data>
+	<data name="N_EchoOptions" xml:space="preserve">
+    <value>Opciones de eco</value>
+  </data>
+	<data name="N_EnableAllpassFilter" xml:space="preserve">
+    <value>Activar el filtro Allpass</value>
+  </data>
+	<data name="N_EnableChorus" xml:space="preserve">
+    <value>Habilitar coro</value>
+  </data>
+	<data name="N_EnableContrastFilter" xml:space="preserve">
+    <value>Activar el filtro de contraste</value>
+  </data>
+	<data name="N_EnableEcho" xml:space="preserve">
+    <value>Activar el eco</value>
+  </data>
+	<data name="N_EnableNoiseReduction" xml:space="preserve">
+    <value>Permitir la reducción de ruido</value>
+  </data>
+	<data name="N_EnhancementAmount" xml:space="preserve">
+    <value>Cantidad de mejora</value>
+  </data>
+	<data name="N_Example" xml:space="preserve">
+    <value>Ejemplo</value>
+  </data>
+	<data name="N_Examples" xml:space="preserve">
+    <value>Ejemplos</value>
+  </data>
+	<data name="N_GainIn" xml:space="preserve">
+    <value>Ganar en</value>
+  </data>
+	<data name="N_GainOut" xml:space="preserve">
+    <value>Ganar fuera</value>
+  </data>
+	<data name="N_GettingNoiseProfile" xml:space="preserve">
+    <value>Obtener el perfil de ruido...</value>
+  </data>
+	<data name="N_LongerDelay" xml:space="preserve">
+    <value>Demora más</value>
+  </data>
+	<data name="N_MixingFiles" xml:space="preserve">
+    <value>Mezcla de archivos...</value>
+  </data>
+	<data name="N_Modulation" xml:space="preserve">
+    <value>Modulación</value>
+  </data>
+	<data name="N_MountainDelay" xml:space="preserve">
+    <value>Retraso de montaña</value>
+  </data>
+	<data name="N_NoiseReductionAmount" xml:space="preserve">
+    <value>Cantidad</value>
+  </data>
+	<data name="N_OneDelay" xml:space="preserve">
+    <value>Una demora</value>
+  </data>
+	<data name="N_Option1" xml:space="preserve">
+    <value>Opción 1</value>
+  </data>
+	<data name="N_Option2" xml:space="preserve">
+    <value>Opción 2</value>
+  </data>
+	<data name="N_Option3" xml:space="preserve">
+    <value>Opción 3</value>
+  </data>
+	<data name="N_Preview" xml:space="preserve">
+    <value>Vista previa</value>
+  </data>
+	<data name="N_RecordingVolume" xml:space="preserve">
+    <value>Volumen de grabación</value>
+  </data>
+	<data name="N_ReduceNoise" xml:space="preserve">
+    <value>Reducir ruido</value>
+  </data>
+	<data name="N_s" xml:space="preserve">
+    <value>s</value>
+  </data>
+	<data name="N_ShortDelay" xml:space="preserve">
+    <value>Breve retraso</value>
+  </data>
+	<data name="N_Speed" xml:space="preserve">
+    <value>Velocidad</value>
+  </data>
+	<data name="N_StartTime" xml:space="preserve">
+    <value>Hora de inicio</value>
+  </data>
+	<data name="N_ThreeDelays" xml:space="preserve">
+    <value>Tres retrasos</value>
+  </data>
+	<data name="N_Treble" xml:space="preserve">
+    <value>Agudos</value>
+  </data>
+	<data name="N_TrimAccompanyAudio" xml:space="preserve">
+    <value>Recorte acompañar audio...</value>
+  </data>
+	<data name="N_TwoDelays" xml:space="preserve">
+    <value>Dos retrasos</value>
+  </data>
+	<data name="N_Chorus1" xml:space="preserve">
+    <value>Coro 1</value>
+  </data>
+	<data name="N_Chorus2" xml:space="preserve">
+    <value>Coro 2</value>
+  </data>
+	<data name="N_Chorus3" xml:space="preserve">
+    <value>Coro 3</value>
+  </data>
+	<data name="N_Echo1" xml:space="preserve">
+    <value>Echo 1</value>
+  </data>
+	<data name="N_Echo2" xml:space="preserve">
+    <value>Echo 2</value>
+  </data>
+	<data name="N_Echo3" xml:space="preserve">
+    <value>Echo 3</value>
+  </data>
+	<data name="N_LoadProgramDefaultMixerSetting" xml:space="preserve">
+    <value>Cargar el programa predeterminado de mezclador</value>
+  </data>
+	<data name="N_SaveMixerSetting" xml:space="preserve">
+    <value>Guardar la configuración del mezclador</value>
+  </data>
+	<data name="N_SettingActions" xml:space="preserve">
+    <value>Configuración de acciones</value>
+  </data>
+	<data name="N_MixWithAccAudioEllipsis" xml:space="preserve">
+    <value>Grabación de mezcla con acompañar Audio...</value>
+  </data>
+	<data name="N_OutputFile" xml:space="preserve">
+    <value>Archivo de salida</value>
+  </data>
+	<data name="N_Sinusoidal" xml:space="preserve">
+    <value>Sinusoidal</value>
+  </data>
+	<data name="N_Triangular" xml:space="preserve">
+    <value>Triangular</value>
+  </data>
+	<data name="N_MatchAnySubstring" xml:space="preserve">
+    <value>Coincide con cualquier parte de una cadena</value>
+  </data>
+	<data name="N_MatchFromStart" xml:space="preserve">
+    <value>Coincidir desde el principio de una cadena </value>
+  </data>
+	<data name="N_MatchWholeString" xml:space="preserve">
+    <value>Todo texto sólo</value>
+  </data>
+	<data name="N_AboutSearchMode" xml:space="preserve">
+    <value>Acerca del modo de búsqueda</value>
+  </data>
+	<data name="N_AboutSearchModeDetails" xml:space="preserve">
+    <value>En el cuadro de búsqueda, puede introducir varias palabras clave separada por un espacio vacío para que coincida con el nombre/acrónimo o una canción y cantante. Palabra clave distingue mayúsculas y minúsculas. La función de búsqueda está disponible en tres modos, Match toda cadena, partido de iniciar y cualquier subcadena de partido. El modo predeterminado es partido de inicio. A continuación está los detalles acerca de cada modo.
+
+Partido toda cadena: La cadena de destino debe coincidir con la clave toda para calificar a un partido. Por ejemplo, "apple" coincide con la palabra clave "apple", pero no "app".
+
+Partido desde el principio: La parte del inicio de la cadena de destino debe coincidir con la palabra clave para calificar a un partido. Por ejemplo, "apple" coincide con la palabra clave "app", pero no "pple".
+
+Coincide con cualquier subcadena: La cadena de destino debe contiene la palabra clave desde cualquier posición. Por ejemplo, "apple" coincide con palabras clave "app" tanto "pple".
+
+¿También puede utilizar caracteres especiales, incluyendo?, * y ", para definir una palabra clave.? coincide con cualquier carácter individual, * coincide con cualquier cadena y "define el inicio o el final de una cadena. Por ejemplo, para buscar que se ejecutan en modo de "Partido toda cadena", "Apple" coincide con palabras clave: "" app *","????? ","? pp * "y" * p * ""</value>
+  </data>
+	<data name="N_LoadSavedMixerSetting" xml:space="preserve">
+    <value>Carga guarda la configuración del mezclador</value>
+  </data>
+	<data name="N_Readme" xml:space="preserve">
+    <value>Archivo Léame</value>
+  </data>
+	<data name="N_ChangeLocaleVista" xml:space="preserve">
+    <value>Ejecute "región e idioma" seleccione administrativa ficha Seleccionar cambio regional del sistema, pruebe la configuración regional para esas cartas de inglés en el archivo de nombre aplicar el cambio, tendrá que reiniciar el equipo.</value>
+  </data>
+	<data name="N_ChangeLocaleXP" xml:space="preserve">
+    <value>Panel de control abierto ejecutar regionales y tratar de etiqueta seleccione avanzadas opciones de idioma en la lista desplegable, seleccione la configuración regional para esas cartas de inglés en el nombre del archivo de aplicar el cambio, tendrá que reiniciar el equipo.</value>
+  </data>
+	<data name="N_LocaleWarning" xml:space="preserve">
+    <value>Configuración regional de sistema no puede apoyar el nombre del archivo que desea jugar en modo de línea de comandos. Inténtelo siguiendo los pasos para configurar la configuración regional del sistema:</value>
+  </data>
+	<data name="N_EnableHttpServer" xml:space="preserve">
+    <value>Habilitar el Control remoto a través de la página Web</value>
+  </data>
+	<data name="N_Port" xml:space="preserve">
+    <value>Puerto</value>
+  </data>
+	<data name="N_WebAddress" xml:space="preserve">
+    <value>Dirección Web</value>
+  </data>
+	<data name="N_Apply" xml:space="preserve">
+    <value>Aplicar</value>
+  </data>
+	<data name="N_PlayList" xml:space="preserve">
+    <value>Lista de reproducción</value>
+  </data>
+	<data name="N_PlaySelected" xml:space="preserve">
+    <value>Jugar seleccionado</value>
+  </data>
+	<data name="N_Song" xml:space="preserve">
+    <value>Canción</value>
+  </data>
+	<data name="N_PausePlay" xml:space="preserve">
+    <value>Pausa/Play</value>
+  </data>
+	<data name="N_SelectOneItemOnly" xml:space="preserve">
+    <value>Por favor, seleccione un elemento ony.</value>
+  </data>
+	<data name="N_AdjustVolume" xml:space="preserve">
+    <value>Ajustar el volumen</value>
+  </data>
+	<data name="N_MinusSign" xml:space="preserve">
+    <value>-</value>
+  </data>
+	<data name="N_PlusSign" xml:space="preserve">
+    <value>+</value>
+  </data>
+	<data name="N_Volume" xml:space="preserve">
+    <value>Volumen</value>
+  </data>
+	<data name="N_SelectOneItemAtLeast" xml:space="preserve">
+    <value>Seleccione al menos un elemento.</value>
+  </data>
+	<data name="N_Export" xml:space="preserve">
+    <value>Exportación</value>
+  </data>
+	<data name="N_MoveDownInWeb" xml:space="preserve">
+    <value>Down</value>
+  </data>
+	<data name="N_MoveUpInWeb" xml:space="preserve">
+    <value>Arriba</value>
+  </data>
+	<data name="N_SwitchToListBox" xml:space="preserve">
+    <value>Cambie a la vista de grupo</value>
+  </data>
+	<data name="N_SwitchToListView" xml:space="preserve">
+    <value>Cambie a la vista de lista</value>
+  </data>
+	<data name="N_SampleFileName" xml:space="preserve">
+    <value>Nombre de archivo de ejemplo</value>
+  </data>
+	<data name="N_DateCreated" xml:space="preserve">
+    <value>Fecha de creación</value>
+  </data>
+	<data name="N_DateLastHit" xml:space="preserve">
+    <value>Fecha última seleccionado</value>
+  </data>
+	<data name="N_HitCount" xml:space="preserve">
+    <value>Conde escogida</value>
+  </data>
+	<data name="N_ShowHideColumns" xml:space="preserve">
+    <value>Mostrar u ocultar columnas</value>
+  </data>
+	<data name="N_AutoRandomPlay" xml:space="preserve">
+    <value>Jugar Karaoke al azar en el inicio</value>
+  </data>
+	<data name="N_SmartMatchDetail" xml:space="preserve">
+    <value>Nombre del cantante de extracto inteligente y canción</value>
+  </data>
+	<data name="N_DontAskMeAgain" xml:space="preserve">
+    <value>No volver a preguntarme.</value>
+  </data>
+	<data name="N_No" xml:space="preserve">
+    <value>No</value>
+  </data>
+	<data name="N_RandomPlayStoppedNoSongFound" xml:space="preserve">
+    <value>Pueden no encontrar cualquier canción, juego de azar se detiene.</value>
+  </data>
+	<data name="N_StopRandomPlayQ" xml:space="preserve">
+    <value>¿Desea dejar de jugar al azar?</value>
+  </data>
+	<data name="N_Yes" xml:space="preserve">
+    <value>Sí</value>
+  </data>
+	<data name="N_SearchingForFiles" xml:space="preserve">
+    <value>Búsqueda de archivos...</value>
+  </data>
+	<data name="P_FoundFiles" xml:space="preserve">
+    <value>Ha encontrado {0} archivos</value>
+  </data>
+	<data name="N_SureToDelectMediaClips" xml:space="preserve">
+    <value>¿Está seguro de eliminar clips multimedia seleccionados?</value>
+  </data>
+	<data name="N_ConvertDBToZhHant" xml:space="preserve">
+    <value>Convertir a chino tradicional</value>
+  </data>
+	<data name="N_ConvertDBToZhHans" xml:space="preserve">
+    <value>Convertir a chino simplificado</value>
+  </data>
+	<data name="N_SingerExistInDB" xml:space="preserve">
+    <value>Cantante es ya existía en la base de datos. Edite el registro existente.</value>
+  </data>
+	<data name="N_SingerExistInMasterDB" xml:space="preserve">
+    <value>Cantante es ya existía en la base de datos master. Edite el registro existente.</value>
+  </data>
+	<data name="N_ShareDBUpdate" xml:space="preserve">
+    <value>Compartir las actualizaciones de la base de datos</value>
+  </data>
+	<data name="N_ShareDBUpdateDetails" xml:space="preserve">
+    <value>Vamos a compartir!
+
+Esta nueva versión permite compartir parte de la base de datos del cantante/KTV con otros usuarios de todo el mundo. Que el espíritu de compartir hace un mundo mejor, mientras tanto, su privacidad es muy respetado: lo que será compartida: nombre KTV, acrónimo, tamaño, configuración de audio, tipo y nombre de la cantante, alias, acrónimo, género, también, su nombre de usuario se mostrará en la lista de crédito.
+Lo que no será compartida: nombre de archivo y ruta de acceso, etiquetas y notas de KTV y cantante, cualquier información acerca de la grabación y medios clips de imágenes que encuentras un error tipográfico en siglas del cantante, corregirlo y guárdelo. ¿Al día siguiente, todos los usuarios del mundo que tienen KTV de esta cantante recibirá la actualización, no es cool? Como contribuyan más usuarios, muy pronto podrá descargar un archivo KTV de internet y el programa será automáticamente averiguar quién es el cantante y el canal de audio tiene el audio de acompañamiento si este archivo ha sido utilizado por otro usuario.
+
+De todos modos, si no desea compartir, puede desactivar esta función en la configuración de la aplicación, y el programa seguirá funcionando como debe ser. Sin embargo, no podrá recibir las actualizaciones de otros usuarios.</value>
+  </data>
+	<data name="N_EnableShareDBUpdate" xml:space="preserve">
+    <value>Habilitar actualizaciones de bases de datos de participación</value>
+  </data>
+	<data name="N_PortIsTaken" xml:space="preserve">
+    <value>Puerto no está disponible</value>
+  </data>
+	<data name="P_PortIsTakenDetail" xml:space="preserve">
+    <value>Puerto {0} no está disponible. Vaya a configuración de la aplicación para cambiar a otro puerto para habilitar la función de control remoto de Http.</value>
+  </data>
+	<data name="E_InvalidHttpPort" xml:space="preserve">
+    <value>El puerto que ha introducido no es válido. Un puerto http debe ser un número entre 0 y 65536.</value>
+  </data>
+	<data name="N_NoKTVFound" xml:space="preserve">
+    <value>No KTV encontrado</value>
+  </data>
+	<data name="N_NoKTVFoundDetails" xml:space="preserve">
+    <value>No se encuentra ningún archivo KTV.</value>
+  </data>
+	<data name="N_NoMediaClipFound" xml:space="preserve">
+    <value>Ningún Clip multimedia encontrado</value>
+  </data>
+	<data name="N_NoMediaClipFoundDetails" xml:space="preserve">
+    <value>No se encuentra ningún clip multimedia.</value>
+  </data>
+	<data name="N_AcceptAll" xml:space="preserve">
+    <value>Aceptar todos</value>
+  </data>
+	<data name="N_AcceptSelectedUpdates" xml:space="preserve">
+    <value>Aceptar actualizaciones seleccionadas</value>
+  </data>
+	<data name="N_KTVAndSingerUpdates" xml:space="preserve">
+    <value>KTV y actualizaciones de la cantante.</value>
+  </data>
+	<data name="N_KTVUpdates" xml:space="preserve">
+    <value>KTV actualizaciones</value>
+  </data>
+	<data name="N_RejectAll" xml:space="preserve">
+    <value>Rechazar todos</value>
+  </data>
+	<data name="N_RejectSelectedUpdates" xml:space="preserve">
+    <value>Rechazar actualizaciones seleccionadas</value>
+  </data>
+	<data name="N_SingerUpdates" xml:space="preserve">
+    <value>Actualizaciones de la cantante.</value>
+  </data>
+	<data name="N_Accept" xml:space="preserve">
+    <value>Aceptar</value>
+  </data>
+	<data name="N_IgnoreDBUpdateInChinese" xml:space="preserve">
+    <value>¿Desea ignorar cualquier base de datos de actualización contiene caracteres chinos? Esto es muy útil para reducir el rendimiento innecesaria visita si no necesita contenido chino.</value>
+  </data>
+	<data name="N_IgnoreDBUpdateInChineseTitle" xml:space="preserve">
+    <value>Omitir la actualización de la base de datos en chino</value>
+  </data>
+	<data name="N_OtherFileTypes" xml:space="preserve">
+    <value>Otros tipos de archivos</value>
+  </data>
+	<data name="N_Applause" xml:space="preserve">
+    <value>Aplausos</value>
+  </data>
+	<data name="N_Drum" xml:space="preserve">
+    <value>Tambor</value>
+  </data>
+	<data name="N_Horn" xml:space="preserve">
+    <value>Horn</value>
+  </data>
+	<data name="N_Scream" xml:space="preserve">
+    <value>Scream</value>
+  </data>
+	<data name="N_Whisler" xml:space="preserve">
+    <value>Whisler</value>
+  </data>
+	<data name="N_MPlayerVolume" xml:space="preserve">
+    <value>Volumen de jugador</value>
+  </data>
+	<data name="N_SoundEffectVolume" xml:space="preserve">
+    <value>Efecto volumen</value>
+  </data>
+	<data name="N_FrameRate" xml:space="preserve">
+    <value>Velocidad de fotogramas</value>
+  </data>
+	<data name="N_ComputerID" xml:space="preserve">
+    <value>ID de equipo</value>
+  </data>
+	<data name="N_Version" xml:space="preserve">
+    <value>Versión</value>
+  </data>
+	<data name="N_QQGroup" xml:space="preserve">
+    <value>Grupo QQ</value>
+  </data>
+	<data name="N_RefreshingAddedKTV" xml:space="preserve">
+    <value>Actualizar lista KTV agregado...</value>
+  </data>
+	<data name="N_UpdatingDatabase" xml:space="preserve">
+    <value>Actualizando la base de datos...</value>
+  </data>
+	<data name="N_InitializeImporterPlugin" xml:space="preserve">
+    <value>Inicializando importador plugin...</value>
+  </data>
+	<data name="N_WaitingForMasterDBFinishUpdating" xml:space="preserve">
+    <value>Esperando Master de base de datos para actualizar...</value>
+  </data>
+	<data name="N_WaitingForMasterDBFinishUpdatingFailed" xml:space="preserve">
+    <value>No se pudo esperar Máster de base de datos para actualizar!</value>
+  </data>
+	<data name="N_Contributer" xml:space="preserve">
+    <value>Viceversa</value>
+  </data>
+	<data name="N_Header" xml:space="preserve">
+    <value>Karaoke @ okeoke.net</value>
+  </data>
+	<data name="N_Maximize" xml:space="preserve">
+    <value>Maximizar</value>
+  </data>
+	<data name="N_Minimize" xml:space="preserve">
+    <value>Minimizar</value>
+  </data>
+	<data name="N_Restore" xml:space="preserve">
+    <value>Restaurar</value>
+  </data>
+	<data name="N_KTVQuickSearch" xml:space="preserve">
+    <value>Búsqueda rápida de KTV</value>
+  </data>
+	<data name="N_KTVSearchBySinger" xml:space="preserve">
+    <value>Canción de la cantante.</value>
+  </data>
+	<data name="N_SearchMediaClip" xml:space="preserve">
+    <value>Clip multimedia de búsqueda</value>
+  </data>
+	<data name="N_SearchMyPerformance" xml:space="preserve">
+    <value>MyPerformance de búsqueda</value>
+  </data>
+	<data name="N_BitRate" xml:space="preserve">
+    <value>Velocidad de bits</value>
+  </data>
+	<data name="N_Kbps" xml:space="preserve">
+    <value>Kbps</value>
+  </data>
+	<data name="N_RecordSetting" xml:space="preserve">
+    <value>Configuración de registro</value>
+  </data>
+	<data name="N_LoadAudioFilterSetting" xml:space="preserve">
+    <value>Configuración de carga</value>
+  </data>
+	<data name="N_SaveAndApply" xml:space="preserve">
+    <value>Guardar &amp; aplicar</value>
+  </data>
+	<data name="N_EmptySettingName" xml:space="preserve">
+    <value>Nombre de valor vacío</value>
+  </data>
+	<data name="N_OverwriteSettingWarning" xml:space="preserve">
+    <value>Una configuración con este nombre ya existe. ¿Desea sobrescribir la configuración?</value>
+  </data>
+	<data name="N_SettingAlreadyExists" xml:space="preserve">
+    <value>Configuración ya existe</value>
+  </data>
+	<data name="N_SettingNameIsEmpty" xml:space="preserve">
+    <value>Nombre de configuración no puede estar vacío!</value>
+  </data>
+	<data name="N_MergeWithKTVVideoFile" xml:space="preserve">
+    <value>Combinar con el archivo de vídeo KTV...</value>
+  </data>
+	<data name="N_Success" xml:space="preserve">
+    <value>Éxito</value>
+  </data>
+	<data name="P_FileNotFoundWarning" xml:space="preserve">
+    <value>No se pudo encontrar el archivo: {0}</value>
+  </data>
+	<data name="P_MergeFileFailed" xml:space="preserve">
+    <value>Archivo con el error {0}</value>
+  </data>
+	<data name="P_MergeFiles4MyPerform" xml:space="preserve">
+    <value>Combinar archivos de audio y vídeo para mi rendimiento: {0}</value>
+  </data>
+	<data name="P_MergeFileSucceeded" xml:space="preserve">
+    <value>Archivo de combinación sucedió, archivo guardado en {0}</value>
+  </data>
+	<data name="P_ConfirmDeleteSetting" xml:space="preserve">
+    <value>¿Desea eliminar configuración de {0}?</value>
+  </data>
+	<data name="N_DefaultKTVSetting" xml:space="preserve">
+    <value>KTV predeterminado</value>
+  </data>
+	<data name="N_KTVDetails" xml:space="preserve">
+    <value>KTV detalles</value>
+  </data>
+	<data name="N_MediaClipDetails" xml:space="preserve">
+    <value>Clip multimedia y detalles</value>
+  </data>
+	<data name="N_MyPerformanceDetails" xml:space="preserve">
+    <value>Mis datos de rendimiento</value>
+  </data>
+	<data name="N_SingerDetails" xml:space="preserve">
+    <value>Detalles de la cantante.</value>
+  </data>
+	<data name="N_AddNewLanguage" xml:space="preserve">
+    <value>Añadir nuevo idioma</value>
+  </data>
+	<data name="N_SelectLanguage" xml:space="preserve">
+    <value>Seleccionar idioma:</value>
+  </data>
+	<data name="E_LanguageAlreadyExisted" xml:space="preserve">
+    <value>Idioma es ya existe: {0}</value>
+  </data>
+	<data name="N_LanguageAlreadyExisted" xml:space="preserve">
+    <value>Idioma ya existían</value>
+  </data>
+	<data name="N_UpdateLanguageName" xml:space="preserve">
+    <value>Nombre de idioma de la actualización</value>
+  </data>
+	<data name="N_UpdateLanguageNameInOtherUILanguage" xml:space="preserve">
+    <value>Actualice el nombre del idioma recién agregado en otro idioma de la interfaz de usuario.</value>
+  </data>
+	<data name="N_DateRecordedFormat" xml:space="preserve">
+    <value>Fecha grabada formato</value>
+  </data>
+	<data name="N_HomeVideoSetting" xml:space="preserve">
+    <value>Configuración de vídeo</value>
+  </data>
+	<data name="N_NameRecordingDevice" xml:space="preserve">
+    <value>Por favor nombre primero el dispositivo de grabación.</value>
+  </data>
+	<data name="N_FailedToParse" xml:space="preserve">
+    <value>&lt;No se pudo analizar&gt;</value>
+  </data>
+	<data name="N_RemoveLanguage" xml:space="preserve">
+    <value>Eliminar el idioma</value>
+  </data>
+	<data name="N_MergeWithOtherVideoFile" xml:space="preserve">
+    <value>Combinar con otro archivo de vídeo...</value>
+  </data>
+	<data name="N_SaveMergedFileAs" xml:space="preserve">
+    <value>Guardar archivo combinado como</value>
+  </data>
+	<data name="N_SelectVideoFile" xml:space="preserve">
+    <value>Seleccione el archivo de vídeo</value>
+  </data>
+	<data name="N_OriginalAudioVolume" xml:space="preserve">
+    <value>Volumen de Audio original</value>
+  </data>
+	<data name="N_Tools" xml:space="preserve">
+    <value>Herramientas</value>
+  </data>
+	<data name="N_RemoveItemsWithMissingFile" xml:space="preserve">
+    <value>Quitar elementos con falta el archivo</value>
+  </data>
+	<data name="N_RemoveItemsWithMissingFileToolTip" xml:space="preserve">
+    <value>Quitar elementos cuyo archivo se había dejado de existir.</value>
+  </data>
+	<data name="N_Result" xml:space="preserve">
+    <value>Resultado</value>
+  </data>
+	<data name="P_RemoveKTVRecords" xml:space="preserve">
+    <value>{0} Registros KTV eliminados.</value>
+  </data>
+	<data name="P_RemoveMediaClipRecords" xml:space="preserve">
+    <value>{0} Se eliminan registros Clip multimedia.</value>
+  </data>
+	<data name="N_NextItem" xml:space="preserve">
+    <value>Siguiente</value>
+  </data>
+	<data name="N_NextKTV" xml:space="preserve">
+    <value>Siguiente</value>
+  </data>
+	<data name="N_Pixel" xml:space="preserve">
+    <value>Píxel</value>
+  </data>
+	<data name="N_WebPageHeight" xml:space="preserve">
+    <value>Altura de página Web</value>
+  </data>
+	<data name="N_WebPageWidth" xml:space="preserve">
+    <value>Ancho de página Web</value>
+  </data>
+	<data name="N_ItemsPerPage" xml:space="preserve">
+    <value>Elementos por página</value>
+  </data>
+	<data name="N_EnableMultiThread" xml:space="preserve">
+    <value>Permitir múltiples para MPlayer cuando jugando H.264 codificados en medios de comunicación</value>
+  </data>
+	<data name="N_NewOnlineAccountWelcome" xml:space="preserve">
+    <value>Gracias por crear su cuenta en línea. Por favor, comprueba tu correo electrónico un mensaje de verificación. Después de comprobar su dirección de correo electrónico, puede iniciar cargar y compartir su propia grabación a través de okeoke.net</value>
+  </data>
+	<data name="N_DisableHardwareAcceleration" xml:space="preserve">
+    <value>Desactivar la aceleración por hardware</value>
+  </data>
+	<data name="N_GeneralSetting" xml:space="preserve">
+    <value>General</value>
+  </data>
+	<data name="N_MessageBold" xml:space="preserve">
+    <value>Negrita de uso</value>
+  </data>
+	<data name="N_MessageColor" xml:space="preserve">
+    <value>Mensaje Color</value>
+  </data>
+	<data name="N_MessageFont" xml:space="preserve">
+    <value>Fuente del mensaje</value>
+  </data>
+	<data name="N_PlayerSetting" xml:space="preserve">
+    <value>Player</value>
+  </data>
+	<data name="N_RemoteAndShortcutSetting" xml:space="preserve">
+    <value>Acceso directo &amp; remoto</value>
+  </data>
+	<data name="N_UseDirectX" xml:space="preserve">
+    <value>Utilice DirectX como controlador de vídeo para mplayer</value>
+  </data>
+	<data name="N_DefaultColors" xml:space="preserve">
+    <value>Colores predeterminados</value>
+  </data>
+	<data name="N_MessageLocation" xml:space="preserve">
+    <value>Ubicación de mensaje</value>
+  </data>
+	<data name="N_MessageSize" xml:space="preserve">
+    <value>Tamaño de mensaje</value>
+  </data>
+	<data name="N_MoreColors" xml:space="preserve">
+    <value>Más colores</value>
+  </data>
+	<data name="N_LowerLeftCorner" xml:space="preserve">
+    <value>Inferior izquierda</value>
+  </data>
+	<data name="N_UpperLeftCorner" xml:space="preserve">
+    <value>Esquina superior izquierda</value>
+  </data>
+	<data name="N_LockPlayList" xml:space="preserve">
+    <value>Lista de reproducción de bloqueo</value>
+  </data>
+	<data name="N_UnlockPlayList" xml:space="preserve">
+    <value>Desbloquear la lista de reproducción</value>
+  </data>
+	<data name="N_MessageDuration" xml:space="preserve">
+    <value>Duración del mensaje</value>
+  </data>
+	<data name="N_Second" xml:space="preserve">
+    <value>Second(s)</value>
+  </data>
+	<data name="N_MoreLanguage" xml:space="preserve">
+    <value>¿Un lenguaje más?</value>
+  </data>
+	<data name="N_Space" xml:space="preserve">
+    <value>Espacio</value>
+  </data>
+	<data name="N_Erase" xml:space="preserve">
+    <value>Borrar</value>
+  </data>
+	<data name="N_LanguageNotSupported4Recognization" xml:space="preserve">
+    <value>El reconocedor seleccionado se ha podido cargar, utilice otro.</value>
+  </data>
+	<data name="N_NoRecognizerAvailable" xml:space="preserve">
+    <value>No reconocedor de escritura a mano está disponible en el equipo, haga clic aquí para obtener información sobre cómo habilitar el reconocimiento de escritura a mano.</value>
+  </data>
+	<data name="N_HowToEnableRecognizer" xml:space="preserve">
+    <value>Cómo habilitar el reconocedor</value>
+  </data>
+	<data name="N_HowToEnableRecognizerDetail" xml:space="preserve">
+    <value>Cómo habilitar el reconocimiento de escritura a mano función la función de reconocimiento de escritura a mano requiere soporte de sistema operativo. Para diferentes sistemas operativos de Windows, los pasos son diferentes.
+
+Para Windows XP, Windows Server 2003, después de dos paquetes son necesarios, tenga en cuenta que debe instakk el primero de ellos antes de instalar el segundo: Tablet PC Platform SDK http://www.microsoft.com/downloads/en/details.aspx?familyid=b46d4b83-a821-40bc-aa85-c9ee3d6e9699&amp;displaylang=en el paquete de Microsoft Windows XP Tablet PC Edition 2005 reconocedor http://www.microsoft.com/downloads/details.aspx?displaylang=en&amp;FamilyID=080184dd-5e92-4464-b907-10762e9f918b para Windows Vista7 Windows y Windows Server 2008, el proceso puede ser más sencillo, pero aún requiere algunos pasos manuales de Windows Server 2008 es la más fácil de configurar, debe instalar los servicios de tinta y la escritura a mano. Para ello, abra el administrador de servidores haciendo clic en el icono Administrador de servidor desde la bandeja Inicio rápido. En el menú de características, haga clic en Agregar funciones. Asegúrese de que selecciona la casilla de verificación servicios de escritura a mano y tinta. 
+
+Para Windows Vista y Windows 7, si no necesita apoyo idioma distinto del idioma del sistema operativo, no necesita configurar nada. Si desea apoyar a otro idioma, por ejemplo, reconocer a Corea en inglés OS, debe seguir los siguientes pasos.
+
+Otra versión de Windows 7 requiere pasos diferentes. Ultimate y Enterprise, debe permitirle a través de actualizaciones de Windows. 
+Abrir Windows Update, haga clic en actualizaciones de verificación, se verá un vínculo como "35 actualizaciones opcionales están disponibles", haga clic en vincular, seleccione los paquetes de idioma que desea apoyar y finalizar la instalación de actualizaciones.
+
+Si no está ejecutando Windows 7 Ultimate o Enterprise, Windows Update no permite descargar el paquete de idioma. Puede intentar siga los pasos descritos en el siguiente blog: http://c-sharp-snippets.blogspot.com/2009/09/getting-chinese-handwriting-recognition.html allí también es una herramienta llamada Vistalizator, goole para encontrar la referencia más.</value>
+  </data>
+	<data name="N_ShortMessageDuration" xml:space="preserve">
+    <value>Corta duración de mensaje</value>
+  </data>
+	<data name="N_SoundEffect" xml:space="preserve">
+    <value>Efecto de sonido</value>
+  </data>
+	<data name="N_CurrentPlaying" xml:space="preserve">
+    <value>Corriente jugando</value>
+  </data>
+	<data name="N_RandomItem" xml:space="preserve">
+    <value>Elemento aleatorio</value>
+  </data>
+	<data name="N_PassShortFileNameToMPlayer" xml:space="preserve">
+    <value>Pasar el nombre de archivo corto (8.3) a MPlayer (útil para nombre de archivo en otro idioma)</value>
+  </data>
+	<data name="N_DefaultUnlockPlayListInNoneKaraokeMode" xml:space="preserve">
+    <value>De forma predeterminada, no bloquear lista de reproducción en modo no Karaoke</value>
+  </data>
+	<data name="N_ApplyButtonInAudioEffectWarning" xml:space="preserve">
+    <value>Tiene que haga clic en el botón Aplicar para aplicar los cambios de configuración de ecualización y tono.</value>
+  </data>
+	<data name="N_DoYouKnow" xml:space="preserve">
+    <value>¿Sabes?</value>
+  </data>
+	<data name="N_FacebookGroup" xml:space="preserve">
+    <value>Grupo de Facebook</value>
+  </data>
+	<data name="N_Twitter" xml:space="preserve">
+    <value>Twitter</value>
+  </data>
+	<data name="N_SQLceError" xml:space="preserve">
+    <value>Un error relacionado con SQL Compact Edition se produjo, el programa tiene que salir. Compruebe su programa instalado para ver si existe cualquier otra versión de Microsoft SQL Compact Edition instalado. Si es así, intente desinstalar y volver a intentarlo. Si tiene alguna pregunta, envía un correo electrónico archivo log.txt en la carpeta del programa a support@okeoke.net.</value>
+  </data>
+	<data name="P_CreateAccountFailedWithError" xml:space="preserve">
+    <value>La acción para crear la cuenta en línea ha fallado con el error: {0}</value>
+  </data>
+	<data name="N_InvalidEmail" xml:space="preserve">
+    <value>La dirección de correo electrónico no es válida.</value>
+  </data>
+	<data name="N_InvalidUserName" xml:space="preserve">
+    <value>El nombre de usuario no puede estar vacío.</value>
+  </data>
+	<data name="N_HowToAddMoreLanguage" xml:space="preserve">
+    <value>¿Le gustaría ofrecer su ayuda a localizar este programa en un lenguaje más, como Indonesia, Japaness, vietnamita, el nombre. Por favor, siga este vínculo para comenzar a contribuir. 
+http://www.okeoke.NET/MoreLanguage.HTML a el vínculo le dirigirá a una hoja de cálculo de google. La hoja de cálculo contiene todas las cadenas de recursos el programa utilizado para cada idioma. Si desea añadir un nuevo idioma, no dude en Agregar una nueva columna, con nombre del idioma en el encabezado, comenzando entonces traducir la cadena en la columna de "en-US" (en inglés). 
+
+Si encuentra cualquier error de traducción, por favor, no elimine el valor original, en lugar de ello, anexar la cadena correcta con "[traducción]". Se modifica así sé qué cadena.
+
+Con este enfoque, espero que adaptar el programa a un nuevo idioma puede ser más eficiente, ya que muchos usuarios puede compartir el trabajo. Por último, envíe un correo electrónico me nombre que desea que aparezca en el reconocimiento, y el idioma que usted ayudar a traducir!
+
+¿Le gustaría echar un vistazo a la hoja de cálculo ahora?</value>
+  </data>
+	<data name="E_StringTobeReplaceCantBeEmpty" xml:space="preserve">
+    <value>Texto para ser reemplazar no puede estar vacío!</value>
+  </data>
+	<data name="N_FindWhat" xml:space="preserve">
+    <value>Buscar</value>
+  </data>
+	<data name="N_ReplaceAll" xml:space="preserve">
+    <value>Reemplazar todos</value>
+  </data>
+	<data name="N_ReplaceStringInFilePath" xml:space="preserve">
+    <value>Reemplazar texto en ruta del archivo</value>
+  </data>
+	<data name="N_ReplaceStringInFilePathToolTip" xml:space="preserve">
+    <value>Esta función ayuda a cambiar el nombre de ruta de acceso de archivo cuando se mueven archivos a otra ubicación. Advertencia! La acción afectará a todos los archivos con texto coincidente.</value>
+  </data>
+	<data name="N_ReplaceWith" xml:space="preserve">
+    <value>Reemplazar con</value>
+  </data>
+	<data name="N_DisableLoopFilter" xml:space="preserve">
+    <value>Desactivar el filtro de bucle para vídeo de alta definición</value>
+  </data>
+	<data name="N_IntegratePlayerInMainUI" xml:space="preserve">
+    <value>Integrar el jugador en la interfaz de usuario principal</value>
+  </data>
+	<data name="N_UseCoreAVC4HDVideo" xml:space="preserve">
+    <value>Utilice CoreAVC para vídeo de alta definición</value>
+  </data>
+	<data name="N_SavePlayListQuestion" xml:space="preserve">
+    <value>¿Desea guardar la lista de reproducción actual?</value>
+  </data>
+	<data name="N_NSearchResults" xml:space="preserve">
+    <value>resultados de la búsqueda</value>
+  </data>
+	<data name="N_ShowAllSearchResults" xml:space="preserve">
+    <value>Cargar todos los resultados de búsqueda.</value>
+  </data>
+	<data name="N_ShowFirst" xml:space="preserve">
+    <value>Mostrar primero</value>
+  </data>
+	<data name="N_RecordingEnabled" xml:space="preserve">
+    <value>Función de grabación activada</value>
+  </data>
+	<data name="N_RecordingFuncDetail" xml:space="preserve">
+    <value>Está habilitada la función de grabación. 
+Cuando la siguiente canción empieza a reproducirse, programa comenzará a grabar automáticamente. Cuando termina la canción jugando, programa salvará la grabación a la carpeta "{0}" y agregar un registro en la tabla de mi rendimiento.</value>
+  </data>
+	<data name="N_UseIntegratedPlayerToPreview" xml:space="preserve">
+    <value>Utilice el reproductor integrado para previsualizar medios silenciosamente</value>
+  </data>
+	<data name="N_search_Results" xml:space="preserve">
+    <value>Resultados de la búsqueda</value>
+  </data>
+	<data name="N_Show_first" xml:space="preserve">
+    <value>Mostrar primero</value>
+  </data>
+	<data name="N_WebPageBodyFontSize" xml:space="preserve">
+    <value>Tamaño de fuente de encabezado de página Web</value>
+  </data>
+	<data name="N_WebPageInputFontSize" xml:space="preserve">
+    <value>Tamaño de la fuente de contenido de página Web</value>
+  </data>
+	<data name="N_DisableMultiSelectInWebPage" xml:space="preserve">
+    <value>Desactivar la selección múltiple (puede ayudar a iPhone)</value>
+  </data>
+	<data name="N_ResetWebServer" xml:space="preserve">
+    <value>Restablecer el servidor Web</value>
+  </data>
+	<data name="N_RemoveDuplicatedKTV" xml:space="preserve">
+    <value>Eliminar duplicado KTV</value>
+  </data>
+	<data name="N_RemoveDuplicatedKTVToolTip" xml:space="preserve">
+    <value>Eliminar archivos duplicados que son para la misma canción.</value>
+  </data>
+	<data name="N_RemoveDuplicatedKTVWarning" xml:space="preserve">
+    <value>Los archivos seleccionados se eliminará del disco. Los archivos se eliminarán permanentemente.
+¿Desea continuar?</value>
+  </data>
+	<data name="N_FileSizeInMB" xml:space="preserve">
+    <value>Archivo Size(MB)</value>
+  </data>
+	<data name="N_ScanDB4DuplicatedKTVFiles" xml:space="preserve">
+    <value>Base de datos de análisis de archivos duplicados de KTV</value>
+  </data>
+	<data name="P_DeleteDuplicatedKTVCancelled" xml:space="preserve">
+    <value>Eliminar archivos duplicados de KTV cancelados.
+{0} Registros KTV eliminados de la base de datos {1} archivos eliminados de la unidad de disco duro</value>
+  </data>
+	<data name="P_DeleteDuplicatedKTVFailed" xml:space="preserve">
+    <value>Eliminar archivos duplicados de KTV error, mensaje de error: {0}</value>
+  </data>
+	<data name="P_DeleteDuplicatedKTVFinished" xml:space="preserve">
+    <value>Eliminar archivos duplicados de KTV terminado.
+{0} Registros KTV eliminados de la base de datos {1} archivos eliminados de la unidad de disco duro</value>
+  </data>
+	<data name="P_DeletingFile" xml:space="preserve">
+    <value>Eliminar archivo: {0}</value>
+  </data>
+	<data name="P_DeletingKTVRecord" xml:space="preserve">
+    <value>Eliminar registro de KTV: {0}</value>
+  </data>
+	<data name="N_CheckSelectedItems" xml:space="preserve">
+    <value>Verificación de los elementos seleccionados</value>
+  </data>
+	<data name="N_UncheckSelectedItems" xml:space="preserve">
+    <value>Anule la selección de elementos seleccionados</value>
+  </data>
+	<data name="N_DoubleClickToPlay" xml:space="preserve">
+    <value>Haga doble clic para reproducir KTV</value>
+  </data>
+	<data name="N_FileSizeInByte" xml:space="preserve">
+    <value>Tamaño (bytes)</value>
+  </data>
+	<data name="N_KeepFileInFolder" xml:space="preserve">
+    <value>No elimine los archivos en la siguiente carpeta:</value>
+  </data>
+	<data name="N_Setting" xml:space="preserve">
+    <value>Configuración</value>
+  </data>
+	<data name="N_SQLceNeedToBeInstalled" xml:space="preserve">
+    <value>Un error relacionado con SQL que CE fue producido. Puede que necesite instalar Microsoft SQLce. ¿Desea visitar el sitio Web de Microsoft para descargar el kit de instalación (aproximadamente 5 MB)?</value>
+  </data>
+	<data name="N_ErrorReport" xml:space="preserve">
+    <value>Información incluida en el informe de error:</value>
+  </data>
+	<data name="N_ErrorReportQuestion" xml:space="preserve">
+    <value>El programa se topó con un error inesperado. ¿Le gustaría este error? Puede dejar su dirección de correo electrónico para permitir que nuestro apoyo para el seguimiento con usted al respecto.</value>
+  </data>
+	<data name="N_RunProgramInSystemDiskWarning" xml:space="preserve">
+    <value>Parece que está ejecutando el programa desde el disco de sistema. El sistema operativo tiene protección de disco del sistema y puede dejar de okeoke.net funciona correctamente. Necesita ejecutar okeoke.net como administrador (haga clic derecho en okeoke.net, seleccione "Ejecutar como administrador"), o mover el programa en un disco diferente.</value>
+  </data>
+	<data name="N_PreferPerformance" xml:space="preserve">
+    <value>Quitar algunos animación para mejorar el rendimiento.</value>
+  </data>
+	<data name="EP_CannotFindFiles" xml:space="preserve">
+    <value>No se puede encontrar a raíz de los archivos: {0}</value>
+  </data>
+	<data name="P_CantBeLongerThan" xml:space="preserve">
+    <value> no puede tener más de {0} caracteres.</value>
+  </data>
+	<data name="P_AirRemoteServiceFailedToInit" xml:space="preserve">
+    <value>Servicio remoto de aire no se pudo inicializar con el siguiente error: {0}</value>
+  </data>
+	<data name="N_HowErrorOccurs" xml:space="preserve">
+    <value>¿Cómo se produce el Error</value>
+  </data>
+	<data name="N_HowErrorOccursSample" xml:space="preserve">
+    <value>Por favor, ofrecer ningún detalle sobre cómo se produce el error. Por ejemplo, Editar nombre KTV etc..</value>
+  </data>
+	<data name="N_NewType" xml:space="preserve">
+    <value>Nuevo tipo</value>
+  </data>
+	<data name="N_SureToDelectKTVTypes" xml:space="preserve">
+    <value>¿Está seguro de eliminar tipos seleccionados?</value>
+  </data>
+	<data name="N_AddNewType" xml:space="preserve">
+    <value>Agregar nuevo tipo</value>
+  </data>
+	<data name="N_AirRemote" xml:space="preserve">
+    <value>Remoto de aire</value>
+  </data>
+	<data name="N_AirRemotePort" xml:space="preserve">
+    <value>Puerto remoto de aire</value>
+  </data>
+	<data name="N_EnableAirRemoteServer" xml:space="preserve">
+    <value>Habilitar el servidor remoto de aire</value>
+  </data>
+	<data name="N_RemoteByHttpServer" xml:space="preserve">
+    <value>Página de uso remoto</value>
+  </data>
+	<data name="N_ServerName" xml:space="preserve">
+    <value>Nombre del servidor</value>
+  </data>
+	<data name="N_WhatIsAirRemote" xml:space="preserve">
+    <value>¿Qué es aire remoto?</value>
+  </data>
+	<data name="N_AirRemoteModeChangeRestartWarning" xml:space="preserve">
+    <value>El programa necesita reiniciar ahora para aplicar el cambio de aire de modo remoto. Botón de haga clic en Aceptar para reiniciar el programa.</value>
+  </data>
+	<data name="N_DeinterlaceSetting" xml:space="preserve">
+    <value>Desentrelazar configuración</value>
+  </data>
+	<data name="N_MessageFontSetting" xml:space="preserve">
+    <value>Configuración de fuente de mensaje</value>
+  </data>
+	<data name="N_StartingAirRemoteServer" xml:space="preserve">
+    <value>Iniciando el servidor remoto de aire...</value>
+  </data>
+	<data name="P_DownloadingDatabase" xml:space="preserve">
+    <value>Descarga de base de datos de servidor '{0}'...</value>
+  </data>
+	<data name="P_GettingPlayListLoadHistory" xml:space="preserve">
+    <value>Obtener la historia de carga de la lista de reproducción del servidor '{0}'...</value>
+  </data>
+	<data name="P_GettingPlayMode" xml:space="preserve">
+    <value>Obtener el modo de jugar del servidor '{0}'...</value>
+  </data>
+	<data name="P_GettingSavedPlayList" xml:space="preserve">
+    <value>Obtener guardar listas de reproducción del servidor '{0}'...</value>
+  </data>
+	<data name="P_StartingAirRemoteClient" xml:space="preserve">
+    <value>Iniciando el cliente remoto de aire para conectarse al servidor '{0}'...</value>
+  </data>
+	<data name="N_HttpServerDisabled4AirRemoteClient" xml:space="preserve">
+    <value>Remoto a través de la página Web se deshabilita, puesto que el programa se ejecuta como cliente remoto de aire.</value>
+  </data>
+	<data name="N_EnableSmoothAudioSwitch" xml:space="preserve">
+    <value>Activar el conmutador de canal de pista de audio sin pausa</value>
+  </data>
+	<data name="N_FileNotFound" xml:space="preserve">
+    <value>Archivo no encontrado</value>
+  </data>
+	<data name="N_NoDuplicateKTVFound" xml:space="preserve">
+    <value>No se encuentra ningún archivo KTV con el mismo nombre de la canción.</value>
+  </data>
+	<data name="N_NoDuplicateKTVFoundTitle" xml:space="preserve">
+    <value>No duplicado KTV encontrado</value>
+  </data>
+	<data name="N_SelectedPlayItem" xml:space="preserve">
+    <value>elemento de juego seleccionado</value>
+  </data>
+	<data name="P_FailedToAuthorizeApplication" xml:space="preserve">
+    <value>Autorizar la aplicación de okeoke ha producido un error: {0}</value>
+  </data>
+	<data name="P_FileNotFound" xml:space="preserve">
+    <value>No se pudo encontrar tras el archivo {0}</value>
+  </data>
+	<data name="N_MPlayerUseEmbeddedFonts" xml:space="preserve">
+    <value>Fuentes de subtítulo incrustadas de extracción permite de MKV</value>
+  </data>
+	<data name="N_WebpageSetting" xml:space="preserve">
+    <value>Configuración de la página Web</value>
+  </data>
+	<data name="N_TempFolderWarning" xml:space="preserve">
+    <value>El programa no se recomienda ejecutar en la carpeta temporal del sistema operativo. Error inesperado puede ocurrir debido a la configuración de seguridad de dicha carpeta.
+¿Desea salir del programa y moverlo a otra ubicación?</value>
+  </data>
+	<data name="P_ActionFailedWithError" xml:space="preserve">
+    <value>Acción ha producido un error: {0}</value>
+  </data>
+	<data name="P_InitStreamPlayClientFailed" xml:space="preserve">
+    <value>Error al inicializar el cliente de jugar de Stream, mensaje de error: {0}</value>
+  </data>
+	<data name="P_FailedToMoveMixedFile" xml:space="preserve">
+    <value>Error al mover archivos mixtos para el archivo guardado, mensaje de error: {0}</value>
+  </data>
+	<data name="N_StreamPlay" xml:space="preserve">
+    <value>Juego de secuencia</value>
+  </data>
+	<data name="N_StreamPlayHost" xml:space="preserve">
+    <value>Nombre del servidor de juego de secuencia</value>
+  </data>
+	<data name="N_StreamPlayHostPort" xml:space="preserve">
+    <value>Puerto de servidor de juego de secuencia</value>
+  </data>
+	<data name="N_StreamPlayLocalHost" xml:space="preserve">
+    <value>Nombre del equipo local</value>
+  </data>
+	<data name="N_TestStreamPlayServer" xml:space="preserve">
+    <value>Conexión de servidor de secuencia de prueba Play</value>
+  </data>
+	<data name="N_UseStreamPlayServer" xml:space="preserve">
+    <value>Utilizar Stream Server jugar para reproducción de medios</value>
+  </data>
+	<data name="N_StreamPlayLocalPort" xml:space="preserve">
+    <value>Puerto local</value>
+  </data>
+	<data name="N_StreamPlayTestSucceeded" xml:space="preserve">
+    <value>El intento de conexión a prueba de Stream de servidor jugar sucede.</value>
+  </data>
+	<data name="P_StreamPlayTestFailedLocalNotAvailable" xml:space="preserve">
+    <value>Servidor de secuencia jugar es capaz de estar conectado. Sin embargo, no hablar con el equipo local, el mensaje de error: {0} Intente el nombre del equipo local es correcto, pruebe la dirección IP de la máquina si el nombre del equipo no funciona. Además, asegúrese de que el puerto local está abierto en la configuración del cortafuegos de la máquina local.</value>
+  </data>
+	<data name="P_StreamPlayTestFailedServerNotAvailable" xml:space="preserve">
+    <value>Es error al intentar conectarse a la secuencia de prueba de servidor jugar con el siguiente error: {0} Intente para asegurarse de que está ejecutando Stream Server jugar, su nombre y el puerto es correcta. Si el nombre del equipo no funciona, intente dirección IP del servidor. Además, asegúrese de que el puerto de servidor está abierto en la configuración de su cortafuegos.</value>
+  </data>
+	<data name="N_MPlayerEnableSubtitle" xml:space="preserve">
+    <value>Habilitar mplayer mostrar subtítulos integrados </value>
+  </data>
+	<data name="N_SaveCurrentPlayListBeforeExit" xml:space="preserve">
+    <value>Guardar la lista de reproducción actual antes de salir del programa</value>
+  </data>
+	<data name="N_MPlayerDisableOSD" xml:space="preserve">
+    <value>Deshabilitar MPlayer visualización en pantalla, por ejemplo, sound bar</value>
+  </data>
+	<data name="N_MPlayerEnableFrameDrop" xml:space="preserve">
+    <value>Skip mostrarán algunos marcos para mantener A / V sincronización en sistemas lentos</value>
+  </data>
+	<data name="P_Direct3dFailureWarning" xml:space="preserve">
+    <value>¿Tiene algún problema para reproducir el archivo de vídeo? Por favor, intenta activar después de opción en la configuración de la aplicación-&gt; jugador configuración {0}</value>
+  </data>
+	<data name="N_DBUpdateResult" xml:space="preserve">
+    <value>Actualización de la base de datos terminado</value>
+  </data>
+	<data name="P_DBUpdateResultDetails" xml:space="preserve">
+    <value>Actualización de la base de datos haya terminado: {0} registros KTV fueron actualizados {1} se actualizaron registros de cantante</value>
+  </data>
+	<data name="P_PlayerNotFound" xml:space="preserve">
+    <value>No se ha podido encontrar el jugador con la siguiente ruta: {0}</value>
+  </data>
+	<data name="N_Seek" xml:space="preserve">
+    <value>Buscar</value>
+  </data>
+	<data name="N_HandwritingNotSupported" xml:space="preserve">
+    <value>Función de escritura a mano es no pudo cargarse, por favor, consulte la ayuda de archivos (readme.html) para obtener información sobre cómo habilitar la función de escritura a mano.</value>
+  </data>
+	<data name="N_SelectAll" xml:space="preserve">
+    <value>Seleccionar todo</value>
+  </data>
+	<data name="N_CannotDeleteUnknownSinger" xml:space="preserve">
+    <value>Por favor, no elimine cantante desconocido, está reservado.</value>
+  </data>
+	<data name="N_RemoveSearchOptions" xml:space="preserve">
+    <value>Eliminar opciones</value>
+  </data>
+	<data name="N_Letter1" xml:space="preserve">
+    <value>Una palabra</value>
+  </data>
+	<data name="N_Letter2" xml:space="preserve">
+    <value>Dos palabras</value>
+  </data>
+	<data name="N_Letter3" xml:space="preserve">
+    <value>Tres palabras</value>
+  </data>
+	<data name="N_Letter4" xml:space="preserve">
+    <value>Cuatro palabras</value>
+  </data>
+	<data name="N_Letter5" xml:space="preserve">
+    <value>Cinco palabras</value>
+  </data>
+	<data name="N_Letter6" xml:space="preserve">
+    <value>Seis palabras</value>
+  </data>
+	<data name="N_Letter7" xml:space="preserve">
+    <value>Siete palabras</value>
+  </data>
+	<data name="N_Letter8" xml:space="preserve">
+    <value>Ocho palabras</value>
+  </data>
+	<data name="N_LetterCount" xml:space="preserve">
+    <value>Contar palabras</value>
+  </data>
+	<data name="N_MainUIFontSize" xml:space="preserve">
+    <value>Tamaño de fuente de interfaz de usuario principal</value>
+  </data>
+	<data name="N_MainUITheme" xml:space="preserve">
+    <value>Tema de interfaz de usuario principal</value>
+  </data>
+	<data name="N_BackgroundImageOpacity" xml:space="preserve">
+    <value>Opacidad de imagen de fondo</value>
+  </data>
+	<data name="N_BackgroundImage" xml:space="preserve">
+    <value>Imagen de fondo</value>
+  </data>
+	<data name="N_AddFiles" xml:space="preserve">
+    <value>Agregar archivos a la base de datos</value>
+  </data>
+	<data name="N_AddNewLocalUser" xml:space="preserve">
+    <value>Agregar nuevo usuario Local</value>
+  </data>
+	<data name="N_ClickHereToAddKTV" xml:space="preserve">
+    <value>Haga clic aquí para agregar archivos KTV</value>
+  </data>
+	<data name="N_ClickHereToAddMediaClip" xml:space="preserve">
+    <value>Haga clic aquí para agregar archivos de Clip multimedia</value>
+  </data>
+	<data name="N_ConfigureUserInterface" xml:space="preserve">
+    <value>Configurar la interfaz de usuario</value>
+  </data>
+	<data name="N_ConfigureUserInterfaceDetail" xml:space="preserve">
+    <value>Cambiar la siguientes opciones para configurar la interfaz de usuario. Siempre puede ir a la configuración de Applicatino para cambiar la configuración más tarde.</value>
+  </data>
+	<data name="N_CreateOnlineAccount" xml:space="preserve">
+    <value>Crear cuenta en línea</value>
+  </data>
+	<data name="N_LoginOnlineAccount" xml:space="preserve">
+    <value>Inicio de sesión de cuenta en línea</value>
+  </data>
+	<data name="N_NextStep" xml:space="preserve">
+    <value>Siguiente &gt;</value>
+  </data>
+	<data name="N_PreviousStep" xml:space="preserve">
+    <value>&lt; Anterior</value>
+  </data>
+	<data name="N_RunSetupTool" xml:space="preserve">
+    <value>Ejecutar la herramienta de configuración</value>
+  </data>
+	<data name="N_RunSetupToolDetail" xml:space="preserve">
+    <value>Para habilitar la actualización automática y funciones remotas, el programa debe abrir algunos puertos de red para permitir la conexión de red. Para ello, una herramienta de configuración se requiere para ser ejecutado antes de que el programa puede estar funcionando plenamente. Por favor, haga clic en el botón siguiente para continuar con la ejecución de la herramienta de configuración. Si está ejecutando Vista o Windows 7, puede que vea un UAC advertencia, permita la setuptool.exe ejecutar.</value>
+  </data>
+	<data name="N_UserInterface" xml:space="preserve">
+    <value>Interfaz de usuario</value>
+  </data>
+	<data name="N_StreamPlayHostNotSet" xml:space="preserve">
+    <value>Host de juego de secuencia no está configurado.</value>
+  </data>
+	<data name="N_StreamPlayClientNotReady" xml:space="preserve">
+    <value>Conexión al servidor de reproducir la secuencia no está listo. Por favor, compruebe la conexión en la configuración de la aplicación.</value>
+  </data>
+	<data name="N_SelectUserType" xml:space="preserve">
+    <value>Seleccione tipo de usuario</value>
+  </data>
+	<data name="N_UserNameCantBeEmpty" xml:space="preserve">
+    <value>Nombre de usuario no puede estar vacío.</value>
+  </data>
+	<data name="N_AddFileDetail" xml:space="preserve">
+    <value>¡ Enhorabuena! Haya terminado de configurar la aplicación. Recuerde que siempre puede cambiar estos ajustes en la configuración de la aplicación.
+Ahora puede empezar a agregar archivos de karaoke o archivos multimedia a la base de datos, haga clic en cualquiera de los siguientes dos botones para iniciar. Se le pedirá que seleccione una carpeta que almacena los archivos.</value>
+  </data>
+	<data name="N_ThemeBlueDefault" xml:space="preserve">
+    <value>Predeterminado azul</value>
+  </data>
+	<data name="N_ThemeBubbleCreme" xml:space="preserve">
+    <value>Burbuja Creme</value>
+  </data>
+	<data name="N_ThemeBureauBlack" xml:space="preserve">
+    <value>Mesa negro</value>
+  </data>
+	<data name="N_ThemeBureauBlue" xml:space="preserve">
+    <value>Mesa azul</value>
+  </data>
+	<data name="N_ThemeExpressionDark" xml:space="preserve">
+    <value>Expresión oscuro</value>
+  </data>
+	<data name="N_ThemeRainierOrange" xml:space="preserve">
+    <value>Rainiero Orange</value>
+  </data>
+	<data name="N_ThemeRainierPurple" xml:space="preserve">
+    <value>Rainiero púrpura</value>
+  </data>
+	<data name="N_ThemeRainierRadialBlue" xml:space="preserve">
+    <value>Rainiero azul Radial</value>
+  </data>
+	<data name="N_ThemeShinyBlue" xml:space="preserve">
+    <value>Azul brillante</value>
+  </data>
+	<data name="N_ThemeShinyDarkGreen" xml:space="preserve">
+    <value>Verde oscuro brillante</value>
+  </data>
+	<data name="N_ThemeShinyDarkPurple" xml:space="preserve">
+    <value>Púrpura oscuro brillante</value>
+  </data>
+	<data name="N_ThemeShinyDarkTeal" xml:space="preserve">
+    <value>Cerceta oscuro brillante </value>
+  </data>
+	<data name="N_ThemeShinyRed" xml:space="preserve">
+    <value>ShinyRed</value>
+  </data>
+	<data name="N_ThemeTwilightBlue" xml:space="preserve">
+    <value>Crepúsculo azul</value>
+  </data>
+	<data name="N_ThemeUXMusingsBubblyBlue" xml:space="preserve">
+    <value>UXMusings burbujeante azul</value>
+  </data>
+	<data name="N_ThemeUXMusingsRoughGreen" xml:space="preserve">
+    <value>Rough UXMusings verde</value>
+  </data>
+	<data name="N_ThemeUXMusingsRoughRed" xml:space="preserve">
+    <value>Rough UXMusings rojo</value>
+  </data>
+	<data name="N_ThemeWhistlerBlue" xml:space="preserve">
+    <value>Whistler azul</value>
+  </data>
+	<data name="N_HowToChangePhoto" xml:space="preserve">
+    <value>¿Cómo cambiar la foto?</value>
+  </data>
+	<data name="N_HowToChangePhotoDetail" xml:space="preserve">
+    <value>Foto del cantante de cambio es fácil.
+Copiar la foto que desee a la carpeta "fotos", asegúrese de que el nombre de archivo coincide con el nombre del cantante, y ya está! 
+El programa sólo admite archivos de imagen jpg, png y bmp.</value>
+  </data>
+	<data name="N_InitializingApplication" xml:space="preserve">
+    <value>Iniciando aplicación... Espera.</value>
+  </data>
+	<data name="N_AutoStartOnMachineBoot" xml:space="preserve">
+    <value>El programa se inicie automáticamente cuando se inicia el equipo.</value>
+  </data>
+	<data name="N_MainUIMonitor" xml:space="preserve">
+    <value>Monitor principal interfaz de usuario</value>
+  </data>
+	<data name="N_Feedback" xml:space="preserve">
+    <value>Comentarios</value>
+  </data>
+	<data name="N_Send" xml:space="preserve">
+    <value>Enviar</value>
+  </data>
+	<data name="N_NotMaximizeMainUI" xml:space="preserve">
+    <value>No maximizar la principal interfaz de usuario automáticamente</value>
+  </data>
+	<data name="N_PrimaryDisplay4MainUI" xml:space="preserve">
+    <value>Maximizar la principal interfaz de usuario en la pantalla principal</value>
+  </data>
+	<data name="N_SecondaryDisplay4MainUI" xml:space="preserve">
+    <value>Maximizar la principal interfaz de usuario en pantalla secundaria</value>
+  </data>
+	<data name="N_AdjustVolumeEllipses" xml:space="preserve">
+    <value>Ajustar el volumen...</value>
+  </data>
+	<data name="N_NumberOfKTVSelected" xml:space="preserve">
+    <value>Número de KTV seleccionado: </value>
+  </data>
+	<data name="N_HidePlayList" xml:space="preserve">
+    <value>Ocultar la lista de reproducción</value>
+  </data>
+	<data name="N_ShowPlayList" xml:space="preserve">
+    <value>Mostrar lista de reproducción</value>
+  </data>
+	<data name="N_MoveInvalidKTVFile" xml:space="preserve">
+    <value>Mover archivo KTV no válido</value>
+  </data>
+	<data name="N_MoveInvalidKTVFileToFolder" xml:space="preserve">
+    <value>Mover archivo KTV no válido para la carpeta: </value>
+  </data>
+	<data name="N_MoveInvalidKTVFileToolTip" xml:space="preserve">
+    <value>Mover archivos KTV válidos a otra carpeta, por ejemplo, mover los archivo de contenido cifrado que no se pueden reproducir</value>
+  </data>
+	<data name="E_FolderCannotBeEmpty" xml:space="preserve">
+    <value>Carpeta no puede estar vacío. Por favor, especifique la carpeta de destino que se moverán los archivos a.</value>
+  </data>
+	<data name="P_MoveInvalidKTVCancelled" xml:space="preserve">
+    <value>Se canceló la acción para mover archivos KTV no válidos.
+{0} Registros KTV fueron eliminados de la base de datos {1} archivos KTV fueron trasladados a la carpeta de destino</value>
+  </data>
+	<data name="P_MoveInvalidKTVFailed" xml:space="preserve">
+    <value>Acción para mover fue error de archivo no válido de KTV, mensaje de error: {0}</value>
+  </data>
+	<data name="P_MoveInvalidKTVFinished" xml:space="preserve">
+    <value>Se ha finalizado la acción Mover archivos KTV no válidos.
+{0} Registros KTV fueron eliminados de la base de datos {1} archivos KTV fueron trasladados a la carpeta de destino</value>
+  </data>
+	<data name="N_KeepPathWhenMoveFile" xml:space="preserve">
+    <value>Mantener la estructura de ruta de acceso de archivo al mover archivos</value>
+  </data>
+	<data name="N_Copy" xml:space="preserve">
+    <value>Copia</value>
+  </data>
+	<data name="N_MoveInvalidMediaFileToFolder" xml:space="preserve">
+    <value>Mover archivo KTV no válido para la carpeta: </value>
+  </data>
+	<data name="P_FoundInvalidKTV" xml:space="preserve">
+    <value>Encontrado KTV no válido: {0}</value>
+  </data>
+	<data name="P_MoveInvalidKTV" xml:space="preserve">
+    <value>Mover KTV no válido: {0}</value>
+  </data>
+	<data name="N_KeyboardLayoutABCD" xml:space="preserve">
+    <value>ABCD</value>
+  </data>
+	<data name="N_KeyboardLayoutQWER" xml:space="preserve">
+    <value>QWER</value>
+  </data>
+	<data name="N_FileNotExistItemFound" xml:space="preserve">
+    <value>Existe elemento KTV que el archivo no se encuentra. 
+Intente ejecutar "herramientas-&gt; quitar elementos con archivo perdido" en primer lugar e intente eliminar elementos duplicados.</value>
+  </data>
+	<data name="N_SearchForRecordWithMissingFile" xml:space="preserve">
+    <value>Buscar registros con falta de archivo...</value>
+  </data>
+	<data name="P_SearchFileInFolder" xml:space="preserve">
+    <value>Buscar archivos en la carpeta: {0}</value>
+  </data>
+	<data name="N_SwitchOrgAccAudioSetting" xml:space="preserve">
+    <value>Cambiar Original &amp; acompañar la configuración de Audio</value>
+  </data>
+	<data name="N_AudioCompressor" xml:space="preserve">
+    <value>Compresor de audio</value>
+  </data>
+	<data name="N_AudioDevice" xml:space="preserve">
+    <value>Dispositivo de entrada de audio</value>
+  </data>
+	<data name="N_ForceToSaveVideoIn320X240" xml:space="preserve">
+    <value>Fuerza para guardar vídeo con tamaño de 320 x 240</value>
+  </data>
+	<data name="N_RecordingSetting" xml:space="preserve">
+    <value>Grabación</value>
+  </data>
+	<data name="N_VideoCompressor" xml:space="preserve">
+    <value>Compresor de video</value>
+  </data>
+	<data name="N_VideoDevice" xml:space="preserve">
+    <value>Dispositivo de entrada de vídeo</value>
+  </data>
+	<data name="N_VideoPath" xml:space="preserve">
+    <value>Archivo de vídeo</value>
+  </data>
+	<data name="N_CaptureFailed" xml:space="preserve">
+    <value>No se pudo iniciar la grabación. Por favor, seleccione un dispositivo de vídeo o audio en configuración de la aplicación.</value>
+  </data>
+	<data name="N_VideoMixNotSupported" xml:space="preserve">
+    <value>Aún no admite la función mezclar vídeo grabado con audio de acompañamiento, espere a la próxima versión. Lo siento...</value>
+  </data>
+	<data name="P_AudioCompressorNotSupported" xml:space="preserve">
+    <value>Compresor de audio no compatible. Por favor, cambie la configuración de grabación.
+
+Mensaje de error: {0}</value>
+  </data>
+	<data name="P_AudioDeviceNotSupported" xml:space="preserve">
+    <value>No admitido el dispositivo de audio. Por favor, cambie la configuración de grabación.
+
+Mensaje de error: {0}</value>
+  </data>
+	<data name="P_VideoCompressorNotSupported" xml:space="preserve">
+    <value>Compresor de vídeo no admitida. Por favor, cambie la configuración de grabación.
+
+Mensaje de error: {0}</value>
+  </data>
+	<data name="P_VideoDeviceNotSupported" xml:space="preserve">
+    <value>Dispositivo de vídeo no admitida. Por favor, cambie la configuración de grabación.
+
+Mensaje de error: {0}</value>
+  </data>
+	<data name="N_RecordingDeviceInUse" xml:space="preserve">
+    <value>No se pudo iniciar la grabación, el dispositivo de grabación está en uso por otra aplicación.</value>
+  </data>
+	<data name="P_VideoAudioFailedToStart" xml:space="preserve">
+    <value>Dispositivo de grabación ha podido iniciarse. Por favor, cambie la configuración de grabación.
+
+Mensaje de error: {0}</value>
+  </data>
+	<data name="P_PathTooLongError" xml:space="preserve">
+    <value>La ruta de la base de datos es demasiado larga. La longitud máxima es de 260 caracteres. Mover el programa a otra ubicación y vuelva a intentarlo.
+
+Ruta de acceso de base de datos actual: {0}</value>
+  </data>
+	<data name="P_DownloadDatabaseFailed" xml:space="preserve">
+    <value>Error al descargar la base de datos del servidor '{0}'. Compruebe la configuración remota de aire y reiniciar el programa.</value>
+  </data>
+	<data name="N_AddSingerToSelectedKTVs" xml:space="preserve">
+    <value>Añadir cantante a KTVs seleccionados...</value>
+  </data>
+	<data name="N_SelectSinger" xml:space="preserve">
+    <value>Seleccione el cantante.</value>
+  </data>
+	<data name="N_ConfirmToDeleteSelectedItemsWithFile" xml:space="preserve">
+    <value>¿Está seguro de eliminar los elementos seleccionados y sus archivos?
+
+!!! No se pueden recuperar archivos eliminados!!</value>
+  </data>
+	<data name="N_DeleteSelectedItemsWithFile" xml:space="preserve">
+    <value>Eliminar seleccionados los elementos y archivos</value>
+  </data>
+	<data name="P_DuplicateKTVFoundResult" xml:space="preserve">
+    <value>{0} ktv tiene duplicados, el número total de archivos: {1}</value>
+  </data>
+	<data name="N_LRC" xml:space="preserve">
+    <value>Letras</value>
+  </data>
+	<data name="N_NoMatchLRCFound" xml:space="preserve">
+    <value>Ningún registro puede encontrarse con dado letras</value>
+  </data>
+	<data name="N_NoMoreMatchLRCFound" xml:space="preserve">
+    <value>Ningún registro más puede encontrarse con dado letras</value>
+  </data>
+	<data name="N_SearchLRC" xml:space="preserve">
+    <value>Letras de búsqueda</value>
+  </data>
+	<data name="P_FailedToCallLRCService" xml:space="preserve">
+    <value>Error al llamar a servicio de letras, mensaje de error: {0}</value>
+  </data>
+	<data name="P_FailedToInitLRCService" xml:space="preserve">
+    <value>No se pudo inicializar el servicio de letras, mensaje de error: {0}</value>
+  </data>
+	<data name="N_ShowAllSongOfTheSinger" xml:space="preserve">
+    <value>Mostrar todos canción de la cantante.</value>
+  </data>
+	<data name="N_BuildingKTVIndex" xml:space="preserve">
+    <value>Índice de búsqueda de construcción KTV...</value>
+  </data>
+	<data name="N_BuildingSingerIndex" xml:space="preserve">
+    <value>Índice de búsqueda de cantante de edificio...</value>
+  </data>
+	<data name="N_LRCFont" xml:space="preserve">
+    <value>Fuente de letras</value>
+  </data>
+	<data name="N_LRCFontColor" xml:space="preserve">
+    <value>Color de fuente de letras</value>
+  </data>
+	<data name="N_LRCFontSize" xml:space="preserve">
+    <value>Tamaño de fuente de letras</value>
+  </data>
+	<data name="N_LRCViewSetting" xml:space="preserve">
+    <value>Configuración de visualización de letras</value>
+  </data>
+	<data name="N_MPlayerSetting" xml:space="preserve">
+    <value>Configuración de MPlayer</value>
+  </data>
+	<data name="N_PlayerView" xml:space="preserve">
+    <value>Jugador vista</value>
+  </data>
+	<data name="N_IndexMismatchWarning" xml:space="preserve">
+    <value>Índice de búsqueda es incompatible con la base de datos, el índice debe ser reconstruido.</value>
+  </data>
+	<data name="N_ReplaceStringInKTVName" xml:space="preserve">
+    <value>Reemplace la cadena KTV nombre</value>
+  </data>
+	<data name="P_EntriesUpdatedWithNewStringInPath" xml:space="preserve">
+    <value>{0} entradas actualizadas con la nueva cadena en la ruta de acceso:</value>
+  </data>
+	<data name="P_KTVNameUpdatedWithNewString" xml:space="preserve">
+    <value>{0} KTV nombre se actualiza con la nueva cadena.</value>
+  </data>
+	<data name="P_SmartRemoteServiceFailedToInit" xml:space="preserve">
+    <value>Smart servicio remoto no se puede inicializar con siguiente error: {0}</value>
+  </data>
+	<data name="N_CompressDatabase" xml:space="preserve">
+    <value>Comprimir la base de datos</value>
+  </data>
+	<data name="N_ReplaceStringInSingerName" xml:space="preserve">
+    <value>Reemplace la cadena en nombre de la cantante.</value>
+  </data>
+	<data name="P_FailedToCompactDatabase" xml:space="preserve">
+    <value>Error al comprimir database, error: {0}</value>
+  </data>
+	<data name="N_KTVTypeAlreadyExist" xml:space="preserve">
+    <value>Ya existe un tipo KTV con el mismo nombre.</value>
+  </data>
+	<data name="N_KTVTypeIsEmpty" xml:space="preserve">
+    <value>KTV tipo nombre no puede estar vacío.</value>
+  </data>
+	<data name="N_KTVTypeTooLong" xml:space="preserve">
+    <value>Dado KTV tipo nombre es demasiado largo. No puede tener más de 32 letras.</value>
+  </data>
+	<data name="N_ShowSearchOptionText" xml:space="preserve">
+    <value>Mostrar el texto de detalle de cada opción de búsqueda</value>
+  </data>
+	<data name="N_SetSingerToSelectedKTVs" xml:space="preserve">
+    <value>Conjunto de cantante a KTVs seleccionados...</value>
+  </data>
+	<data name="N_SetLanguageToSelectedKTVs" xml:space="preserve">
+    <value>Definir idioma seleccionados KTVs</value>
+  </data>
+	<data name="N_SetTypeToSelectedKTVs" xml:space="preserve">
+    <value>Tipo de conjunto para KTVs seleccionadas</value>
+  </data>
+	<data name="N_MPlayerAutoNormVolume" xml:space="preserve">
+    <value>Normalización de volumen por defecto</value>
+  </data>
+	<data name="N_MPlayerUseSelectedAudioDevice" xml:space="preserve">
+    <value>Utilice el dispositivo de salida de audio especificado</value>
+  </data>
+	<data name="N_MPlayerUseSoftVolume" xml:space="preserve">
+    <value>Utilizar control de volumen de software</value>
+  </data>
+	<data name="N_MPlayerUseSoftVolumeToolTip" xml:space="preserve">
+    <value>Establezca el nivel máximo de amplificación en por ciento. Un valor de 200 permiten ajustar el volumen hasta un máximo del doble del nivel actual. </value>
+  </data>
+	<data name="N_ScanAudioDevices" xml:space="preserve">
+    <value>Analizar dispositivo de Audio</value>
+  </data>
+	<data name="N_ShowSearchHistory" xml:space="preserve">
+    <value>Mostrar historial de búsqueda en el cuadro de texto de búsqueda.</value>
+  </data>
+	<data name="N_RunProgramAsAdmin4AutoStart" xml:space="preserve">
+    <value>Error al establecer el programa de inicio automático. Es necesario ejecutar el programa como administrador para que el programa hacer ese cambio. Intentar haga clic con el botón derecho sobre okeoke.net.exe y seleccione Ejecutar como administrador.</value>
+  </data>
+	<data name="N_FailedToFindAudioDevices" xml:space="preserve">
+    <value>No se pudo encontrar ningún dispositivo de salida de audio.</value>
+  </data>
+	<data name="P_FoundAudioDevices" xml:space="preserve">
+    <value>Con éxito encontrado {0} dispositivos de salida de audio.</value>
+  </data>
+	<data name="N_ClearAll" xml:space="preserve">
+    <value>Borrar todo</value>
+  </data>
+	<data name="N_AdminPassword" xml:space="preserve">
+    <value>Contraseña de administrador</value>
+  </data>
+	<data name="N_ChangeAdminPassword" xml:space="preserve">
+    <value>Cambiar contraseña</value>
+  </data>
+	<data name="N_EnableAdminPassword" xml:space="preserve">
+    <value>Habilitar contraseña de administrador</value>
+  </data>
+	<data name="N_EnableAdminPasswordDetail" xml:space="preserve">
+    <value>Habilitar Contraseña de administrador permite proteger la configuración de la aplicación y base de datos de cambio inesperado de los usuarios</value>
+  </data>
+	<data name="N_NewPasswordAgain" xml:space="preserve">
+    <value>Confirmar nueva contraseña</value>
+  </data>
+	<data name="N_OldPassword" xml:space="preserve">
+    <value>Contraseña antigua</value>
+  </data>
+	<data name="N_PasswordNotCorrect" xml:space="preserve">
+    <value> La contraseña que ha introducido no es correcta!</value>
+  </data>
+	<data name="N_PasswordsDoNotMatch" xml:space="preserve">
+    <value>Las dos contraseñas introducidas no coinciden.</value>
+  </data>
+	<data name="N_VerifyAdminPassword" xml:space="preserve">
+    <value> Verifique la contraseña de administrador</value>
+  </data>
+	<data name="N_MediaPlayerVersionWarning" xml:space="preserve">
+    <value>La versión de Windows Media Player se ejecuta en su máquina es anterior a la versión 10. Esta versión anterior no es compatible con la reproducción de archivos MIDI y los archivos utilizados para efectos de sonido, como un aplauso. Puede actualizar Windows Media Player de forma gratuita en el sitio web de Microsoft.</value>
+  </data>
+	<data name="N_AutoUpgrade" xml:space="preserve">
+    <value>Auto Actualizar</value>
+  </data>
+	<data name="N_LoginFacebookAccount" xml:space="preserve">
+    <value>Ingresar con cuenta de Facebook</value>
+  </data>
+	<data name="N_NotEnoughDiskSpace" xml:space="preserve">
+    <value>No hay suficiente espacio en disco. Aumentar el espacio disponible en disco y vuelva a intentarlo.</value>
+  </data>
+	<data name="N_MPlayerVideoSetting" xml:space="preserve">
+    <value>Video</value>
+  </data>
+	<data name="N_UseMPlayer2" xml:space="preserve">
+    <value>Utilice MPlayer2 como el jugador</value>
+  </data>
+	<data name="N_MPlayerPerformanceSetting" xml:space="preserve">
+    <value>Rendimiento</value>
+  </data>
+	<data name="N_DuplicatedKTVListSaved" xml:space="preserve">
+    <value>Lista actualizada de KTV duplicado se guarda correctamente.</value>
+  </data>
+	<data name="N_RemoveDuplicatedKTVByLoadFromSaved" xml:space="preserve">
+    <value>Cargar lista guardada anteriormente...</value>
+  </data>
+	<data name="N_RemoveDuplicatedKTVByLoadFromSavedToolTip" xml:space="preserve">
+    <value>Carga previamente guardado lista y continuar configurar qué archivos KTV eliminar duplicados.</value>
+  </data>
+	<data name="N_RemoveDuplicatedKTVByRescanDB" xml:space="preserve">
+    <value>Volver a examinar la base de datos...</value>
+  </data>
+	<data name="P_FailedToLoadSaveDuplicates" xml:space="preserve">
+    <value>Error al cargar artículos guardados de KTV duplicados. Error mensaje de excepción: {0}</value>
+  </data>
+	<data name="P_FailedToSaveDuplicates" xml:space="preserve">
+    <value>Error al guardar los elementos duplicados de KTV. Error mensaje de excepción: {0}</value>
+  </data>
+	<data name="N_FailedToGetMediaFormat" xml:space="preserve">
+    <value>No se pudo obtener el formato de medios de comunicación, el archivo puede no se reproduce correctamente:</value>
+  </data>
+	<data name="N_ScanningFontPleaseWait" xml:space="preserve">
+    <value>MPlayer es el análisis de la fuente del sistema, por favor, espere...</value>
+  </data>
+	<data name="N_RebuildSearchIndex" xml:space="preserve">
+    <value>Generar índice búsqueda</value>
+  </data>
+	<data name="N_FailedToLoginFacebook" xml:space="preserve">
+    <value>Error al iniciar sesión en su cuenta de Facebook.</value>
+  </data>
+	<data name="N_PostSongMessageInFacebookSucceeded" xml:space="preserve">
+    <value>Sus canciones son ahora comparte con tus amigos en Facebook.</value>
+  </data>
+	<data name="N_ShareUploadedSongInFacebook" xml:space="preserve">
+    <value>Compartir una canción cargada en Facebook</value>
+  </data>
+	<data name="P_FacebookSongMessage" xml:space="preserve">
+    <value>Retirar mi nueva canción grabada en OkeOke.net: {0} ({1})</value>
+  </data>
+	<data name="P_FailedToPostMessageInFacebook" xml:space="preserve">
+    <value>No se pudo enviar el mensaje de Facebook, error mensaje de excepción: {0}</value>
+  </data>
+	<data name="N_AutoPostFacebookAfterSongUploaded" xml:space="preserve">
+    <value>Publicar automáticamente el mensaje en Facebook después de que se carga una canción grabada.</value>
+  </data>
+	<data name="N_FacebookMessagePosted" xml:space="preserve">
+    <value>Envía mensaje de Facebook</value>
+  </data>
+	<data name="P_UploadedSongRemoved" xml:space="preserve">
+    <value>{0} subido canción eliminado.</value>
+  </data>
+	<data name="N_SearchOption" xml:space="preserve">
+    <value>Opción de búsqueda</value>
+  </data>
+	<data name="N_RunAsAirRemoteClient" xml:space="preserve">
+    <value>Ejecutar como el cliente remoto de aire</value>
+  </data>
+	<data name="N_NewPassword" xml:space="preserve">
+    <value>Nueva contraseña</value>
+  </data>
+	<data name="P_AutoPostFacebookAfterSongUploadedWarning" xml:space="preserve">
+		<value>{0}, gracias por utilizar OkeOke.net Karaoke!
+
+Por favor, se notó que, después de que se carga una canción grabada, sistema registrará un mensaje con el enlace de canción cargada en Facebook automáticamente. Si no desea que esta característica, puede desactivarlo en configuración de la aplicación.</value>
+	</data>
+	<data name="N_FacebookAccountNotEditable" xml:space="preserve">
+		<value>La cuenta seleccionada es una cuenta de Facebook, no puede editar esta cuenta en este programa.</value>
+	</data>
+	<data name="P_NewFacebookAccountWelcome" xml:space="preserve">
+		<value>{0}, gracias por utilizar OkeOke.net Karaoke. Ahora puede grabar y subir sus propias canciones a través de okeoke.net y compartirlas con tus amigos de Facebook.</value>
+	</data>
+	<data name="N_DBCorrupted" xml:space="preserve">
+		<value>El archivo de base de datos puede estar dañado. Puede encontrar una copia de seguridad de la base de datos (MyOkeDB.sdf) en la carpeta de copia de seguridad. Por favor, intenta recuperar el archivo de base de datos y reinicie el programa.
+
+Se cerrará el programa.</value>
+	</data>
+	<data name="N_Welcome" xml:space="preserve">
+		<value>Bienvenido</value>
+	</data>
+	<data name="P_FailedToLoginFacebook" xml:space="preserve">
+		<value>Error al iniciar sesión de Facebook, inténtalo más tarde.
+Error mensaje de excepción: {0}</value>
+	</data>
+	<data name="N_ClickOpenPopupMenu" xml:space="preserve">
+		<value>Haga clic para abrir el menú emergente.</value>
+	</data>
+	<data name="N_RestartWarning" xml:space="preserve">
+		<value>Programa necesita reiniciarse ahora para aplicar el cambio. Botón haga clic en Aceptar para reiniciar el programa.</value>
+	</data>
+	<data name="N_TurnMuteOff" xml:space="preserve">
+		<value>Quitar silencio</value>
+	</data>
+	<data name="N_TurnMuteOn" xml:space="preserve">
+		<value>Silencio</value>
+	</data>
+	<data name="N_ChildWindowScale" xml:space="preserve">
+		<value>Proporción de lupa de ventana de niño</value>
+	</data>
+	<data name="N_ControlButtonSize" xml:space="preserve">
+		<value>Tamaño de botón de control</value>
+	</data>
+	<data name="N_PlayListButtonSize" xml:space="preserve">
+		<value>Reproducir lista botón tamaño</value>
+	</data>
+	<data name="N_RestartQuestion" xml:space="preserve">
+		<value>Programa necesita reiniciarse ahora para aplicar el cambio. ¿Desea reiniciar el sistema ahora?</value>
+	</data>
+	<data name="N_ShowDetailAudioTracks" xml:space="preserve">
+		<value>Mostrar menú de pistas de audio de detalle de botón Switch Audio</value>
+	</data>
+	<data name="N_GroupKTVBySingerInWebPage" xml:space="preserve">
+		<value>Grupo encontrado KTV cantante</value>
+	</data>
+	<data name="N_EnablePostingPlayerMessage" xml:space="preserve">
+		<value>Habilitar mensajes de usuario introducido de contabilización en el reproductor</value>
+	</data>
+	<data name="N_EnableSingleClickToAddItem" xml:space="preserve">
+		<value>Permiten agregar elemento a la lista de reproducción con un solo clic.</value>
+	</data>
+	<data name="N_MaxCols" xml:space="preserve">
+		<value>Columnas de Max</value>
+	</data>
+	<data name="N_MaxRows" xml:space="preserve">
+		<value>Max filas</value>
+	</data>
+	<data name="N_MinHeight" xml:space="preserve">
+		<value>Altura min</value>
+	</data>
+	<data name="N_MinWidth" xml:space="preserve">
+		<value>Anchura min</value>
+	</data>
+	<data name="N_SingerImage" xml:space="preserve">
+		<value>Imagen de la cantante.</value>
+	</data>
+	<data name="N_SingerList" xml:space="preserve">
+		<value>Lista de cantante.</value>
+	</data>
+	<data name="N_EnableTouchscreenKeyboard" xml:space="preserve">
+		<value>Habilitar teclado táctil estilo</value>
+	</data>
+	<data name="N_PostMessageInPlayer" xml:space="preserve">
+		<value>Mensaje de post en el reproductor:</value>
+	</data>
+	<data name="N_TouchscreenHandwritingWidth" xml:space="preserve">
+		<value>Ancho del Panel de escritura a mano</value>
+	</data>
+	<data name="N_TouchscreenKeyboardHeight" xml:space="preserve">
+		<value>Altura de teclado</value>
+	</data>
+	<data name="N_ClearKTVHitCount" xml:space="preserve">
+		<value>Recuento de visitas de KTV claro</value>
+	</data>
+	<data name="N_Help" xml:space="preserve">
+		<value>Ayuda</value>
+	</data>
+	<data name="N_EnableDebug" xml:space="preserve">
+		<value>Activar el modo de depuración para programa registrar más información.</value>
+	</data>
+	<data name="N_ShowControlButtonText" xml:space="preserve">
+		<value>Mostrar nombre de botones de control en la barra de herramientas inferior.</value>
+	</data>
+	<data name="N_ShowHelpButton" xml:space="preserve">
+		<value>Mostrar el botón de ayuda en la barra de herramientas superior.</value>
+	</data>
+	<data name="N_DeleteDatabaseRecord" xml:space="preserve">
+		<value>Eliminar registro de base de datos</value>
+	</data>
+	<data name="N_DeleteDatabaseRecordAndFile" xml:space="preserve">
+		<value>Eliminar archivo y registro de la base de datos</value>
+	</data>
+	<data name="N_EnableDeleteMediaFile" xml:space="preserve">
+		<value>Permite eliminar el archivo multimedia.</value>
+	</data>
+	<data name="N_DeleteMediaFileWarning" xml:space="preserve">
+		<value>Los archivos seleccionados se eliminarán permanentemente! ¿Está seguro que desea eliminar estos archivos?</value>
+	</data>
+	<data name="P_DeleteDatabaseRecordAndFileFailed" xml:space="preserve">
+		<value>Intente eliminar el registro de base de datos y archivo es error con error: {0}</value>
+	</data>
+	<data name="P_DeleteDatabaseRecordAndFileFinished" xml:space="preserve">
+		<value>se eliminan los registros de base de datos {0}.
+{1} archivos de medios se eliminan.</value>
+	</data>
+	<data name="P_DeleteDatabaseRecordFailed" xml:space="preserve">
+		<value>Intente eliminar el registro de base de datos falla con error: {0}</value>
+	</data>
+	<data name="P_DeleteDatabaseRecordFinished" xml:space="preserve">
+		<value>se eliminan los registros de base de datos {0}.</value>
+	</data>
+	<data name="P_FailedToDeleteFileCount" xml:space="preserve">
+		<value>{0} archivos de medios de comunicación se ha podido eliminarse.</value>
+	</data>
+	<data name="N_ButtonTitleAccompaniment" xml:space="preserve">
+		<value>Acompañamiento</value>
+	</data>
+	<data name="N_ButtonTitleMessage" xml:space="preserve">
+		<value>Mensaje</value>
+	</data>
+	<data name="N_ButtonTitleOriginal" xml:space="preserve">
+		<value>Texto original en</value>
+	</data>
+	<data name="N_ButtonTitlePause" xml:space="preserve">
+		<value>Pausa</value>
+	</data>
+	<data name="N_ButtonTitlePlay" xml:space="preserve">
+		<value>Jugar</value>
+	</data>
+	<data name="N_ButtonTitlePlayList" xml:space="preserve">
+		<value>Lista</value>
+	</data>
+	<data name="N_ButtonTitleRecord" xml:space="preserve">
+		<value>Registro</value>
+	</data>
+	<data name="N_ButtonTitleReplay" xml:space="preserve">
+		<value>Repetición</value>
+	</data>
+	<data name="N_ButtonTitleSinger" xml:space="preserve">
+		<value>Cantante.</value>
+	</data>
+	<data name="N_ButtonTitleSkip" xml:space="preserve">
+		<value>Skip</value>
+	</data>
+	<data name="N_ButtonTitleSong" xml:space="preserve">
+		<value>Canción</value>
+	</data>
+	<data name="N_ButtonTitleSoundEffect" xml:space="preserve">
+		<value>Efecto</value>
+	</data>
+	<data name="N_ButtonTitleSoundVolume" xml:space="preserve">
+		<value>Sonido</value>
+	</data>
+	<data name="N_FontSize" xml:space="preserve">
+		<value>Tamaño de fuente:</value>
+	</data>
+	<data name="N_First" xml:space="preserve">
+		<value>Primero</value>
+	</data>
+	<data name="N_AutoAdjustListColumnWidth" xml:space="preserve">
+		<value>Permitir el programa automáticamente Ajustar ancho de columna de la lista.</value>
+	</data>
+	<data name="N_BottomSliderHeight" xml:space="preserve">
+		<value>Altura de control deslizante inferior</value>
+	</data>
+	<data name="N_Video" xml:space="preserve">
+		<value>Video</value>
+	</data>
+	<data name="N_ReplaceSingerEllipsis" xml:space="preserve">
+		<value>Reemplazar con el cantante...</value>
+	</data>
+	<data name="P_TooManyDuplicatesWarning" xml:space="preserve">
+		<value>Total de canciones se encuentran con {0} ha duplicado el nombre. Por motivos de rendimiento, se enumeran primero 1000 archivos. Puede volver a examinar la base de datos para eliminar otras canciones duplicadas después de procesar estas canciones de 1000.</value>
+	</data>
+	<data name="N_MPlayerAutoHideMouse" xml:space="preserve">
+		<value>Ocultar automáticamente el cursor del ratón en el reproductor.</value>
+	</data>
+	<data name="N_MPlayerAutoAdjustVideoAdapter" xml:space="preserve">
+		<value>Permiten MPlayer adaptador de vídeo de selección automática (útil si el jugador se queda en negro en el segundo monitor).</value>
+	</data>
+	<data name="N_GoBack" xml:space="preserve">
+		<value>La última búsqueda</value>
+	</data>
+	<data name="N_GoNext" xml:space="preserve">
+		<value>Buscar siguiente</value>
+	</data>
+	<data name="N_AutoSaveCurrentPlayList" xml:space="preserve">
+		<value>Guardar lista de reproducción actual después de la lista se cambia automáticamente.</value>
+	</data>
+	<data name="N_FailedToAccessDBFile" xml:space="preserve">
+		<value>Programa no ha podido tener acceso a archivo de base de datos: {0} por favor, asegúrese de que no hay ningún otro proceso está utilizando este archivo, o intente ejecutar el programa como administrador.</value>
+	</data>
+	<data name="N_HideSingerKTVButtons" xml:space="preserve">
+		<value>Ocultar el botón de búsqueda de música y cantante en la barra de control inferior.</value>
+	</data>
+	<data name="N_BuildDatabaseCache" xml:space="preserve">
+		<value>Generar caché de base de datos...</value>
+	</data>
+	<data name="N_EnableSmartRemoteServer" xml:space="preserve">
+		<value>Habilitar el servidor remoto inteligente</value>
+	</data>
+	<data name="N_SmartRemote" xml:space="preserve">
+		<value>Remoto inteligente</value>
+	</data>
+	<data name="N_SmartRemotePort" xml:space="preserve">
+		<value>En el puerto remoto inteligente</value>
+	</data>
+	<data name="N_WhatIsSmartRemote" xml:space="preserve">
+		<value>¿Qué es Smart Remote?</value>
+	</data>
+	<data name="N_FailedToLoadMicrosoftInkWarning" xml:space="preserve">
+		<value>Error al cargar la biblioteca Microsoft.Ink, función de reconocimiento de escritura a mano está deshabilitado.</value>
+	</data>
+	<data name="E_EnterNumberInRange" xml:space="preserve">
+		<value>Introduzca un número en el rango de </value>
+	</data>
+	<data name="E_IllegalCharOrError" xml:space="preserve">
+		<value>Caracteres no válidos o </value>
+	</data>
+	<data name="EN_EnableRandomAddSong" xml:space="preserve">
+		<value>Habilitar al azar agregar canción a la lista de reproducción</value>
+	</data>
+	<data name="EN_PlayOrgAudio4RandomAddedSong" xml:space="preserve">
+		<value>Reproducir audio original de canción añadida al azar</value>
+	</data>
+	<data name="N_Letter8More" xml:space="preserve">
+		<value>Más de ocho palabras</value>
+	</data>
+	<data name="N_MPlayerDisableVolumeFadeIn" xml:space="preserve">
+		<value>Desactivar el efecto de intensificación de volumen de jugador</value>
+	</data>
+	<data name="N_AddRemoveSinger" xml:space="preserve">
+		<value>Agregar o quitar cantantes</value>
+	</data>
+</root>

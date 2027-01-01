@@ -1,0 +1,44 @@
+﻿<UserControl x:Class="OkeOke.Net.Controls.TagSelectionControl"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:converter="clr-namespace:OkeOke.Net.Converters"
+    VerticalContentAlignment="Stretch" HorizontalContentAlignment="Stretch">
+    <Grid>
+        <DockPanel MinWidth="100" Height="Auto"  LastChildFill="True">
+            <TextBlock Text="{Binding Path=N_Tag, Source={StaticResource Resources}}" Margin="2,2,2,2"  DockPanel.Dock="Left"/>
+            <Menu  DockPanel.Dock="Right" >
+                <MenuItem Name="miAddTag" Header="...">
+                </MenuItem>
+            </Menu>
+            <!--<Button Name="btnAddTag" Content="..." Width="24" Margin="4" DockPanel.Dock="Right" Click="btnAddTag_Click" >
+                <Button.ContextMenu>
+                    <ContextMenu Name="cmTagList"></ContextMenu>
+                </Button.ContextMenu>
+            </Button>--> 
+            <!--<TextBox Name="txtTags" VerticalContentAlignment="Center" Margin="2"/>-->
+            <ListBox Name="lbxTags" ContextMenuOpening="ContextMenu_ContextMenuOpening">
+                <ListBox.ContextMenu>
+                    <ContextMenu>
+                        <MenuItem Name="miRemoveSelected" Header="{Binding Path=N_RemoveSelectedTag, Source={StaticResource Resources}}" Click="miRemoveSelected_Click"/>
+                        <MenuItem Name="miRemoveAll" Header="{Binding Path=N_RemoveAllTag, Source={StaticResource Resources}}" Click="miRemoveAll_Click"/>
+                    </ContextMenu>
+                </ListBox.ContextMenu>
+                <ListBox.ItemsPanel>
+                    <ItemsPanelTemplate>
+                        <WrapPanel IsItemsHost="True"  Orientation="Horizontal" />
+                    </ItemsPanelTemplate>
+                </ListBox.ItemsPanel>
+
+                <ListBox.ItemTemplate>
+                    <DataTemplate>
+                        <StackPanel Orientation="Horizontal">
+                            <TextBlock Text="{Binding Converter={x:Static converter:ConvertersHolder.LocalizedTagNameConverter}}" HorizontalAlignment="Left" MinWidth="10"/>
+                            <TextBlock Text=", "/>
+                        </StackPanel >
+                    </DataTemplate>
+                </ListBox.ItemTemplate>
+            </ListBox>
+            
+        </DockPanel>
+    </Grid>
+</UserControl>

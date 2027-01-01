@@ -1,0 +1,242 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>9.0.30729</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{99CC86A3-46ED-40EB-B76D-97E14DF454AD}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>OkeOke.Common</RootNamespace>
+    <AssemblyName>OkeOke.Common</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <SccProjectName>
+    </SccProjectName>
+    <SccLocalPath>
+    </SccLocalPath>
+    <SccAuxPath>
+    </SccAuxPath>
+    <SccProvider>
+    </SccProvider>
+    <FileUpgradeFlags>
+    </FileUpgradeFlags>
+    <UpgradeBackupLocation />
+    <PublishUrl>publish\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Disk</InstallFrom>
+    <UpdateEnabled>false</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <ApplicationRevision>0</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+    
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <CodeAnalysisRuleSet>AllRules.ruleset</CodeAnalysisRuleSet>
+    
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <CodeAnalysisRuleSet>AllRules.ruleset</CodeAnalysisRuleSet>
+    
+  </PropertyGroup>
+  <PropertyGroup>
+    <SignAssembly>false</SignAssembly>
+    
+  </PropertyGroup>
+  <PropertyGroup>
+    
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="ChineseConverter">
+      <HintPath>..\Library\ChineseConverter.dll</HintPath>
+    </Reference>
+    <Reference Include="ChnCharInfo">
+      <HintPath>..\Library\ChnCharInfo.dll</HintPath>
+    </Reference>
+    <Reference Include="Ionic.Zip.Reduced">
+      <HintPath>..\Library\Ionic.Zip.Reduced.dll</HintPath>
+    </Reference>
+    <Reference Include="Lucene.Net">
+      <HintPath>..\Library\Lucene.Net.dll</HintPath>
+    </Reference>
+    <Reference Include="PresentationCore"></Reference>
+    <Reference Include="System.Xaml" />
+    <Reference Include="PresentationFramework">
+    </Reference>
+    <Reference Include="RibbonControlsLibrary, Version=3.5.31016.1, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\Library\RibbonControlsLibrary.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core">
+    </Reference>
+    <Reference Include="System.Data.Entity">
+    </Reference>
+    <Reference Include="System.Data.Linq">
+    </Reference>
+    <Reference Include="System.Data.SqlServerCe, Version=9.0.242.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\OkeOke.SDK\Library\System.Data.SqlServerCe.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Runtime.Serialization">
+    </Reference>
+    <Reference Include="System.Security" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml.Linq">
+    </Reference>
+    <Reference Include="System.Data.DataSetExtensions">
+    </Reference>
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+    <Reference Include="UIAutomationProvider">
+    </Reference>
+    <Reference Include="UIAutomationTypes">
+    </Reference>
+    <Reference Include="WindowsBase">
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="AudioFilterSetting.cs" />
+    <Compile Include="CaptureSettings.cs" />
+    <Compile Include="Configuration.cs" />
+    <Compile Include="Data\OkeDB.designer.cs">
+      <DependentUpon>OkeDB.dbml</DependentUpon>
+      <DesignTime>True</DesignTime>
+      <AutoGen>True</AutoGen>
+    </Compile>
+    <Compile Include="KTVImportDefaults.cs" />
+    <Compile Include="KTVPickHistory.cs" />
+    <Compile Include="LocalLog.cs" />
+    <Compile Include="MixerSetting.cs" />
+    <Compile Include="ExceptionHandler.cs" />
+    <Compile Include="FileSystemHelper.cs" />
+    <Compile Include="Import\IImporter.cs" />
+    <Compile Include="Import\ImporterBase.cs" />
+    <Compile Include="OkeDB\LanguageHelper.cs" />
+    <Compile Include="OkeDB\PlayItemContractLite.cs" />
+    <Compile Include="OkeDB\MyPerformanceContractLite.cs" />
+    <Compile Include="OkeDB\MediaClipContractLite.cs" />
+    <Compile Include="OkeDB\SingerContractLite.cs" />
+    <Compile Include="OkeDB\KTVContractLite.cs" />
+    <Compile Include="OkeDB\LuceneIndexHelper.cs" />
+    <Compile Include="OkeDB\LuceneSearchSinger.cs" />
+    <Compile Include="OkeDB\KTVTypeContract.cs" />
+    <Compile Include="OkeDB\LuceneSearchKTV.cs" />
+    <Compile Include="OkeDB\OkerContract.cs" />
+    <Compile Include="OkeDB\PlayItemContract.cs" />
+    <Compile Include="OkeDB\TagContract.cs" />
+    <Compile Include="OkeDB\DBUpdate.cs" />
+    <Compile Include="OkeDB\Enums.cs" />
+    <Compile Include="OkeDB\KTVContract.cs" />
+    <Compile Include="OkeDB\KTVExtentions.cs" />
+    <Compile Include="OkeDB\MediaClipContract.cs" />
+    <Compile Include="OkeDB\ModifiedKTV.cs" />
+    <Compile Include="OkeDB\ModifiedSinger.cs" />
+    <Compile Include="OkeDB\MyPerformanceContract.cs" />
+    <Compile Include="OkeDB\OkeDBAccessor.cs" />
+    <Compile Include="OkeDB\OkeDBAccessor_SearchCache.cs" />
+    <Compile Include="OkeDB\OkeDBHelper.cs" />
+    <Compile Include="OkeDB\OkeDBExtentions.cs" />
+    <Compile Include="OkeDB\SingerContract.cs" />
+    <Compile Include="OkeDB\SingerExtentions.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="SongIdentifier.cs" />
+    <Compile Include="StringExtentions.cs" />
+    <Compile Include="Threading\Synchronizer.cs" />
+    <Compile Include="Threading\WorkerThread.cs" />
+    <Compile Include="WeekEvents\ActionWeakHandler.cs" />
+    <Compile Include="WeekEvents\Delegates.cs" />
+    <Compile Include="WeekEvents\EventArgs\EventArgs [T1 T2 T3].cs" />
+    <Compile Include="WeekEvents\EventArgs\EventArgs [T1 T2].cs" />
+    <Compile Include="WeekEvents\EventArgs\EventArgs [T1].cs" />
+    <Compile Include="WeekEvents\EventArgs\EventArgsExtension.cs" />
+    <Compile Include="WeekEvents\IWeakEventHandler.cs" />
+    <Compile Include="WeekEvents\WeakEventHanderBuilder.cs" />
+    <Compile Include="WeekEvents\WeakEventHandler.cs" />
+    <Compile Include="WorkObjects\Handles.cs" />
+    <Compile Include="WorkObjects\IWorkItem.cs" />
+    <Compile Include="WorkObjects\WorkAction.cs" />
+    <Compile Include="WorkObjects\WorkFunc.cs" />
+    <Compile Include="WorkObjects\WorkItem.cs" />
+    <Compile Include="WorkObjects\WorkItemBase.cs" />
+    <Compile Include="WorkObjects\WorkOutFunc.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Data\OkeDB_singer.sdf" />
+    <None Include="Data\OKPlayer\current.txt" />
+    <None Include="Data\OKPlayer\note.txt" />
+    <None Include="Data\OkeDB.sdf" />
+    <None Include="Data\ShengLong\singer.txt" />
+    <None Include="Data\ShengLong\song.txt" />
+    <None Include="note.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Service Include="{3259AA49-8AA1-44D3-9025-A0B520596A8C}" />
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include=".NETFramework,Version=v4.8">
+      <Visible>False</Visible>
+      <ProductName>Microsoft .NET Framework 4.8 %28x86 and x64%29</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <None Include="Data\OkeDB.dbml">
+      <SubType>Designer</SubType>
+      <Generator>MSLinqToSQLGenerator</Generator>
+      <LastGenOutput>OkeDB.designer.cs</LastGenOutput>
+    </None>
+    <None Include="Data\OkeDB.dbml.layout">
+      <DependentUpon>OkeDB.dbml</DependentUpon>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Data\OKPlayer\current.dbf" />
+    <None Include="Data\OKPlayer\current.xls" />
+    <None Include="Data\OKPlayer\OKPlayer.dbf" />
+    <None Include="Data\NewAge\RMVBList.xls" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>
+

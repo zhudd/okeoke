@@ -1,0 +1,688 @@
+﻿<ResourceDictionary x:Class="VirtualKeyboardControlRD"
+	xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" 
+	xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" 
+    xmlns:l="clr-namespace:OkeOke.Net"
+    xmlns:local="clr-namespace:OkeOke.Net.Controls">
+    <!-- Resource dictionary entries should be defined here. -->
+
+    <Style TargetType="{x:Type local:VirtualKeyboardControl}">
+        <!--<Setter Property="Focusable" Value="False"/>-->
+        <Setter Property="Background" Value="{DynamicResource WindowBackgroundBrush}"/>
+        <Setter Property="MinWidth" Value="550"/>
+        <Setter Property="MinHeight" Value="200"/>
+        <Setter Property="Template">
+            <Setter.Value>
+                <ControlTemplate TargetType="{x:Type local:VirtualKeyboardControl}">
+                    <TabControl>
+                        <TabItem Header="{Binding Path=N_KeyboardLayoutQWER, Source={StaticResource Resources}}"
+                                 IsSelected="{Binding UseKyeboardQWER, Source={x:Static l:StaticAccessor.Configuration}}">
+                    <Grid>
+                        <Grid.RowDefinitions>
+                            <RowDefinition />
+                            <RowDefinition />
+                            <RowDefinition />
+                            <RowDefinition />
+                        </Grid.RowDefinitions>
+
+                        <Grid Grid.Row="0">
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="0"/>
+                                <ColumnDefinition MinWidth="480"/>
+                                <ColumnDefinition Width="*"/>
+                            </Grid.ColumnDefinitions>
+
+                            <UniformGrid Grid.Column="1" Columns="10" Rows="1">
+                                <Button Content="1" Command="local:VirtualKeyboardControl.CharButtonPressedCommand"  FontSize="{Binding FontSize, Source={x:Static l:StaticAccessor.Configuration}}"/>
+                                <Button Content="2" Command="local:VirtualKeyboardControl.CharButtonPressedCommand"  FontSize="{Binding FontSize, Source={x:Static l:StaticAccessor.Configuration}}"/>
+                                <Button Content="3" Command="local:VirtualKeyboardControl.CharButtonPressedCommand"  FontSize="{Binding FontSize, Source={x:Static l:StaticAccessor.Configuration}}"/>
+                                <Button Content="4" Command="local:VirtualKeyboardControl.CharButtonPressedCommand"  FontSize="{Binding FontSize, Source={x:Static l:StaticAccessor.Configuration}}"/>
+                                <Button Content="5" Command="local:VirtualKeyboardControl.CharButtonPressedCommand"  FontSize="{Binding FontSize, Source={x:Static l:StaticAccessor.Configuration}}"/>
+                                <Button Content="6" Command="local:VirtualKeyboardControl.CharButtonPressedCommand"  FontSize="{Binding FontSize, Source={x:Static l:StaticAccessor.Configuration}}"/>
+                                <Button Content="7" Command="local:VirtualKeyboardControl.CharButtonPressedCommand"  FontSize="{Binding FontSize, Source={x:Static l:StaticAccessor.Configuration}}"/>
+                                <Button Content="8" Command="local:VirtualKeyboardControl.CharButtonPressedCommand"  FontSize="{Binding FontSize, Source={x:Static l:StaticAccessor.Configuration}}"/>
+                                <Button Content="9" Command="local:VirtualKeyboardControl.CharButtonPressedCommand"  FontSize="{Binding FontSize, Source={x:Static l:StaticAccessor.Configuration}}"/>
+                                <Button Content="0" Command="local:VirtualKeyboardControl.CharButtonPressedCommand"  FontSize="{Binding FontSize, Source={x:Static l:StaticAccessor.Configuration}}"/>
+                            </UniformGrid>
+
+                                    <Button Grid.Column="2" Content="{Binding Path=N_Delete, Source={StaticResource Resources}}"  Command="local:VirtualKeyboardControl.DeleteButtonPressedCommand" FontSize="{Binding FontSize, Source={x:Static l:StaticAccessor.Configuration}}"/>
+                        </Grid>
+
+                        <Grid Grid.Row="1">
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="24"/>
+                                <ColumnDefinition Width="480"/>
+                                <ColumnDefinition Width="*"/>
+                            </Grid.ColumnDefinitions>
+
+                            <UniformGrid Grid.Column="1" Columns="10" Rows="1">
+                                <Button Content="Q" Command="local:VirtualKeyboardControl.CharButtonPressedCommand"  FontSize="{Binding FontSize, Source={x:Static l:StaticAccessor.Configuration}}"/>
+                                <Button Content="W" Command="local:VirtualKeyboardControl.CharButtonPressedCommand"  FontSize="{Binding FontSize, Source={x:Static l:StaticAccessor.Configuration}}"/>
+                                <Button Content="E" Command="local:VirtualKeyboardControl.CharButtonPressedCommand"  FontSize="{Binding FontSize, Source={x:Static l:StaticAccessor.Configuration}}"/>
+                                <Button Content="R" Command="local:VirtualKeyboardControl.CharButtonPressedCommand"  FontSize="{Binding FontSize, Source={x:Static l:StaticAccessor.Configuration}}"/>
+                                <Button Content="T" Command="local:VirtualKeyboardControl.CharButtonPressedCommand"  FontSize="{Binding FontSize, Source={x:Static l:StaticAccessor.Configuration}}"/>
+                                <Button Content="Y" Command="local:VirtualKeyboardControl.CharButtonPressedCommand"  FontSize="{Binding FontSize, Source={x:Static l:StaticAccessor.Configuration}}"/>
+                                <Button Content="U" Command="local:VirtualKeyboardControl.CharButtonPressedCommand"  FontSize="{Binding FontSize, Source={x:Static l:StaticAccessor.Configuration}}"/>
+                                <Button Content="I" Command="local:VirtualKeyboardControl.CharButtonPressedCommand"  FontSize="{Binding FontSize, Source={x:Static l:StaticAccessor.Configuration}}"/>
+                                <Button Content="O" Command="local:VirtualKeyboardControl.CharButtonPressedCommand"  FontSize="{Binding FontSize, Source={x:Static l:StaticAccessor.Configuration}}"/>
+                                <Button Content="P" Command="local:VirtualKeyboardControl.CharButtonPressedCommand"  FontSize="{Binding FontSize, Source={x:Static l:StaticAccessor.Configuration}}"/>
+                            </UniformGrid>
+
+                                    <Button Grid.Column="2" Content="{Binding Path=N_Clear, Source={StaticResource Resources}}" Command="local:VirtualKeyboardControl.ClearButtonPressedCommand" FontSize="{Binding FontSize, Source={x:Static l:StaticAccessor.Configuration}}"/>
+                        </Grid>
+
+                        <Grid Grid.Row="2">
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="38"/>
+                                <ColumnDefinition MinWidth="432"/>
+                                <ColumnDefinition Width="*"/>
+                            </Grid.ColumnDefinitions>
+
+                            <UniformGrid Grid.Column="1" Columns="10" Rows="1">
+                                <Button Content="A" Command="local:VirtualKeyboardControl.CharButtonPressedCommand"  FontSize="{Binding FontSize, Source={x:Static l:StaticAccessor.Configuration}}"/>
+                                <Button Content="S" Command="local:VirtualKeyboardControl.CharButtonPressedCommand"  FontSize="{Binding FontSize, Source={x:Static l:StaticAccessor.Configuration}}"/>
+                                <Button Content="D" Command="local:VirtualKeyboardControl.CharButtonPressedCommand"  FontSize="{Binding FontSize, Source={x:Static l:StaticAccessor.Configuration}}"/>
+                                <Button Content="F" Command="local:VirtualKeyboardControl.CharButtonPressedCommand" FontWeight="Bold"/>
+                                <Button Content="G" Command="local:VirtualKeyboardControl.CharButtonPressedCommand"  FontSize="{Binding FontSize, Source={x:Static l:StaticAccessor.Configuration}}"/>
+                                <Button Content="H" Command="local:VirtualKeyboardControl.CharButtonPressedCommand" FontWeight="Bold"/>
+                                <Button Content="J" Command="local:VirtualKeyboardControl.CharButtonPressedCommand"  FontSize="{Binding FontSize, Source={x:Static l:StaticAccessor.Configuration}}"/>
+                                <Button Content="K" Command="local:VirtualKeyboardControl.CharButtonPressedCommand"  FontSize="{Binding FontSize, Source={x:Static l:StaticAccessor.Configuration}}"/>
+                                <Button Content="L" Command="local:VirtualKeyboardControl.CharButtonPressedCommand"  FontSize="{Binding FontSize, Source={x:Static l:StaticAccessor.Configuration}}"/>
+                                <Button Content="'" Command="local:VirtualKeyboardControl.CharButtonPressedCommand"  FontSize="{Binding FontSize, Source={x:Static l:StaticAccessor.Configuration}}"/>
+                            </UniformGrid>
+
+                                    <Button Grid.Column="2" Content="{Binding Path=N_Enter, Source={StaticResource Resources}}"  Command="local:VirtualKeyboardControl.EnterButtonPressedCommand" FontSize="{Binding FontSize, Source={x:Static l:StaticAccessor.Configuration}}"/>
+                        </Grid>
+
+                        <Grid Grid.Row="3">
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="2"/>
+                                <ColumnDefinition MinWidth="432"/>
+                                <ColumnDefinition Width="*"/>
+                            </Grid.ColumnDefinitions>
+
+                            <UniformGrid Grid.Column="1" Columns="10" Rows="1">
+                                <Button Content="?" Command="local:VirtualKeyboardControl.CharButtonPressedCommand"  FontSize="{Binding FontSize, Source={x:Static l:StaticAccessor.Configuration}}"/>
+                                <Button Content="Z" Command="local:VirtualKeyboardControl.CharButtonPressedCommand"  FontSize="{Binding FontSize, Source={x:Static l:StaticAccessor.Configuration}}"/>
+                                <Button Content="X" Command="local:VirtualKeyboardControl.CharButtonPressedCommand"  FontSize="{Binding FontSize, Source={x:Static l:StaticAccessor.Configuration}}"/>
+                                <Button Content="C" Command="local:VirtualKeyboardControl.CharButtonPressedCommand"  FontSize="{Binding FontSize, Source={x:Static l:StaticAccessor.Configuration}}"/>
+                                <Button Content="V" Command="local:VirtualKeyboardControl.CharButtonPressedCommand"  FontSize="{Binding FontSize, Source={x:Static l:StaticAccessor.Configuration}}"/>
+                                <Button Content="B" Command="local:VirtualKeyboardControl.CharButtonPressedCommand"  FontSize="{Binding FontSize, Source={x:Static l:StaticAccessor.Configuration}}"/>
+                                <Button Content="N" Command="local:VirtualKeyboardControl.CharButtonPressedCommand"  FontSize="{Binding FontSize, Source={x:Static l:StaticAccessor.Configuration}}"/>
+                                <Button Content="M" Command="local:VirtualKeyboardControl.CharButtonPressedCommand"  FontSize="{Binding FontSize, Source={x:Static l:StaticAccessor.Configuration}}"/>
+                                <Button Content="*" Command="local:VirtualKeyboardControl.CharButtonPressedCommand"  FontSize="{Binding FontSize, Source={x:Static l:StaticAccessor.Configuration}}"/>
+                                <Button Content="&quot;" Command="local:VirtualKeyboardControl.CharButtonPressedCommand"  FontSize="{Binding FontSize, Source={x:Static l:StaticAccessor.Configuration}}"/>
+                            </UniformGrid>
+
+                                    <Button Grid.Column="2" Content="{Binding Path=N_WordSpace, Source={StaticResource Resources}}" Command="local:VirtualKeyboardControl.SpaceButtonPressedCommand" FontSize="{Binding FontSize, Source={x:Static l:StaticAccessor.Configuration}}"/>
+                        </Grid>
+
+
+                    </Grid>
+                        </TabItem>
+                        <TabItem Header="{Binding Path=N_KeyboardLayoutABCD, Source={StaticResource Resources}}"
+                                 IsSelected="{Binding UseKyeboardABCD, Source={x:Static l:StaticAccessor.Configuration}}">
+                            <Grid>
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition MinWidth="420"/>
+                                    <ColumnDefinition/>
+                                </Grid.ColumnDefinitions>
+                                
+                                <UniformGrid Grid.Column="0" Rows="4" Columns="7">
+                                    <Button Content="A" Command="local:VirtualKeyboardControl.CharButtonPressedCommand"  FontSize="{Binding FontSize, Source={x:Static l:StaticAccessor.Configuration}}"/>
+                                    <Button Content="B" Command="local:VirtualKeyboardControl.CharButtonPressedCommand"  FontSize="{Binding FontSize, Source={x:Static l:StaticAccessor.Configuration}}"/>
+                                    <Button Content="C" Command="local:VirtualKeyboardControl.CharButtonPressedCommand"  FontSize="{Binding FontSize, Source={x:Static l:StaticAccessor.Configuration}}"/>
+                                    <Button Content="D" Command="local:VirtualKeyboardControl.CharButtonPressedCommand"  FontSize="{Binding FontSize, Source={x:Static l:StaticAccessor.Configuration}}"/>
+                                    <Button Content="E" Command="local:VirtualKeyboardControl.CharButtonPressedCommand"  FontSize="{Binding FontSize, Source={x:Static l:StaticAccessor.Configuration}}"/>
+                                    <Button Content="F" Command="local:VirtualKeyboardControl.CharButtonPressedCommand"  FontSize="{Binding FontSize, Source={x:Static l:StaticAccessor.Configuration}}"/>
+                                    <Button Content="G" Command="local:VirtualKeyboardControl.CharButtonPressedCommand"  FontSize="{Binding FontSize, Source={x:Static l:StaticAccessor.Configuration}}"/>
+                                    
+                                    <Button Content="H" Command="local:VirtualKeyboardControl.CharButtonPressedCommand"  FontSize="{Binding FontSize, Source={x:Static l:StaticAccessor.Configuration}}"/>
+                                    <Button Content="I" Command="local:VirtualKeyboardControl.CharButtonPressedCommand"  FontSize="{Binding FontSize, Source={x:Static l:StaticAccessor.Configuration}}"/>
+                                    <Button Content="J" Command="local:VirtualKeyboardControl.CharButtonPressedCommand"  FontSize="{Binding FontSize, Source={x:Static l:StaticAccessor.Configuration}}"/>
+                                    <Button Content="K" Command="local:VirtualKeyboardControl.CharButtonPressedCommand"  FontSize="{Binding FontSize, Source={x:Static l:StaticAccessor.Configuration}}"/>
+                                    <Button Content="L" Command="local:VirtualKeyboardControl.CharButtonPressedCommand"  FontSize="{Binding FontSize, Source={x:Static l:StaticAccessor.Configuration}}"/>
+                                    <Button Content="M" Command="local:VirtualKeyboardControl.CharButtonPressedCommand"  FontSize="{Binding FontSize, Source={x:Static l:StaticAccessor.Configuration}}"/>
+                                    <Button Content="N" Command="local:VirtualKeyboardControl.CharButtonPressedCommand"  FontSize="{Binding FontSize, Source={x:Static l:StaticAccessor.Configuration}}"/>
+                                    
+                                    <Button Content="O" Command="local:VirtualKeyboardControl.CharButtonPressedCommand"  FontSize="{Binding FontSize, Source={x:Static l:StaticAccessor.Configuration}}"/>
+                                    <Button Content="P" Command="local:VirtualKeyboardControl.CharButtonPressedCommand"  FontSize="{Binding FontSize, Source={x:Static l:StaticAccessor.Configuration}}"/>
+                                    <Button Content="Q" Command="local:VirtualKeyboardControl.CharButtonPressedCommand"  FontSize="{Binding FontSize, Source={x:Static l:StaticAccessor.Configuration}}"/>
+                                    
+                                    <Button Content="R" Command="local:VirtualKeyboardControl.CharButtonPressedCommand"  FontSize="{Binding FontSize, Source={x:Static l:StaticAccessor.Configuration}}"/>
+                                    <Button Content="S" Command="local:VirtualKeyboardControl.CharButtonPressedCommand"  FontSize="{Binding FontSize, Source={x:Static l:StaticAccessor.Configuration}}"/>
+                                    <Button Content="T" Command="local:VirtualKeyboardControl.CharButtonPressedCommand"  FontSize="{Binding FontSize, Source={x:Static l:StaticAccessor.Configuration}}"/>
+                                    <Button Content="?" Command="local:VirtualKeyboardControl.CharButtonPressedCommand"  FontSize="{Binding FontSize, Source={x:Static l:StaticAccessor.Configuration}}"/>
+
+                                    <Button Content="U" Command="local:VirtualKeyboardControl.CharButtonPressedCommand"  FontSize="{Binding FontSize, Source={x:Static l:StaticAccessor.Configuration}}"/>
+                                    <Button Content="V" Command="local:VirtualKeyboardControl.CharButtonPressedCommand"  FontSize="{Binding FontSize, Source={x:Static l:StaticAccessor.Configuration}}"/>
+                                    <Button Content="W" Command="local:VirtualKeyboardControl.CharButtonPressedCommand"  FontSize="{Binding FontSize, Source={x:Static l:StaticAccessor.Configuration}}"/>
+                                    <Button Content="X" Command="local:VirtualKeyboardControl.CharButtonPressedCommand"  FontSize="{Binding FontSize, Source={x:Static l:StaticAccessor.Configuration}}"/>
+                                    <Button Content="Y" Command="local:VirtualKeyboardControl.CharButtonPressedCommand"  FontSize="{Binding FontSize, Source={x:Static l:StaticAccessor.Configuration}}"/>
+                                    <Button Content="Z" Command="local:VirtualKeyboardControl.CharButtonPressedCommand"  FontSize="{Binding FontSize, Source={x:Static l:StaticAccessor.Configuration}}"/>
+                                    <Button Content="*" Command="local:VirtualKeyboardControl.CharButtonPressedCommand"  FontSize="{Binding FontSize, Source={x:Static l:StaticAccessor.Configuration}}"/>
+                                     
+                                </UniformGrid>
+
+                                <UniformGrid Rows="4" Columns="1" Grid.Column="1">
+                                    <Button Grid.Column="2" Content="{Binding Path=N_WordSpace, Source={StaticResource Resources}}" Command="local:VirtualKeyboardControl.SpaceButtonPressedCommand" FontSize="{Binding FontSize, Source={x:Static l:StaticAccessor.Configuration}}"/>
+
+                                    <Button Grid.Column="2" Content="{Binding Path=N_Delete, Source={StaticResource Resources}}"  Command="local:VirtualKeyboardControl.DeleteButtonPressedCommand" FontSize="{Binding FontSize, Source={x:Static l:StaticAccessor.Configuration}}"/>
+                                    <Button Grid.Column="2" Content="{Binding Path=N_Clear, Source={StaticResource Resources}}" Command="local:VirtualKeyboardControl.ClearButtonPressedCommand" FontSize="{Binding FontSize, Source={x:Static l:StaticAccessor.Configuration}}"/>
+                                    <Button Grid.Column="2" Content="{Binding Path=N_Enter, Source={StaticResource Resources}}"  Command="local:VirtualKeyboardControl.EnterButtonPressedCommand" FontSize="{Binding FontSize, Source={x:Static l:StaticAccessor.Configuration}}"/>
+                                </UniformGrid>
+                            </Grid>
+                        </TabItem>
+                        <TabItem Header="{Binding Path=N_KeyboardLayoutTaiwanQWER, Source={StaticResource Resources}}"
+                                 IsSelected="{Binding UseKyeboardTaiwanQWER, Source={x:Static l:StaticAccessor.Configuration}}">
+                            <Grid>
+                                <Grid.RowDefinitions>
+                                    <RowDefinition />
+                                    <RowDefinition />
+                                    <RowDefinition />
+                                    <RowDefinition />
+                                </Grid.RowDefinitions>
+
+                                <Grid Grid.Row="0">
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="0"/>
+                                        <ColumnDefinition MinWidth="480" Width="*"/>
+                                        <ColumnDefinition Width="*" MaxWidth="120"/>
+                                    </Grid.ColumnDefinitions>
+
+                                    <UniformGrid Grid.Column="1" Columns="10" Rows="1">
+                                        <Button Command="local:VirtualKeyboardControl.CharButtonPressedCommand">
+                                            <Grid Margin="4">
+                                                <!--ㄅ b-->
+                                                <Viewbox>
+                                                    <StackPanel>
+                                                        <TextBlock Text="1" />
+                                                        <TextBlock Text="ㄉ" Margin="4,0,0,0" />
+                                                    </StackPanel>
+                                                </Viewbox>
+                                            </Grid>
+                                        </Button>
+                                        <Button Command="local:VirtualKeyboardControl.CharButtonPressedCommand" >
+                                            <Grid Margin="4">
+                                                <!--ㄉ b-->
+                                                <Viewbox>
+                                                    <StackPanel>
+                                                        <TextBlock Text="2" />
+                                                        <TextBlock Text="" Margin="4,0,0,0" />
+                                                    </StackPanel>
+                                                </Viewbox>
+                                            </Grid>
+                                        </Button>
+                                        <Button Command="local:VirtualKeyboardControl.CharButtonPressedCommand" >
+                                            <Grid Margin="4">
+                                                <Viewbox>
+                                                    <StackPanel>
+                                                        <TextBlock Text="3" />
+                                                        <TextBlock Text="" Margin="4,0,0,0" />
+                                                    </StackPanel>
+                                                </Viewbox>
+                                            </Grid>
+                                        </Button>
+                                        <Button Command="local:VirtualKeyboardControl.CharButtonPressedCommand" >
+                                            <Grid Margin="4">
+                                                <Viewbox>
+                                                    <StackPanel>
+                                                        <TextBlock Text="4" />
+                                                        <TextBlock Text="ㄓ" Margin="4,0,0,0" />
+                                                    </StackPanel>
+                                                </Viewbox>
+                                            </Grid>
+                                        </Button>
+                                        <Button Command="local:VirtualKeyboardControl.CharButtonPressedCommand" >
+                                            <Grid Margin="4">
+                                                <Viewbox>
+                                                    <StackPanel>
+                                                        <TextBlock Text="5" />
+                                                        <TextBlock Text="" Margin="4,0,0,0" />
+                                                    </StackPanel>
+                                                </Viewbox>
+                                            </Grid>
+                                        </Button>
+                                        <Button Command="local:VirtualKeyboardControl.CharButtonPressedCommand" >
+                                            <Grid Margin="4">
+                                                <Viewbox>
+                                                    <StackPanel>
+                                                        <TextBlock Text="6" />
+                                                        <TextBlock Text="" Margin="4,0,0,0" />
+                                                    </StackPanel>
+                                                </Viewbox>
+                                            </Grid>
+                                        </Button>
+                                        <Button Command="local:VirtualKeyboardControl.CharButtonPressedCommand" >
+                                            <Grid Margin="4">
+                                                <Viewbox>
+                                                    <StackPanel>
+                                                        <TextBlock Text="7" />
+                                                        <TextBlock Text="ㄚ" Margin="4,0,0,0" />
+                                                    </StackPanel>
+                                                </Viewbox>
+                                            </Grid>
+                                        </Button>
+                                        <Button Command="local:VirtualKeyboardControl.CharButtonPressedCommand" >
+                                            <Grid Margin="4">
+                                                <Viewbox>
+                                                    <StackPanel>
+                                                        <TextBlock Text="8" />
+                                                        <TextBlock Text="ㄞ" Margin="4,0,0,0" />
+                                                    </StackPanel>
+                                                </Viewbox>
+                                            </Grid>
+                                        </Button>
+                                        <Button Command="local:VirtualKeyboardControl.CharButtonPressedCommand" >
+                                            <Grid Margin="4">
+                                                <Viewbox>
+                                                    <StackPanel>
+                                                        <TextBlock Text="9" />
+                                                        <TextBlock Text="ㄢ" Margin="4,0,0,0" />
+                                                    </StackPanel>
+                                                </Viewbox>
+                                            </Grid>
+                                        </Button>
+                                        <Button Command="local:VirtualKeyboardControl.CharButtonPressedCommand" >
+                                            <Grid Margin="4">
+                                                <Viewbox>
+                                                    <StackPanel>
+                                                        <TextBlock Text="0" />
+                                                        <TextBlock Text="ㄦ" Margin="4,0,0,0" />
+                                                    </StackPanel>
+                                                </Viewbox>
+                                            </Grid>
+                                        </Button>
+                                    </UniformGrid>
+
+                                    <Button Grid.Column="2" Command="local:VirtualKeyboardControl.DeleteButtonPressedCommand">
+                                        <Grid Margin="4">
+                                            <Viewbox>
+                                                <TextBlock Text="{Binding Path=N_Delete, Source={StaticResource Resources}}" />
+                                            </Viewbox>
+                                        </Grid>
+                                    </Button>
+                                </Grid>
+
+                                <Grid Grid.Row="1">
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="24"/>
+                                        <ColumnDefinition MinWidth="480" Width="*"/>
+                                        <ColumnDefinition Width="*" MaxWidth="120"/>
+                                    </Grid.ColumnDefinitions>
+
+                                    <UniformGrid Grid.Column="1" Columns="10" Rows="1">
+                                        <Button Command="local:VirtualKeyboardControl.CharButtonPressedCommand" >
+                                            <Grid Margin="4">
+                                                <Viewbox>
+                                                    <StackPanel>
+                                                        <TextBlock Text="Q" />
+                                                        <TextBlock Text="ㄆ" Margin="4,0,0,0" />
+                                                    </StackPanel>
+                                                </Viewbox>
+                                            </Grid>
+                                        </Button>
+                                        <Button Command="local:VirtualKeyboardControl.CharButtonPressedCommand" >
+                                            <Grid Margin="4">
+                                                <Viewbox>
+                                                    <StackPanel>
+                                                        <TextBlock Text="W" />
+                                                        <TextBlock Text="ㄊ" Margin="4,0,0,0" />
+                                                    </StackPanel>
+                                                </Viewbox>
+                                            </Grid>
+                                        </Button>
+                                        <Button Command="local:VirtualKeyboardControl.CharButtonPressedCommand" >
+                                            <Grid Margin="4">
+                                                <Viewbox>
+                                                    <StackPanel>
+                                                        <TextBlock Text="E" />
+                                                        <TextBlock Text="ㄍ" Margin="4,0,0,0" />
+                                                    </StackPanel>
+                                                </Viewbox>
+                                            </Grid>
+                                        </Button>
+                                        <Button Command="local:VirtualKeyboardControl.CharButtonPressedCommand" >
+                                            <Grid Margin="4">
+                                                <Viewbox>
+                                                    <StackPanel>
+                                                        <TextBlock Text="R" />
+                                                        <TextBlock Text="ㄐ" Margin="4,0,0,0" />
+                                                    </StackPanel>
+                                                </Viewbox>
+                                            </Grid>
+                                        </Button>
+                                        <Button Command="local:VirtualKeyboardControl.CharButtonPressedCommand" >
+                                            <Grid Margin="4">
+                                                <Viewbox>
+                                                    <StackPanel>
+                                                        <TextBlock Text="T" />
+                                                        <TextBlock Text="ㄔ" Margin="4,0,0,0" />
+                                                    </StackPanel>
+                                                </Viewbox>
+                                            </Grid>
+                                        </Button>
+                                        <Button Command="local:VirtualKeyboardControl.CharButtonPressedCommand" >
+                                            <Grid Margin="4">
+                                                <Viewbox>
+                                                    <StackPanel>
+                                                        <TextBlock Text="Y" />
+                                                        <TextBlock Text="ㄗ" Margin="4,0,0,0" />
+                                                    </StackPanel>
+                                                </Viewbox>
+                                            </Grid>
+                                        </Button>
+                                        <Button Command="local:VirtualKeyboardControl.CharButtonPressedCommand" >
+                                            <Grid Margin="4">
+                                                <Viewbox>
+                                                    <StackPanel>
+                                                        <TextBlock Text="U" />
+                                                        <TextBlock Text="ㄧ" Margin="4,0,0,0" />
+                                                    </StackPanel>
+                                                </Viewbox>
+                                            </Grid>
+                                        </Button>
+                                        <Button Command="local:VirtualKeyboardControl.CharButtonPressedCommand" >
+                                            <Grid Margin="4">
+                                                <Viewbox>
+                                                    <StackPanel>
+                                                        <TextBlock Text="I" />
+                                                        <TextBlock Text="ㄛ" Margin="4,0,0,0" />
+                                                    </StackPanel>
+                                                </Viewbox>
+                                            </Grid>
+                                        </Button>
+                                        <Button Command="local:VirtualKeyboardControl.CharButtonPressedCommand" >
+                                            <Grid Margin="4">
+                                                <Viewbox>
+                                                    <StackPanel>
+                                                        <TextBlock Text="O" />
+                                                        <TextBlock Text="ㄟ" Margin="4,0,0,0" />
+                                                    </StackPanel>
+                                                </Viewbox>
+                                            </Grid>
+                                        </Button>
+                                        <Button Command="local:VirtualKeyboardControl.CharButtonPressedCommand" >
+                                            <Grid Margin="4">
+                                                <Viewbox>
+                                                    <StackPanel>
+                                                        <TextBlock Text="P" />
+                                                        <TextBlock Text="ㄣ" Margin="4,0,0,0" />
+                                                    </StackPanel>
+                                                </Viewbox>
+                                            </Grid>
+                                        </Button>
+                                    </UniformGrid>
+
+                                    <Button Grid.Column="2" Command="local:VirtualKeyboardControl.ClearButtonPressedCommand" >
+                                        <Grid Margin="4">
+                                            <Viewbox>
+                                                <TextBlock Text="{Binding Path=N_Clear, Source={StaticResource Resources}}" />
+                                            </Viewbox>
+                                        </Grid>
+                                    </Button>
+                                </Grid>
+
+                                <Grid Grid.Row="2">
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="38"/>
+                                        <!--<ColumnDefinition MinWidth="432"/>
+                                            <ColumnDefinition Width="*"/>-->
+                                        <ColumnDefinition MinWidth="432" Width="*"/>
+                                        <ColumnDefinition Width="*" MaxWidth="120"/>
+                                    </Grid.ColumnDefinitions>
+
+                                    <UniformGrid Grid.Column="1" Columns="9" Rows="1">
+                                        <Button Command="local:VirtualKeyboardControl.CharButtonPressedCommand" >
+                                            <Grid Margin="4">
+                                                <Viewbox>
+                                                    <StackPanel>
+                                                        <TextBlock Text="A" />
+                                                        <TextBlock Text="ㄇ" Margin="4,0,0,0" />
+                                                    </StackPanel>
+                                                </Viewbox>
+                                            </Grid>
+                                        </Button>
+                                        <Button Command="local:VirtualKeyboardControl.CharButtonPressedCommand" >
+                                            <Grid Margin="4">
+                                                <Viewbox>
+                                                    <StackPanel>
+                                                        <TextBlock Text="S" />
+                                                        <TextBlock Text="ㄋ" Margin="4,0,0,0" />
+                                                    </StackPanel>
+                                                </Viewbox>
+                                            </Grid>
+                                        </Button>
+                                        <Button Command="local:VirtualKeyboardControl.CharButtonPressedCommand" >
+                                            <Grid Margin="4">
+                                                <Viewbox>
+                                                    <StackPanel>
+                                                        <TextBlock Text="D" />
+                                                        <TextBlock Text="ㄎ" Margin="4,0,0,0" />
+                                                    </StackPanel>
+                                                </Viewbox>
+                                            </Grid>
+                                        </Button>
+                                        <Button Command="local:VirtualKeyboardControl.CharButtonPressedCommand" FontWeight="Bold">
+                                            <Grid Margin="4">
+                                                <Viewbox>
+                                                    <StackPanel>
+                                                        <TextBlock Text="F" />
+                                                        <TextBlock Text="ㄑ" Margin="4,0,0,0" />
+                                                    </StackPanel>
+                                                </Viewbox>
+                                            </Grid>
+                                        </Button>
+                                        <Button Command="local:VirtualKeyboardControl.CharButtonPressedCommand" >
+                                            <Grid Margin="4">
+                                                <Viewbox>
+                                                    <StackPanel>
+                                                        <TextBlock Text="G" />
+                                                        <TextBlock Text="ㄕ" Margin="4,0,0,0" />
+                                                    </StackPanel>
+                                                </Viewbox>
+                                            </Grid>
+                                        </Button>
+                                        <Button Command="local:VirtualKeyboardControl.CharButtonPressedCommand" >
+                                            <Grid Margin="4">
+                                                <Viewbox>
+                                                    <StackPanel>
+                                                        <TextBlock Text="H" />
+                                                        <TextBlock Text="ㄘ" Margin="4,0,0,0" />
+                                                    </StackPanel>
+                                                </Viewbox>
+                                            </Grid>
+                                        </Button>
+                                        <Button Command="local:VirtualKeyboardControl.CharButtonPressedCommand" FontWeight="Bold">
+                                            <Grid Margin="4">
+                                                <Viewbox>
+                                                    <StackPanel>
+                                                        <TextBlock Text="J" />
+                                                        <TextBlock Text="ㄨ" Margin="4,0,0,0" />
+                                                    </StackPanel>
+                                                </Viewbox>
+                                            </Grid>
+                                        </Button>
+                                        <Button Command="local:VirtualKeyboardControl.CharButtonPressedCommand" >
+                                            <Grid Margin="4">
+                                                <Viewbox>
+                                                    <StackPanel>
+                                                        <TextBlock Text="K" />
+                                                        <TextBlock Text="ㄜ" Margin="4,0,0,0" />
+                                                    </StackPanel>
+                                                </Viewbox>
+                                            </Grid>
+                                        </Button>
+                                        <Button Command="local:VirtualKeyboardControl.CharButtonPressedCommand" >
+                                            <Grid Margin="4">
+                                                <Viewbox>
+                                                    <StackPanel>
+                                                        <TextBlock Text="L" />
+                                                        <TextBlock Text="ㄠ" Margin="4,0,0,0" />
+                                                    </StackPanel>
+                                                </Viewbox>
+                                            </Grid>
+                                        </Button>
+                                        <Button Command="local:VirtualKeyboardControl.CharButtonPressedCommand" >
+                                            <Grid Margin="4">
+                                                <Viewbox>
+                                                    <StackPanel>
+                                                        <TextBlock Text=";" />
+                                                        <TextBlock Text="ㄤ" Margin="4,0,0,0" />
+                                                    </StackPanel>
+                                                </Viewbox>
+                                            </Grid>
+                                        </Button>
+                                    </UniformGrid>
+
+                                    <Button Grid.Column="2" Command="local:VirtualKeyboardControl.SpaceButtonPressedCommand" >
+                                        <Grid Margin="4">
+                                            <Viewbox>
+                                                <TextBlock Text="{Binding Path=N_WordSpace, Source={StaticResource Resources}}" />
+                                            </Viewbox>
+                                        </Grid>
+                                    </Button>
+                                </Grid>
+
+                                <Grid Grid.Row="3">
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="2"/>
+                                        <!--<ColumnDefinition MinWidth="432"/>
+                                            <ColumnDefinition Width="*"/>-->
+                                        <ColumnDefinition MinWidth="432" Width="*"/>
+                                        <ColumnDefinition Width="*" MaxWidth="120"/>
+                                    </Grid.ColumnDefinitions>
+
+                                    <UniformGrid Grid.Column="1" Columns="9" Rows="1">
+                                        <Button Command="local:VirtualKeyboardControl.CharButtonPressedCommand" >
+                                            <Grid Margin="4">
+                                                <Viewbox>
+                                                    <TextBlock Text="?" />
+                                                </Viewbox>
+                                            </Grid>
+                                        </Button>
+                                        <Button Command="local:VirtualKeyboardControl.CharButtonPressedCommand" >
+                                            <Grid Margin="4">
+                                                <Viewbox>
+                                                    <StackPanel>
+                                                        <TextBlock Text="Z" />
+                                                        <TextBlock Text="ㄈ" Margin="4,0,0,0" />
+                                                    </StackPanel>
+                                                </Viewbox>
+                                            </Grid>
+                                        </Button>
+                                        <Button Command="local:VirtualKeyboardControl.CharButtonPressedCommand" >
+                                            <Grid Margin="4">
+                                                <Viewbox>
+                                                    <StackPanel>
+                                                        <TextBlock Text="X" />
+                                                        <TextBlock Text="" Margin="4,0,0,0" />
+                                                    </StackPanel>
+                                                </Viewbox>
+                                            </Grid>
+                                        </Button>
+                                        <Button Command="local:VirtualKeyboardControl.CharButtonPressedCommand" >
+                                            <Grid Margin="4">
+                                                <Viewbox>
+                                                    <StackPanel>
+                                                        <TextBlock Text="C" />
+                                                        <TextBlock Text="ㄏ" Margin="4,0,0,0" />
+                                                    </StackPanel>
+                                                </Viewbox>
+                                            </Grid>
+                                        </Button>
+                                        <Button Command="local:VirtualKeyboardControl.CharButtonPressedCommand" >
+                                            <Grid Margin="4">
+                                                <Viewbox>
+                                                    <StackPanel>
+                                                        <TextBlock Text="V" />
+                                                        <TextBlock Text="ㄒ" Margin="4,0,0,0" />
+                                                    </StackPanel>
+                                                </Viewbox>
+                                            </Grid>
+                                        </Button>
+                                        <Button Command="local:VirtualKeyboardControl.CharButtonPressedCommand" >
+                                            <Grid Margin="4">
+                                                <Viewbox>
+                                                    <StackPanel>
+                                                        <TextBlock Text="B" />
+                                                        <TextBlock Text="ㄖ" Margin="4,0,0,0" />
+                                                    </StackPanel>
+                                                </Viewbox>
+                                            </Grid>
+                                        </Button>
+                                        <Button Command="local:VirtualKeyboardControl.CharButtonPressedCommand" >
+                                            <Grid Margin="4">
+                                                <Viewbox>
+                                                    <StackPanel>
+                                                        <TextBlock Text="N" />
+                                                        <TextBlock Text="ㄙ" Margin="4,0,0,0" />
+                                                    </StackPanel>
+                                                </Viewbox>
+                                            </Grid>
+                                        </Button>
+                                        <Button Command="local:VirtualKeyboardControl.CharButtonPressedCommand" >
+                                            <Grid Margin="4">
+                                                <Viewbox>
+                                                    <StackPanel>
+                                                        <TextBlock Text="M" />
+                                                        <TextBlock Text="ㄩ" Margin="4,0,0,0" />
+                                                    </StackPanel>
+                                                </Viewbox>
+                                            </Grid>
+                                        </Button>
+                                        <Button Command="local:VirtualKeyboardControl.CharButtonPressedCommand" >
+                                            <Grid Margin="4">
+                                                <Viewbox>
+                                                    <StackPanel>
+                                                        <TextBlock Text="," />
+                                                        <TextBlock Text="ㄝ" Margin="4,0,0,0" />
+                                                    </StackPanel>
+                                                </Viewbox>
+                                            </Grid>
+                                        </Button>
+                                        <Button Command="local:VirtualKeyboardControl.CharButtonPressedCommand" >
+                                            <Grid Margin="4">
+                                                <Viewbox>
+                                                    <StackPanel>
+                                                        <TextBlock Text="." />
+                                                        <TextBlock Text="ㄡ" Margin="4,0,0,0" />
+                                                    </StackPanel>
+                                                </Viewbox>
+                                            </Grid>
+                                        </Button>
+                                        <Button Command="local:VirtualKeyboardControl.CharButtonPressedCommand" >
+                                            <Grid Margin="4">
+                                                <Viewbox>
+                                                    <StackPanel>
+                                                        <TextBlock Text="/" />
+                                                        <TextBlock Text="ㄥ" Margin="4,0,0,0" />
+                                                    </StackPanel>
+                                                </Viewbox>
+                                            </Grid>
+                                        </Button>
+                                        <Button Command="local:VirtualKeyboardControl.CharButtonPressedCommand" >
+                                            <Grid Margin="4">
+                                                <Viewbox>
+                                                    <TextBlock Text="*" />
+                                                </Viewbox>
+                                            </Grid>
+                                        </Button>
+                                    </UniformGrid>
+
+                                    <Button Grid.Column="2" Command="local:VirtualKeyboardControl.EnterButtonPressedCommand" >
+                                        <Grid Margin="4">
+                                            <Viewbox>
+                                                <TextBlock Text="{Binding Path=N_Finished, Source={StaticResource Resources}}" Foreground="Gold" />
+                                            </Viewbox>
+                                        </Grid>
+                                    </Button>
+                                </Grid>
+                            </Grid>
+                        </TabItem>
+                    </TabControl>
+                </ControlTemplate>
+            </Setter.Value>
+        </Setter>
+    </Style>
+
+</ResourceDictionary>

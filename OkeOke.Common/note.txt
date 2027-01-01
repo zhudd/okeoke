@@ -1,0 +1,12 @@
+﻿sqlmetal /dbml:OkeDB.dbml OkeDB.sdf
+
+Add this method to the end of OkeDB class
+
+ [Function(Name = "NEWID", IsComposable = true)]
+      public Guid Random()
+      { // to prove not used by our C# code...  
+         throw new NotImplementedException();
+      } 
+
+
+change KTV.Version to never check update

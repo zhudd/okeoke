@@ -1,0 +1,11 @@
+﻿1.4.0.0
+Add new settings in zmplayer.setting: UseDefaultDemuxer, DemuxerType, fps. New settings can be used to overide settings in media file
+Add new field in KTV table: FPS(frame rate), used to overide wrong fps configured in media files
+Add 5 sound effects: applause, drum, horn, scream and whilser
+New zip library, smaller upgrade package
+Upgrade Mplayer
+Fix bug in editing online account
+Support sharing updates on singers and ktvs
+Enhance import speed
+Better support for virtual machines
+Bug fix in newage importer plugin

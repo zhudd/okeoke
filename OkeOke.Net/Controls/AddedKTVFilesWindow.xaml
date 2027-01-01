@@ -1,0 +1,75 @@
+﻿<Window x:Class="OkeOke.Net.Controls.AddedKTVFilesWindow"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:localControls="clr-namespace:OkeOke.Net.Controls"   
+    Title="{Binding Path=N_AddedKTV, Source={StaticResource Resources}}" 
+        WindowStartupLocation="CenterOwner"
+    Height="Auto" SizeToContent="Width" Loaded="Window_Loaded">
+    
+    <Window.Resources>
+        <Style TargetType="{x:Type TextBox}">
+            <Setter Property="VerticalContentAlignment" Value="Center" />
+            <Setter Property="Margin" Value="2" />
+        </Style>
+
+        <Style TargetType="{x:Type TextBlock}">
+            <Setter Property="VerticalAlignment" Value="Center" />
+            <Setter Property="Margin" Value="2" />
+        </Style>
+    </Window.Resources>
+    
+    <Window.Background>
+        <LinearGradientBrush EndPoint="0.494,0.081" StartPoint="0.494,1.083">
+            <GradientStop Color="#FF6495C3" Offset="0"/>
+            <GradientStop Color="#FFFBFBFB" Offset="1"/>
+        </LinearGradientBrush>
+    </Window.Background>
+    <Grid Width="Auto">
+        <Grid.RowDefinitions>
+            <RowDefinition MinHeight="220"/>
+            <RowDefinition Height="40"/>
+        </Grid.RowDefinitions>
+        <Grid Grid.Row="0" Width="Auto" HorizontalAlignment="Stretch" VerticalAlignment="Stretch">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="300"/>
+                <ColumnDefinition Width="Auto"/>
+                <ColumnDefinition Width="*" MinWidth="290"/>
+            </Grid.ColumnDefinitions>
+            <GridSplitter Grid.Column="1" VerticalAlignment="Stretch" HorizontalAlignment="Center" Width="8" ResizeDirection="Columns" >
+                <GridSplitter.Background>
+                    <LinearGradientBrush EndPoint="1, 0.5" StartPoint="0, 0.5">
+                        <GradientStop Color="#FF000000" Offset="0.577"/>
+                        <GradientStop Color="#FFFFFFFF" Offset="1"/>
+                        <GradientStop Color="#FFC2A4A4" Offset="0"/>
+                    </LinearGradientBrush>
+                </GridSplitter.Background>
+            </GridSplitter>
+
+            <Grid Grid.Column="0" Background="Transparent"  >
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="*"/>
+                </Grid.RowDefinitions>
+                <DockPanel Grid.Row="0" LastChildFill="True">
+                    <localControls:SearchControl x:Name="searchAddedKTV" HorizontalAlignment="Left"/>
+                </DockPanel>
+                <ListView Grid.Row="1" Name="lvAddedKTV" SelectionMode="Single" SelectionChanged="lvAddedKTV_SelectionChanged" MouseDoubleClick="lvAddedKTV_MouseDoubleClick">
+                    <ListView.View>
+                        <GridView>
+                            <GridViewColumn Header="{Binding Path=N_Name, Source={StaticResource Resources}}" DisplayMemberBinding="{Binding Path=SongName}" Width="Auto"   />
+                            <GridViewColumn Header="{Binding Path=N_FileName, Source={StaticResource Resources}}" DisplayMemberBinding="{Binding Path=Path}" Width="Auto"   />
+                        </GridView>
+                    </ListView.View>
+                </ListView>
+            </Grid>
+
+            <Grid Grid.Column="2" Background="Transparent"  HorizontalAlignment="Stretch" VerticalAlignment="Stretch">
+                <localControls:KTVDetails x:Name="KTVDetailsControl"/>
+            </Grid>
+        </Grid>
+        <DockPanel Grid.Row="1" LastChildFill="True">
+            <Button Content="{Binding Path=N_Close, Source={StaticResource Resources}}" Name="btnClose" Click="btnClose_Click" DockPanel.Dock="Right" Margin="4" MinWidth="60"/>
+            <Grid/>
+        </DockPanel>
+    </Grid>
+</Window>

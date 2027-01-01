@@ -1,0 +1,407 @@
+﻿<UserControl x:Class="OkeOke.Net.Controls.PlayListPanel"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:l="clr-namespace:OkeOke.Net"
+    xmlns:lc="clr-namespace:OkeOke.Net.Controls"
+    xmlns:converters="clr-namespace:OkeOke.Net.Converters"
+    xmlns:controls="clr-namespace:OkeOke.SDK.Controls;assembly=OkeOke.SDK"
+    xmlns:Microsoft_Windows_Themes="clr-namespace:Microsoft.Windows.Themes;assembly=PresentationFramework.Luna" 
+    VerticalContentAlignment="Stretch" HorizontalContentAlignment="Stretch" Background="Transparent">
+    <!--xmlns:r="clr-namespace:Microsoft.Windows.Controls.Ribbon;assembly=RibbonControlsLibrary"-->
+
+    <!-- Command bindings -->
+    <UserControl.CommandBindings>
+        <CommandBinding Command="{StaticResource MoveToTopCommand}" Executed="OnMoveToTop" />
+        <CommandBinding Command="{StaticResource MoveUpCommand}" Executed="OnMoveUp" />
+        <CommandBinding Command="{StaticResource MoveDownCommand}" Executed="OnMoveDown" />
+        <CommandBinding Command="{StaticResource DeletePlayItemCommand}" Executed="OnDeletePlayItem" />
+        <CommandBinding Command="{StaticResource LockPlayListCommand}" Executed="OnLockPlayList" />
+        <CommandBinding Command="{StaticResource UnlockPlayListCommand}" Executed="OnUnlockPlayList" />
+    </UserControl.CommandBindings>
+    
+    <UserControl.Resources>
+        <!-- RibbonSplitButton style in a ControlGroup -->
+        <!--<Style x:Key="MyInControlGroupSplitButtonMenuItem" TargetType="MenuItem">
+            <Setter Property="Width" Value="13" />
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="MenuItem">
+                        <Grid>
+                            <Border BorderBrush="Transparent" BorderThickness="0" SnapsToDevicePixels="True">
+                                <Border Name="InnerLeftRight" BorderThickness="1,0,1,0" SnapsToDevicePixels="True" BorderBrush="Transparent" >
+                                    <Border Name="InnerLeftTopBottom" BorderBrush="Transparent" BorderThickness="1,1,0,1" SnapsToDevicePixels="True" CornerRadius="0, 2, 2, 0">
+                                        <Path Name="arrow" Margin="2,0,3,0" Fill="{DynamicResource {x:Static r:RibbonSkinResources.RibbonDownArrowBrushKey}}" Data="M 0 0 L 2.5 3 L 5 0 Z" VerticalAlignment="Center" />
+                                    </Border>
+                                </Border>
+                            </Border>
+                            <Popup x:Name="PART_Popup"
+                                                   AllowsTransparency="true"
+                                                   Placement="Bottom"
+                                                   PlacementTarget="{Binding RelativeSource={RelativeSource AncestorType=r:RibbonSplitButton}}"
+                                                   IsOpen="{Binding Path=IsSubmenuOpen,RelativeSource={RelativeSource TemplatedParent}}"
+                                                   Focusable="false" Width="Auto"
+                                                   PopupAnimation="{DynamicResource {x:Static SystemParameters.MenuPopupAnimationKey}}">
+                                <Microsoft_Windows_Themes:SystemDropShadowChrome Name="Shdw" Color="Transparent" SnapsToDevicePixels="true" CornerRadius="2">
+                                    <Border x:Name="SubDownBorder"
+                                                            BorderThickness="1"
+                                                            CornerRadius="2"
+                                                            BorderBrush="#868686"
+                                                            Background="#FAFAFA">
+                                        <ItemsPresenter Margin="1"
+                                                                        KeyboardNavigation.TabNavigation="Cycle"
+                                                                        KeyboardNavigation.DirectionalNavigation="Cycle"
+                                                                        SnapsToDevicePixels="{TemplateBinding SnapsToDevicePixels}"
+                                                                        Grid.IsSharedSizeScope="true"/>
+                                    </Border>
+                                </Microsoft_Windows_Themes:SystemDropShadowChrome>
+                            </Popup>
+                        </Grid>
+                        <ControlTemplate.Triggers>
+                            <Trigger Property="IsMouseOver" Value="True">
+                                <Setter TargetName="InnerLeftTopBottom" Property="BorderBrush" Value="#FFF9CC" />
+                                <Setter TargetName="InnerLeftTopBottom" Property="Background" Value="{DynamicResource {x:Static r:RibbonSkinResources.InControlGroupIsMouseOverBackgroundBrushKey}}" />
+                                <Setter TargetName="InnerLeftRight" Property="BorderBrush">
+                                    <Setter.Value>
+                                        <LinearGradientBrush StartPoint="0,0" EndPoint="1,0">
+                                            <GradientStop Offset="0" Color="#CDB072" />
+                                            <GradientStop Offset="1" Color="#9EBAE1" />
+                                        </LinearGradientBrush>
+                                    </Setter.Value>
+                                </Setter>
+                            </Trigger>
+                            <Trigger Property="IsSubmenuOpen" Value="True">
+                                <Setter TargetName="InnerLeftTopBottom" Property="BorderBrush">
+                                    <Setter.Value>
+                                        <LinearGradientBrush StartPoint="0,0" EndPoint="0.7,1">
+                                            <GradientStop Offset="0" Color="#E2D6BD" />
+                                            <GradientStop Offset="0.5" Color="#CDB072" />
+                                            <GradientStop Offset="1" Color="#FFE47F" />
+                                        </LinearGradientBrush>
+                                    </Setter.Value>
+                                </Setter>
+                                <Setter TargetName="InnerLeftTopBottom" Property="Background">
+                                    <Setter.Value>
+                                        <LinearGradientBrush>
+                                            <GradientStop Offset="0" Color="#FBDBB5" />
+                                            <GradientStop Offset="0.36" Color="#FEC778" />
+                                            <GradientStop Offset="0.36" Color="#FEB456" />
+                                            <GradientStop Offset="1" Color="#FDEA99" />
+                                        </LinearGradientBrush>
+                                    </Setter.Value>
+                                </Setter>
+                                <Setter TargetName="InnerLeftRight" Property="BorderBrush">
+                                    <Setter.Value>
+                                        <LinearGradientBrush StartPoint="0,0" EndPoint="1,0">
+                                            <GradientStop Offset="0" Color="#CDB072" />
+                                            <GradientStop Offset="1" Color="#9EBAE1" />
+                                        </LinearGradientBrush>
+                                    </Setter.Value>
+                                </Setter>
+                            </Trigger>
+                            <Trigger Property="r:RibbonSplitButton.IsRibbonSplitButtonHighlighted" Value="True">
+                                <Setter TargetName="InnerLeftTopBottom" Property="BorderBrush" Value="White" />
+                                <Setter TargetName="InnerLeftTopBottom" Property="Background" Value="{DynamicResource {x:Static r:RibbonSkinResources.InControlGroupSplitButtonHighlightedBrushKey}}" />
+                                <Setter TargetName="InnerLeftRight" Property="BorderBrush">
+                                    <Setter.Value>
+                                        <LinearGradientBrush StartPoint="0,0" EndPoint="1,0">
+                                            <GradientStop Offset="0" Color="#CDB072" />
+                                            <GradientStop Offset="1" Color="#9EBAE1" />
+                                        </LinearGradientBrush>
+                                    </Setter.Value>
+                                </Setter>
+                            </Trigger>
+                            <Trigger Property="IsEnabled" Value="False">
+                                <Setter TargetName="arrow" Property="Fill" Value="{DynamicResource {x:Static SystemColors.GrayTextBrushKey}}" />
+                            </Trigger>
+                        </ControlTemplate.Triggers>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+
+        <Style x:Key="MyRibbonSplitButtonStyle" TargetType="r:RibbonSplitButton">
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="{x:Type r:RibbonSplitButton}">
+                        <StackPanel Orientation="Horizontal">
+                            <r:RibbonButton Name="ImageButton" Command="{TemplateBinding Command}" Padding="0" HorizontalContentAlignment="Center" Height="38" Width="38" />
+                            <Menu Height="38" Name="RibbonSplitButtonMenu" Background="{x:Null}" HorizontalAlignment="Right" IsMainMenu="False" FocusManager.IsFocusScope="False" Focusable="False">
+                                <Menu.ItemsPanel>
+                                    <ItemsPanelTemplate>
+                                        <Grid />
+                                    </ItemsPanelTemplate>
+                                </Menu.ItemsPanel>
+                                <MenuItem x:Name="PART_ITEMSHOST"
+                                                          Style="{StaticResource MyInControlGroupSplitButtonMenuItem}"
+                                                          Background="Transparent"
+                                                          Foreground="{TemplateBinding Foreground}"
+                                                          Focusable="False">
+                                    Header="{Binding RelativeSource={RelativeSource TemplatedParent}, Path=Command.LabelTitle}"
+                                </MenuItem>
+                            </Menu>
+                        </StackPanel>
+                        <ControlTemplate.Triggers>
+                            <Trigger SourceName="ImageButton" Property="IsMouseOver" Value="True">
+                                <Setter TargetName="PART_ITEMSHOST" Property="r:RibbonSplitButton.IsRibbonSplitButtonHighlighted" Value="True" />
+                            </Trigger>
+                            <Trigger SourceName="PART_ITEMSHOST" Property="IsMouseOver" Value="True">
+                                <Setter TargetName="ImageButton" Property="Background" Value="{DynamicResource {x:Static r:RibbonSkinResources.InControlGroupSplitButtonHighlightedBrushKey}}" />
+                                <Setter TargetName="ImageButton" Property="BorderBrush" Value="White" />
+                            </Trigger>
+                            <Trigger SourceName="PART_ITEMSHOST" Property="IsSubmenuOpen" Value="True">
+                                <Setter TargetName="ImageButton" Property="Background" Value="{DynamicResource {x:Static r:RibbonSkinResources.InControlGroupSplitButtonHighlightedBrushKey}}" />
+                                <Setter TargetName="ImageButton" Property="BorderBrush" Value="White" />
+                            </Trigger>
+                        </ControlTemplate.Triggers>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>-->
+    </UserControl.Resources>
+            
+    
+    <Grid Background="Transparent">
+        <Grid>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="*"/>
+                <RowDefinition Height="Auto"/>
+            </Grid.RowDefinitions>
+            <WrapPanel Orientation="Horizontal"  Grid.Row="0" Background="{DynamicResource WindowBackgroundBrush}" >
+                <WrapPanel.Resources>
+                    <Style x:Key="PlayListButtonStyle"  TargetType="{x:Type Button}" BasedOn="{StaticResource ToolBarButton}">
+                        <Setter Property="Height" Value="{Binding Source={x:Static l:StaticAccessor.Configuration}, Path=PlayListButtonSize, Mode=OneTime}"/>
+                        <Setter Property="Width" Value="{Binding Source={x:Static l:StaticAccessor.Configuration}, Path=PlayListButtonSize, Mode=OneTime}"/>
+                        <Setter Property="Padding" Value="4"/>
+                    </Style>
+                </WrapPanel.Resources>
+                
+                <!--<r:RibbonGroupPanel Name="ribbonGroupPanel2"  Background="Transparent" Orientation="Horizontal">
+                    <r:RibbonSplitButton Name="PlayListControl"   Command="{StaticResource PlayListCommand}" Style="{StaticResource MyRibbonSplitButtonStyle}"
+                                         Visibility="Collapsed">
+                        <r:RibbonSplitButton.Items>
+                            <MenuItem Name="mniPlayListSaveAs" Header="{Binding Path=N_SavePlayList, Source={StaticResource Resources}}" Click="mniPlayListSaveAs_Click"/>
+                            <r:RibbonMenuItem Name="mniLoadPlayList" Header="{Binding Path=N_Load, Source={StaticResource Resources}}" Click="mniLoadPlayList_Click"/>
+                            <r:RibbonSeparator />
+                            <MenuItem Name="mniLoadRecentPlayList" Header="{Binding Path=N_LoadRecentPlayList, Source={StaticResource Resources}}"/>
+                        </r:RibbonSplitButton.Items>
+                    </r:RibbonSplitButton>
+
+                    <r:RibbonButton Name="MoveToTopControl"  Command="{StaticResource MoveToTopCommand}"  
+                                    Height="{Binding Source={x:Static l:StaticAccessor.Configuration}, Path=PlayListButtonSize, Mode=OneTime}" 
+                                    Width="{Binding Source={x:Static l:StaticAccessor.Configuration}, Path=PlayListButtonSize, Mode=OneTime}"/>
+                    <r:RibbonButton Name="MoveUpControl"  Command="{StaticResource MoveUpCommand}" 
+                                    Height="{Binding Source={x:Static l:StaticAccessor.Configuration}, Path=PlayListButtonSize, Mode=OneTime}"
+                                    Width="{Binding Source={x:Static l:StaticAccessor.Configuration}, Path=PlayListButtonSize, Mode=OneTime}"/>
+                    <r:RibbonButton Name="MoveDownControl"  Command="{StaticResource MoveDownCommand}" 
+                                    Height="{Binding Source={x:Static l:StaticAccessor.Configuration}, Path=PlayListButtonSize, Mode=OneTime}" 
+                                    Width="{Binding Source={x:Static l:StaticAccessor.Configuration}, Path=PlayListButtonSize, Mode=OneTime}"/>
+                    <r:RibbonButton Name="DeleteItemControl"  Command="{StaticResource DeletePlayItemCommand}" 
+                                    Height="{Binding Source={x:Static l:StaticAccessor.Configuration}, Path=PlayListButtonSize, Mode=OneTime}" 
+                                    Width="{Binding Source={x:Static l:StaticAccessor.Configuration}, Path=PlayListButtonSize, Mode=OneTime}"/>
+                    <r:RibbonButton Name="LockUnlockControl"  Command="{StaticResource LockPlayListCommand}" 
+                                    Height="{Binding Source={x:Static l:StaticAccessor.Configuration}, Path=PlayListButtonSize, Mode=OneTime}"
+                                    Width="{Binding Source={x:Static l:StaticAccessor.Configuration}, Path=PlayListButtonSize, Mode=OneTime}"/>
+                    
+                </r:RibbonGroupPanel>-->
+
+
+                <Button Name="btnMoveToTop" VerticalAlignment="Center" Style="{StaticResource PlayListButtonStyle}"
+                        Click="btnMoveToTop_Click"
+                        ToolTip="{Binding Path=N_MoveToTopDetail, Source={StaticResource Resources}}">
+                    <Image Source="..\themes\images\arrow_UpToTop.png"/>
+                </Button>
+
+                <Button Name="btnMoveUp" VerticalAlignment="Center" Style="{StaticResource PlayListButtonStyle}"
+                        Click="btnMoveUp_Click"
+                        ToolTip="{Binding Path=N_MoveUpDetail, Source={StaticResource Resources}}">
+                    <Image Source="..\themes\images\arrow_up.png"/>
+                </Button>
+
+                <Button Name="btnMoveDown" VerticalAlignment="Center" Style="{StaticResource PlayListButtonStyle}"
+                        Click="btnMoveDown_Click"
+                        ToolTip="{Binding Path=N_MoveDownDetail, Source={StaticResource Resources}}">
+                    <Image Source="..\themes\images\arrow_down.png"/>
+                </Button>
+
+                <Button Name="btnDeleteItem" VerticalAlignment="Center" Style="{StaticResource PlayListButtonStyle}"
+                        Click="btnDeleteItem_Click"
+                        ToolTip="{Binding Path=N_DeletePlayItem, Source={StaticResource Resources}}">
+                    <Image Source="..\themes\images\delete_large.png"/>
+                </Button>
+
+                <Button Name="btnLockUnlock" VerticalAlignment="Center" Style="{StaticResource PlayListButtonStyle}"
+                        Click="btnLockUnlock_Click"
+                        ToolTip="{Binding Path=N_LockPlayList, Source={StaticResource Resources}}"
+                        Visibility="{Binding IsCommercialMode, Source={x:Static l:AdminSetting.Instance}, Converter={x:Static converters:False2VisibilityConverter.Instance}}">
+                    <Image Source="..\themes\images\lock.png"/>
+                </Button>
+
+                <Button Name="btnHidePlayList" HorizontalAlignment="Right" VerticalAlignment="Center" Style="{StaticResource PlayListButtonStyle}"
+                        Click="btnHidePlayList_Click"
+                        ToolTip="{Binding Path=N_HidePlayList, Source={StaticResource Resources}}"
+                        Visibility="{Binding IsPlayListVisible, Source={x:Static l:StaticAccessor.Configuration}, Converter={x:Static converters:True2VisibilityConverter.Instance}}">
+                    <Image Source="..\themes\images\arrow_right.png"/>
+                </Button>
+            </WrapPanel>
+            
+            <Grid Grid.Row="1" Background="Transparent" Name="gridList">
+                <ListView x:Name="lvPlayList" IsSynchronizedWithCurrentItem="True" Margin="0,0,0,0" ScrollViewer.HorizontalScrollBarVisibility="Auto" ScrollViewer.VerticalScrollBarVisibility="Auto"
+                          Background="{DynamicResource WindowBackgroundBrush}"
+                          FontSize="{Binding FontSize, Source={x:Static l:StaticAccessor.Configuration}}"
+                          SizeChanged="lvPlayList_SizeChanged"
+                          SelectionChanged="lvPlayList_SelectionChanged" SelectionMode="Extended">
+                    <ListView.View>
+                        <GridView>
+                            
+                            <!--<GridViewColumn x:Name="gvcIndex" Header="{Binding Path=N_Index, Source={StaticResource Resources}}" 
+                                            DisplayMemberBinding="{Binding Converter={x:Static  converters:ConvertersHolder.PlayItemIndexConverter}}"           
+                                            Width="Auto" />-->
+                            
+                            <!--DisplayMemberBinding="{Binding 
+                                Converter={x:Static  converters:ConvertersHolder.PlayItemIndexConverter}, ConverterParameter=x:PlayListManager}"-->
+
+                            <GridViewColumn Width="Auto" lc:TagUtil.Tag="PlayListKTVName">
+                                <GridViewColumnHeader Content="{Binding Path=N_KTVName, Source={StaticResource Resources}}"
+                                                      FontSize="{Binding FontSize, Source={x:Static l:StaticAccessor.Configuration}}"/>
+                                <!--DisplayMemberBinding="{Binding Converter={x:Static converters:ConvertersHolder.PlayItemKTVNameConverter}}"-->
+                                <!--{Binding Path=KTV.SongName }-->
+                                <GridViewColumn.CellTemplate>
+                                    <DataTemplate>
+                                        <StackPanel Orientation="Horizontal" MinWidth="250">
+                                            <Image  Source="..\themes\images\playing.png" Width="24" Height="24" Visibility="{Binding Path=IsPlaying, Converter={x:Static converters:True2VisibilityConverter.Instance}}"/>
+                                            <TextBlock  Margin="4,0,0,0" VerticalAlignment="Center" Text="{Binding Converter={x:Static converters:ConvertersHolder.PlayItemKTVNameConverter}}"
+                                                        FontSize="{Binding FontSize, Source={x:Static l:StaticAccessor.Configuration}}"/>
+                                        </StackPanel>
+                                    </DataTemplate>
+                                </GridViewColumn.CellTemplate>
+                            </GridViewColumn>
+                            <GridViewColumn  Width="Auto" lc:TagUtil.Tag="PlayListSingerName">
+                                <GridViewColumnHeader Content="{Binding Path=N_Singer, Source={StaticResource Resources}}"
+                                                      FontSize="{Binding FontSize, Source={x:Static l:StaticAccessor.Configuration}}"/>
+                                <GridViewColumn.CellTemplate>
+                                    <DataTemplate>
+                                        <StackPanel Orientation="Horizontal" MinWidth="140">
+                                            <TextBlock  Margin="4,0,0,0" VerticalAlignment="Center" Text="{Binding Converter={x:Static converters:ConvertersHolder.PlayItemSingerConverter}}"
+                                                        FontSize="{Binding FontSize, Source={x:Static l:StaticAccessor.Configuration}}"/>
+                                        </StackPanel>
+                                    </DataTemplate>
+                                </GridViewColumn.CellTemplate>
+                            </GridViewColumn>
+
+                            <GridViewColumn  Width="Auto" lc:TagUtil.Tag="PlayListDuration">
+                                <GridViewColumnHeader Content="{Binding Path=N_Duration, Source={StaticResource Resources}}"
+                                                      FontSize="{Binding FontSize, Source={x:Static l:StaticAccessor.Configuration}}"/>
+                                <GridViewColumn.CellTemplate>
+                                    <DataTemplate>
+                                        <StackPanel Orientation="Horizontal" MinWidth="100">
+                                            <TextBlock  Margin="4,0,0,0" VerticalAlignment="Center" Text="{Binding Duration, Converter={x:Static converters:ConvertersHolder.PlayItemLengthConverter}}"
+                                                        FontSize="{Binding FontSize, Source={x:Static l:StaticAccessor.Configuration}}"/>
+                                        </StackPanel>
+                                    </DataTemplate>
+                                </GridViewColumn.CellTemplate>
+                            </GridViewColumn>
+                            <!--<GridViewColumn Header="{Binding Path=N_User, Source={StaticResource Resources}}" DisplayMemberBinding="{Binding Converter={x:Static converters:ConvertersHolder.PlayItemOkerConverter}}" Width="Auto" />-->
+                        </GridView>
+                    </ListView.View>
+                </ListView>
+            </Grid>
+
+            <Canvas Grid.Row="1" Name="pnlMask" ClipToBounds="True"/>
+
+            <Grid Grid.Row="2" Name="pnlBrowser">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="0.35*"/>
+                    <ColumnDefinition Width="Auto"/>
+                    <ColumnDefinition Width="0.35*"/>
+                    <!--<ColumnDefinition Width="Auto"/>-->
+                </Grid.ColumnDefinitions>
+
+                <Grid Background="DarkGray" Opacity="0.1" Grid.ColumnSpan="3"/>
+
+                <Grid Grid.Column="0">
+                    <Button x:Name="btnPrevious" HorizontalAlignment="Right" VerticalAlignment="Center" Style="{StaticResource ToolBarButton}" Click="btnPrevious_Click"
+                        IsEnabled="{Binding ShowItemStart, Converter={x:Static converters:PrevButtonEnabledConverter.Instance}}"
+                        Visibility="{Binding IsEnabled, ElementName=btnPrevious, Converter={x:Static converters:True2VisibilityConverter.Instance}}"
+                        Height="{Binding Source={x:Static l:StaticAccessor.Configuration}, Path=PlayListButtonSize, Mode=OneTime}"
+                        >
+                        <!--Width="{Binding Source={x:Static l:StaticAccessor.Configuration}, Path=PlayListButtonSize, Mode=OneTime}"-->
+                        <StackPanel Orientation="Horizontal">
+                            <Image Source="..\themes\images\arrow_back.png" HorizontalAlignment="Stretch" VerticalAlignment="Stretch"/>
+                            <TextBlock Text="{Binding Path=N_PreviousPage, Source={StaticResource Resources}}"
+                               HorizontalAlignment="Center" VerticalAlignment="Center"
+                               FontSize="{Binding ControlButtonTextSize, Source={x:Static l:StaticAccessor.Configuration}}"
+                               Visibility="{Binding ShowControlButtonText, Source={x:Static l:StaticAccessor.Configuration}, Converter={x:Static converters:True2VisibilityConverter.Instance}}" />
+                        </StackPanel>
+                    </Button>
+                </Grid>
+
+                <Grid Grid.Column="2">
+                    <Button Name="btnNext" HorizontalAlignment="Left" VerticalAlignment="Center" Style="{StaticResource ToolBarButton}" Click="btnNext_Click"
+                    Visibility="{Binding IsEnabled, ElementName=btnNext, Converter={x:Static converters:True2VisibilityConverter.Instance}}"
+                    Height="{Binding Source={x:Static l:StaticAccessor.Configuration}, Path=PlayListButtonSize, Mode=OneTime}"
+                    >
+                        <!--Width="{Binding Source={x:Static l:StaticAccessor.Configuration}, Path=PlayListButtonSize, Mode=OneTime}"-->
+                        <StackPanel Orientation="Horizontal">
+                            <TextBlock Text="{Binding Path=N_NextPage, Source={StaticResource Resources}}"
+                               HorizontalAlignment="Center" VerticalAlignment="Center"
+                               FontSize="{Binding ControlButtonTextSize, Source={x:Static l:StaticAccessor.Configuration}}"
+                               Visibility="{Binding ShowControlButtonText, Source={x:Static l:StaticAccessor.Configuration}, Converter={x:Static converters:True2VisibilityConverter.Instance}}" />
+                            <Image Source="..\themes\images\arrow_next.png" HorizontalAlignment="Stretch" VerticalAlignment="Stretch"/>
+                        </StackPanel>
+                        <Button.IsEnabled>
+                            <MultiBinding Converter="{x:Static converters:NextButtonEnabledConverter.Instance}">
+                                <Binding Path="ShowItemStart"/>
+                                <Binding Path="ShowItemEnd"/>
+                                <Binding Path="TotalItemCount"/>
+                                <Binding Path="Self"/>
+                            </MultiBinding>
+                        </Button.IsEnabled>
+                    </Button>
+                </Grid>
+
+                <Grid Grid.Column="1">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="0.6*"/>
+                        <ColumnDefinition Width="0.4*"/>
+                    </Grid.ColumnDefinitions>
+
+                    <Grid Grid.Column="0">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="0.5*"/>
+                            <ColumnDefinition Width="Auto"/>
+                            <ColumnDefinition Width="0.5*"/>
+                        </Grid.ColumnDefinitions>
+
+                        <Grid Grid.Column="0" MinWidth="30">
+                            <TextBlock Text="{Binding ShowItemStart}" VerticalAlignment="Center" HorizontalAlignment="Center" Margin="4"
+                               Foreground="{DynamicResource TextBrush}"
+                               FontSize="{Binding FontSize, Source={x:Static l:StaticAccessor.Configuration}}"/>
+                        </Grid>
+                        <Grid Grid.Column="1">
+                            <TextBlock Text="-" VerticalAlignment="Center" HorizontalAlignment="Center" Margin="4"
+                               Foreground="{DynamicResource TextBrush}"
+                               FontSize="{Binding FontSize, Source={x:Static l:StaticAccessor.Configuration}}"/>
+                        </Grid>
+                        <Grid Grid.Column="2" MinWidth="30">
+                            <TextBlock Text="{Binding ShowItemEnd}" VerticalAlignment="Center" Margin="4" 
+                               Foreground="{DynamicResource TextBrush}"
+                               FontSize="{Binding FontSize, Source={x:Static l:StaticAccessor.Configuration}}"/>
+                        </Grid>
+
+                    </Grid>
+
+                    <StackPanel Grid.Column="1" Orientation="Horizontal" MinWidth="30" >
+                        <TextBlock Text="/" VerticalAlignment="Center" Margin="0"
+                           Foreground="{DynamicResource TextBrush}"
+                           FontSize="{Binding FontSize, Source={x:Static l:StaticAccessor.Configuration}}"
+                           />
+                        <TextBlock Text="{Binding TotalItemCount}" VerticalAlignment="Center" Margin="4" 
+                           Foreground="{DynamicResource TextBrush}"
+                           FontSize="{Binding FontSize, Source={x:Static l:StaticAccessor.Configuration}}"/>
+                    </StackPanel>
+                </Grid>
+            </Grid>
+        </Grid>
+    </Grid>
+</UserControl>

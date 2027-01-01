@@ -1,0 +1,1 @@
+ilasm UltraID3Lib /dll /output:UltraID3Lib.dll /key:okeoke.pfx 

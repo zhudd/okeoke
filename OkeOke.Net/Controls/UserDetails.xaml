@@ -1,0 +1,42 @@
+﻿<UserControl x:Class="OkeOke.Net.Controls.UserDetails"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    VerticalContentAlignment="Stretch" HorizontalContentAlignment="Stretch">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition/>
+        </Grid.RowDefinitions>
+        <Grid Grid.Row="0">
+            <Grid.Resources>
+
+                <Thickness x:Key="Rowspacing">2</Thickness>
+            </Grid.Resources>
+            
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="Auto"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+            </Grid.RowDefinitions>
+            <Label Content="{Binding Path=N_Name, Source={StaticResource Resources}}" Grid.Row="0" Grid.Column="0"  Margin="{StaticResource Rowspacing}" />
+            <TextBox Text="{Binding Path=Name}" Grid.Row="0" Grid.Column="1" VerticalAlignment="Center" Margin="2"/>
+
+            <Label Content="{Binding Path=N_Email, Source={StaticResource Resources}}" Grid.Row="1" Grid.Column="0"  Margin="{StaticResource Rowspacing}" />
+            <TextBox  Text="{Binding Path=Email}" Grid.Row="1" Grid.Column="1" VerticalAlignment="Center" Margin="2"/>
+
+            <CheckBox Name="cbxIsActive" IsChecked="{Binding Path=Active}" Content="{Binding Path=N_Active, Source={StaticResource Resources}}" Grid.Row="2" Grid.Column="0" Grid.ColumnSpan="2" 
+                       Margin="4" VerticalAlignment="Center" />
+            <CheckBox Name="cbxIsDisabled" IsChecked="{Binding Path=Disabled}" Content="{Binding Path=N_Disabled, Source={StaticResource Resources}}" Grid.Row="3" Grid.Column="0" Grid.ColumnSpan="2"
+                       Margin="4" VerticalAlignment="Center"/>
+            <CheckBox Name="cbxIsOnline" IsChecked="{Binding Path=IsOnline}" Content="{Binding Path=N_IsOnline, Source={StaticResource Resources}}" Grid.Row="4" Grid.Column="0" Grid.ColumnSpan="2"
+                       Margin="4" VerticalAlignment="Center"/>
+        </Grid>
+
+    </Grid>
+</UserControl>

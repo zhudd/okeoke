@@ -1,0 +1,93 @@
+﻿<UserControl x:Class="OkeOke.Net.Controls.MyPerformanceSearchControl"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:r="clr-namespace:Microsoft.Windows.Controls.Ribbon;assembly=RibbonControlsLibrary" 
+    xmlns:converter="clr-namespace:OkeOke.Net.Converters"    
+    xmlns:l="clr-namespace:OkeOke.Net"
+    xmlns:localControls="clr-namespace:OkeOke.Net.Controls"
+    VerticalContentAlignment="Stretch" HorizontalContentAlignment="Stretch">
+    
+    <UserControl.CommandBindings>
+        <CommandBinding Command="{StaticResource AddMediaToListCommand}" Executed="OnAddMediaToListCommand" />
+    </UserControl.CommandBindings>
+    
+    <Grid>
+        <Grid>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="*"/>
+                <RowDefinition Height="Auto"/>
+            </Grid.RowDefinitions>
+            <localControls:ResultBrowserControl x:Name="browserControl" Grid.Row="1"/>
+            <Grid Grid.Row="0">
+                <localControls:SortListView x:Name="lvResultFound" ItemsSource="{Binding ShowResults}" 
+                                       Margin="2"  Background="{DynamicResource ControlBackgroundBrush}"
+                                       BorderThickness="0"
+                                            ScrollViewer.VerticalScrollBarVisibility="Disabled"
+                                       ColumnHeaderSortedAscendingTemplate="HeaderTemplateArrowUp" 
+                                       ColumnHeaderSortedDescendingTemplate="HeaderTemplateArrowDown" 
+                                       ColumnHeaderNotSortedTemplate="HeaderTemplateTransparent"
+                                       SelectionChanged="lvResultFound_SelectionChanged"
+                                            PreviewMouseDoubleClick="lvResultFound_MouseDoubleClick"
+                                            SelectionMode="Extended"
+                                            SizeChanged="lvResultFound_SizeChanged"
+                                            OnSortList="lvResultFound_OnSortList"
+                                       >
+                    <ListView.ContextMenu>
+                        <ContextMenu Name="contextMenu"
+                                     Foreground="{DynamicResource TextBrush}"
+                                     FontSize="{Binding FontSize, Source={x:Static l:StaticAccessor.Configuration}}">
+                        </ContextMenu>
+                    </ListView.ContextMenu>
+                    <!--<ListView.ItemContainerStyle>
+                        <Style TargetType="{x:Type ListViewItem}">
+                            <EventSetter Event="PreviewMouseRightButtonDown" Handler="OnListViewItemPreviewMouseRightButtonDown" />
+                        </Style>
+                    </ListView.ItemContainerStyle>-->
+                    
+                    <ListView.View>
+                        <GridView>
+                            <localControls:SortListViewColumn Width="200" SortPropertyName="KTVID" Tag="MyPerformanceSongName">
+                                <GridViewColumnHeader Content="{Binding Path=N_SongName, Source={StaticResource Resources}}" 
+                                                      FontSize="{Binding FontSize, Source={x:Static l:StaticAccessor.Configuration}}"/>
+                                <GridViewColumn.CellTemplate>
+                                    <DataTemplate>
+                                        <DockPanel LastChildFill="false">
+                                            <Image DockPanel.Dock="Left" Source="..\..\themes\images\check_24.png" Width="24" Height="24"  Tag="InPlayList" Visibility="{Binding ID, Converter={x:Static converter:SongIDInPlayList2CheckConverter.Instance}}"/>
+                                            <Image DockPanel.Dock="Left" Source="..\..\themes\images\tagfavorite.png" Width="24" Height="24" Tag="MyFavorite" Visibility="{Binding ID, Converter={x:Static converter:SongIDInMyFavConverter.Instance}, ConverterParameter=MyPerformance}"/>
+                                            <TextBlock Margin="4,0,0,0" VerticalAlignment="Center" Text="{Binding Converter={x:Static converter:ConvertersHolder.MyPerformSongNameConverter}}"
+                                                   FontSize="{Binding FontSize, Source={x:Static l:StaticAccessor.Configuration}}"/>
+                                        </DockPanel>
+                                    </DataTemplate>
+                                </GridViewColumn.CellTemplate>
+                            </localControls:SortListViewColumn>
+                            <localControls:SortListViewColumn Width="120" SortPropertyName="OriginalSinger" Tag="MyPerformanceOriginalSinger">
+                                <GridViewColumnHeader Content="{Binding Path=N_OriginalSinger, Source={StaticResource Resources}}"
+                                                      FontSize="{Binding FontSize, Source={x:Static l:StaticAccessor.Configuration}}"/>
+                                <GridViewColumn.CellTemplate>
+                                    <DataTemplate>
+                                        <TextBlock Margin="4,0,0,0" VerticalAlignment="Center" Text="{Binding Converter={x:Static converter:ConvertersHolder.MyPerformOriginalSingerConverter}}"
+                                                   FontSize="{Binding FontSize, Source={x:Static l:StaticAccessor.Configuration}}"/>
+                                    </DataTemplate>
+                                </GridViewColumn.CellTemplate>
+                            </localControls:SortListViewColumn>
+                            <localControls:SortListViewColumn Width="120" SortPropertyName="DateRecorded" Tag="MyPerformanceDateRecorded">
+                                <GridViewColumnHeader Content="{Binding Path=N_DateRecorded, Source={StaticResource Resources}}" 
+                                                      FontSize="{Binding FontSize, Source={x:Static l:StaticAccessor.Configuration}}"/>
+                                <GridViewColumn.CellTemplate>
+                                    <DataTemplate>
+                                        <TextBlock Margin="4,0,0,0" VerticalAlignment="Center" Text="{Binding Path=DateRecorded}" 
+                                                   FontSize="{Binding FontSize, Source={x:Static l:StaticAccessor.Configuration}}"/>
+                                    </DataTemplate>
+                                </GridViewColumn.CellTemplate>
+                            </localControls:SortListViewColumn>
+                        </GridView>
+                    </ListView.View>
+                </localControls:SortListView>
+                
+           
+            </Grid>
+
+            <Canvas Grid.Row="0" Name="pnlMask" ClipToBounds="True"/>
+        </Grid>
+    </Grid>
+</UserControl>

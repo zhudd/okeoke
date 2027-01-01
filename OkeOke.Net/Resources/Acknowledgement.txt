@@ -1,0 +1,27 @@
+Thank you for using OkeOke.Net! If you have any questions, please email Support@OKeOKe.net
+
+I'd like to thank following company/ projects/ individuals for their support and contributions to this little project:
+
+You: All the users are my driving force to develop this little thing.
+
+Google: I can't imagine how I can find/connect all these dots without Google!
+
+MPlayer: Media playback and control.www.mplayerhq.hu
+
+NMC MPlayer GUI: Implementing MPlayer in WinForm/Vista
+
+Patrice Terrier: cool UI in zMovie Player (www.zapsolution.com)
+
+Merlin Hunter: Project id3v1Tagger is used to tag recorded mp3 files.
+
+Lame MP3 Encoder and Idael Cardoso: MP3 encoding.
+
+Ianier Munoz: Audio recording function.
+
+Andrew Wood: WPF Runtime Localization
+
+FluidKit project: http://www.codeplex.com/fluidkit for the cool GlassWindow and ImageButton
+
+Adrian Alexander Pinter: ClosableTabItem control
+
+Last but not least, thank Microsoft for the tools used to develop this little thing!

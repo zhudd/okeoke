@@ -1,0 +1,114 @@
+﻿<localControls:MediaSelectionBase x:Class="OkeOke.Net.Controls.MyPerformanceSearchPanel"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:r="clr-namespace:Microsoft.Windows.Controls.Ribbon;assembly=RibbonControlsLibrary" 
+    xmlns:converter="clr-namespace:OkeOke.Net.Converters"                                  
+    xmlns:localControls="clr-namespace:OkeOke.Net.Controls"
+    VerticalContentAlignment="Stretch" HorizontalContentAlignment="Stretch">
+    
+    <UserControl.CommandBindings>
+        <CommandBinding Command="{StaticResource AddMediaToListCommand}" Executed="OnAddMediaToListCommand" />
+    </UserControl.CommandBindings>
+    
+    <Grid>
+        <Grid>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="*"/>
+            </Grid.RowDefinitions>
+            <Grid Grid.Row="0">
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="*"/>
+                    <RowDefinition Height="Auto"/>
+                </Grid.RowDefinitions>
+                <Expander Grid.Row="0" Header="{Binding Path=N_SearchOption, Source={StaticResource Resources}}"  Style="{DynamicResource SearchOptionExpanderStyle}" ButtonBase.Click="Expander_Click">
+                    <Grid Height="Auto" >
+                        <Grid.Background>
+                            <LinearGradientBrush StartPoint="0,0" EndPoint="0,1">
+                                <GradientStop Color="#FFFFFF" Offset="0.0" />
+                                <GradientStop Color="#C0D3EA" Offset="1.0" />
+                            </LinearGradientBrush>
+                        </Grid.Background>
+
+                        <localControls:TagSelectionControl x:Name="myPerformTagSelectionControl" Margin="2" HorizontalContentAlignment="Stretch" MinWidth="100"  Grid.Column="2" 
+                                                           AllowKTVTag="False" AllowSingerTag="False" AllowMediaClipTag="False" AllowMyPerformanceTag="True"
+                                                           SearchOptionChanged="myPerformTagSelectionControl_SearchOptionChanged"/>
+                    </Grid>
+
+                </Expander>
+                <DockPanel Grid.Row="1" LastChildFill="True">
+                    <r:RibbonButton Name="btnAddToPlayList" DockPanel.Dock="Right" Command="{StaticResource AddMediaToListCommand}"  Height="40"/>
+                    <localControls:SearchControl x:Name="searchMyPerformance"/>
+                </DockPanel>
+            </Grid>
+            <Grid Grid.Row="1">
+                <localControls:SortListView x:Name="lvResultFound" ItemsSource="{Binding}" 
+                                       Margin="2,4,4,4" Background="{DynamicResource ListBoxBackGroundBrush}"
+                                       BorderThickness="0"
+                                            ScrollViewer.VerticalScrollBarVisibility="Auto"
+                                       ColumnHeaderSortedAscendingTemplate="HeaderTemplateArrowUp" 
+                                       ColumnHeaderSortedDescendingTemplate="HeaderTemplateArrowDown" 
+                                       ColumnHeaderNotSortedTemplate="HeaderTemplateTransparent"
+                                       SelectionChanged="lvResultFound_SelectionChanged"
+                                            PreviewMouseDoubleClick="lvResultFound_MouseDoubleClick"
+                                            SelectionMode="Extended"
+                                       >
+                    <ListView.ItemContainerStyle>
+                        <Style TargetType="{x:Type ListViewItem}">
+                            <EventSetter Event="PreviewMouseRightButtonDown" Handler="OnListViewItemPreviewMouseRightButtonDown" />
+                        </Style>
+                    </ListView.ItemContainerStyle>
+                    
+                    <ListView.View>
+                        <GridView>
+                            <localControls:SortListViewColumn Width="Auto" SortPropertyName="KTVID" >
+                                <GridViewColumnHeader Content="{Binding Path=N_SongName, Source={StaticResource Resources}}" />
+                                <GridViewColumn.CellTemplate>
+                                    <DataTemplate>
+                                        <TextBlock Margin="4,0,0,0" VerticalAlignment="Center" Text="{Binding Converter={x:Static converter:ConvertersHolder.MyPerformSongNameConverter}}" />
+                                    </DataTemplate>
+                                </GridViewColumn.CellTemplate>
+                            </localControls:SortListViewColumn>
+                            <localControls:SortListViewColumn Width="Auto" SortPropertyName="OriginalSinger" >
+                                <GridViewColumnHeader Content="{Binding Path=N_OriginalSinger, Source={StaticResource Resources}}" />
+                                <GridViewColumn.CellTemplate>
+                                    <DataTemplate>
+                                        <TextBlock Margin="4,0,0,0" VerticalAlignment="Center" Text="{Binding Converter={x:Static converter:ConvertersHolder.MyPerformOriginalSingerConverter}}" />
+                                    </DataTemplate>
+                                </GridViewColumn.CellTemplate>
+                            </localControls:SortListViewColumn>
+                            <localControls:SortListViewColumn Width="Auto" SortPropertyName="DateRecorded" >
+                                <GridViewColumnHeader Content="{Binding Path=N_DateRecorded, Source={StaticResource Resources}}" />
+                                <GridViewColumn.CellTemplate>
+                                    <DataTemplate>
+                                        <TextBlock Margin="4,0,0,0" VerticalAlignment="Center" Text="{Binding Path=DateRecorded}" />
+                                    </DataTemplate>
+                                </GridViewColumn.CellTemplate>
+                            </localControls:SortListViewColumn>
+                        </GridView>
+                    </ListView.View>
+                </localControls:SortListView>
+                
+                <!--<ListView Name="lvResultFound" IsSynchronizedWithCurrentItem="True" Margin="0,4,0,0" VerticalContentAlignment="Stretch"
+                         ScrollViewer.VerticalScrollBarVisibility="Auto" VirtualizingStackPanel.IsVirtualizing="True"
+                         SelectionMode="Multiple"
+                         MouseDoubleClick="lvResultFound_MouseDoubleClick"
+                         SelectionChanged="lvResultFound_SelectionChanged">
+                    <ListView.ItemContainerStyle>
+                        <Style TargetType="{x:Type ListViewItem}">
+                            <EventSetter Event="PreviewMouseRightButtonDown" Handler="OnListViewItemPreviewMouseRightButtonDown" />
+                        </Style>
+                    </ListView.ItemContainerStyle>
+                    
+                    <ListView.View>
+                        <GridView>
+                            <GridViewColumn Header="{Binding Path=N_SongName, Source={StaticResource Resources}}" DisplayMemberBinding="{Binding Converter={x:Static converter:ConvertersHolder.MyPerformSongNameConverter}}" Width="Auto"   />
+                            <GridViewColumn Header="{Binding Path=N_OriginalSinger, Source={StaticResource Resources}}" DisplayMemberBinding="{Binding Converter={x:Static converter:ConvertersHolder.MyPerformOriginalSingerConverter}}" Width="Auto"   />
+                            <GridViewColumn Header="{Binding Path=N_DateRecorded, Source={StaticResource Resources}}" DisplayMemberBinding="{Binding Path=DateRecorded}" Width="Auto"   />
+                        </GridView>
+                    </ListView.View> 
+                </ListView>-->
+            </Grid>
+        </Grid>
+    </Grid>
+</localControls:MediaSelectionBase>

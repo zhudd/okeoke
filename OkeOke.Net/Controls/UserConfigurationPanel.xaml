@@ -1,0 +1,55 @@
+﻿<UserControl x:Class="OkeOke.Net.Controls.UserConfigurationPanel"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:c="clr-namespace:OkeOke.SDK.Controls;assembly=OkeOke.SDK"      
+    xmlns:l="clr-namespace:OkeOke.Net"
+    xmlns:r="clr-namespace:Microsoft.Windows.Controls.Ribbon;assembly=RibbonControlsLibrary" 
+    xmlns:converter="clr-namespace:OkeOke.Net.Converters"             
+    Height="38" Width="Auto"
+    HorizontalAlignment="Stretch" VerticalAlignment="Stretch">
+
+    <!-- Command bindings -->
+    <UserControl.CommandBindings>
+        <CommandBinding Command="{StaticResource EditUserCommand}" Executed="OnEditUser" />
+        <CommandBinding Command="{StaticResource AddUserCommand}" Executed="OnAddUser" />
+    </UserControl.CommandBindings>
+
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="280"/>
+        </Grid.ColumnDefinitions>
+        
+        <StackPanel Orientation="Horizontal" Grid.Column="0">
+            <TextBlock x:Name="lblCurrentUser" Text="{Binding Path=N_User, Source={StaticResource Resources}}" Margin="5,0,5,0" VerticalAlignment="Center" Foreground="{StaticResource UserConfigurationPanelTextColor}"/>
+            
+            <ComboBox x:Name="cboUser"  Width="120" VerticalAlignment="Stretch" Margin="4"/>
+            <!--<c:ImageButton x:Name="btnAddUser"   Margin="1,1,1,1"  
+                            ImageNormal="images\BtnBkg_Normal.png"
+                            ImageHover="images\BtnBkg_Hovered.png"
+                            ImagePressed="images\BtnBkg_Pressed.png"
+                            ImageDisabled="images\BtnBkg_Disabled.png"/>
+            
+            <c:ImageButton x:Name="btnManageUsers"   Margin="1,1,1,1" 
+                            ImageNormal="images\BtnBkg_Normal.png"
+                            ImageHover="images\BtnBkg_Hovered.png"
+                            ImagePressed="images\BtnBkg_Pressed.png"
+                            ImageDisabled="images\BtnBkg_Disabled.png"/>-->
+            <r:RibbonGroupPanel Name="GroupPanel"  Background="Transparent">
+                <r:RibbonButton Name="EditUserControl" Command="{StaticResource EditUserCommand}" Height="Auto"/>
+                <r:RibbonButton Name="AddUserControl" Command="{StaticResource AddUserCommand}" Height="Auto"/>
+            </r:RibbonGroupPanel>
+
+        </StackPanel>
+        
+        <StackPanel Orientation="Horizontal" Grid.Column="1" HorizontalAlignment="Right">
+            <TextBlock x:Name="lblCultureLabel" Text="{Binding Path=N_Language, Source={StaticResource Resources}}" Margin="5,0,5,0" VerticalAlignment="Center" Foreground="{StaticResource UserConfigurationPanelTextColor}"/>
+            <ComboBox x:Name="cboUILanguages"
+                      ItemsSource="{Binding Path=SupportedCultures, Mode=OneWay, Source={StaticResource CultureResourcesDS}}" DisplayMemberPath="FullName"
+                  HorizontalAlignment="Center"
+                  VerticalAlignment="Stretch"
+                      Width="180"
+                  Margin="4"/>
+        </StackPanel>
+    </Grid>
+</UserControl>

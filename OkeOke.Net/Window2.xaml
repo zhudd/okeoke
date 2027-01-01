@@ -1,0 +1,17 @@
+﻿<controls:GlassWindow x:Class="OkeOke.Net.Window2"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:controls="clr-namespace:OkeOke.SDK.Controls;assembly=OkeOke.SDK"                      
+         xmlns:zmplayer="clr-namespace:OkeOke.ZMPlayer;assembly=OkeOke.ZMPlayer"
+        Title="Window2" Height="300" Width="300">
+    <DockPanel>
+        <Button DockPanel.Dock="Top" Content="test" Click="Button_Click"/>
+        <Border Grid.Row="2" Name="playerBorder" BorderBrush="DarkGray" BorderThickness="2" CornerRadius="4" 
+                        VerticalAlignment="Stretch" HorizontalAlignment="Stretch" Background="Red" >
+            <WindowsFormsHost Name="playerHost" Background="Black" >
+                <!--<zmplayer:WinFormMPlayer TopLevel="False"/>-->
+                <zmplayer:Form1 Name="form" TopLevel="False"   />
+            </WindowsFormsHost>
+        </Border>
+    </DockPanel>
+</controls:GlassWindow>

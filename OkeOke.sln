@@ -1,0 +1,45 @@
+﻿Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.3.11505.172 d18.3
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OkeOke.Net", "OkeOke.Net\OkeOke.Net.csproj", "{F53360DC-955E-41EF-A01B-03CCC017D644}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OkeOke.Common", "OkeOke.Common\OkeOke.Common.csproj", "{99CC86A3-46ED-40EB-B76D-97E14DF454AD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OkeOke.SDK", "OkeOke.SDK\OkeOke.SDK.csproj", "{B846F799-D419-4EAC-8A12-D6B7D525B8DC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OkeOke.ZMPlayer", "OkeOke.ZMPlayer\OkeOke.ZMPlayer.csproj", "{272B951F-8DFF-4323-B7C5-5BFC91096009}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WPF.Themes", "WPF.Themes\WPF.Themes.csproj", "{CD3CD636-D63E-4BD5-9FE9-2B63DA6F0616}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F53360DC-955E-41EF-A01B-03CCC017D644}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F53360DC-955E-41EF-A01B-03CCC017D644}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F53360DC-955E-41EF-A01B-03CCC017D644}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F53360DC-955E-41EF-A01B-03CCC017D644}.Release|Any CPU.Build.0 = Release|Any CPU
+		{99CC86A3-46ED-40EB-B76D-97E14DF454AD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{99CC86A3-46ED-40EB-B76D-97E14DF454AD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{99CC86A3-46ED-40EB-B76D-97E14DF454AD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{99CC86A3-46ED-40EB-B76D-97E14DF454AD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B846F799-D419-4EAC-8A12-D6B7D525B8DC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B846F799-D419-4EAC-8A12-D6B7D525B8DC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B846F799-D419-4EAC-8A12-D6B7D525B8DC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B846F799-D419-4EAC-8A12-D6B7D525B8DC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{272B951F-8DFF-4323-B7C5-5BFC91096009}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{272B951F-8DFF-4323-B7C5-5BFC91096009}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{272B951F-8DFF-4323-B7C5-5BFC91096009}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{272B951F-8DFF-4323-B7C5-5BFC91096009}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CD3CD636-D63E-4BD5-9FE9-2B63DA6F0616}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CD3CD636-D63E-4BD5-9FE9-2B63DA6F0616}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CD3CD636-D63E-4BD5-9FE9-2B63DA6F0616}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CD3CD636-D63E-4BD5-9FE9-2B63DA6F0616}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

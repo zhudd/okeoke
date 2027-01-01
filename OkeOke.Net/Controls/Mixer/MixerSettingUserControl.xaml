@@ -1,0 +1,219 @@
+﻿<UserControl x:Class="OkeOke.Net.MixerSettingUserControl"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:l="clr-namespace:OkeOke.Net"
+    Height="Auto" Width="Auto">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <Grid Grid.Row="0">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="5*"/>
+                <ColumnDefinition Width="5*"/>
+            </Grid.ColumnDefinitions>
+
+            <GroupBox Header="{Binding Path=N_VolumeAdjust, Source={StaticResource Resources}}" Grid.Column="0">
+                <Grid>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                    </Grid.RowDefinitions>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="Auto"/>
+                        <ColumnDefinition Width="*"/>
+                    </Grid.ColumnDefinitions>
+
+                    <Label Grid.Column="0" Grid.Row="0" Content="{Binding Path=N_AccVolume, Source={StaticResource Resources}}"/>
+                    <Slider Grid.Column="1" Grid.Row="0" Name="sldAccVolume" Value="{Binding AccVolumeAdjust}" Margin="2" MinWidth="120" Minimum="0" Maximum="4" TickPlacement="BottomRight" TickFrequency="0.5" AutoToolTipPlacement="BottomRight" AutoToolTipPrecision="2" />
+
+                    <Label Grid.Column="0" Grid.Row="1" Content="{Binding Path=N_RecordingVolume, Source={StaticResource Resources}}"/>
+                    <Slider Grid.Column="1" Grid.Row="1" Name="sldMyPerfVolume" Value="{Binding MyPerfVolumeAdjust}" Margin="2" MinWidth="120" Minimum="0" Maximum="4" TickPlacement="BottomRight" TickFrequency="0.5" AutoToolTipPlacement="BottomRight" AutoToolTipPrecision="2" />
+                </Grid>
+            </GroupBox>
+
+            <GroupBox Header="{Binding Path=N_BassAndTreble, Source={StaticResource Resources}}" Grid.Column="1">
+                <Grid>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                    </Grid.RowDefinitions>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="Auto"/>
+                        <ColumnDefinition Width="*"/>
+                    </Grid.ColumnDefinitions>
+
+                    <Label Grid.Column="0" Grid.Row="0" Content="{Binding Path=N_Bass, Source={StaticResource Resources}}"/>
+                    <Slider Grid.Column="1" Grid.Row="0" Name="sldBass" Value="{Binding Bass}" Margin="2" MinWidth="120" Minimum="-20" Maximum="20" TickPlacement="BottomRight" TickFrequency="4" AutoToolTipPlacement="BottomRight" AutoToolTipPrecision="2"/>
+
+                    <Label Grid.Column="0" Grid.Row="1" Content="{Binding Path=N_Treble, Source={StaticResource Resources}}"/>
+                    <Slider Grid.Column="1" Grid.Row="1" Name="sldTreble" Value="{Binding Treble}" Margin="2" MinWidth="120" Minimum="-20" Maximum="20" TickPlacement="BottomRight" TickFrequency="4" AutoToolTipPlacement="BottomRight" AutoToolTipPrecision="2"/>
+                </Grid>
+            </GroupBox>
+        </Grid>
+
+        <GroupBox Header="{Binding Path=N_Pitch, Source={StaticResource Resources}}" Grid.Row="1">
+            <Grid>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto"/>
+                </Grid.RowDefinitions>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="Auto"/>
+                    <ColumnDefinition Width="*"/>
+                </Grid.ColumnDefinitions>
+
+                <Label Grid.Column="0" Grid.Row="0" Content="{Binding Path=N_Pitch, Source={StaticResource Resources}}"/>
+                <Slider Grid.Column="1" Grid.Row="1" Value="{Binding Pitch}" Margin="2" Width="200" Minimum="-10" Maximum="10" TickPlacement="BottomRight" TickFrequency="2" AutoToolTipPlacement="BottomRight" AutoToolTipPrecision="2" HorizontalAlignment="Left"/>
+         
+            </Grid>
+        </GroupBox>
+
+        <GroupBox Header="{Binding Path=N_Chorus, Source={StaticResource Resources}}" Grid.Row="2">
+            <Grid>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                </Grid.RowDefinitions>
+
+                <DockPanel Grid.Row="0" VerticalAlignment="Center" LastChildFill="True">
+                    <CheckBox Content="{Binding Path=N_EnableChorus, Source={StaticResource Resources}}" IsChecked="{Binding EnableChorus}" Margin="4" VerticalAlignment="Center"/>
+                    <Label Content="{Binding Path=N_GainIn, Source={StaticResource Resources}}"  VerticalAlignment="Center"/>
+                    <Slider Value="{Binding Path=ChorusSetting.GainIn}" VerticalAlignment="Center" Margin="2" Width="120" Minimum="0" Maximum="1" IsEnabled="{Binding EnableChorus}" TickPlacement="BottomRight" TickFrequency="0.2" AutoToolTipPlacement="BottomRight" AutoToolTipPrecision="2"/>
+                    <Label Content="{Binding Path=N_GainOut, Source={StaticResource Resources}}"/>
+                    <Slider Value="{Binding Path=ChorusSetting.GainOut}" VerticalAlignment="Center" Margin="2" Width="120" Minimum="0" Maximum="1" IsEnabled="{Binding EnableChorus}" TickPlacement="BottomRight" TickFrequency="0.2" AutoToolTipPlacement="BottomRight" AutoToolTipPrecision="2"/>
+                                        
+                    <Button Content="{Binding Path=N_Examples, Source={StaticResource Resources}}" Name="btnApplyDefaultChorusSetting" Margin="2" MinWidth="60"  Height="28" IsEnabled="{Binding EnableChorus}" DockPanel.Dock="Right">
+                        <Button.ContextMenu>
+                            <ContextMenu >
+                                <MenuItem Name="mniOneDelayChorus" Header="{Binding Path=N_OneDelay, Source={StaticResource Resources}}"  Click="mniOneDelayChorus_Click" />
+                                <MenuItem Name="mniTwoDelaysChorus" Header="{Binding Path=N_TwoDelays, Source={StaticResource Resources}}" Click="mniTwoDelaysChorus_Click" />
+                                <MenuItem Name="mniThreeDelaysChorus" Header="{Binding Path=N_ThreeDelays, Source={StaticResource Resources}}" Click="mniThreeDelaysChorus_Click"/>
+                            </ContextMenu>
+                        </Button.ContextMenu>
+                    </Button>
+                    <Grid/>
+                </DockPanel>
+
+                <Expander Grid.Row="1" Header="{Binding Path=N_ChorusOptions, Source={StaticResource Resources}}" >
+                    <StackPanel Orientation="Vertical">
+                        <StackPanel Orientation="Horizontal" HorizontalAlignment="Left" IsEnabled="{Binding EnableChorus}">
+                            <CheckBox Name="chkChorusOption1" Content="{Binding Path=N_Echo1, Source={StaticResource Resources}}" Margin="4"/>
+                            <l:ChorusOptionUserControl x:Name="chorusOption1"/>
+                        </StackPanel>
+
+                        <StackPanel Orientation="Horizontal" HorizontalAlignment="Left" IsEnabled="{Binding EnableChorus}">
+                            <CheckBox Name="chkChorusOption2" Content="{Binding Path=N_Echo2, Source={StaticResource Resources}}" Margin="4"/>
+                            <l:ChorusOptionUserControl x:Name="chorusOption2"/>
+                        </StackPanel>
+
+                        <StackPanel Orientation="Horizontal" HorizontalAlignment="Left" IsEnabled="{Binding EnableChorus}">
+                            <CheckBox Name="chkChorusOption3" Content="{Binding Path=N_Echo3, Source={StaticResource Resources}}" Margin="4"/>
+                            <l:ChorusOptionUserControl x:Name="chorusOption3"/>
+                        </StackPanel>
+                    </StackPanel>
+                </Expander>
+
+            </Grid>
+        </GroupBox>
+
+        <GroupBox Header="{Binding Path=N_Echo, Source={StaticResource Resources}}" Grid.Row="3">
+            <Grid>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                </Grid.RowDefinitions>
+
+                <DockPanel Grid.Row="0" VerticalAlignment="Center">
+                    <CheckBox Content="{Binding Path=N_EnableEcho, Source={StaticResource Resources}}" IsChecked="{Binding EnableEcho}" Margin="4" VerticalAlignment="Center"/>
+                    <Label Content="{Binding Path=N_GainIn, Source={StaticResource Resources}}" VerticalAlignment="Center"/>
+                    <Slider Value="{Binding Path=EchoSetting.GainIn}" VerticalAlignment="Center" Margin="2" Width="120" Minimum="0" Maximum="1" IsEnabled="{Binding EnableEcho}" TickPlacement="BottomRight" TickFrequency="0.2" AutoToolTipPlacement="BottomRight" AutoToolTipPrecision="2" />
+                    <Label Content="{Binding Path=N_GainOut, Source={StaticResource Resources}}" VerticalAlignment="Center"/>
+                    <Slider Value="{Binding Path=EchoSetting.GainOut}" VerticalAlignment="Center" Margin="2" Width="120" Minimum="0" Maximum="1" IsEnabled="{Binding EnableEcho}" TickPlacement="BottomRight" TickFrequency="0.2" AutoToolTipPlacement="BottomRight" AutoToolTipPrecision="2"/>
+                    
+                    <Button Content="{Binding Path=N_Examples, Source={StaticResource Resources}}" Name="btnApplyDefaultEchoSetting" Margin="2" MinWidth="60"  Height="28" IsEnabled="{Binding EnableEcho}" DockPanel.Dock="Right">
+                        <Button.ContextMenu>
+                            <ContextMenu >
+                                <MenuItem Name="mniShortDelayEcho" Header="{Binding Path=N_ShortDelay, Source={StaticResource Resources}}" Click="mniShortDelayEcho_Click"/>
+                                <MenuItem Name="mniLongerDelayEcho" Header="{Binding Path=N_LongerDelay, Source={StaticResource Resources}}" Click="mniLongerDelayEcho_Click" />
+                                <MenuItem Name="mniMountainDelayEcho" Header="{Binding Path=N_MountainDelay, Source={StaticResource Resources}}" Click="mniMountainDelayEcho_Click" />
+                            </ContextMenu>
+                        </Button.ContextMenu>
+                    </Button>
+                    <Grid/>
+                </DockPanel>
+
+                <Expander Grid.Row="1" Header="{Binding Path=N_EchoOptions, Source={StaticResource Resources}}" >
+                    <StackPanel Orientation="Vertical">
+                        <StackPanel Orientation="Horizontal" HorizontalAlignment="Left" IsEnabled="{Binding EnableEcho}" >
+                            <CheckBox Name="chkEchoOption1" Content="{Binding Path=N_Chorus1, Source={StaticResource Resources}}" Margin="4" Checked="chkEchoOption_Checked" Unchecked="chkEchoOption_Checked" IsChecked="True" IsEnabled="False"/>
+                            <l:EchoOptionUserControl x:Name="echoOption1"/>
+                        </StackPanel>
+
+                        <StackPanel Orientation="Horizontal" HorizontalAlignment="Left" IsEnabled="{Binding EnableEcho}" >
+                            <CheckBox Name="chkEchoOption2" Content="{Binding Path=N_Chorus2, Source={StaticResource Resources}}" Margin="4" Checked="chkEchoOption_Checked" Unchecked="chkEchoOption_Checked"/>
+                            <l:EchoOptionUserControl x:Name="echoOption2"/>
+                        </StackPanel>
+
+                        <StackPanel Orientation="Horizontal" HorizontalAlignment="Left" IsEnabled="{Binding EnableEcho}" >
+                            <CheckBox Name="chkEchoOption3" Content="{Binding Path=N_Chorus3, Source={StaticResource Resources}}" Margin="4" Checked="chkEchoOption_Checked" Unchecked="chkEchoOption_Checked"/>
+                            <l:EchoOptionUserControl x:Name="echoOption3"/>
+                        </StackPanel>
+                    </StackPanel>
+                </Expander>
+            </Grid>
+        </GroupBox>
+
+        <GroupBox Header="{Binding Path=N_ReduceNoise, Source={StaticResource Resources}}" Grid.Row="4">
+            <StackPanel Orientation="Horizontal" VerticalAlignment="Center">
+                <CheckBox Content="{Binding Path=N_EnableNoiseReduction, Source={StaticResource Resources}}" IsChecked="{Binding EnableNoiseReduce}" Margin="4" VerticalAlignment="Center"/>
+
+                <Label Content="{Binding Path=N_StartTime, Source={StaticResource Resources}}" VerticalContentAlignment="Center"/>
+                <TextBox Text="{Binding NoiseStartTime}" Width="35" Margin="4" VerticalContentAlignment="Center" IsEnabled="{Binding EnableNoiseReduce}"/>
+                <Label Content="{Binding Path=N_s, Source={StaticResource Resources}}" VerticalContentAlignment="Center"/>
+                <Label Content="{Binding Path=N_Duration, Source={StaticResource Resources}}" VerticalContentAlignment="Center"/>
+                <TextBox Text="{Binding NoiseDuration}" Width="35" Margin="4" VerticalContentAlignment="Center" IsEnabled="{Binding EnableNoiseReduce}"/>
+                <Label Content="{Binding Path=N_s, Source={StaticResource Resources}}" VerticalContentAlignment="Center"/>
+
+                <Label Content="{Binding Path=N_NoiseReductionAmount, Source={StaticResource Resources}}" VerticalContentAlignment="Center"/>
+                <Slider Value="{Binding NoiseReductionAmount}" VerticalAlignment="Center" Margin="2" Width="80" Minimum="0" Maximum="1" TickPlacement="BottomRight" TickFrequency="0.1" AutoToolTipPlacement="BottomRight" AutoToolTipPrecision="2" IsEnabled="{Binding EnableNoiseReduce}"/>
+
+                <Button Name="btnPreview" Content="{Binding Path=N_Preview, Source={StaticResource Resources}}" Width="Auto" MinWidth="60"  Margin="2"  IsEnabled="{Binding EnableNoiseReduce}" />
+            </StackPanel>
+        </GroupBox>
+        
+        <GroupBox Header="{Binding Path=N_AllpassFilter, Source={StaticResource Resources}}" Grid.Row="5">
+            <DockPanel  VerticalAlignment="Center">
+                <CheckBox Content="{Binding Path=N_EnableAllpassFilter, Source={StaticResource Resources}}" IsChecked="{Binding EnableAllPassFilter}" Margin="4" VerticalAlignment="Center"/>
+
+                <Label Content="{Binding Path=N_StartFrequency, Source={StaticResource Resources}}" VerticalContentAlignment="Center"/>
+                <TextBox Text="{Binding AllPassFilterStartFreq}" Width="35" Margin="4" VerticalContentAlignment="Center" IsEnabled="{Binding EnableAllPassFilter}"/>
+                <Label Content="khz  " VerticalContentAlignment="Center"/>
+                <Label Content="{Binding Path=N_EndFrequency, Source={StaticResource Resources}}" VerticalContentAlignment="Center"/>
+                <TextBox Text="{Binding AllPassFilterEndFreq}" Width="35" Margin="4" VerticalContentAlignment="Center" IsEnabled="{Binding EnableAllPassFilter}"/>
+                <Label Content="khz  " VerticalContentAlignment="Center"/>
+
+                <Button Name="btnDefaultAllPassFilter" Content="{Binding Path=N_Example, Source={StaticResource Resources}}" Width="Auto" MinWidth="60"  Margin="2"  IsEnabled="{Binding EnableAllPassFilter}" Click="btnDefaultAllPassFilter_Click" DockPanel.Dock="Right" />
+                <Grid/>
+            </DockPanel>
+        </GroupBox>
+        
+        <GroupBox Header="{Binding Path=N_Contrast, Source={StaticResource Resources}}" Grid.Row="6">
+            <DockPanel VerticalAlignment="Center">
+                <CheckBox Content="{Binding Path=N_EnableContrastFilter, Source={StaticResource Resources}}" IsChecked="{Binding EnableContrast}" Margin="4" VerticalAlignment="Center"/>
+
+                <Label Content="{Binding Path=N_EnhancementAmount, Source={StaticResource Resources}}" VerticalContentAlignment="Center"/>
+                <Slider Value="{Binding ContrastEnhancementAmount}" VerticalAlignment="Center" Margin="2" Width="120" Minimum="0" Maximum="100" TickPlacement="BottomRight" TickFrequency="10" AutoToolTipPlacement="BottomRight" AutoToolTipPrecision="2" IsEnabled="{Binding EnableContrast}"/>
+
+                <Button Name="btnDefaultContrast" Content="{Binding Path=N_Example, Source={StaticResource Resources}}" Width="Auto" MinWidth="60"  Margin="2"  IsEnabled="{Binding EnableContrast}" Click="btnDefaultContrast_Click" DockPanel.Dock="Right"/>
+                <Grid/>
+            </DockPanel>
+        </GroupBox>
+    </Grid>
+</UserControl>

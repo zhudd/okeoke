@@ -1,0 +1,39 @@
+<ResourceDictionary  x:Class="GenericRD"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:sys="clr-namespace:System;assembly=mscorlib"
+    xmlns:l="clr-namespace:OkeOke.Net"
+    >
+    
+    <Style TargetType="{x:Type TextBlock}">
+        <Setter Property="FontSize" Value="{Binding FontSize, Source={x:Static l:StaticAccessor.Configuration}}"/>
+    </Style>
+
+    <!--<DataTemplate DataType="{x:Type sys:String}">
+        <TextBlock Text="{Binding}">
+            <TextBlock.Resources>
+                <Style TargetType="{x:Type TextBlock}"/>
+            </TextBlock.Resources>
+        </TextBlock>
+    </DataTemplate>-->
+
+    <ResourceDictionary.MergedDictionaries>
+		<ResourceDictionary Source="/OkeOke.Net;component/Themes/MainWindow.generic.xaml"/>
+        <ResourceDictionary Source="/OkeOke.Net;component/Themes/UserConfigurationPanel.generic.xaml"/>
+        <!--handled in app.xaml.cs-->
+        <!--<ResourceDictionary Source="/OkeOke.Net;component/Themes/VirtualKeyboard.generic.xaml"/>-->
+        <ResourceDictionary Source="/OkeOke.Net;component/Themes/AppCommands.xaml"/>
+        <!--<ResourceDictionary Source="/OkeOke.Net;component/Themes/ListView2.generic.xaml"/>-->
+        <ResourceDictionary Source="/OkeOke.Net;component/Themes/ListBox.generic.xaml"/>
+        <ResourceDictionary Source="/OkeOke.Net;component/Themes/ChildWindow.generic.xaml"/>
+        <ResourceDictionary Source="/OkeOke.Net;component/Themes/SearchOptionExpander.generic.xaml"/>
+        <ResourceDictionary Source="/OkeOke.Net;component/Themes/Slider.generic.xaml"/>
+        <ResourceDictionary Source="/OkeOke.Net;component/Themes/Shared.xaml"/>
+        <ResourceDictionary Source="/OkeOke.Net;component/Themes/BusyIndicator.xaml"/>
+        <ResourceDictionary Source="/OkeOke.Net;component/Themes/ToolbarButton.xaml"/>
+        <ResourceDictionary Source="/OkeOke.Net;component/Themes/ContextMenu.generic.xaml"/>
+        <ResourceDictionary Source="/OkeOke.Net;component/Themes/VirtualKeyboardControl.generic.xaml"/>
+        <ResourceDictionary Source="/OkeOke.Net;component/Themes/VirtualKeyboardPanel.generic.xaml"/>
+        <ResourceDictionary Source="/OkeOke.Net;component/Themes/NavigationWindow.generic.xaml"/>
+    </ResourceDictionary.MergedDictionaries>
+</ResourceDictionary>

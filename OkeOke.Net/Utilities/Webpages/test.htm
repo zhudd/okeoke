@@ -1,0 +1,122 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN">
+
+<script type="text/javascript" language="javascript">
+    var http_request = false;
+    function makePOSTRequest(url, parameters) {
+        http_request = false;
+        if (window.XMLHttpRequest) { // Mozilla, Safari,...
+            http_request = new XMLHttpRequest();
+            if (http_request.overrideMimeType) {
+                // set type accordingly to anticipated content type
+                //http_request.overrideMimeType('text/xml');
+                http_request.overrideMimeType('text/html');
+            }
+        } else if (window.ActiveXObject) { // IE
+            try {
+                http_request = new ActiveXObject("Msxml2.XMLHTTP");
+            } catch (e) {
+                try {
+                    http_request = new ActiveXObject("Microsoft.XMLHTTP");
+                } catch (e) { }
+            }
+        }
+        if (!http_request) {
+            alert('Cannot create XMLHTTP instance');
+            return false;
+        }
+
+        http_request.onreadystatechange = alertContents;
+        http_request.open('POST', url, true);
+        http_request.setRequestHeader("Content-type", "application/x-www-form-urlencoded");
+        http_request.setRequestHeader("Content-length", parameters.length);
+        http_request.setRequestHeader("Connection", "close");
+        http_request.send(parameters);
+    }
+
+    function alertContents() {
+        if (http_request.readyState == 4) {
+            if (http_request.status == 200) {
+                if (http_request.responseText.indexOf("Alert") == 0) {
+                    alert(http_request.responseText.subString(5));
+                }
+                else {
+                    //alert(http_request.responseText);
+                    result = http_request.responseText;
+                    document.getElementById('Span1').innerHTML = result;
+                } 
+            } else {
+                alert('There was a problem with the request.');
+            }
+        }
+    }
+
+    function getFormData(obj) {
+        var foundSelectedIndex;
+        for (var i = 0; i < document.myform.group1.length; i++) {
+            if (document.myform.group1[i].checked) {
+                foundSelectedIndex = document.myform.group1[i].value;
+                break;
+            }
+
+        }
+
+        selectedItems = "";
+        for (var i = 0; i < document.myform.listBox1.length; i++) {
+            if (document.myform.listBox1[i].selected) {
+                selectedItems = selectedItems + document.myform.listBox1[i].value + "|";                
+            }
+
+        }
+         
+        var poststr = "filters=" + encodeURI(document.getElementById("txtSearch").value) +
+         ";" + "type1=" + encodeURI(document.getElementById("mydropdown").selectedIndex.toString()) +
+         ";" + "group=" + encodeURI(foundSelectedIndex.toString()) +
+         ";" + "items=" + selectedItems;
+        makePOSTRequest('search', poststr);
+    }
+</script>
+
+<html>
+<head>
+    <title>test</title>
+    <meta http-equiv="CACHE-CONTROL" content="NO-CACHE" />
+</head>
+<body>
+    <p>
+        <a href="KTV">KTV</a> :: <a href="Media">Media</a> :: <a href="MyPerformance">MyPerform</a> :: <a href="PlayList">PlayList</a>
+    </p>
+</body>
+</html>
+
+<form action="javascript:getFormData(document.getElementById('myform'));" name="myform">
+<select id="mydropdown">
+<option value="Milk">a</option>
+<option value="Cheese"> adsd 啊</option>
+<option value="Bread">23546</option>
+</select>
+<hr />
+<input type="radio" name="group1" value="Milk"> aasdfsdf <br>
+<input type="radio" name="group1" value="Butter" checked> Buasdftter<br>
+<input type="radio" name="group1" value="Cheese"> Cheasdfese
+<hr />
+<select name="listBox1" id="listBox1" size="4" multiple="multiple">
+<optgroup label="Group1">
+<option value="Value1">a</option>
+<option value="Value2">b</option>
+<option value="Value3">c</option>
+</optgroup>
+<optgroup label="Group2">
+<option value="Value1">d</option>
+<option value="Value2">e</option>
+<option value="Value3">fasd</option>
+</optgroup>
+</select>
+
+<hr />
+<input id="txtSearch" type="text" value="test" />
+<input id="btnSearch" type="submit" value="Search" onclick="javascript:getFormData(this.parentNode);" />
+</form>
+<br/>
+<hr/>
+<span id="Span1"></span>
+<hr>

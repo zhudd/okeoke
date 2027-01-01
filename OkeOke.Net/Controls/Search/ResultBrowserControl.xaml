@@ -1,0 +1,148 @@
+﻿<UserControl x:Class="OkeOke.Net.Controls.ResultBrowserControl"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:l="clr-namespace:OkeOke.Net"
+             xmlns:lc="clr-namespace:OkeOke.Net.Controls"
+             xmlns:c="clr-namespace:OkeOke.Net.Converters"
+             xmlns:converters="clr-namespace:OkeOke.Net.Converters"
+             mc:Ignorable="d" Height="Auto" HorizontalAlignment="Stretch" MinWidth="200"
+             d:DesignHeight="48" d:DesignWidth="300" 
+             Background="Transparent"
+             Foreground="{DynamicResource TextBrush}"
+             >
+    <!--<UserControl.Background>
+        <LinearGradientBrush
+  EndPoint="0,1"
+  StartPoint="0,0">
+            <GradientStop Color="DarkGray" Offset="1"/>
+            <GradientStop Color="LightGray" Offset="0.5"/>
+        </LinearGradientBrush>
+
+    </UserControl.Background>-->
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="0.35*"/>
+            <ColumnDefinition Width="Auto"/>
+            <ColumnDefinition Width="0.35*"/>
+            <!--<ColumnDefinition Width="Auto"/>-->
+        </Grid.ColumnDefinitions>
+        
+        <Grid Background="DarkGray" Opacity="0.1" Grid.ColumnSpan="3"/>
+        
+        <Grid Grid.Column="0">
+            <Button Name="btnPrevious" HorizontalAlignment="Right" VerticalAlignment="Center" Style="{StaticResource ToolBarButton}" Click="btnPrevious_Click"
+                    IsEnabled="{Binding ShowRecordStart, Converter={x:Static converters:PrevButtonEnabledConverter.Instance}}"
+                    Visibility="{Binding IsEnabled, ElementName=btnPrevious, Converter={x:Static converters:True2VisibilityConverter.Instance}}"
+                    Height="{Binding Source={x:Static l:StaticAccessor.Configuration}, Path=PlayListButtonSize, Mode=OneTime}"
+                    >
+                <!--Width="{Binding Source={x:Static l:StaticAccessor.Configuration}, Path=PlayListButtonSize, Mode=OneTime}"-->
+                <StackPanel Orientation="Horizontal">
+                    <Image Source="..\..\themes\images\arrow_back.png" HorizontalAlignment="Stretch" VerticalAlignment="Stretch"/>
+                    <TextBlock Text="{Binding Path=N_PreviousPage, Source={StaticResource Resources}}"
+                               HorizontalAlignment="Center" VerticalAlignment="Center"
+                               FontSize="{Binding ControlButtonTextSize, Source={x:Static l:StaticAccessor.Configuration}}"
+                               Visibility="{Binding ShowControlButtonText, Source={x:Static l:StaticAccessor.Configuration}, Converter={x:Static c:True2VisibilityConverter.Instance}}" />
+                </StackPanel>
+            </Button>
+        </Grid>
+
+        <Grid Grid.Column="2">
+            <Button Name="btnNext" HorizontalAlignment="Left" VerticalAlignment="Center" Style="{StaticResource ToolBarButton}" Click="btnNext_Click"
+                    Visibility="{Binding IsEnabled, ElementName=btnNext, Converter={x:Static converters:True2VisibilityConverter.Instance}}"
+                    Height="{Binding Source={x:Static l:StaticAccessor.Configuration}, Path=PlayListButtonSize, Mode=OneTime}"
+                    >
+                <!--Width="{Binding Source={x:Static l:StaticAccessor.Configuration}, Path=PlayListButtonSize, Mode=OneTime}"-->
+                <StackPanel Orientation="Horizontal">                    
+                    <TextBlock Text="{Binding Path=N_NextPage, Source={StaticResource Resources}}"
+                               HorizontalAlignment="Center" VerticalAlignment="Center"
+                               FontSize="{Binding ControlButtonTextSize, Source={x:Static l:StaticAccessor.Configuration}}"
+                               Visibility="{Binding ShowControlButtonText, Source={x:Static l:StaticAccessor.Configuration}, Converter={x:Static c:True2VisibilityConverter.Instance}}" />
+                    <Image Source="..\..\themes\images\arrow_next.png" HorizontalAlignment="Stretch" VerticalAlignment="Stretch"/>
+                </StackPanel>
+                <Button.IsEnabled>
+                    <MultiBinding Converter="{x:Static converters:NextButtonEnabledConverter.Instance}">
+                        <Binding Path="ShowRecordStart"/>
+                        <Binding Path="ShowRecordEnd"/>
+                        <Binding Path="TotalResultCount"/>
+                        <Binding Path="Self"/>
+                    </MultiBinding>
+                </Button.IsEnabled>
+            </Button>
+        </Grid>
+
+        <Grid Grid.Column="0" Grid.ColumnSpan="3"
+            >
+            <Button Name="btnAddSelected" HorizontalAlignment="Right" VerticalAlignment="Center" Style="{StaticResource ToolBarButton}" Click="btnAddSelected_Click"
+                Visibility="{Binding IsCommercialMode, Source={x:Static l:AdminSetting.Instance}, Converter={x:Static converters:True2HiddenConverter.Instance}}"
+                Height="{Binding Source={x:Static l:StaticAccessor.Configuration}, Path=PlayListButtonSize, Mode=OneTime}"
+                    >
+                <!--Width="{Binding Source={x:Static l:StaticAccessor.Configuration}, Path=PlayListButtonSize, Mode=OneTime}"-->
+                <StackPanel Orientation="Horizontal">
+                    <TextBlock Text="{Binding Path=N_AddSelected, Source={StaticResource Resources}}"
+                               HorizontalAlignment="Center" VerticalAlignment="Center" Margin="0,0,8,0"
+                               FontSize="{Binding ControlButtonTextSize, Source={x:Static l:StaticAccessor.Configuration}}"
+                               Visibility="{Binding ShowControlButtonText, Source={x:Static l:StaticAccessor.Configuration}, Converter={x:Static c:True2VisibilityConverter.Instance}}" />
+                    <Image Source="..\..\themes\images\AddToList.png" HorizontalAlignment="Stretch" VerticalAlignment="Stretch"/>
+                </StackPanel>
+            </Button>
+        </Grid>
+
+        <Grid Grid.Column="1">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="0.6*"/>
+                <ColumnDefinition Width="0.4*"/>
+            </Grid.ColumnDefinitions>
+            
+            <Grid Grid.Column="0">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="0.5*"/>
+                    <ColumnDefinition Width="Auto"/>
+                    <ColumnDefinition Width="0.5*"/>
+                </Grid.ColumnDefinitions>
+
+                <Grid Grid.Column="0" MinWidth="30">
+                    <TextBlock Text="{Binding ShowRecordStart}" VerticalAlignment="Center" HorizontalAlignment="Center" Margin="4"
+                               Foreground="{DynamicResource TextBrush}"
+                               FontSize="{Binding FontSize, Source={x:Static l:StaticAccessor.Configuration}}"/>
+                </Grid>
+                <Grid Grid.Column="1">
+                    <TextBlock Text="-" VerticalAlignment="Center" HorizontalAlignment="Center" Margin="4"
+                               Foreground="{DynamicResource TextBrush}"
+                               FontSize="{Binding FontSize, Source={x:Static l:StaticAccessor.Configuration}}"/>
+                </Grid>
+                <Grid Grid.Column="2" MinWidth="30">                                            
+                        <TextBlock Text="{Binding ShowRecordEnd}" VerticalAlignment="Center" Margin="4" 
+                               Foreground="{DynamicResource TextBrush}"
+                               FontSize="{Binding FontSize, Source={x:Static l:StaticAccessor.Configuration}}"/>                    
+                </Grid>
+
+            </Grid>
+
+            <StackPanel Grid.Column="1" Orientation="Horizontal" MinWidth="30" >
+                <TextBlock Text="/" VerticalAlignment="Center" Margin="0"
+                           Foreground="{DynamicResource TextBrush}"
+                           FontSize="{Binding FontSize, Source={x:Static l:StaticAccessor.Configuration}}"
+                           />
+                <!--<TextBlock Text="{Binding Path=N_First, Source={StaticResource Resources}}" VerticalAlignment="Center" Margin="4" 
+                               Foreground="{DynamicResource TextBrush}"
+                               FontSize="{Binding FontSize, Source={x:Static l:StaticAccessor.Configuration}}"
+                           Visibility="{Binding MaxResultFound, Converter={x:Static converters:True2VisibilityConverter.Instance}}"/>-->
+                <TextBlock VerticalAlignment="Center" Margin="4" 
+                           Foreground="{DynamicResource TextBrush}"
+                           FontSize="{Binding FontSize, Source={x:Static l:StaticAccessor.Configuration}}">
+                    <!--Text="{Binding TotalResultCount}"-->
+                    <TextBlock.Text>
+                        <MultiBinding Converter="{x:Static c:TotalSearchResultCountConverter.Instance}">
+                            <Binding Path="AllResultCount" />
+                            <Binding Path="TotalResultCount" />
+                            <Binding Path="MaxResultFound" />
+                        </MultiBinding>
+                    </TextBlock.Text>
+                </TextBlock>
+            </StackPanel>
+
+        </Grid>
+    </Grid>
+</UserControl>
